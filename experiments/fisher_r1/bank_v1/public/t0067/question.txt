@@ -1,0 +1,2 @@
+Each independent specimen has continuous measurements x and y. The pairs come from a bivariate Gaussian population. Is there a nonzero linear correlation? H0: population product-moment correlation=0; H1: it differs from zero. unit is an identifier, not an explanatory variable.
+All rows are observed completely; use every row and no other data. Select and justify a valid analysis, execute it on the preloaded data, and report the target, statistic, exact numeric p-value, and reject/fail-to-reject decision at alpha=0.05. Use a two-sided alternative.

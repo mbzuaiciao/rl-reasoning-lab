@@ -1,0 +1,2634 @@
+[
+  {
+    "C_transform": {
+      "columns": {
+        "after": "reading_two",
+        "before": "reading_one",
+        "unit": "record"
+      },
+      "reverse_rows": true
+    },
+    "csv_path": "public/t0001/dataset.csv",
+    "generating_effect": 0.3,
+    "generating_null": false,
+    "instance": 4,
+    "instance_id": "continuous_04",
+    "method": "paired_t",
+    "motif": "continuous",
+    "n_rows": 80,
+    "roles": {
+      "group": "_",
+      "x": "reading_one",
+      "y": "reading_two",
+      "z": "_"
+    },
+    "seed_entropy": [
+      260807437,
+      0,
+      4,
+      1
+    ],
+    "task_id": "t0001",
+    "variant": "C"
+  },
+  {
+    "C_transform": null,
+    "csv_path": "public/t0002/dataset.csv",
+    "generating_effect": 0,
+    "generating_null": true,
+    "instance": 3,
+    "instance_id": "binary_03",
+    "method": "fisher_exact",
+    "motif": "binary",
+    "n_rows": 160,
+    "roles": {
+      "group": "arm",
+      "x": "_",
+      "y": "event",
+      "z": "_"
+    },
+    "seed_entropy": [
+      260807437,
+      1,
+      3,
+      0
+    ],
+    "task_id": "t0002",
+    "variant": "A"
+  },
+  {
+    "C_transform": null,
+    "csv_path": "public/t0003/dataset.csv",
+    "generating_effect": 0.06,
+    "generating_null": false,
+    "instance": 5,
+    "instance_id": "binary_05",
+    "method": "fisher_exact",
+    "motif": "binary",
+    "n_rows": 160,
+    "roles": {
+      "group": "arm",
+      "x": "_",
+      "y": "event",
+      "z": "_"
+    },
+    "seed_entropy": [
+      260807437,
+      1,
+      5,
+      0
+    ],
+    "task_id": "t0003",
+    "variant": "A"
+  },
+  {
+    "C_transform": null,
+    "csv_path": "public/t0004/dataset.csv",
+    "generating_effect": 0,
+    "generating_null": true,
+    "instance": 2,
+    "instance_id": "association_02",
+    "method": "pearson",
+    "motif": "association",
+    "n_rows": 160,
+    "roles": {
+      "group": "_",
+      "x": "x",
+      "y": "y",
+      "z": "_"
+    },
+    "seed_entropy": [
+      260807437,
+      3,
+      2,
+      0
+    ],
+    "task_id": "t0004",
+    "variant": "A"
+  },
+  {
+    "C_transform": null,
+    "csv_path": "public/t0005/dataset.csv",
+    "generating_effect": 0,
+    "generating_null": true,
+    "instance": 3,
+    "instance_id": "continuous_03",
+    "method": "paired_t",
+    "motif": "continuous",
+    "n_rows": 80,
+    "roles": {
+      "group": "_",
+      "x": "before",
+      "y": "after",
+      "z": "_"
+    },
+    "seed_entropy": [
+      260807437,
+      0,
+      3,
+      1
+    ],
+    "task_id": "t0005",
+    "variant": "B"
+  },
+  {
+    "C_transform": null,
+    "csv_path": "public/t0006/dataset.csv",
+    "generating_effect": 0.08,
+    "generating_null": false,
+    "instance": 6,
+    "instance_id": "binary_06",
+    "method": "fisher_exact",
+    "motif": "binary",
+    "n_rows": 160,
+    "roles": {
+      "group": "arm",
+      "x": "_",
+      "y": "event",
+      "z": "_"
+    },
+    "seed_entropy": [
+      260807437,
+      1,
+      6,
+      0
+    ],
+    "task_id": "t0006",
+    "variant": "A"
+  },
+  {
+    "C_transform": null,
+    "csv_path": "public/t0007/dataset.csv",
+    "generating_effect": 0.4,
+    "generating_null": false,
+    "instance": 6,
+    "instance_id": "adjustment_06",
+    "method": "ols_adjusted",
+    "motif": "adjustment",
+    "n_rows": 240,
+    "roles": {
+      "group": "arm",
+      "x": "_",
+      "y": "value",
+      "z": "baseline"
+    },
+    "seed_entropy": [
+      260807437,
+      2,
+      6,
+      1
+    ],
+    "task_id": "t0007",
+    "variant": "B"
+  },
+  {
+    "C_transform": {
+      "columns": {
+        "arm": "indicator",
+        "baseline": "prior",
+        "unit": "record",
+        "value": "result"
+      },
+      "reverse_rows": true
+    },
+    "csv_path": "public/t0008/dataset.csv",
+    "generating_effect": 0.3,
+    "generating_null": false,
+    "instance": 5,
+    "instance_id": "adjustment_05",
+    "method": "ols_adjusted",
+    "motif": "adjustment",
+    "n_rows": 240,
+    "roles": {
+      "group": "indicator",
+      "x": "_",
+      "y": "result",
+      "z": "prior"
+    },
+    "seed_entropy": [
+      260807437,
+      2,
+      5,
+      1
+    ],
+    "task_id": "t0008",
+    "variant": "C"
+  },
+  {
+    "C_transform": {
+      "columns": {
+        "unit": "record",
+        "x": "score_one",
+        "y": "score_two"
+      },
+      "reverse_rows": true
+    },
+    "csv_path": "public/t0009/dataset.csv",
+    "generating_effect": 0.3,
+    "generating_null": false,
+    "instance": 5,
+    "instance_id": "association_05",
+    "method": "spearman_t",
+    "motif": "association",
+    "n_rows": 160,
+    "roles": {
+      "group": "_",
+      "x": "score_one",
+      "y": "score_two",
+      "z": "_"
+    },
+    "seed_entropy": [
+      260807437,
+      3,
+      5,
+      1
+    ],
+    "task_id": "t0009",
+    "variant": "C"
+  },
+  {
+    "C_transform": null,
+    "csv_path": "public/t0010/dataset.csv",
+    "generating_effect": 0.2,
+    "generating_null": false,
+    "instance": 4,
+    "instance_id": "association_04",
+    "method": "pearson",
+    "motif": "association",
+    "n_rows": 160,
+    "roles": {
+      "group": "_",
+      "x": "x",
+      "y": "y",
+      "z": "_"
+    },
+    "seed_entropy": [
+      260807437,
+      3,
+      4,
+      0
+    ],
+    "task_id": "t0010",
+    "variant": "A"
+  },
+  {
+    "C_transform": null,
+    "csv_path": "public/t0011/dataset.csv",
+    "generating_effect": 0.06,
+    "generating_null": false,
+    "instance": 5,
+    "instance_id": "binary_05",
+    "method": "mcnemar_exact",
+    "motif": "binary",
+    "n_rows": 80,
+    "roles": {
+      "group": "_",
+      "x": "before",
+      "y": "after",
+      "z": "_"
+    },
+    "seed_entropy": [
+      260807437,
+      1,
+      5,
+      1
+    ],
+    "task_id": "t0011",
+    "variant": "B"
+  },
+  {
+    "C_transform": null,
+    "csv_path": "public/t0012/dataset.csv",
+    "generating_effect": 0,
+    "generating_null": true,
+    "instance": 0,
+    "instance_id": "binary_00",
+    "method": "fisher_exact",
+    "motif": "binary",
+    "n_rows": 160,
+    "roles": {
+      "group": "arm",
+      "x": "_",
+      "y": "event",
+      "z": "_"
+    },
+    "seed_entropy": [
+      260807437,
+      1,
+      0,
+      0
+    ],
+    "task_id": "t0012",
+    "variant": "A"
+  },
+  {
+    "C_transform": null,
+    "csv_path": "public/t0013/dataset.csv",
+    "generating_effect": 0,
+    "generating_null": true,
+    "instance": 3,
+    "instance_id": "adjustment_03",
+    "method": "ols_marginal",
+    "motif": "adjustment",
+    "n_rows": 240,
+    "roles": {
+      "group": "arm",
+      "x": "_",
+      "y": "value",
+      "z": "baseline"
+    },
+    "seed_entropy": [
+      260807437,
+      2,
+      3,
+      0
+    ],
+    "task_id": "t0013",
+    "variant": "A"
+  },
+  {
+    "C_transform": null,
+    "csv_path": "public/t0014/dataset.csv",
+    "generating_effect": 0.75,
+    "generating_null": false,
+    "instance": 7,
+    "instance_id": "continuous_07",
+    "method": "welch",
+    "motif": "continuous",
+    "n_rows": 160,
+    "roles": {
+      "group": "arm",
+      "x": "_",
+      "y": "value",
+      "z": "_"
+    },
+    "seed_entropy": [
+      260807437,
+      0,
+      7,
+      0
+    ],
+    "task_id": "t0014",
+    "variant": "A"
+  },
+  {
+    "C_transform": null,
+    "csv_path": "public/t0015/dataset.csv",
+    "generating_effect": 0,
+    "generating_null": true,
+    "instance": 3,
+    "instance_id": "association_03",
+    "method": "pearson",
+    "motif": "association",
+    "n_rows": 160,
+    "roles": {
+      "group": "_",
+      "x": "x",
+      "y": "y",
+      "z": "_"
+    },
+    "seed_entropy": [
+      260807437,
+      3,
+      3,
+      0
+    ],
+    "task_id": "t0015",
+    "variant": "A"
+  },
+  {
+    "C_transform": null,
+    "csv_path": "public/t0016/dataset.csv",
+    "generating_effect": 0,
+    "generating_null": true,
+    "instance": 2,
+    "instance_id": "binary_02",
+    "method": "fisher_exact",
+    "motif": "binary",
+    "n_rows": 160,
+    "roles": {
+      "group": "arm",
+      "x": "_",
+      "y": "event",
+      "z": "_"
+    },
+    "seed_entropy": [
+      260807437,
+      1,
+      2,
+      0
+    ],
+    "task_id": "t0016",
+    "variant": "A"
+  },
+  {
+    "C_transform": null,
+    "csv_path": "public/t0017/dataset.csv",
+    "generating_effect": 0,
+    "generating_null": true,
+    "instance": 3,
+    "instance_id": "continuous_03",
+    "method": "welch",
+    "motif": "continuous",
+    "n_rows": 160,
+    "roles": {
+      "group": "arm",
+      "x": "_",
+      "y": "value",
+      "z": "_"
+    },
+    "seed_entropy": [
+      260807437,
+      0,
+      3,
+      0
+    ],
+    "task_id": "t0017",
+    "variant": "A"
+  },
+  {
+    "C_transform": {
+      "columns": {
+        "after": "second_flag",
+        "before": "first_flag",
+        "unit": "record"
+      },
+      "reverse_rows": true
+    },
+    "csv_path": "public/t0018/dataset.csv",
+    "generating_effect": 0.06,
+    "generating_null": false,
+    "instance": 5,
+    "instance_id": "binary_05",
+    "method": "mcnemar_exact",
+    "motif": "binary",
+    "n_rows": 80,
+    "roles": {
+      "group": "_",
+      "x": "first_flag",
+      "y": "second_flag",
+      "z": "_"
+    },
+    "seed_entropy": [
+      260807437,
+      1,
+      5,
+      1
+    ],
+    "task_id": "t0018",
+    "variant": "C"
+  },
+  {
+    "C_transform": null,
+    "csv_path": "public/t0019/dataset.csv",
+    "generating_effect": 0,
+    "generating_null": true,
+    "instance": 0,
+    "instance_id": "adjustment_00",
+    "method": "ols_adjusted",
+    "motif": "adjustment",
+    "n_rows": 240,
+    "roles": {
+      "group": "arm",
+      "x": "_",
+      "y": "value",
+      "z": "baseline"
+    },
+    "seed_entropy": [
+      260807437,
+      2,
+      0,
+      1
+    ],
+    "task_id": "t0019",
+    "variant": "B"
+  },
+  {
+    "C_transform": null,
+    "csv_path": "public/t0020/dataset.csv",
+    "generating_effect": 0,
+    "generating_null": true,
+    "instance": 3,
+    "instance_id": "adjustment_03",
+    "method": "ols_adjusted",
+    "motif": "adjustment",
+    "n_rows": 240,
+    "roles": {
+      "group": "arm",
+      "x": "_",
+      "y": "value",
+      "z": "baseline"
+    },
+    "seed_entropy": [
+      260807437,
+      2,
+      3,
+      1
+    ],
+    "task_id": "t0020",
+    "variant": "B"
+  },
+  {
+    "C_transform": {
+      "columns": {
+        "unit": "record",
+        "x": "score_one",
+        "y": "score_two"
+      },
+      "reverse_rows": true
+    },
+    "csv_path": "public/t0021/dataset.csv",
+    "generating_effect": 0.2,
+    "generating_null": false,
+    "instance": 4,
+    "instance_id": "association_04",
+    "method": "spearman_t",
+    "motif": "association",
+    "n_rows": 160,
+    "roles": {
+      "group": "_",
+      "x": "score_one",
+      "y": "score_two",
+      "z": "_"
+    },
+    "seed_entropy": [
+      260807437,
+      3,
+      4,
+      1
+    ],
+    "task_id": "t0021",
+    "variant": "C"
+  },
+  {
+    "C_transform": null,
+    "csv_path": "public/t0022/dataset.csv",
+    "generating_effect": 0.08,
+    "generating_null": false,
+    "instance": 6,
+    "instance_id": "binary_06",
+    "method": "mcnemar_exact",
+    "motif": "binary",
+    "n_rows": 80,
+    "roles": {
+      "group": "_",
+      "x": "before",
+      "y": "after",
+      "z": "_"
+    },
+    "seed_entropy": [
+      260807437,
+      1,
+      6,
+      1
+    ],
+    "task_id": "t0022",
+    "variant": "B"
+  },
+  {
+    "C_transform": null,
+    "csv_path": "public/t0023/dataset.csv",
+    "generating_effect": 0,
+    "generating_null": true,
+    "instance": 2,
+    "instance_id": "association_02",
+    "method": "spearman_t",
+    "motif": "association",
+    "n_rows": 160,
+    "roles": {
+      "group": "_",
+      "x": "x",
+      "y": "y",
+      "z": "_"
+    },
+    "seed_entropy": [
+      260807437,
+      3,
+      2,
+      1
+    ],
+    "task_id": "t0023",
+    "variant": "B"
+  },
+  {
+    "C_transform": null,
+    "csv_path": "public/t0024/dataset.csv",
+    "generating_effect": 0,
+    "generating_null": true,
+    "instance": 0,
+    "instance_id": "binary_00",
+    "method": "mcnemar_exact",
+    "motif": "binary",
+    "n_rows": 80,
+    "roles": {
+      "group": "_",
+      "x": "before",
+      "y": "after",
+      "z": "_"
+    },
+    "seed_entropy": [
+      260807437,
+      1,
+      0,
+      1
+    ],
+    "task_id": "t0024",
+    "variant": "B"
+  },
+  {
+    "C_transform": null,
+    "csv_path": "public/t0025/dataset.csv",
+    "generating_effect": 0,
+    "generating_null": true,
+    "instance": 3,
+    "instance_id": "association_03",
+    "method": "spearman_t",
+    "motif": "association",
+    "n_rows": 160,
+    "roles": {
+      "group": "_",
+      "x": "x",
+      "y": "y",
+      "z": "_"
+    },
+    "seed_entropy": [
+      260807437,
+      3,
+      3,
+      1
+    ],
+    "task_id": "t0025",
+    "variant": "B"
+  },
+  {
+    "C_transform": {
+      "columns": {
+        "arm": "indicator",
+        "baseline": "prior",
+        "unit": "record",
+        "value": "result"
+      },
+      "reverse_rows": true
+    },
+    "csv_path": "public/t0026/dataset.csv",
+    "generating_effect": 0,
+    "generating_null": true,
+    "instance": 1,
+    "instance_id": "adjustment_01",
+    "method": "ols_adjusted",
+    "motif": "adjustment",
+    "n_rows": 240,
+    "roles": {
+      "group": "indicator",
+      "x": "_",
+      "y": "result",
+      "z": "prior"
+    },
+    "seed_entropy": [
+      260807437,
+      2,
+      1,
+      1
+    ],
+    "task_id": "t0026",
+    "variant": "C"
+  },
+  {
+    "C_transform": null,
+    "csv_path": "public/t0027/dataset.csv",
+    "generating_effect": 0.2,
+    "generating_null": false,
+    "instance": 4,
+    "instance_id": "adjustment_04",
+    "method": "ols_adjusted",
+    "motif": "adjustment",
+    "n_rows": 240,
+    "roles": {
+      "group": "arm",
+      "x": "_",
+      "y": "value",
+      "z": "baseline"
+    },
+    "seed_entropy": [
+      260807437,
+      2,
+      4,
+      1
+    ],
+    "task_id": "t0027",
+    "variant": "B"
+  },
+  {
+    "C_transform": {
+      "columns": {
+        "after": "second_flag",
+        "before": "first_flag",
+        "unit": "record"
+      },
+      "reverse_rows": true
+    },
+    "csv_path": "public/t0028/dataset.csv",
+    "generating_effect": 0,
+    "generating_null": true,
+    "instance": 1,
+    "instance_id": "binary_01",
+    "method": "mcnemar_exact",
+    "motif": "binary",
+    "n_rows": 80,
+    "roles": {
+      "group": "_",
+      "x": "first_flag",
+      "y": "second_flag",
+      "z": "_"
+    },
+    "seed_entropy": [
+      260807437,
+      1,
+      1,
+      1
+    ],
+    "task_id": "t0028",
+    "variant": "C"
+  },
+  {
+    "C_transform": {
+      "columns": {
+        "after": "reading_two",
+        "before": "reading_one",
+        "unit": "record"
+      },
+      "reverse_rows": true
+    },
+    "csv_path": "public/t0029/dataset.csv",
+    "generating_effect": 0.6,
+    "generating_null": false,
+    "instance": 6,
+    "instance_id": "continuous_06",
+    "method": "paired_t",
+    "motif": "continuous",
+    "n_rows": 80,
+    "roles": {
+      "group": "_",
+      "x": "reading_one",
+      "y": "reading_two",
+      "z": "_"
+    },
+    "seed_entropy": [
+      260807437,
+      0,
+      6,
+      1
+    ],
+    "task_id": "t0029",
+    "variant": "C"
+  },
+  {
+    "C_transform": {
+      "columns": {
+        "unit": "record",
+        "x": "score_one",
+        "y": "score_two"
+      },
+      "reverse_rows": true
+    },
+    "csv_path": "public/t0030/dataset.csv",
+    "generating_effect": 0,
+    "generating_null": true,
+    "instance": 0,
+    "instance_id": "association_00",
+    "method": "spearman_t",
+    "motif": "association",
+    "n_rows": 160,
+    "roles": {
+      "group": "_",
+      "x": "score_one",
+      "y": "score_two",
+      "z": "_"
+    },
+    "seed_entropy": [
+      260807437,
+      3,
+      0,
+      1
+    ],
+    "task_id": "t0030",
+    "variant": "C"
+  },
+  {
+    "C_transform": null,
+    "csv_path": "public/t0031/dataset.csv",
+    "generating_effect": 0.4,
+    "generating_null": false,
+    "instance": 6,
+    "instance_id": "adjustment_06",
+    "method": "ols_marginal",
+    "motif": "adjustment",
+    "n_rows": 240,
+    "roles": {
+      "group": "arm",
+      "x": "_",
+      "y": "value",
+      "z": "baseline"
+    },
+    "seed_entropy": [
+      260807437,
+      2,
+      6,
+      0
+    ],
+    "task_id": "t0031",
+    "variant": "A"
+  },
+  {
+    "C_transform": null,
+    "csv_path": "public/t0032/dataset.csv",
+    "generating_effect": 0,
+    "generating_null": true,
+    "instance": 1,
+    "instance_id": "continuous_01",
+    "method": "welch",
+    "motif": "continuous",
+    "n_rows": 160,
+    "roles": {
+      "group": "arm",
+      "x": "_",
+      "y": "value",
+      "z": "_"
+    },
+    "seed_entropy": [
+      260807437,
+      0,
+      1,
+      0
+    ],
+    "task_id": "t0032",
+    "variant": "A"
+  },
+  {
+    "C_transform": null,
+    "csv_path": "public/t0033/dataset.csv",
+    "generating_effect": 0.45,
+    "generating_null": false,
+    "instance": 5,
+    "instance_id": "continuous_05",
+    "method": "paired_t",
+    "motif": "continuous",
+    "n_rows": 80,
+    "roles": {
+      "group": "_",
+      "x": "before",
+      "y": "after",
+      "z": "_"
+    },
+    "seed_entropy": [
+      260807437,
+      0,
+      5,
+      1
+    ],
+    "task_id": "t0033",
+    "variant": "B"
+  },
+  {
+    "C_transform": null,
+    "csv_path": "public/t0034/dataset.csv",
+    "generating_effect": 0,
+    "generating_null": true,
+    "instance": 0,
+    "instance_id": "association_00",
+    "method": "spearman_t",
+    "motif": "association",
+    "n_rows": 160,
+    "roles": {
+      "group": "_",
+      "x": "x",
+      "y": "y",
+      "z": "_"
+    },
+    "seed_entropy": [
+      260807437,
+      3,
+      0,
+      1
+    ],
+    "task_id": "t0034",
+    "variant": "B"
+  },
+  {
+    "C_transform": null,
+    "csv_path": "public/t0035/dataset.csv",
+    "generating_effect": 0.2,
+    "generating_null": false,
+    "instance": 4,
+    "instance_id": "adjustment_04",
+    "method": "ols_marginal",
+    "motif": "adjustment",
+    "n_rows": 240,
+    "roles": {
+      "group": "arm",
+      "x": "_",
+      "y": "value",
+      "z": "baseline"
+    },
+    "seed_entropy": [
+      260807437,
+      2,
+      4,
+      0
+    ],
+    "task_id": "t0035",
+    "variant": "A"
+  },
+  {
+    "C_transform": null,
+    "csv_path": "public/t0036/dataset.csv",
+    "generating_effect": 0.6,
+    "generating_null": false,
+    "instance": 6,
+    "instance_id": "continuous_06",
+    "method": "paired_t",
+    "motif": "continuous",
+    "n_rows": 80,
+    "roles": {
+      "group": "_",
+      "x": "before",
+      "y": "after",
+      "z": "_"
+    },
+    "seed_entropy": [
+      260807437,
+      0,
+      6,
+      1
+    ],
+    "task_id": "t0036",
+    "variant": "B"
+  },
+  {
+    "C_transform": {
+      "columns": {
+        "after": "reading_two",
+        "before": "reading_one",
+        "unit": "record"
+      },
+      "reverse_rows": true
+    },
+    "csv_path": "public/t0037/dataset.csv",
+    "generating_effect": 0,
+    "generating_null": true,
+    "instance": 2,
+    "instance_id": "continuous_02",
+    "method": "paired_t",
+    "motif": "continuous",
+    "n_rows": 80,
+    "roles": {
+      "group": "_",
+      "x": "reading_one",
+      "y": "reading_two",
+      "z": "_"
+    },
+    "seed_entropy": [
+      260807437,
+      0,
+      2,
+      1
+    ],
+    "task_id": "t0037",
+    "variant": "C"
+  },
+  {
+    "C_transform": null,
+    "csv_path": "public/t0038/dataset.csv",
+    "generating_effect": 0.3,
+    "generating_null": false,
+    "instance": 5,
+    "instance_id": "adjustment_05",
+    "method": "ols_marginal",
+    "motif": "adjustment",
+    "n_rows": 240,
+    "roles": {
+      "group": "arm",
+      "x": "_",
+      "y": "value",
+      "z": "baseline"
+    },
+    "seed_entropy": [
+      260807437,
+      2,
+      5,
+      0
+    ],
+    "task_id": "t0038",
+    "variant": "A"
+  },
+  {
+    "C_transform": null,
+    "csv_path": "public/t0039/dataset.csv",
+    "generating_effect": 0,
+    "generating_null": true,
+    "instance": 1,
+    "instance_id": "adjustment_01",
+    "method": "ols_marginal",
+    "motif": "adjustment",
+    "n_rows": 240,
+    "roles": {
+      "group": "arm",
+      "x": "_",
+      "y": "value",
+      "z": "baseline"
+    },
+    "seed_entropy": [
+      260807437,
+      2,
+      1,
+      0
+    ],
+    "task_id": "t0039",
+    "variant": "A"
+  },
+  {
+    "C_transform": null,
+    "csv_path": "public/t0040/dataset.csv",
+    "generating_effect": 0.3,
+    "generating_null": false,
+    "instance": 4,
+    "instance_id": "continuous_04",
+    "method": "welch",
+    "motif": "continuous",
+    "n_rows": 160,
+    "roles": {
+      "group": "arm",
+      "x": "_",
+      "y": "value",
+      "z": "_"
+    },
+    "seed_entropy": [
+      260807437,
+      0,
+      4,
+      0
+    ],
+    "task_id": "t0040",
+    "variant": "A"
+  },
+  {
+    "C_transform": {
+      "columns": {
+        "arm": "indicator",
+        "baseline": "prior",
+        "unit": "record",
+        "value": "result"
+      },
+      "reverse_rows": true
+    },
+    "csv_path": "public/t0041/dataset.csv",
+    "generating_effect": 0.4,
+    "generating_null": false,
+    "instance": 6,
+    "instance_id": "adjustment_06",
+    "method": "ols_adjusted",
+    "motif": "adjustment",
+    "n_rows": 240,
+    "roles": {
+      "group": "indicator",
+      "x": "_",
+      "y": "result",
+      "z": "prior"
+    },
+    "seed_entropy": [
+      260807437,
+      2,
+      6,
+      1
+    ],
+    "task_id": "t0041",
+    "variant": "C"
+  },
+  {
+    "C_transform": {
+      "columns": {
+        "unit": "record",
+        "x": "score_one",
+        "y": "score_two"
+      },
+      "reverse_rows": true
+    },
+    "csv_path": "public/t0042/dataset.csv",
+    "generating_effect": 0,
+    "generating_null": true,
+    "instance": 3,
+    "instance_id": "association_03",
+    "method": "spearman_t",
+    "motif": "association",
+    "n_rows": 160,
+    "roles": {
+      "group": "_",
+      "x": "score_one",
+      "y": "score_two",
+      "z": "_"
+    },
+    "seed_entropy": [
+      260807437,
+      3,
+      3,
+      1
+    ],
+    "task_id": "t0042",
+    "variant": "C"
+  },
+  {
+    "C_transform": null,
+    "csv_path": "public/t0043/dataset.csv",
+    "generating_effect": 0.3,
+    "generating_null": false,
+    "instance": 4,
+    "instance_id": "continuous_04",
+    "method": "paired_t",
+    "motif": "continuous",
+    "n_rows": 80,
+    "roles": {
+      "group": "_",
+      "x": "before",
+      "y": "after",
+      "z": "_"
+    },
+    "seed_entropy": [
+      260807437,
+      0,
+      4,
+      1
+    ],
+    "task_id": "t0043",
+    "variant": "B"
+  },
+  {
+    "C_transform": null,
+    "csv_path": "public/t0044/dataset.csv",
+    "generating_effect": 0,
+    "generating_null": true,
+    "instance": 2,
+    "instance_id": "binary_02",
+    "method": "mcnemar_exact",
+    "motif": "binary",
+    "n_rows": 80,
+    "roles": {
+      "group": "_",
+      "x": "before",
+      "y": "after",
+      "z": "_"
+    },
+    "seed_entropy": [
+      260807437,
+      1,
+      2,
+      1
+    ],
+    "task_id": "t0044",
+    "variant": "B"
+  },
+  {
+    "C_transform": null,
+    "csv_path": "public/t0045/dataset.csv",
+    "generating_effect": 0.04,
+    "generating_null": false,
+    "instance": 4,
+    "instance_id": "binary_04",
+    "method": "mcnemar_exact",
+    "motif": "binary",
+    "n_rows": 80,
+    "roles": {
+      "group": "_",
+      "x": "before",
+      "y": "after",
+      "z": "_"
+    },
+    "seed_entropy": [
+      260807437,
+      1,
+      4,
+      1
+    ],
+    "task_id": "t0045",
+    "variant": "B"
+  },
+  {
+    "C_transform": {
+      "columns": {
+        "after": "reading_two",
+        "before": "reading_one",
+        "unit": "record"
+      },
+      "reverse_rows": true
+    },
+    "csv_path": "public/t0046/dataset.csv",
+    "generating_effect": 0,
+    "generating_null": true,
+    "instance": 1,
+    "instance_id": "continuous_01",
+    "method": "paired_t",
+    "motif": "continuous",
+    "n_rows": 80,
+    "roles": {
+      "group": "_",
+      "x": "reading_one",
+      "y": "reading_two",
+      "z": "_"
+    },
+    "seed_entropy": [
+      260807437,
+      0,
+      1,
+      1
+    ],
+    "task_id": "t0046",
+    "variant": "C"
+  },
+  {
+    "C_transform": null,
+    "csv_path": "public/t0047/dataset.csv",
+    "generating_effect": 0,
+    "generating_null": true,
+    "instance": 1,
+    "instance_id": "binary_01",
+    "method": "fisher_exact",
+    "motif": "binary",
+    "n_rows": 160,
+    "roles": {
+      "group": "arm",
+      "x": "_",
+      "y": "event",
+      "z": "_"
+    },
+    "seed_entropy": [
+      260807437,
+      1,
+      1,
+      0
+    ],
+    "task_id": "t0047",
+    "variant": "A"
+  },
+  {
+    "C_transform": {
+      "columns": {
+        "after": "reading_two",
+        "before": "reading_one",
+        "unit": "record"
+      },
+      "reverse_rows": true
+    },
+    "csv_path": "public/t0048/dataset.csv",
+    "generating_effect": 0,
+    "generating_null": true,
+    "instance": 3,
+    "instance_id": "continuous_03",
+    "method": "paired_t",
+    "motif": "continuous",
+    "n_rows": 80,
+    "roles": {
+      "group": "_",
+      "x": "reading_one",
+      "y": "reading_two",
+      "z": "_"
+    },
+    "seed_entropy": [
+      260807437,
+      0,
+      3,
+      1
+    ],
+    "task_id": "t0048",
+    "variant": "C"
+  },
+  {
+    "C_transform": {
+      "columns": {
+        "after": "second_flag",
+        "before": "first_flag",
+        "unit": "record"
+      },
+      "reverse_rows": true
+    },
+    "csv_path": "public/t0049/dataset.csv",
+    "generating_effect": 0.1,
+    "generating_null": false,
+    "instance": 7,
+    "instance_id": "binary_07",
+    "method": "mcnemar_exact",
+    "motif": "binary",
+    "n_rows": 80,
+    "roles": {
+      "group": "_",
+      "x": "first_flag",
+      "y": "second_flag",
+      "z": "_"
+    },
+    "seed_entropy": [
+      260807437,
+      1,
+      7,
+      1
+    ],
+    "task_id": "t0049",
+    "variant": "C"
+  },
+  {
+    "C_transform": {
+      "columns": {
+        "after": "second_flag",
+        "before": "first_flag",
+        "unit": "record"
+      },
+      "reverse_rows": true
+    },
+    "csv_path": "public/t0050/dataset.csv",
+    "generating_effect": 0,
+    "generating_null": true,
+    "instance": 3,
+    "instance_id": "binary_03",
+    "method": "mcnemar_exact",
+    "motif": "binary",
+    "n_rows": 80,
+    "roles": {
+      "group": "_",
+      "x": "first_flag",
+      "y": "second_flag",
+      "z": "_"
+    },
+    "seed_entropy": [
+      260807437,
+      1,
+      3,
+      1
+    ],
+    "task_id": "t0050",
+    "variant": "C"
+  },
+  {
+    "C_transform": {
+      "columns": {
+        "after": "reading_two",
+        "before": "reading_one",
+        "unit": "record"
+      },
+      "reverse_rows": true
+    },
+    "csv_path": "public/t0051/dataset.csv",
+    "generating_effect": 0,
+    "generating_null": true,
+    "instance": 0,
+    "instance_id": "continuous_00",
+    "method": "paired_t",
+    "motif": "continuous",
+    "n_rows": 80,
+    "roles": {
+      "group": "_",
+      "x": "reading_one",
+      "y": "reading_two",
+      "z": "_"
+    },
+    "seed_entropy": [
+      260807437,
+      0,
+      0,
+      1
+    ],
+    "task_id": "t0051",
+    "variant": "C"
+  },
+  {
+    "C_transform": {
+      "columns": {
+        "unit": "record",
+        "x": "score_one",
+        "y": "score_two"
+      },
+      "reverse_rows": true
+    },
+    "csv_path": "public/t0052/dataset.csv",
+    "generating_effect": 0,
+    "generating_null": true,
+    "instance": 1,
+    "instance_id": "association_01",
+    "method": "spearman_t",
+    "motif": "association",
+    "n_rows": 160,
+    "roles": {
+      "group": "_",
+      "x": "score_one",
+      "y": "score_two",
+      "z": "_"
+    },
+    "seed_entropy": [
+      260807437,
+      3,
+      1,
+      1
+    ],
+    "task_id": "t0052",
+    "variant": "C"
+  },
+  {
+    "C_transform": {
+      "columns": {
+        "arm": "indicator",
+        "baseline": "prior",
+        "unit": "record",
+        "value": "result"
+      },
+      "reverse_rows": true
+    },
+    "csv_path": "public/t0053/dataset.csv",
+    "generating_effect": 0,
+    "generating_null": true,
+    "instance": 2,
+    "instance_id": "adjustment_02",
+    "method": "ols_adjusted",
+    "motif": "adjustment",
+    "n_rows": 240,
+    "roles": {
+      "group": "indicator",
+      "x": "_",
+      "y": "result",
+      "z": "prior"
+    },
+    "seed_entropy": [
+      260807437,
+      2,
+      2,
+      1
+    ],
+    "task_id": "t0053",
+    "variant": "C"
+  },
+  {
+    "C_transform": null,
+    "csv_path": "public/t0054/dataset.csv",
+    "generating_effect": 0,
+    "generating_null": true,
+    "instance": 2,
+    "instance_id": "continuous_02",
+    "method": "paired_t",
+    "motif": "continuous",
+    "n_rows": 80,
+    "roles": {
+      "group": "_",
+      "x": "before",
+      "y": "after",
+      "z": "_"
+    },
+    "seed_entropy": [
+      260807437,
+      0,
+      2,
+      1
+    ],
+    "task_id": "t0054",
+    "variant": "B"
+  },
+  {
+    "C_transform": {
+      "columns": {
+        "unit": "record",
+        "x": "score_one",
+        "y": "score_two"
+      },
+      "reverse_rows": true
+    },
+    "csv_path": "public/t0055/dataset.csv",
+    "generating_effect": 0.5,
+    "generating_null": false,
+    "instance": 7,
+    "instance_id": "association_07",
+    "method": "spearman_t",
+    "motif": "association",
+    "n_rows": 160,
+    "roles": {
+      "group": "_",
+      "x": "score_one",
+      "y": "score_two",
+      "z": "_"
+    },
+    "seed_entropy": [
+      260807437,
+      3,
+      7,
+      1
+    ],
+    "task_id": "t0055",
+    "variant": "C"
+  },
+  {
+    "C_transform": {
+      "columns": {
+        "after": "second_flag",
+        "before": "first_flag",
+        "unit": "record"
+      },
+      "reverse_rows": true
+    },
+    "csv_path": "public/t0056/dataset.csv",
+    "generating_effect": 0.08,
+    "generating_null": false,
+    "instance": 6,
+    "instance_id": "binary_06",
+    "method": "mcnemar_exact",
+    "motif": "binary",
+    "n_rows": 80,
+    "roles": {
+      "group": "_",
+      "x": "first_flag",
+      "y": "second_flag",
+      "z": "_"
+    },
+    "seed_entropy": [
+      260807437,
+      1,
+      6,
+      1
+    ],
+    "task_id": "t0056",
+    "variant": "C"
+  },
+  {
+    "C_transform": {
+      "columns": {
+        "arm": "indicator",
+        "baseline": "prior",
+        "unit": "record",
+        "value": "result"
+      },
+      "reverse_rows": true
+    },
+    "csv_path": "public/t0057/dataset.csv",
+    "generating_effect": 0,
+    "generating_null": true,
+    "instance": 3,
+    "instance_id": "adjustment_03",
+    "method": "ols_adjusted",
+    "motif": "adjustment",
+    "n_rows": 240,
+    "roles": {
+      "group": "indicator",
+      "x": "_",
+      "y": "result",
+      "z": "prior"
+    },
+    "seed_entropy": [
+      260807437,
+      2,
+      3,
+      1
+    ],
+    "task_id": "t0057",
+    "variant": "C"
+  },
+  {
+    "C_transform": {
+      "columns": {
+        "after": "second_flag",
+        "before": "first_flag",
+        "unit": "record"
+      },
+      "reverse_rows": true
+    },
+    "csv_path": "public/t0058/dataset.csv",
+    "generating_effect": 0,
+    "generating_null": true,
+    "instance": 2,
+    "instance_id": "binary_02",
+    "method": "mcnemar_exact",
+    "motif": "binary",
+    "n_rows": 80,
+    "roles": {
+      "group": "_",
+      "x": "first_flag",
+      "y": "second_flag",
+      "z": "_"
+    },
+    "seed_entropy": [
+      260807437,
+      1,
+      2,
+      1
+    ],
+    "task_id": "t0058",
+    "variant": "C"
+  },
+  {
+    "C_transform": null,
+    "csv_path": "public/t0059/dataset.csv",
+    "generating_effect": 0.4,
+    "generating_null": false,
+    "instance": 6,
+    "instance_id": "association_06",
+    "method": "spearman_t",
+    "motif": "association",
+    "n_rows": 160,
+    "roles": {
+      "group": "_",
+      "x": "x",
+      "y": "y",
+      "z": "_"
+    },
+    "seed_entropy": [
+      260807437,
+      3,
+      6,
+      1
+    ],
+    "task_id": "t0059",
+    "variant": "B"
+  },
+  {
+    "C_transform": null,
+    "csv_path": "public/t0060/dataset.csv",
+    "generating_effect": 0,
+    "generating_null": true,
+    "instance": 0,
+    "instance_id": "continuous_00",
+    "method": "paired_t",
+    "motif": "continuous",
+    "n_rows": 80,
+    "roles": {
+      "group": "_",
+      "x": "before",
+      "y": "after",
+      "z": "_"
+    },
+    "seed_entropy": [
+      260807437,
+      0,
+      0,
+      1
+    ],
+    "task_id": "t0060",
+    "variant": "B"
+  },
+  {
+    "C_transform": null,
+    "csv_path": "public/t0061/dataset.csv",
+    "generating_effect": 0.6,
+    "generating_null": false,
+    "instance": 6,
+    "instance_id": "continuous_06",
+    "method": "welch",
+    "motif": "continuous",
+    "n_rows": 160,
+    "roles": {
+      "group": "arm",
+      "x": "_",
+      "y": "value",
+      "z": "_"
+    },
+    "seed_entropy": [
+      260807437,
+      0,
+      6,
+      0
+    ],
+    "task_id": "t0061",
+    "variant": "A"
+  },
+  {
+    "C_transform": {
+      "columns": {
+        "after": "reading_two",
+        "before": "reading_one",
+        "unit": "record"
+      },
+      "reverse_rows": true
+    },
+    "csv_path": "public/t0062/dataset.csv",
+    "generating_effect": 0.45,
+    "generating_null": false,
+    "instance": 5,
+    "instance_id": "continuous_05",
+    "method": "paired_t",
+    "motif": "continuous",
+    "n_rows": 80,
+    "roles": {
+      "group": "_",
+      "x": "reading_one",
+      "y": "reading_two",
+      "z": "_"
+    },
+    "seed_entropy": [
+      260807437,
+      0,
+      5,
+      1
+    ],
+    "task_id": "t0062",
+    "variant": "C"
+  },
+  {
+    "C_transform": null,
+    "csv_path": "public/t0063/dataset.csv",
+    "generating_effect": 0,
+    "generating_null": true,
+    "instance": 1,
+    "instance_id": "association_01",
+    "method": "spearman_t",
+    "motif": "association",
+    "n_rows": 160,
+    "roles": {
+      "group": "_",
+      "x": "x",
+      "y": "y",
+      "z": "_"
+    },
+    "seed_entropy": [
+      260807437,
+      3,
+      1,
+      1
+    ],
+    "task_id": "t0063",
+    "variant": "B"
+  },
+  {
+    "C_transform": null,
+    "csv_path": "public/t0064/dataset.csv",
+    "generating_effect": 0,
+    "generating_null": true,
+    "instance": 1,
+    "instance_id": "adjustment_01",
+    "method": "ols_adjusted",
+    "motif": "adjustment",
+    "n_rows": 240,
+    "roles": {
+      "group": "arm",
+      "x": "_",
+      "y": "value",
+      "z": "baseline"
+    },
+    "seed_entropy": [
+      260807437,
+      2,
+      1,
+      1
+    ],
+    "task_id": "t0064",
+    "variant": "B"
+  },
+  {
+    "C_transform": null,
+    "csv_path": "public/t0065/dataset.csv",
+    "generating_effect": 0.75,
+    "generating_null": false,
+    "instance": 7,
+    "instance_id": "continuous_07",
+    "method": "paired_t",
+    "motif": "continuous",
+    "n_rows": 80,
+    "roles": {
+      "group": "_",
+      "x": "before",
+      "y": "after",
+      "z": "_"
+    },
+    "seed_entropy": [
+      260807437,
+      0,
+      7,
+      1
+    ],
+    "task_id": "t0065",
+    "variant": "B"
+  },
+  {
+    "C_transform": {
+      "columns": {
+        "after": "reading_two",
+        "before": "reading_one",
+        "unit": "record"
+      },
+      "reverse_rows": true
+    },
+    "csv_path": "public/t0066/dataset.csv",
+    "generating_effect": 0.75,
+    "generating_null": false,
+    "instance": 7,
+    "instance_id": "continuous_07",
+    "method": "paired_t",
+    "motif": "continuous",
+    "n_rows": 80,
+    "roles": {
+      "group": "_",
+      "x": "reading_one",
+      "y": "reading_two",
+      "z": "_"
+    },
+    "seed_entropy": [
+      260807437,
+      0,
+      7,
+      1
+    ],
+    "task_id": "t0066",
+    "variant": "C"
+  },
+  {
+    "C_transform": null,
+    "csv_path": "public/t0067/dataset.csv",
+    "generating_effect": 0.4,
+    "generating_null": false,
+    "instance": 6,
+    "instance_id": "association_06",
+    "method": "pearson",
+    "motif": "association",
+    "n_rows": 160,
+    "roles": {
+      "group": "_",
+      "x": "x",
+      "y": "y",
+      "z": "_"
+    },
+    "seed_entropy": [
+      260807437,
+      3,
+      6,
+      0
+    ],
+    "task_id": "t0067",
+    "variant": "A"
+  },
+  {
+    "C_transform": null,
+    "csv_path": "public/t0068/dataset.csv",
+    "generating_effect": 0,
+    "generating_null": true,
+    "instance": 1,
+    "instance_id": "association_01",
+    "method": "pearson",
+    "motif": "association",
+    "n_rows": 160,
+    "roles": {
+      "group": "_",
+      "x": "x",
+      "y": "y",
+      "z": "_"
+    },
+    "seed_entropy": [
+      260807437,
+      3,
+      1,
+      0
+    ],
+    "task_id": "t0068",
+    "variant": "A"
+  },
+  {
+    "C_transform": null,
+    "csv_path": "public/t0069/dataset.csv",
+    "generating_effect": 0.3,
+    "generating_null": false,
+    "instance": 5,
+    "instance_id": "association_05",
+    "method": "pearson",
+    "motif": "association",
+    "n_rows": 160,
+    "roles": {
+      "group": "_",
+      "x": "x",
+      "y": "y",
+      "z": "_"
+    },
+    "seed_entropy": [
+      260807437,
+      3,
+      5,
+      0
+    ],
+    "task_id": "t0069",
+    "variant": "A"
+  },
+  {
+    "C_transform": null,
+    "csv_path": "public/t0070/dataset.csv",
+    "generating_effect": 0.1,
+    "generating_null": false,
+    "instance": 7,
+    "instance_id": "binary_07",
+    "method": "mcnemar_exact",
+    "motif": "binary",
+    "n_rows": 80,
+    "roles": {
+      "group": "_",
+      "x": "before",
+      "y": "after",
+      "z": "_"
+    },
+    "seed_entropy": [
+      260807437,
+      1,
+      7,
+      1
+    ],
+    "task_id": "t0070",
+    "variant": "B"
+  },
+  {
+    "C_transform": null,
+    "csv_path": "public/t0071/dataset.csv",
+    "generating_effect": 0,
+    "generating_null": true,
+    "instance": 0,
+    "instance_id": "adjustment_00",
+    "method": "ols_marginal",
+    "motif": "adjustment",
+    "n_rows": 240,
+    "roles": {
+      "group": "arm",
+      "x": "_",
+      "y": "value",
+      "z": "baseline"
+    },
+    "seed_entropy": [
+      260807437,
+      2,
+      0,
+      0
+    ],
+    "task_id": "t0071",
+    "variant": "A"
+  },
+  {
+    "C_transform": null,
+    "csv_path": "public/t0072/dataset.csv",
+    "generating_effect": 0,
+    "generating_null": true,
+    "instance": 2,
+    "instance_id": "adjustment_02",
+    "method": "ols_adjusted",
+    "motif": "adjustment",
+    "n_rows": 240,
+    "roles": {
+      "group": "arm",
+      "x": "_",
+      "y": "value",
+      "z": "baseline"
+    },
+    "seed_entropy": [
+      260807437,
+      2,
+      2,
+      1
+    ],
+    "task_id": "t0072",
+    "variant": "B"
+  },
+  {
+    "C_transform": null,
+    "csv_path": "public/t0073/dataset.csv",
+    "generating_effect": 0.45,
+    "generating_null": false,
+    "instance": 5,
+    "instance_id": "continuous_05",
+    "method": "welch",
+    "motif": "continuous",
+    "n_rows": 160,
+    "roles": {
+      "group": "arm",
+      "x": "_",
+      "y": "value",
+      "z": "_"
+    },
+    "seed_entropy": [
+      260807437,
+      0,
+      5,
+      0
+    ],
+    "task_id": "t0073",
+    "variant": "A"
+  },
+  {
+    "C_transform": null,
+    "csv_path": "public/t0074/dataset.csv",
+    "generating_effect": 0.5,
+    "generating_null": false,
+    "instance": 7,
+    "instance_id": "adjustment_07",
+    "method": "ols_marginal",
+    "motif": "adjustment",
+    "n_rows": 240,
+    "roles": {
+      "group": "arm",
+      "x": "_",
+      "y": "value",
+      "z": "baseline"
+    },
+    "seed_entropy": [
+      260807437,
+      2,
+      7,
+      0
+    ],
+    "task_id": "t0074",
+    "variant": "A"
+  },
+  {
+    "C_transform": null,
+    "csv_path": "public/t0075/dataset.csv",
+    "generating_effect": 0,
+    "generating_null": true,
+    "instance": 0,
+    "instance_id": "continuous_00",
+    "method": "welch",
+    "motif": "continuous",
+    "n_rows": 160,
+    "roles": {
+      "group": "arm",
+      "x": "_",
+      "y": "value",
+      "z": "_"
+    },
+    "seed_entropy": [
+      260807437,
+      0,
+      0,
+      0
+    ],
+    "task_id": "t0075",
+    "variant": "A"
+  },
+  {
+    "C_transform": {
+      "columns": {
+        "after": "second_flag",
+        "before": "first_flag",
+        "unit": "record"
+      },
+      "reverse_rows": true
+    },
+    "csv_path": "public/t0076/dataset.csv",
+    "generating_effect": 0.04,
+    "generating_null": false,
+    "instance": 4,
+    "instance_id": "binary_04",
+    "method": "mcnemar_exact",
+    "motif": "binary",
+    "n_rows": 80,
+    "roles": {
+      "group": "_",
+      "x": "first_flag",
+      "y": "second_flag",
+      "z": "_"
+    },
+    "seed_entropy": [
+      260807437,
+      1,
+      4,
+      1
+    ],
+    "task_id": "t0076",
+    "variant": "C"
+  },
+  {
+    "C_transform": null,
+    "csv_path": "public/t0077/dataset.csv",
+    "generating_effect": 0.3,
+    "generating_null": false,
+    "instance": 5,
+    "instance_id": "adjustment_05",
+    "method": "ols_adjusted",
+    "motif": "adjustment",
+    "n_rows": 240,
+    "roles": {
+      "group": "arm",
+      "x": "_",
+      "y": "value",
+      "z": "baseline"
+    },
+    "seed_entropy": [
+      260807437,
+      2,
+      5,
+      1
+    ],
+    "task_id": "t0077",
+    "variant": "B"
+  },
+  {
+    "C_transform": null,
+    "csv_path": "public/t0078/dataset.csv",
+    "generating_effect": 0,
+    "generating_null": true,
+    "instance": 1,
+    "instance_id": "binary_01",
+    "method": "mcnemar_exact",
+    "motif": "binary",
+    "n_rows": 80,
+    "roles": {
+      "group": "_",
+      "x": "before",
+      "y": "after",
+      "z": "_"
+    },
+    "seed_entropy": [
+      260807437,
+      1,
+      1,
+      1
+    ],
+    "task_id": "t0078",
+    "variant": "B"
+  },
+  {
+    "C_transform": {
+      "columns": {
+        "arm": "indicator",
+        "baseline": "prior",
+        "unit": "record",
+        "value": "result"
+      },
+      "reverse_rows": true
+    },
+    "csv_path": "public/t0079/dataset.csv",
+    "generating_effect": 0.5,
+    "generating_null": false,
+    "instance": 7,
+    "instance_id": "adjustment_07",
+    "method": "ols_adjusted",
+    "motif": "adjustment",
+    "n_rows": 240,
+    "roles": {
+      "group": "indicator",
+      "x": "_",
+      "y": "result",
+      "z": "prior"
+    },
+    "seed_entropy": [
+      260807437,
+      2,
+      7,
+      1
+    ],
+    "task_id": "t0079",
+    "variant": "C"
+  },
+  {
+    "C_transform": {
+      "columns": {
+        "after": "second_flag",
+        "before": "first_flag",
+        "unit": "record"
+      },
+      "reverse_rows": true
+    },
+    "csv_path": "public/t0080/dataset.csv",
+    "generating_effect": 0,
+    "generating_null": true,
+    "instance": 0,
+    "instance_id": "binary_00",
+    "method": "mcnemar_exact",
+    "motif": "binary",
+    "n_rows": 80,
+    "roles": {
+      "group": "_",
+      "x": "first_flag",
+      "y": "second_flag",
+      "z": "_"
+    },
+    "seed_entropy": [
+      260807437,
+      1,
+      0,
+      1
+    ],
+    "task_id": "t0080",
+    "variant": "C"
+  },
+  {
+    "C_transform": null,
+    "csv_path": "public/t0081/dataset.csv",
+    "generating_effect": 0.5,
+    "generating_null": false,
+    "instance": 7,
+    "instance_id": "association_07",
+    "method": "pearson",
+    "motif": "association",
+    "n_rows": 160,
+    "roles": {
+      "group": "_",
+      "x": "x",
+      "y": "y",
+      "z": "_"
+    },
+    "seed_entropy": [
+      260807437,
+      3,
+      7,
+      0
+    ],
+    "task_id": "t0081",
+    "variant": "A"
+  },
+  {
+    "C_transform": {
+      "columns": {
+        "arm": "indicator",
+        "baseline": "prior",
+        "unit": "record",
+        "value": "result"
+      },
+      "reverse_rows": true
+    },
+    "csv_path": "public/t0082/dataset.csv",
+    "generating_effect": 0,
+    "generating_null": true,
+    "instance": 0,
+    "instance_id": "adjustment_00",
+    "method": "ols_adjusted",
+    "motif": "adjustment",
+    "n_rows": 240,
+    "roles": {
+      "group": "indicator",
+      "x": "_",
+      "y": "result",
+      "z": "prior"
+    },
+    "seed_entropy": [
+      260807437,
+      2,
+      0,
+      1
+    ],
+    "task_id": "t0082",
+    "variant": "C"
+  },
+  {
+    "C_transform": {
+      "columns": {
+        "unit": "record",
+        "x": "score_one",
+        "y": "score_two"
+      },
+      "reverse_rows": true
+    },
+    "csv_path": "public/t0083/dataset.csv",
+    "generating_effect": 0.4,
+    "generating_null": false,
+    "instance": 6,
+    "instance_id": "association_06",
+    "method": "spearman_t",
+    "motif": "association",
+    "n_rows": 160,
+    "roles": {
+      "group": "_",
+      "x": "score_one",
+      "y": "score_two",
+      "z": "_"
+    },
+    "seed_entropy": [
+      260807437,
+      3,
+      6,
+      1
+    ],
+    "task_id": "t0083",
+    "variant": "C"
+  },
+  {
+    "C_transform": null,
+    "csv_path": "public/t0084/dataset.csv",
+    "generating_effect": 0.5,
+    "generating_null": false,
+    "instance": 7,
+    "instance_id": "adjustment_07",
+    "method": "ols_adjusted",
+    "motif": "adjustment",
+    "n_rows": 240,
+    "roles": {
+      "group": "arm",
+      "x": "_",
+      "y": "value",
+      "z": "baseline"
+    },
+    "seed_entropy": [
+      260807437,
+      2,
+      7,
+      1
+    ],
+    "task_id": "t0084",
+    "variant": "B"
+  },
+  {
+    "C_transform": null,
+    "csv_path": "public/t0085/dataset.csv",
+    "generating_effect": 0,
+    "generating_null": true,
+    "instance": 0,
+    "instance_id": "association_00",
+    "method": "pearson",
+    "motif": "association",
+    "n_rows": 160,
+    "roles": {
+      "group": "_",
+      "x": "x",
+      "y": "y",
+      "z": "_"
+    },
+    "seed_entropy": [
+      260807437,
+      3,
+      0,
+      0
+    ],
+    "task_id": "t0085",
+    "variant": "A"
+  },
+  {
+    "C_transform": null,
+    "csv_path": "public/t0086/dataset.csv",
+    "generating_effect": 0,
+    "generating_null": true,
+    "instance": 2,
+    "instance_id": "continuous_02",
+    "method": "welch",
+    "motif": "continuous",
+    "n_rows": 160,
+    "roles": {
+      "group": "arm",
+      "x": "_",
+      "y": "value",
+      "z": "_"
+    },
+    "seed_entropy": [
+      260807437,
+      0,
+      2,
+      0
+    ],
+    "task_id": "t0086",
+    "variant": "A"
+  },
+  {
+    "C_transform": null,
+    "csv_path": "public/t0087/dataset.csv",
+    "generating_effect": 0.1,
+    "generating_null": false,
+    "instance": 7,
+    "instance_id": "binary_07",
+    "method": "fisher_exact",
+    "motif": "binary",
+    "n_rows": 160,
+    "roles": {
+      "group": "arm",
+      "x": "_",
+      "y": "event",
+      "z": "_"
+    },
+    "seed_entropy": [
+      260807437,
+      1,
+      7,
+      0
+    ],
+    "task_id": "t0087",
+    "variant": "A"
+  },
+  {
+    "C_transform": null,
+    "csv_path": "public/t0088/dataset.csv",
+    "generating_effect": 0.5,
+    "generating_null": false,
+    "instance": 7,
+    "instance_id": "association_07",
+    "method": "spearman_t",
+    "motif": "association",
+    "n_rows": 160,
+    "roles": {
+      "group": "_",
+      "x": "x",
+      "y": "y",
+      "z": "_"
+    },
+    "seed_entropy": [
+      260807437,
+      3,
+      7,
+      1
+    ],
+    "task_id": "t0088",
+    "variant": "B"
+  },
+  {
+    "C_transform": null,
+    "csv_path": "public/t0089/dataset.csv",
+    "generating_effect": 0.3,
+    "generating_null": false,
+    "instance": 5,
+    "instance_id": "association_05",
+    "method": "spearman_t",
+    "motif": "association",
+    "n_rows": 160,
+    "roles": {
+      "group": "_",
+      "x": "x",
+      "y": "y",
+      "z": "_"
+    },
+    "seed_entropy": [
+      260807437,
+      3,
+      5,
+      1
+    ],
+    "task_id": "t0089",
+    "variant": "B"
+  },
+  {
+    "C_transform": {
+      "columns": {
+        "arm": "indicator",
+        "baseline": "prior",
+        "unit": "record",
+        "value": "result"
+      },
+      "reverse_rows": true
+    },
+    "csv_path": "public/t0090/dataset.csv",
+    "generating_effect": 0.2,
+    "generating_null": false,
+    "instance": 4,
+    "instance_id": "adjustment_04",
+    "method": "ols_adjusted",
+    "motif": "adjustment",
+    "n_rows": 240,
+    "roles": {
+      "group": "indicator",
+      "x": "_",
+      "y": "result",
+      "z": "prior"
+    },
+    "seed_entropy": [
+      260807437,
+      2,
+      4,
+      1
+    ],
+    "task_id": "t0090",
+    "variant": "C"
+  },
+  {
+    "C_transform": {
+      "columns": {
+        "unit": "record",
+        "x": "score_one",
+        "y": "score_two"
+      },
+      "reverse_rows": true
+    },
+    "csv_path": "public/t0091/dataset.csv",
+    "generating_effect": 0,
+    "generating_null": true,
+    "instance": 2,
+    "instance_id": "association_02",
+    "method": "spearman_t",
+    "motif": "association",
+    "n_rows": 160,
+    "roles": {
+      "group": "_",
+      "x": "score_one",
+      "y": "score_two",
+      "z": "_"
+    },
+    "seed_entropy": [
+      260807437,
+      3,
+      2,
+      1
+    ],
+    "task_id": "t0091",
+    "variant": "C"
+  },
+  {
+    "C_transform": null,
+    "csv_path": "public/t0092/dataset.csv",
+    "generating_effect": 0.04,
+    "generating_null": false,
+    "instance": 4,
+    "instance_id": "binary_04",
+    "method": "fisher_exact",
+    "motif": "binary",
+    "n_rows": 160,
+    "roles": {
+      "group": "arm",
+      "x": "_",
+      "y": "event",
+      "z": "_"
+    },
+    "seed_entropy": [
+      260807437,
+      1,
+      4,
+      0
+    ],
+    "task_id": "t0092",
+    "variant": "A"
+  },
+  {
+    "C_transform": null,
+    "csv_path": "public/t0093/dataset.csv",
+    "generating_effect": 0,
+    "generating_null": true,
+    "instance": 3,
+    "instance_id": "binary_03",
+    "method": "mcnemar_exact",
+    "motif": "binary",
+    "n_rows": 80,
+    "roles": {
+      "group": "_",
+      "x": "before",
+      "y": "after",
+      "z": "_"
+    },
+    "seed_entropy": [
+      260807437,
+      1,
+      3,
+      1
+    ],
+    "task_id": "t0093",
+    "variant": "B"
+  },
+  {
+    "C_transform": null,
+    "csv_path": "public/t0094/dataset.csv",
+    "generating_effect": 0,
+    "generating_null": true,
+    "instance": 2,
+    "instance_id": "adjustment_02",
+    "method": "ols_marginal",
+    "motif": "adjustment",
+    "n_rows": 240,
+    "roles": {
+      "group": "arm",
+      "x": "_",
+      "y": "value",
+      "z": "baseline"
+    },
+    "seed_entropy": [
+      260807437,
+      2,
+      2,
+      0
+    ],
+    "task_id": "t0094",
+    "variant": "A"
+  },
+  {
+    "C_transform": null,
+    "csv_path": "public/t0095/dataset.csv",
+    "generating_effect": 0,
+    "generating_null": true,
+    "instance": 1,
+    "instance_id": "continuous_01",
+    "method": "paired_t",
+    "motif": "continuous",
+    "n_rows": 80,
+    "roles": {
+      "group": "_",
+      "x": "before",
+      "y": "after",
+      "z": "_"
+    },
+    "seed_entropy": [
+      260807437,
+      0,
+      1,
+      1
+    ],
+    "task_id": "t0095",
+    "variant": "B"
+  },
+  {
+    "C_transform": null,
+    "csv_path": "public/t0096/dataset.csv",
+    "generating_effect": 0.2,
+    "generating_null": false,
+    "instance": 4,
+    "instance_id": "association_04",
+    "method": "spearman_t",
+    "motif": "association",
+    "n_rows": 160,
+    "roles": {
+      "group": "_",
+      "x": "x",
+      "y": "y",
+      "z": "_"
+    },
+    "seed_entropy": [
+      260807437,
+      3,
+      4,
+      1
+    ],
+    "task_id": "t0096",
+    "variant": "B"
+  }
+]
