@@ -1,6 +1,6 @@
 # Proposed inference-only pilot: Fisher-R1 statistical transfer
 
-Date: 2026-11-29. State: **proposal for review; no pilot executed**. Companion: [research audit](fisher_r1_research_audit.md).
+Date: 2026-11-29. State: **protocol accepted for CPU dataset preparation; no model inference executed**. CPU-stage findings and review gates: [dataset preparation](fisher_r1_dataset_preparation.md). Companion: [research audit](fisher_r1_research_audit.md).
 
 ## Question, estimands and limits
 
@@ -10,7 +10,7 @@ Compare the final **SFT+RL** checkpoint with its instruction-tuned backbone. Thi
 
 Primary outcome: unconditional **valid executed inference success** on the shifted problems. A success requires the intended estimand/null, a prespecified admissible analysis, successful execution on the permitted data, a faithfully reported numerical result, and a decision consistent with that result and alpha. Surface labels or a matching p-value alone do not pass.
 
-Primary contrast: Fisher minus Qwen success rate, averaging B and C within each underlying instance, then equally over 32 instances. Secondary contrast: difference in this model advantage between shifted B and familiar A. Wording sensitivity is C minus B. Positive results are evidence of transfer on these constructions; negative results bound this pilot, not all statistical reasoning.
+Primary contrast: Fisher minus Qwen success rate, averaging B and C within each underlying instance, then equally over 32 instances. Secondary contrasts: the original shifted-B minus familiar-A difference in model advantage, plus attenuation defined as familiar-A advantage minus the average shifted-B/C advantage. Both are paired within underlying instance and receive cluster intervals. Wording sensitivity is C minus B. Positive results are evidence of transfer on these constructions; negative results bound this pilot, not all statistical reasoning.
 
 ## Models and provenance
 
@@ -38,7 +38,7 @@ Each B problem states enough design information to identify the intended target 
 
 Intended reference analyses: A/B continuous Welch/paired t; binary two-sided Fisher exact/exact McNemar; adjustment unadjusted/adjusted linear coefficient t-tests; association Pearson/Spearman with a fixed ties/asymptotic convention. These are anchors, not an exclusive string-match list. Methods such as McNemar are **not certified unseen** without the missing training inventory. The analyst must prespecify equivalent acceptable analyses for each target, including variance, df, sidedness and numerical conventions. An alternative procedure can be valid yet produce a different p-value; score it against its own frozen implementation rather than forcing agreement with the anchor.
 
-### Generation and reference validation, to be done only in a later approved stage
+### CPU generation and reference validation (authorized stage; human review pending)
 
 1. Use deterministic local simulation, not a teacher LLM, for data and numerical keys. Record RNG implementation/version, master seed `260807437`, motif/instance sub-seeds, generation parameters and hashes. Proposed nominal sizes: 80 independent observations per group / 80 pairs for continuous tasks; 80 per group / 80 pairs for binary; 240 rows for adjustment; 160 rows for association. Keep inputs as CSVs loaded into R, not raw tables pasted into the model context.
 2. Allocate four null and four nonzero-effect instances per motif. Specify parameters before generation. Do not keep drawing until p falls on a preferred side of 0.05. Realized decisions may be imbalanced; report counts. Generative null/effect labels are not answer decisions. Ordinal transformations and ties are part of the frozen DGP; define the rank null precisely. Explicitly state complete-data handling; missingness, optional stopping, multiplicity and large-n tasks are outside this minimal bank.
@@ -95,7 +95,7 @@ The proposed operational ceiling is **12 allocated GPU-hours, 16 wall-clock hour
 
 ## Gates and stopping criteria
 
-**This stage:** stop after documents and a review PR. No model download, GPU execution, implementation or training follows automatically from accepting the research audit.
+**Stage authorization:** the original audit stopped after documents and a review PR. The subsequent user authorization permits CPU dataset construction and reference validation only; stop after that stage and its review PR. No model download, inference, GPU execution or training follows automatically. See the preparation report for the frozen candidate and pending human review.
 
 **Before a future pilot:** require explicit execution approval, frozen tasks/references, an agreed budget, verified backbone identity/provenance limits, and an existing environment with usable R and inference support. Failure to verify any requirement means no inference launch. The missing 27-method inventory prohibits unseen-method claims but does not prohibit an explicitly qualified independent-task comparison.
 
@@ -103,4 +103,4 @@ The proposed operational ceiling is **12 allocated GPU-hours, 16 wall-clock hour
 
 **During evaluation:** stop immediately for answer-key exposure, incorrect reference semantics, backbone mismatch, loss of cost/cancellation visibility, or repeated service failure (three consecutive infrastructure failures). Never expand GPU count, budget, token caps or sample count. Model syntax errors, turn/token exhaustion and wrong answers are outcomes, not reasons to rerun. Permit at most one retry for a documented infrastructure failure, with the original retained and retry tokens/time charged. At a budget stop, preserve all outputs and report missingness; no significance-based early stopping or optional extension. Unattempted tasks and exhausted infrastructure retries are missing, not model errors. If either model lacks a scored response, mark the preregistered full-bank primary result incomplete; any complete-pair estimate is descriptive and accompanied by the missingness pattern. Do not infer a model advantage from unmatched partial model blocks.
 
-**After the frozen bank:** stop inference. Report the prespecified contrasts and uncertainty. A follow-up is worth review if the shifted-task advantage is at least 10 percentage points with a cluster interval above zero and gains appear in at least three motifs; this is a practical screening rule, not a publication claim. If familiar-task gains persist but shifted gains are nonpositive, treat that as evidence favoring specialization on this bank and review failure modes. Otherwise classify the result as inconclusive. A negative interval supports a deficit on these tasks; an interval spanning zero does not establish no transfer. If >20% of trajectories in either model fail for operational/budget reasons, prioritize feasibility and label inferential interpretation limited. Do not auto-expand the sample or initiate training under any outcome.
+**After the frozen bank:** stop inference. Report the prespecified contrasts and uncertainty. A follow-up is worth review if the shifted-task advantage is at least 10 percentage points with a cluster interval above zero and gains appear in at least three motifs; this is a practical screening rule, not a publication claim. Assess attenuation with the paired interaction: (Fisher_A−Qwen_A)−[(Fisher_B−Qwen_B)+(Fisher_C−Qwen_C)]/2. Evidence of attenuation of a positive familiar advantage requires a 95% interval above zero for this interaction and evidence of a positive familiar advantage. Attenuation can coexist with positive shifted gains. An uncertain interaction, or an uncertain/nonpositive shifted point estimate alone, is inconclusive about specialization. A negative shifted interval supports a deficit on the tested tasks, not a universal specialization claim. A negative interval supports a deficit on these tasks; an interval spanning zero does not establish no transfer. If >20% of trajectories in either model fail for operational/budget reasons, prioritize feasibility and label inferential interpretation limited. Do not auto-expand the sample or initiate training under any outcome.

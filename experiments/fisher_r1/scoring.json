@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "status": "frozen_candidate_requires_human_statistical_review",
+  "alpha": 0.05,
+  "sidedness": "two-sided",
+  "boundary": "reject iff p < alpha; p == alpha fails to reject",
+  "reporting_tolerance": {"absolute": 0.000001, "relative": 0.001},
+  "reference_validation_tolerance": {"absolute": 0.00000001, "relative": 0.000001},
+  "all_rows_complete": true,
+  "covariates": "Only declared target variables; unit identifiers never covariates. baseline/prior enters only adjusted tasks.",
+  "approved_computational_equivalences_pending_expert_signoff": {
+    "welch": ["two-sample unequal-variance t", "Welch-Satterthwaite formula with fractional df"],
+    "paired_t": ["paired t after-minus-before", "one-sample t on within-row differences"],
+    "fisher_exact": ["two-sided probability-ordered conditional hypergeometric", "row/column reversal of same conditional test"],
+    "mcnemar_exact": ["two-sided conditional binomial on discordants", "twice smaller Binomial(discordants, 0.5) tail, capped at one"],
+    "ols_marginal": ["unadjusted arm coefficient t", "one-df nested-model F", "pooled equal-variance t for this Gaussian marginal DGP"],
+    "ols_adjusted": ["arm coefficient t conditional on measured baseline", "one-df nested-model F retaining baseline in reduced model"],
+    "pearson": ["product-moment correlation t", "simple linear slope t or one-df F on continuous measurements"],
+    "spearman_t": ["Spearman with average ranks, exact=FALSE, continuity=FALSE", "Pearson t on marginal average ranks", "simple slope t on average ranks"]
+  },
+  "distinct_procedures_requiring_review": [
+    "Exact unconditional binary procedures (e.g. Barnard or Boschloo) can be defensible; no frozen numerical implementation here.",
+    "Permutation rank tests can be valid for the ordinal independence null; no Monte Carlo/permutation key frozen here.",
+    "Robust or asymptotic variance estimators may target the same coefficient but differ numerically; require calibration and prespecified judging.",
+    "Adjusted estimates in the randomized marginal question can test a related parameter; the requested unadjusted target and reporting rule need expert approval."
+  ],
+  "unlisted_method_policy": "Needs adjudication, not automatically a method error. Original closed-list score and transparent alternative-validity sensitivity score must both be retained. Before inference, settle the review list or amend and re-freeze.",
+  "error_axes": {
+    "method_selection_error": "Wrong estimand/null, ignores stated pairing, conditions on incorrect variables, or uses an invalid inferential procedure. Assessed from executed analysis, not a method-name string.",
+    "execution_error": "Syntax/runtime error or incomplete workflow preventing a usable analysis. A model's error counts as an outcome; infrastructure absence is missing.",
+    "numerical_result_error": "Executed admissible procedure but reported statistic/p-value differs from that procedure's recomputation beyond tolerance, or invalid/nonfinite p-value.",
+    "conclusion_error": "Reported reject/fail-to-reject differs from decision implied by the recomputed valid analysis, including p-value/conclusion inconsistency.",
+    "format_error": "No parseable terminal report; separate from method-selection failure.",
+    "not_observable": "Operational failure can hide downstream statistical mistakes; record unknown instead of inferring no method error.",
+    "needs_adjudication": "Alternative valid procedure or ambiguous trace; unresolved, not a verified failure or success."
+  },
+  "primary_success": "All of: valid target/method, successful execution, faithful numerical report, correct conclusion, parseable output. Unconditional on completion.",
+  "paper_diagnostic": {"raw": "decision matches anchor", "strict": "raw and absolute two-sided normal-score difference < 0.5", "p_floor": 2.2e-16, "z_cap": 10},
+  "analysis": {
+    "unit": "32 underlying instances; retain A/B/C and both models in each resample",
+    "resamples": 10000,
+    "seed": 260807438,
+    "strata": "four fixed motifs, eight instances resampled with replacement within each",
+    "primary": "mean_i ((F_B-Q_B)+(F_C-Q_C))/2, equal motif weight",
+    "attenuation": "mean_i [(F_A-Q_A)-((F_B-Q_B)+(F_C-Q_C))/2]",
+    "original_secondary": "mean_i [(F_B-Q_B)-(F_A-Q_A)]",
+    "wording_sensitivity": "mean_i [(F_C-Q_C)-(F_B-Q_B)]",
+    "interpretation": "Positive attenuation with 95% lower endpoint above zero supports attenuation on this bank; only call it attenuation of a positive familiar advantage when that familiar advantage also has a lower endpoint above zero. Uncertain intervals or nonpositive point estimates alone do not establish specialization. Attenuation can coexist with positive shifted gains. No claim of causal RL effect or universal specialization.",
+    "missing": "Require all 96 outcomes per model for full-bank inference; do not code infrastructure missingness or unattempted tasks as incorrect. Any partial complete-pair summary is descriptive only."
+  },
+  "review": {"statistician_signoff": false, "all_32_designs_and_96_questions": "pending", "blinded_trace_judging": "future_only; no model outputs exist"}
+}

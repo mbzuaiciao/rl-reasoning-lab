@@ -1,0 +1,119 @@
+{
+  "alpha": 0.05,
+  "alternative": "two-sided",
+  "calibration_interval": "two-sided 95% Clopper-Pearson, upper <= 0.06",
+  "effect_sizes": {
+    "adjustment": [
+      0,
+      0,
+      0,
+      0,
+      0.2,
+      0.3,
+      0.4,
+      0.5
+    ],
+    "association": [
+      0,
+      0,
+      0,
+      0,
+      0.2,
+      0.3,
+      0.4,
+      0.5
+    ],
+    "binary": [
+      0,
+      0,
+      0,
+      0,
+      0.04,
+      0.06,
+      0.08,
+      0.1
+    ],
+    "continuous": [
+      0,
+      0,
+      0,
+      0,
+      0.3,
+      0.45,
+      0.6,
+      0.75
+    ]
+  },
+  "generation_selection": "one draw per stream; no p-value filtering or redraws",
+  "master_seed": 260807437,
+  "null_instances": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "null_simulations_per_approximate_design": 10000,
+  "numpy": "2.2.6",
+  "parameters": {
+    "adjustment": {
+      "A_exposure_probability": 0.5,
+      "B_logit_exposure": "0.9*z",
+      "location": 10,
+      "n": 240,
+      "noise_sd": 1,
+      "z_coefficient": 0.8,
+      "z_sd": 1
+    },
+    "association": {
+      "B_ordinal_cutpoints": [
+        -0.7,
+        0,
+        0.7
+      ],
+      "latent_bivariate_normal_rho": "effect",
+      "n": 160,
+      "ties": "average"
+    },
+    "binary": {
+      "B_joint_00_01_10_11": [
+        0.8,
+        "0.06+effect/2",
+        "0.06-effect/2",
+        0.08
+      ],
+      "midpoint_probability": 0.14,
+      "per_group_or_pairs": 80
+    },
+    "continuous": {
+      "A_sd": [
+        1,
+        2
+      ],
+      "B_noise_sd": [
+        1,
+        1.25
+      ],
+      "B_shared_sd": 1.5,
+      "location": 50,
+      "per_group_or_pairs": 80
+    }
+  },
+  "reference_tolerance": {
+    "absolute": 1e-08,
+    "relative": 1e-06
+  },
+  "rng": "numpy.PCG64/SeedSequence",
+  "schema": 1,
+  "scipy": "1.16.3",
+  "scoring_tolerance": {
+    "absolute": 1e-06,
+    "relative": 0.001
+  },
+  "status": "FROZEN_CPU_VALIDATED_REVIEW_PENDING after validate/freeze",
+  "stream_ids": {
+    "A": 0,
+    "B": 1,
+    "calibration": 2,
+    "public_order": 3
+  }
+}

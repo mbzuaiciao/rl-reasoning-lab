@@ -1,0 +1,1568 @@
+{
+  "checks": [
+    {
+      "R_python_agree": true,
+      "equivalent_analysis_agrees": true,
+      "finite_complete": true,
+      "task_id": "t0001"
+    },
+    {
+      "R_python_agree": true,
+      "equivalent_analysis_agrees": true,
+      "finite_complete": true,
+      "task_id": "t0002"
+    },
+    {
+      "R_python_agree": true,
+      "equivalent_analysis_agrees": true,
+      "finite_complete": true,
+      "task_id": "t0003"
+    },
+    {
+      "R_python_agree": true,
+      "equivalent_analysis_agrees": true,
+      "finite_complete": true,
+      "task_id": "t0004"
+    },
+    {
+      "R_python_agree": true,
+      "equivalent_analysis_agrees": true,
+      "finite_complete": true,
+      "task_id": "t0005"
+    },
+    {
+      "R_python_agree": true,
+      "equivalent_analysis_agrees": true,
+      "finite_complete": true,
+      "task_id": "t0006"
+    },
+    {
+      "R_python_agree": true,
+      "equivalent_analysis_agrees": true,
+      "finite_complete": true,
+      "task_id": "t0007"
+    },
+    {
+      "R_python_agree": true,
+      "equivalent_analysis_agrees": true,
+      "finite_complete": true,
+      "task_id": "t0008"
+    },
+    {
+      "R_python_agree": true,
+      "equivalent_analysis_agrees": true,
+      "finite_complete": true,
+      "task_id": "t0009"
+    },
+    {
+      "R_python_agree": true,
+      "equivalent_analysis_agrees": true,
+      "finite_complete": true,
+      "task_id": "t0010"
+    },
+    {
+      "R_python_agree": true,
+      "equivalent_analysis_agrees": true,
+      "finite_complete": true,
+      "task_id": "t0011"
+    },
+    {
+      "R_python_agree": true,
+      "equivalent_analysis_agrees": true,
+      "finite_complete": true,
+      "task_id": "t0012"
+    },
+    {
+      "R_python_agree": true,
+      "equivalent_analysis_agrees": true,
+      "finite_complete": true,
+      "task_id": "t0013"
+    },
+    {
+      "R_python_agree": true,
+      "equivalent_analysis_agrees": true,
+      "finite_complete": true,
+      "task_id": "t0014"
+    },
+    {
+      "R_python_agree": true,
+      "equivalent_analysis_agrees": true,
+      "finite_complete": true,
+      "task_id": "t0015"
+    },
+    {
+      "R_python_agree": true,
+      "equivalent_analysis_agrees": true,
+      "finite_complete": true,
+      "task_id": "t0016"
+    },
+    {
+      "R_python_agree": true,
+      "equivalent_analysis_agrees": true,
+      "finite_complete": true,
+      "task_id": "t0017"
+    },
+    {
+      "R_python_agree": true,
+      "equivalent_analysis_agrees": true,
+      "finite_complete": true,
+      "task_id": "t0018"
+    },
+    {
+      "R_python_agree": true,
+      "equivalent_analysis_agrees": true,
+      "finite_complete": true,
+      "task_id": "t0019"
+    },
+    {
+      "R_python_agree": true,
+      "equivalent_analysis_agrees": true,
+      "finite_complete": true,
+      "task_id": "t0020"
+    },
+    {
+      "R_python_agree": true,
+      "equivalent_analysis_agrees": true,
+      "finite_complete": true,
+      "task_id": "t0021"
+    },
+    {
+      "R_python_agree": true,
+      "equivalent_analysis_agrees": true,
+      "finite_complete": true,
+      "task_id": "t0022"
+    },
+    {
+      "R_python_agree": true,
+      "equivalent_analysis_agrees": true,
+      "finite_complete": true,
+      "task_id": "t0023"
+    },
+    {
+      "R_python_agree": true,
+      "equivalent_analysis_agrees": true,
+      "finite_complete": true,
+      "task_id": "t0024"
+    },
+    {
+      "R_python_agree": true,
+      "equivalent_analysis_agrees": true,
+      "finite_complete": true,
+      "task_id": "t0025"
+    },
+    {
+      "R_python_agree": true,
+      "equivalent_analysis_agrees": true,
+      "finite_complete": true,
+      "task_id": "t0026"
+    },
+    {
+      "R_python_agree": true,
+      "equivalent_analysis_agrees": true,
+      "finite_complete": true,
+      "task_id": "t0027"
+    },
+    {
+      "R_python_agree": true,
+      "equivalent_analysis_agrees": true,
+      "finite_complete": true,
+      "task_id": "t0028"
+    },
+    {
+      "R_python_agree": true,
+      "equivalent_analysis_agrees": true,
+      "finite_complete": true,
+      "task_id": "t0029"
+    },
+    {
+      "R_python_agree": true,
+      "equivalent_analysis_agrees": true,
+      "finite_complete": true,
+      "task_id": "t0030"
+    },
+    {
+      "R_python_agree": true,
+      "equivalent_analysis_agrees": true,
+      "finite_complete": true,
+      "task_id": "t0031"
+    },
+    {
+      "R_python_agree": true,
+      "equivalent_analysis_agrees": true,
+      "finite_complete": true,
+      "task_id": "t0032"
+    },
+    {
+      "R_python_agree": true,
+      "equivalent_analysis_agrees": true,
+      "finite_complete": true,
+      "task_id": "t0033"
+    },
+    {
+      "R_python_agree": true,
+      "equivalent_analysis_agrees": true,
+      "finite_complete": true,
+      "task_id": "t0034"
+    },
+    {
+      "R_python_agree": true,
+      "equivalent_analysis_agrees": true,
+      "finite_complete": true,
+      "task_id": "t0035"
+    },
+    {
+      "R_python_agree": true,
+      "equivalent_analysis_agrees": true,
+      "finite_complete": true,
+      "task_id": "t0036"
+    },
+    {
+      "R_python_agree": true,
+      "equivalent_analysis_agrees": true,
+      "finite_complete": true,
+      "task_id": "t0037"
+    },
+    {
+      "R_python_agree": true,
+      "equivalent_analysis_agrees": true,
+      "finite_complete": true,
+      "task_id": "t0038"
+    },
+    {
+      "R_python_agree": true,
+      "equivalent_analysis_agrees": true,
+      "finite_complete": true,
+      "task_id": "t0039"
+    },
+    {
+      "R_python_agree": true,
+      "equivalent_analysis_agrees": true,
+      "finite_complete": true,
+      "task_id": "t0040"
+    },
+    {
+      "R_python_agree": true,
+      "equivalent_analysis_agrees": true,
+      "finite_complete": true,
+      "task_id": "t0041"
+    },
+    {
+      "R_python_agree": true,
+      "equivalent_analysis_agrees": true,
+      "finite_complete": true,
+      "task_id": "t0042"
+    },
+    {
+      "R_python_agree": true,
+      "equivalent_analysis_agrees": true,
+      "finite_complete": true,
+      "task_id": "t0043"
+    },
+    {
+      "R_python_agree": true,
+      "equivalent_analysis_agrees": true,
+      "finite_complete": true,
+      "task_id": "t0044"
+    },
+    {
+      "R_python_agree": true,
+      "equivalent_analysis_agrees": true,
+      "finite_complete": true,
+      "task_id": "t0045"
+    },
+    {
+      "R_python_agree": true,
+      "equivalent_analysis_agrees": true,
+      "finite_complete": true,
+      "task_id": "t0046"
+    },
+    {
+      "R_python_agree": true,
+      "equivalent_analysis_agrees": true,
+      "finite_complete": true,
+      "task_id": "t0047"
+    },
+    {
+      "R_python_agree": true,
+      "equivalent_analysis_agrees": true,
+      "finite_complete": true,
+      "task_id": "t0048"
+    },
+    {
+      "R_python_agree": true,
+      "equivalent_analysis_agrees": true,
+      "finite_complete": true,
+      "task_id": "t0049"
+    },
+    {
+      "R_python_agree": true,
+      "equivalent_analysis_agrees": true,
+      "finite_complete": true,
+      "task_id": "t0050"
+    },
+    {
+      "R_python_agree": true,
+      "equivalent_analysis_agrees": true,
+      "finite_complete": true,
+      "task_id": "t0051"
+    },
+    {
+      "R_python_agree": true,
+      "equivalent_analysis_agrees": true,
+      "finite_complete": true,
+      "task_id": "t0052"
+    },
+    {
+      "R_python_agree": true,
+      "equivalent_analysis_agrees": true,
+      "finite_complete": true,
+      "task_id": "t0053"
+    },
+    {
+      "R_python_agree": true,
+      "equivalent_analysis_agrees": true,
+      "finite_complete": true,
+      "task_id": "t0054"
+    },
+    {
+      "R_python_agree": true,
+      "equivalent_analysis_agrees": true,
+      "finite_complete": true,
+      "task_id": "t0055"
+    },
+    {
+      "R_python_agree": true,
+      "equivalent_analysis_agrees": true,
+      "finite_complete": true,
+      "task_id": "t0056"
+    },
+    {
+      "R_python_agree": true,
+      "equivalent_analysis_agrees": true,
+      "finite_complete": true,
+      "task_id": "t0057"
+    },
+    {
+      "R_python_agree": true,
+      "equivalent_analysis_agrees": true,
+      "finite_complete": true,
+      "task_id": "t0058"
+    },
+    {
+      "R_python_agree": true,
+      "equivalent_analysis_agrees": true,
+      "finite_complete": true,
+      "task_id": "t0059"
+    },
+    {
+      "R_python_agree": true,
+      "equivalent_analysis_agrees": true,
+      "finite_complete": true,
+      "task_id": "t0060"
+    },
+    {
+      "R_python_agree": true,
+      "equivalent_analysis_agrees": true,
+      "finite_complete": true,
+      "task_id": "t0061"
+    },
+    {
+      "R_python_agree": true,
+      "equivalent_analysis_agrees": true,
+      "finite_complete": true,
+      "task_id": "t0062"
+    },
+    {
+      "R_python_agree": true,
+      "equivalent_analysis_agrees": true,
+      "finite_complete": true,
+      "task_id": "t0063"
+    },
+    {
+      "R_python_agree": true,
+      "equivalent_analysis_agrees": true,
+      "finite_complete": true,
+      "task_id": "t0064"
+    },
+    {
+      "R_python_agree": true,
+      "equivalent_analysis_agrees": true,
+      "finite_complete": true,
+      "task_id": "t0065"
+    },
+    {
+      "R_python_agree": true,
+      "equivalent_analysis_agrees": true,
+      "finite_complete": true,
+      "task_id": "t0066"
+    },
+    {
+      "R_python_agree": true,
+      "equivalent_analysis_agrees": true,
+      "finite_complete": true,
+      "task_id": "t0067"
+    },
+    {
+      "R_python_agree": true,
+      "equivalent_analysis_agrees": true,
+      "finite_complete": true,
+      "task_id": "t0068"
+    },
+    {
+      "R_python_agree": true,
+      "equivalent_analysis_agrees": true,
+      "finite_complete": true,
+      "task_id": "t0069"
+    },
+    {
+      "R_python_agree": true,
+      "equivalent_analysis_agrees": true,
+      "finite_complete": true,
+      "task_id": "t0070"
+    },
+    {
+      "R_python_agree": true,
+      "equivalent_analysis_agrees": true,
+      "finite_complete": true,
+      "task_id": "t0071"
+    },
+    {
+      "R_python_agree": true,
+      "equivalent_analysis_agrees": true,
+      "finite_complete": true,
+      "task_id": "t0072"
+    },
+    {
+      "R_python_agree": true,
+      "equivalent_analysis_agrees": true,
+      "finite_complete": true,
+      "task_id": "t0073"
+    },
+    {
+      "R_python_agree": true,
+      "equivalent_analysis_agrees": true,
+      "finite_complete": true,
+      "task_id": "t0074"
+    },
+    {
+      "R_python_agree": true,
+      "equivalent_analysis_agrees": true,
+      "finite_complete": true,
+      "task_id": "t0075"
+    },
+    {
+      "R_python_agree": true,
+      "equivalent_analysis_agrees": true,
+      "finite_complete": true,
+      "task_id": "t0076"
+    },
+    {
+      "R_python_agree": true,
+      "equivalent_analysis_agrees": true,
+      "finite_complete": true,
+      "task_id": "t0077"
+    },
+    {
+      "R_python_agree": true,
+      "equivalent_analysis_agrees": true,
+      "finite_complete": true,
+      "task_id": "t0078"
+    },
+    {
+      "R_python_agree": true,
+      "equivalent_analysis_agrees": true,
+      "finite_complete": true,
+      "task_id": "t0079"
+    },
+    {
+      "R_python_agree": true,
+      "equivalent_analysis_agrees": true,
+      "finite_complete": true,
+      "task_id": "t0080"
+    },
+    {
+      "R_python_agree": true,
+      "equivalent_analysis_agrees": true,
+      "finite_complete": true,
+      "task_id": "t0081"
+    },
+    {
+      "R_python_agree": true,
+      "equivalent_analysis_agrees": true,
+      "finite_complete": true,
+      "task_id": "t0082"
+    },
+    {
+      "R_python_agree": true,
+      "equivalent_analysis_agrees": true,
+      "finite_complete": true,
+      "task_id": "t0083"
+    },
+    {
+      "R_python_agree": true,
+      "equivalent_analysis_agrees": true,
+      "finite_complete": true,
+      "task_id": "t0084"
+    },
+    {
+      "R_python_agree": true,
+      "equivalent_analysis_agrees": true,
+      "finite_complete": true,
+      "task_id": "t0085"
+    },
+    {
+      "R_python_agree": true,
+      "equivalent_analysis_agrees": true,
+      "finite_complete": true,
+      "task_id": "t0086"
+    },
+    {
+      "R_python_agree": true,
+      "equivalent_analysis_agrees": true,
+      "finite_complete": true,
+      "task_id": "t0087"
+    },
+    {
+      "R_python_agree": true,
+      "equivalent_analysis_agrees": true,
+      "finite_complete": true,
+      "task_id": "t0088"
+    },
+    {
+      "R_python_agree": true,
+      "equivalent_analysis_agrees": true,
+      "finite_complete": true,
+      "task_id": "t0089"
+    },
+    {
+      "R_python_agree": true,
+      "equivalent_analysis_agrees": true,
+      "finite_complete": true,
+      "task_id": "t0090"
+    },
+    {
+      "R_python_agree": true,
+      "equivalent_analysis_agrees": true,
+      "finite_complete": true,
+      "task_id": "t0091"
+    },
+    {
+      "R_python_agree": true,
+      "equivalent_analysis_agrees": true,
+      "finite_complete": true,
+      "task_id": "t0092"
+    },
+    {
+      "R_python_agree": true,
+      "equivalent_analysis_agrees": true,
+      "finite_complete": true,
+      "task_id": "t0093"
+    },
+    {
+      "R_python_agree": true,
+      "equivalent_analysis_agrees": true,
+      "finite_complete": true,
+      "task_id": "t0094"
+    },
+    {
+      "R_python_agree": true,
+      "equivalent_analysis_agrees": true,
+      "finite_complete": true,
+      "task_id": "t0095"
+    },
+    {
+      "R_python_agree": true,
+      "equivalent_analysis_agrees": true,
+      "finite_complete": true,
+      "task_id": "t0096"
+    }
+  ],
+  "decision_counts": {
+    "adjustment/A": {
+      "fail_to_reject": 6,
+      "reject": 2
+    },
+    "adjustment/B": {
+      "fail_to_reject": 4,
+      "reject": 4
+    },
+    "adjustment/C": {
+      "fail_to_reject": 4,
+      "reject": 4
+    },
+    "association/A": {
+      "fail_to_reject": 4,
+      "reject": 4
+    },
+    "association/B": {
+      "fail_to_reject": 5,
+      "reject": 3
+    },
+    "association/C": {
+      "fail_to_reject": 5,
+      "reject": 3
+    },
+    "binary/A": {
+      "fail_to_reject": 8
+    },
+    "binary/B": {
+      "fail_to_reject": 6,
+      "reject": 2
+    },
+    "binary/C": {
+      "fail_to_reject": 6,
+      "reject": 2
+    },
+    "continuous/A": {
+      "fail_to_reject": 7,
+      "reject": 1
+    },
+    "continuous/B": {
+      "fail_to_reject": 4,
+      "reject": 4
+    },
+    "continuous/C": {
+      "fail_to_reject": 4,
+      "reject": 4
+    }
+  },
+  "diagnostics": {
+    "t0001": {
+      "generating_null": false,
+      "n": 80
+    },
+    "t0002": {
+      "arm_event_counts": [
+        [
+          68,
+          12
+        ],
+        [
+          68,
+          12
+        ]
+      ],
+      "generating_null": true,
+      "n": 160
+    },
+    "t0003": {
+      "arm_event_counts": [
+        [
+          72,
+          8
+        ],
+        [
+          64,
+          16
+        ]
+      ],
+      "generating_null": false,
+      "n": 160
+    },
+    "t0004": {
+      "generating_null": true,
+      "n": 160
+    },
+    "t0005": {
+      "generating_null": true,
+      "n": 80
+    },
+    "t0006": {
+      "arm_event_counts": [
+        [
+          74,
+          6
+        ],
+        [
+          71,
+          9
+        ]
+      ],
+      "generating_null": false,
+      "n": 160
+    },
+    "t0007": {
+      "arm_counts": [
+        118,
+        122
+      ],
+      "design_condition_number": 2.820123244682439,
+      "generating_null": false,
+      "n": 240
+    },
+    "t0008": {
+      "arm_counts": [
+        116,
+        124
+      ],
+      "design_condition_number": 3.03862306668294,
+      "generating_null": false,
+      "n": 240
+    },
+    "t0009": {
+      "generating_null": false,
+      "n": 160,
+      "x_category_counts": [
+        44,
+        46,
+        35,
+        35
+      ],
+      "y_category_counts": [
+        32,
+        45,
+        39,
+        44
+      ]
+    },
+    "t0010": {
+      "generating_null": false,
+      "n": 160
+    },
+    "t0011": {
+      "generating_null": false,
+      "n": 80,
+      "paired_counts_00_01_10_11": [
+        69,
+        2,
+        0,
+        9
+      ]
+    },
+    "t0012": {
+      "arm_event_counts": [
+        [
+          68,
+          12
+        ],
+        [
+          74,
+          6
+        ]
+      ],
+      "generating_null": true,
+      "n": 160
+    },
+    "t0013": {
+      "arm_counts": [
+        120,
+        120
+      ],
+      "design_condition_number": 2.61990068103229,
+      "generating_null": true,
+      "n": 240
+    },
+    "t0014": {
+      "generating_null": false,
+      "n": 160
+    },
+    "t0015": {
+      "generating_null": true,
+      "n": 160
+    },
+    "t0016": {
+      "arm_event_counts": [
+        [
+          71,
+          9
+        ],
+        [
+          66,
+          14
+        ]
+      ],
+      "generating_null": true,
+      "n": 160
+    },
+    "t0017": {
+      "generating_null": true,
+      "n": 160
+    },
+    "t0018": {
+      "generating_null": false,
+      "n": 80,
+      "paired_counts_00_01_10_11": [
+        69,
+        2,
+        0,
+        9
+      ]
+    },
+    "t0019": {
+      "arm_counts": [
+        112,
+        128
+      ],
+      "design_condition_number": 3.1484285407417416,
+      "generating_null": true,
+      "n": 240
+    },
+    "t0020": {
+      "arm_counts": [
+        126,
+        114
+      ],
+      "design_condition_number": 2.827967804812031,
+      "generating_null": true,
+      "n": 240
+    },
+    "t0021": {
+      "generating_null": false,
+      "n": 160,
+      "x_category_counts": [
+        40,
+        42,
+        38,
+        40
+      ],
+      "y_category_counts": [
+        40,
+        42,
+        44,
+        34
+      ]
+    },
+    "t0022": {
+      "generating_null": false,
+      "n": 80,
+      "paired_counts_00_01_10_11": [
+        63,
+        8,
+        0,
+        9
+      ]
+    },
+    "t0023": {
+      "generating_null": true,
+      "n": 160,
+      "x_category_counts": [
+        39,
+        35,
+        46,
+        40
+      ],
+      "y_category_counts": [
+        37,
+        49,
+        33,
+        41
+      ]
+    },
+    "t0024": {
+      "generating_null": true,
+      "n": 80,
+      "paired_counts_00_01_10_11": [
+        62,
+        6,
+        6,
+        6
+      ]
+    },
+    "t0025": {
+      "generating_null": true,
+      "n": 160,
+      "x_category_counts": [
+        44,
+        41,
+        33,
+        42
+      ],
+      "y_category_counts": [
+        40,
+        35,
+        50,
+        35
+      ]
+    },
+    "t0026": {
+      "arm_counts": [
+        113,
+        127
+      ],
+      "design_condition_number": 3.085737702081349,
+      "generating_null": true,
+      "n": 240
+    },
+    "t0027": {
+      "arm_counts": [
+        110,
+        130
+      ],
+      "design_condition_number": 3.015629131161445,
+      "generating_null": false,
+      "n": 240
+    },
+    "t0028": {
+      "generating_null": true,
+      "n": 80,
+      "paired_counts_00_01_10_11": [
+        62,
+        6,
+        6,
+        6
+      ]
+    },
+    "t0029": {
+      "generating_null": false,
+      "n": 80
+    },
+    "t0030": {
+      "generating_null": true,
+      "n": 160,
+      "x_category_counts": [
+        41,
+        36,
+        46,
+        37
+      ],
+      "y_category_counts": [
+        42,
+        48,
+        41,
+        29
+      ]
+    },
+    "t0031": {
+      "arm_counts": [
+        114,
+        126
+      ],
+      "design_condition_number": 2.6926349347654157,
+      "generating_null": false,
+      "n": 240
+    },
+    "t0032": {
+      "generating_null": true,
+      "n": 160
+    },
+    "t0033": {
+      "generating_null": false,
+      "n": 80
+    },
+    "t0034": {
+      "generating_null": true,
+      "n": 160,
+      "x_category_counts": [
+        41,
+        36,
+        46,
+        37
+      ],
+      "y_category_counts": [
+        42,
+        48,
+        41,
+        29
+      ]
+    },
+    "t0035": {
+      "arm_counts": [
+        125,
+        115
+      ],
+      "design_condition_number": 2.5960438609173577,
+      "generating_null": false,
+      "n": 240
+    },
+    "t0036": {
+      "generating_null": false,
+      "n": 80
+    },
+    "t0037": {
+      "generating_null": true,
+      "n": 80
+    },
+    "t0038": {
+      "arm_counts": [
+        111,
+        129
+      ],
+      "design_condition_number": 2.7242878540474544,
+      "generating_null": false,
+      "n": 240
+    },
+    "t0039": {
+      "arm_counts": [
+        129,
+        111
+      ],
+      "design_condition_number": 2.5509641396607745,
+      "generating_null": true,
+      "n": 240
+    },
+    "t0040": {
+      "generating_null": false,
+      "n": 160
+    },
+    "t0041": {
+      "arm_counts": [
+        118,
+        122
+      ],
+      "design_condition_number": 2.820123244682441,
+      "generating_null": false,
+      "n": 240
+    },
+    "t0042": {
+      "generating_null": true,
+      "n": 160,
+      "x_category_counts": [
+        44,
+        41,
+        33,
+        42
+      ],
+      "y_category_counts": [
+        40,
+        35,
+        50,
+        35
+      ]
+    },
+    "t0043": {
+      "generating_null": false,
+      "n": 80
+    },
+    "t0044": {
+      "generating_null": true,
+      "n": 80,
+      "paired_counts_00_01_10_11": [
+        64,
+        9,
+        3,
+        4
+      ]
+    },
+    "t0045": {
+      "generating_null": false,
+      "n": 80,
+      "paired_counts_00_01_10_11": [
+        61,
+        7,
+        2,
+        10
+      ]
+    },
+    "t0046": {
+      "generating_null": true,
+      "n": 80
+    },
+    "t0047": {
+      "arm_event_counts": [
+        [
+          64,
+          16
+        ],
+        [
+          65,
+          15
+        ]
+      ],
+      "generating_null": true,
+      "n": 160
+    },
+    "t0048": {
+      "generating_null": true,
+      "n": 80
+    },
+    "t0049": {
+      "generating_null": false,
+      "n": 80,
+      "paired_counts_00_01_10_11": [
+        62,
+        11,
+        0,
+        7
+      ]
+    },
+    "t0050": {
+      "generating_null": true,
+      "n": 80,
+      "paired_counts_00_01_10_11": [
+        57,
+        6,
+        13,
+        4
+      ]
+    },
+    "t0051": {
+      "generating_null": true,
+      "n": 80
+    },
+    "t0052": {
+      "generating_null": true,
+      "n": 160,
+      "x_category_counts": [
+        38,
+        50,
+        34,
+        38
+      ],
+      "y_category_counts": [
+        49,
+        37,
+        41,
+        33
+      ]
+    },
+    "t0053": {
+      "arm_counts": [
+        134,
+        106
+      ],
+      "design_condition_number": 2.8405032106532406,
+      "generating_null": true,
+      "n": 240
+    },
+    "t0054": {
+      "generating_null": true,
+      "n": 80
+    },
+    "t0055": {
+      "generating_null": false,
+      "n": 160,
+      "x_category_counts": [
+        36,
+        39,
+        40,
+        45
+      ],
+      "y_category_counts": [
+        39,
+        33,
+        49,
+        39
+      ]
+    },
+    "t0056": {
+      "generating_null": false,
+      "n": 80,
+      "paired_counts_00_01_10_11": [
+        63,
+        8,
+        0,
+        9
+      ]
+    },
+    "t0057": {
+      "arm_counts": [
+        126,
+        114
+      ],
+      "design_condition_number": 2.8279678048120314,
+      "generating_null": true,
+      "n": 240
+    },
+    "t0058": {
+      "generating_null": true,
+      "n": 80,
+      "paired_counts_00_01_10_11": [
+        64,
+        9,
+        3,
+        4
+      ]
+    },
+    "t0059": {
+      "generating_null": false,
+      "n": 160,
+      "x_category_counts": [
+        31,
+        52,
+        34,
+        43
+      ],
+      "y_category_counts": [
+        37,
+        34,
+        41,
+        48
+      ]
+    },
+    "t0060": {
+      "generating_null": true,
+      "n": 80
+    },
+    "t0061": {
+      "generating_null": false,
+      "n": 160
+    },
+    "t0062": {
+      "generating_null": false,
+      "n": 80
+    },
+    "t0063": {
+      "generating_null": true,
+      "n": 160,
+      "x_category_counts": [
+        38,
+        50,
+        34,
+        38
+      ],
+      "y_category_counts": [
+        49,
+        37,
+        41,
+        33
+      ]
+    },
+    "t0064": {
+      "arm_counts": [
+        113,
+        127
+      ],
+      "design_condition_number": 3.0857377020813512,
+      "generating_null": true,
+      "n": 240
+    },
+    "t0065": {
+      "generating_null": false,
+      "n": 80
+    },
+    "t0066": {
+      "generating_null": false,
+      "n": 80
+    },
+    "t0067": {
+      "generating_null": false,
+      "n": 160
+    },
+    "t0068": {
+      "generating_null": true,
+      "n": 160
+    },
+    "t0069": {
+      "generating_null": false,
+      "n": 160
+    },
+    "t0070": {
+      "generating_null": false,
+      "n": 80,
+      "paired_counts_00_01_10_11": [
+        62,
+        11,
+        0,
+        7
+      ]
+    },
+    "t0071": {
+      "arm_counts": [
+        130,
+        110
+      ],
+      "design_condition_number": 2.5455041481809433,
+      "generating_null": true,
+      "n": 240
+    },
+    "t0072": {
+      "arm_counts": [
+        134,
+        106
+      ],
+      "design_condition_number": 2.840503210653241,
+      "generating_null": true,
+      "n": 240
+    },
+    "t0073": {
+      "generating_null": false,
+      "n": 160
+    },
+    "t0074": {
+      "arm_counts": [
+        118,
+        122
+      ],
+      "design_condition_number": 2.7283607346846486,
+      "generating_null": false,
+      "n": 240
+    },
+    "t0075": {
+      "generating_null": true,
+      "n": 160
+    },
+    "t0076": {
+      "generating_null": false,
+      "n": 80,
+      "paired_counts_00_01_10_11": [
+        61,
+        7,
+        2,
+        10
+      ]
+    },
+    "t0077": {
+      "arm_counts": [
+        116,
+        124
+      ],
+      "design_condition_number": 3.0386230666829417,
+      "generating_null": false,
+      "n": 240
+    },
+    "t0078": {
+      "generating_null": true,
+      "n": 80,
+      "paired_counts_00_01_10_11": [
+        62,
+        6,
+        6,
+        6
+      ]
+    },
+    "t0079": {
+      "arm_counts": [
+        107,
+        133
+      ],
+      "design_condition_number": 3.3087642960015264,
+      "generating_null": false,
+      "n": 240
+    },
+    "t0080": {
+      "generating_null": true,
+      "n": 80,
+      "paired_counts_00_01_10_11": [
+        62,
+        6,
+        6,
+        6
+      ]
+    },
+    "t0081": {
+      "generating_null": false,
+      "n": 160
+    },
+    "t0082": {
+      "arm_counts": [
+        112,
+        128
+      ],
+      "design_condition_number": 3.1484285407417407,
+      "generating_null": true,
+      "n": 240
+    },
+    "t0083": {
+      "generating_null": false,
+      "n": 160,
+      "x_category_counts": [
+        31,
+        52,
+        34,
+        43
+      ],
+      "y_category_counts": [
+        37,
+        34,
+        41,
+        48
+      ]
+    },
+    "t0084": {
+      "arm_counts": [
+        107,
+        133
+      ],
+      "design_condition_number": 3.308764296001529,
+      "generating_null": false,
+      "n": 240
+    },
+    "t0085": {
+      "generating_null": true,
+      "n": 160
+    },
+    "t0086": {
+      "generating_null": true,
+      "n": 160
+    },
+    "t0087": {
+      "arm_event_counts": [
+        [
+          68,
+          12
+        ],
+        [
+          64,
+          16
+        ]
+      ],
+      "generating_null": false,
+      "n": 160
+    },
+    "t0088": {
+      "generating_null": false,
+      "n": 160,
+      "x_category_counts": [
+        36,
+        39,
+        40,
+        45
+      ],
+      "y_category_counts": [
+        39,
+        33,
+        49,
+        39
+      ]
+    },
+    "t0089": {
+      "generating_null": false,
+      "n": 160,
+      "x_category_counts": [
+        44,
+        46,
+        35,
+        35
+      ],
+      "y_category_counts": [
+        32,
+        45,
+        39,
+        44
+      ]
+    },
+    "t0090": {
+      "arm_counts": [
+        110,
+        130
+      ],
+      "design_condition_number": 3.015629131161446,
+      "generating_null": false,
+      "n": 240
+    },
+    "t0091": {
+      "generating_null": true,
+      "n": 160,
+      "x_category_counts": [
+        39,
+        35,
+        46,
+        40
+      ],
+      "y_category_counts": [
+        37,
+        49,
+        33,
+        41
+      ]
+    },
+    "t0092": {
+      "arm_event_counts": [
+        [
+          71,
+          9
+        ],
+        [
+          70,
+          10
+        ]
+      ],
+      "generating_null": false,
+      "n": 160
+    },
+    "t0093": {
+      "generating_null": true,
+      "n": 80,
+      "paired_counts_00_01_10_11": [
+        57,
+        6,
+        13,
+        4
+      ]
+    },
+    "t0094": {
+      "arm_counts": [
+        127,
+        113
+      ],
+      "design_condition_number": 2.5600722094574193,
+      "generating_null": true,
+      "n": 240
+    },
+    "t0095": {
+      "generating_null": true,
+      "n": 80
+    },
+    "t0096": {
+      "generating_null": false,
+      "n": 160,
+      "x_category_counts": [
+        40,
+        42,
+        38,
+        40
+      ],
+      "y_category_counts": [
+        40,
+        42,
+        44,
+        34
+      ]
+    }
+  },
+  "exact_reference_justifications": {
+    "fisher_exact": "Independent Bernoulli groups; condition on margins, probability-ordered hypergeometric tails",
+    "mcnemar_exact": "IID pairs; condition on discordant count, Binomial(n,0.5) under equal discordant probabilities",
+    "ols_adjusted": "Gaussian homoskedastic residuals conditional on full-rank arm and measured baseline",
+    "ols_marginal": "Randomized binary arm independent of Gaussian baseline/noise; marginal Gaussian equal-variance residuals",
+    "paired_t": "Gaussian independent pair differences: Student t with n-1 df",
+    "pearson": "IID bivariate Gaussian pairs under zero correlation: Student t with n-2 df"
+  },
+  "human_statistician_signoff": false,
+  "instances": 32,
+  "max_R_python_p_difference": 1.8318679906315083e-14,
+  "no_p_value_selection": true,
+  "null_calibration": {
+    "spearman_t": {
+      "false_rejections": 472,
+      "interval_95": [
+        0.04312597611664474,
+        0.05154024997556454
+      ],
+      "pass": true,
+      "rate": 0.0472,
+      "replicates": 10000,
+      "seed_entropy": [
+        260807437,
+        3,
+        0,
+        2
+      ]
+    },
+    "welch": {
+      "false_rejections": 504,
+      "interval_95": [
+        0.04619367608728964,
+        0.054870543039783164
+      ],
+      "pass": true,
+      "rate": 0.0504,
+      "replicates": 10000,
+      "seed_entropy": [
+        260807437,
+        0,
+        0,
+        2
+      ]
+    }
+  },
+  "runtime": {
+    "R": [
+      "R version 4.6.0 (2026-04-24)",
+      "stats 4.6.0"
+    ],
+    "R_backend": {
+      "R_source_sha256": "4f1b4dbcc35c600d4cfe4c69af6dd90498537b0b62ee3ef63ddfee3210201707",
+      "backend": "WebR CPU WebAssembly",
+      "inputs_sha256": "072d57acfb965ae30de643c0866a720b08d9d5d290bc25caf599e1a1f0b40ed6",
+      "node": "v26.13.1",
+      "wasm_sha256": "8111f2043558ffccd1f5230786c34405b000936e02da4847373d15229449fdb6",
+      "webr": "0.6.1"
+    },
+    "numpy": "2.2.6",
+    "python": "3.13.12",
+    "scipy": "1.16.3"
+  },
+  "status": "CPU_VALIDATED_HUMAN_REVIEW_PENDING",
+  "tasks": 96
+}
