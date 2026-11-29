@@ -67,7 +67,7 @@ const { doc, processed, prev, next } = Astro.props;
       <article class="lg:col-span-8 xl:col-span-8 min-w-0">
         {doc.slug === 'exp20_reward_report' && <Exp20Status />}
         <!-- Rendered Prose HTML with KaTeX and Shiki -->
-        <div class:list={['prose-lab mx-auto lg:mx-0', { 'exp20-report': doc.slug === 'exp20_reward_report' }]} set:html={processed.html} />
+        <div class:list={['prose-lab mx-auto lg:mx-0', { 'exp20-report': ['exp20_reward_report', 'exp20b_report'].includes(doc.slug) }]} set:html={processed.html} />
 
         <!-- Bottom Navigation Controls -->
         <div class="mt-16 pt-8 border-t border-black/[0.06] dark:border-white/[0.08] flex flex-col sm:flex-row items-center justify-between gap-4">

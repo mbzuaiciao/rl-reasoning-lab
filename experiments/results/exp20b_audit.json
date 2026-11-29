@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "preflight_status": "BLOCKED",
+  "completed_smoke_calls": 3,
+  "forward_traces": 328,
+  "incremental_cache_reuse_forwards": 325,
+  "cache_proven_calls": 3,
+  "raw_sha256": "4153e6e46c58f57437eae78bce34b5cbe96fd1344beae793fea421f0c40fca4f",
+  "journal_sha256": "47beadd815392b00b68250d5a5b2f60c4d0e717bec557e50b51f63934dc3265b",
+  "original_scientific_freeze_unchanged": true,
+  "original_status": "INCONCLUSIVE",
+  "original_raw_sha256": "0e21a9b43466cd39b3e01b42a2d462a5d72f9f5569e5d1dbe517da1873b1e350",
+  "production_calls": 0,
+  "additional_model_forward_calls": 0,
+  "training_steps": 0
+}

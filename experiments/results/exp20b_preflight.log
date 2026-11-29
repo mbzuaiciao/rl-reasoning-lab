@@ -1,0 +1,5 @@
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:13<00:13, 13.01s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:18<00:00,  8.67s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:18<00:00,  9.33s/it]
+Smoke 8 tokens: 13.247s; cache=True
+Smoke 64 tokens: 23.966s; cache=True
+Smoke 256 tokens: 139.903s; cache=True
+{"status": "BLOCKED", "reason": "Cached full-run projection exceeds the frozen 1,800-second budget", "elapsed_seconds": 198.2087539169006, "projection": {"prefill_seconds": 8.684027333045378, "decode_seconds_per_token": 0.6519046310069305, "full_cap_tokens": 49152, "safety_multiplier": 1.25, "fixed_overhead_seconds": 60, "full_cap_seconds": 42217.3057254968, "mixed_length_seconds": 15932.511003297355}}
