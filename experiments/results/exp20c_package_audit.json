@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "check": "isolated extracted source import and frozen-source verification",
+  "source_files": 25,
+  "archive_regular_files": 26,
+  "checkpoint_files": 8,
+  "transfer_bytes": 6167586609,
+  "transfer_approved": false,
+  "gpu_jobs": 0,
+  "model_forward_calls": 0,
+  "training_steps": 0
+}

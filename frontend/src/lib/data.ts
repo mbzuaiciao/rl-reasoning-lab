@@ -100,6 +100,14 @@ export const TUTORIALS_METADATA: TutorialMeta[] = [
 
 export const DOCS_METADATA: DocMeta[] = [
   {
+    slug: 'exp20c_report',
+    title: 'EXP-020C: Prepared Kaggle GPU Pilot',
+    subtitle: 'Verified quota and local checkpoint; transfer and allocation-cap admission pending',
+    category: 'audit',
+    readingTimeMinutes: 4,
+    filePath: 'docs/exp20c_report.md'
+  },
+  {
     slug: 'exp20b_report',
     title: 'EXP-020B: Cache-Corrected Runtime Feasibility',
     subtitle: 'Measured cache reuse, bounded smoke preflight and production budget gate',

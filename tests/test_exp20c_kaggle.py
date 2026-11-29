@@ -5,6 +5,7 @@ import io
 import json
 import tarfile
 from datetime import UTC, datetime, timedelta
+from pathlib import Path
 
 import pytest
 
@@ -104,3 +105,30 @@ def test_source_freeze_and_old_outcomes_stay_intact():
     previous = json.loads((run.ROOT / "experiments/results/exp20b_preflight.json").read_text())
     assert old["status"] == "INCONCLUSIVE" and len(old["rows"]) == 19
     assert previous["status"] == "BLOCKED" and len(previous["rows"]) == 3
+
+
+def test_transfer_manifest_and_archive_are_exact(tmp_path):
+    manifest = json.loads((run.DIRECTORY / "transfer_manifest.json").read_text())
+    archive = run.DIRECTORY / "source_bundle.tar.gz"
+    assert manifest["visibility"] == "private" and manifest["transfer_approved"] is False
+    assert manifest["total_bytes"] == sum(f["bytes"] for f in manifest["files"].values())
+    assert manifest["files"][archive.name]["sha256"] == run.old.digest(archive)
+    extracted = tmp_path / "source"
+    load_launcher().extract_sources(archive, extracted)
+    pins = json.loads((extracted / "experiments/exp20c/source_freeze.json").read_text())
+    for name, expected in pins.items():
+        assert run.old.digest(extracted / name) == expected
+    with tarfile.open(archive, "r:gz") as packed:
+        assert all(m.isfile() and ".." not in Path(m.name).parts for m in packed.getmembers())
+        assert all(
+            not m.name.endswith((".safetensors", "kaggle.json")) for m in packed.getmembers()
+        )
+
+
+def test_prepared_metadata_has_no_network_or_alternate_device():
+    metadata = json.loads((run.DIRECTORY / "kernel-metadata.json").read_text())
+    assert metadata["is_private"] is True
+    assert metadata["enable_internet"] is False
+    assert metadata["machine_shape"] == "NvidiaTeslaT4"
+    assert metadata["model_sources"] == []
+    assert metadata["dataset_sources"] == ["chingchao/exp20c-smollm3-a07cc9a"]
