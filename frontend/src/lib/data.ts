@@ -100,6 +100,14 @@ export const TUTORIALS_METADATA: TutorialMeta[] = [
 
 export const DOCS_METADATA: DocMeta[] = [
   {
+    slug: 'exp20b_report',
+    title: 'EXP-020B: Cache-Corrected Runtime Feasibility',
+    subtitle: 'Measured cache reuse, bounded smoke preflight and production budget gate',
+    category: 'audit',
+    readingTimeMinutes: 4,
+    filePath: 'docs/exp20b_report.md'
+  },
+  {
     slug: 'exp20_reward_report',
     title: 'EXP-020: GRPO Reward-Signal Feasibility',
     subtitle: 'Bounded Stage 1 results, reward mixtures and runtime limitations',
