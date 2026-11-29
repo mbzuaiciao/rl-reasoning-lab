@@ -1,0 +1,22 @@
+{
+  "experiment": "EXP-020C",
+  "version": 1,
+  "kernel_session_id": 375824233,
+  "method": "Chrome: this notebook Active Events > More options > Stop Session",
+  "browser_observation": "Version 1 was canceled",
+  "browser_output_bytes": 0,
+  "verified_utc": "2026-11-29T18:29:25.194146+00:00",
+  "sdk_status": "CANCEL_ACKNOWLEDGED",
+  "gpu_quota_after": {
+    "used_seconds": 0.0,
+    "reserved_seconds": 0.0,
+    "total_seconds": 108000.0
+  },
+  "manual_deadline_met": false,
+  "reason_for_late_stop": "The browser permission call remained pending and expired; subsequent display-name Chrome access timed out. Bundle-ID Chrome access succeeded after explicit approval.",
+  "new_sessions_or_restarts": 0,
+  "notebook_modified": false,
+  "account_settings_changed": false,
+  "source_unchanged_after_stop": true,
+  "current_version_after_stop": 1
+}

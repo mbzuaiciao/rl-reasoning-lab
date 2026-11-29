@@ -1,104 +1,123 @@
-# EXP-020C · Private transfer and allocation preflight
+# EXP-020C · Queued and canceled Kaggle attempt
 
-[Issue #31](https://github.com/mbzuaiciao/rl-reasoning-lab/issues/31) · [Transfer approval](https://github.com/mbzuaiciao/rl-reasoning-lab/issues/31#issuecomment-7257935063) · [Frozen protocol](https://github.com/mbzuaiciao/rl-reasoning-lab/blob/main/docs/exp20c_protocol.md) · [Transfer receipt](https://github.com/mbzuaiciao/rl-reasoning-lab/blob/main/experiments/results/exp20c_transfer.json) · [Remote verification](https://github.com/mbzuaiciao/rl-reasoning-lab/blob/main/experiments/results/exp20c_transfer_verification.json) · [Runtime admission](https://github.com/mbzuaiciao/rl-reasoning-lab/blob/main/experiments/results/exp20c_runtime_admission.json)
+[Issue #31](https://github.com/mbzuaiciao/rl-reasoning-lab/issues/31) · [Attended-policy addendum](https://github.com/mbzuaiciao/rl-reasoning-lab/blob/main/docs/exp20c_attended_addendum.md) · [Exact submission freeze](https://github.com/mbzuaiciao/rl-reasoning-lab/blob/main/experiments/exp20c/submission/submission_freeze.json) · [Execution audit](https://github.com/mbzuaiciao/rl-reasoning-lab/blob/main/experiments/results/exp20c_execution.json) · [Stop verification](https://github.com/mbzuaiciao/rl-reasoning-lab/blob/main/experiments/results/exp20c_stop_receipt.json)
 
-**BLOCKED at allocation admission.** The approved private Kaggle transfer is
-complete and its contents are verified. The total 45-minute GPU allocation cap
-remains unverified, so **no notebook was submitted, no GPU was allocated and no
-inference ran**. There is no GPU throughput result or GO/NO-GO reward decision.
-The latest approval explicitly requires stopping here and proposing a practical
-alternative for approval if existing platform controls cannot verify that cap.
+**BLOCKED.** One private T4 submission was accepted as version 1, stayed queued,
+and was **successfully canceled without inference**. Kaggle's exact quota API
+records **0 GPU-seconds consumed and 0 reserved afterward**. No smoke or
+production response exists; the reward gate and GPU runtime feasibility remain
+unevaluated. No retry, training or Stage 2 followed.
 
-## Measured access and transfer
+**The agreed 45-minute manual-stop deadline was missed.** Cancellation was
+verified about **124.42 minutes after submission**, after browser-access delays.
+The zero GPU consumption does not make the late cancellation compliant with the
+agreed deadline. This is an execution-management limitation and a disclosed
+protocol deviation, not a GPU performance or reward-signal result.
 
-| Check | Recorded state |
+## Approved policy and frozen submission
+
+The user explicitly approved one attended attempt using Kaggle's existing
+**2,400-second session timeout** and manual stop by **2,700 seconds from
+submission**, accepting uncertainty in platform setup/deallocation overhead.
+This superseded only the requirement to prove a strict total-allocation
+bound. The receipt retains `allocation_cap_verified=False`; no guarantee was
+fabricated. All scientific criteria and smoke/production limits stayed fixed.
+
+Commit `e84175a` froze the addendum, bootstrap, tests and exact rendered
+submission before the single SDK call. The scientific entry point, approved
+archive and all **25 frozen source/fixture/protocol files** are unchanged.
+The bootstrap substitutes only the approved attended admission policy; loading,
+smoke, projection, generation, journaling and scoring stay byte-identical.
+
+| Submission check | Recorded state |
 | --- | --- |
-| Fresh GPU quota used / remaining / total | 0.00 h / **30.00 h** / 30.00 h |
-| Local disk available before transfer | Approximately 85 GiB |
-| Authorized dataset | `chingchao/exp20c-smollm3-a07cc9a`, version **1** |
-| Requested and remotely observed visibility | **Private** |
-| Approved files uploaded | **9**, exactly **6,167,586,609 bytes** of file payload |
-| Existing checkpoint payload | 8 files, **6,167,528,915 bytes** |
-| Frozen source archive payload | 1 file, **57,694 bytes** |
-| Remote checkpoint verification | All eight file sizes and SHA-256 hashes match |
-| Remote source verification | All 26 expanded member sizes and SHA-256 hashes match |
-| Actual allocated GPU / VRAM / software image | Not measured |
-| GPU smoke / production responses / training steps | **0 / 0 / 0** |
+| SDK submissions / accepted version | **1 / 1** |
+| Submission timestamp | `2026-11-29T16:25:00.088832+00:00` |
+| Conservative budget start / manual-stop deadline | `16:24:28.545154 UTC` / `17:09:28.545154 UTC` |
+| Requested and observed privacy | **Private** |
+| Requested accelerator / Internet | **T4 (Kaggle labels T4 x2) / disabled** |
+| Script read-back before and after cancellation | SHA-256 identical to frozen submission |
+| Dataset | `chingchao/exp20c-smollm3-a07cc9a`, version 1 requested |
+| Checkpoint | SmolLM3-3B revision `a07cc9a04f16550a088caea529712d1d335b0ac1` |
 
-The existing authenticated Kaggle CLI/SDK 2.2.5 was used. No credentials, blob
-tokens or signed upload/download URLs are included in evidence. The exact
-checkpoint remains SmolLM3-3B revision
-`a07cc9a04f16550a088caea529712d1d335b0ac1`; no alternate model or checkpoint was
-selected. All local hashes were rechecked before upload. An installed SDK
-no-resume bug stopped the first upload admission before any payload bytes were
-sent; the normal SDK upload context then completed the approved transfer.
-This was not an inference attempt or retry.
+The saved script SHA-256 is
+`0112f2f7d26d26de5493d30408c6a05847c452f1ddb142772dbdc1dd402efa5d`.
+The saved version's metadata confirms private execution, GPU enabled, T4 and
+Internet off. These are submission settings, not measurements of allocated
+hardware. See the [submission receipt](https://github.com/mbzuaiciao/rl-reasoning-lab/blob/main/experiments/results/exp20c_submission_attempt.json)
+and [remote source verification](https://github.com/mbzuaiciao/rl-reasoning-lab/blob/main/experiments/results/exp20c_remote_submission.json).
 
-Kaggle accepted dataset creation, then its status/file-list endpoints temporarily
-returned access errors during processing. Subsequent owned metadata confirmed the
-new dataset is private and version 1. The checkpoint remains under `checkpoint/`.
-Kaggle automatically expanded `source_bundle.tar.gz` into `source_bundle/`:
-the resulting **34 regular files** are exactly the eight checkpoint files and
-26 original archive members, with no extra content. Every remote file was read
-back and hashed against the approved checkpoint manifest or original archive
-member. Logical expanded bytes differ from compressed upload bytes; transport
-and compression overhead were not measured. Read-back verification downloaded
-only the already approved contents and used no GPU.
+## Queue, cancellation and actual consumption
 
-The original archive SHA-256 remains
-`47c84b3617de4f4c466174f347ed338b341f0b684f6b243d250aad7dd04909cc`.
-The approved archive, source/fixture/protocol freeze and original transfer
-proposal are unchanged. Their earlier pending-approval fields are historical;
-the linked approval and new receipts record authorization and completion.
+| Measure | Recorded result |
+| --- | --- |
+| Terminal SDK status | **CANCEL_ACKNOWLEDGED** |
+| Browser confirmation | **Version 1 was canceled** |
+| Stop verification time | `2026-11-29T18:29:25.194146+00:00` |
+| Submission to stop verification | **7,465.105 seconds (124.42 minutes)** |
+| Manual-stop deadline met | **No** |
+| GPU quota used before / after | **0 / 0 GPU-seconds** |
+| GPU quota reserved after stop | **0 GPU-seconds** |
+| Recorded GPU quota consumption | **0 GPU-seconds** |
+| Worker allocation / hardware runtime / compatibility | Not observed / not measured / not verified |
+| Model loads / smoke / production generations | **0 / 0 / 0** |
+| Returned files / platform log / browser output | **0 files / empty / 0 B** |
+| Training steps | **0** |
 
-## Allocation cap and practical alternative
+Consumption uses the exact SDK accelerator-quota used-time delta from
+[before submission](https://github.com/mbzuaiciao/rl-reasoning-lab/blob/main/experiments/results/exp20c_quota_before.json)
+to the cancellation receipt, rather than rounded CLI hours or an inferred
+process duration. The session was observed queued before cancellation, with
+zero used/reserved time. No hardware timing, VRAM, installed package versions,
+model loading, CUDA cache trace or throughput was measured. No execution output
+exists to replay; the local audit reuses the original empty-row diagnostics and
+verifies source identity without model inference.
 
-The CLI supports `kernels push --timeout`; installed source maps it to
-`session_timeout_seconds`. The SDK describes termination after the requested
-session runtime. The [official CLI documentation](https://github.com/Kaggle/kaggle-cli/blob/main/docs/kernels.md)
-likewise describes a maximum run time. Neither establishes a bound for all
-platform setup or GPU deallocation latency. No server launch acceptance or
-actual allocation timing exists. **A 40-minute session timeout therefore has
-not been treated as a verified 45-minute total allocation guarantee.**
+The frozen admission check requires at least **2,220 seconds** remaining for
+300 seconds of setup/smoke, 1,800 seconds of production and a 120-second margin.
+Its latest permissible admission time was **16:32:28.545154 UTC**. Kaggle was
+still queued afterward. The expired receipt would reject a later start; none was observed.
+The deadline, smoke requirements and sample count were not relaxed.
 
-The frozen admission requirement remains in force. Quota does not prove current
-T4 availability or memory headroom, and those checks cannot be measured locally.
-No session was allocated to bypass the cap gate. Actual Torch/Transformers/CUDA
-versions, GPU memory, model loading, finite logits, KV-cache reuse and throughput
-remain unmeasured. No unsupported compatibility or runtime claim is made.
+The public CLI has no stop command; SDK cancellation requires a session ID that
+its submission/status responses do not expose. The
+[upstream cancellation issue](https://github.com/Kaggle/kaggle-cli/issues/1169)
+describes this API boundary. Direct authenticated lookup of this private
+notebook's web metadata did not resolve it. Browser access was requested solely
+for the stop control. The permission call remained pending and expired, followed
+by another Chrome display-name access timeout; bundle-ID Chrome access then
+succeeded after explicit approval. **A working cancellation path should have
+been verified before submission.** The pending browser call prevented the
+promised attended manual stop from being completed by its deadline.
 
-The simple alternative awaiting **explicit approval** is one attended attempt
-using Kaggle's existing **2,400-second session timeout**, with manual session stop
-by **2,700 seconds from submission**, accepting that setup/deallocation overhead
-cannot be strictly guaranteed within that window. No monitoring infrastructure
-was built. This alternative has **not** been applied: the launcher and admission
-receipt remain disabled. It would require an explicit resource-policy addendum
-before launch; it does not change the science or permit another attempt.
+Only this notebook's existing version was inspected in Chrome. Its Active Events
+menu's **Stop Session** control canceled it; the Logs tab confirmed cancellation.
+The SDK independently returned CANCEL_ACKNOWLEDGED, zero reserved GPU time, an
+empty output list and an empty log. The script and version remain unchanged.
+No session was launched/restarted during cancellation, and no notebook or account
+setting was modified. The full queue interval is not a model execution runtime.
+The requested 40-minute runtime timeout was not tested by an executing worker.
 
-## Minimal implementation and unchanged experiment
+## Verified private transfer and unchanged science
 
-The sole bootstrap adjustment supports Kaggle's observed archive expansion. It
-accepts the original archive by its SHA-256, or the expanded tree only after
-checking the trusted source-manifest hash, exact inventory and every source hash
-before imports. Extra files, symlinks and modified content are rejected. No
-new source bundle, dataset version or extra upload was needed. The expanded
-source is used read-only; experimental outputs would go to Kaggle working storage.
+The earlier approved private transfer remains verified: **6,167,586,609 payload
+bytes** across eight checkpoint files and the 57,694-byte source archive.
+Version 1 is private. All eight checkpoint and 26 source-member hashes passed
+read-back verification. Kaggle expands the archive into `source_bundle/`, giving
+exactly 34 remote files. The bootstrap verifies that exact tree and its trusted
+manifest hash before imports. No second source/checkpoint transfer or dataset
+version was created. The [transfer receipt](https://github.com/mbzuaiciao/rl-reasoning-lab/blob/main/experiments/results/exp20c_transfer.json)
+and [hash verification](https://github.com/mbzuaiciao/rl-reasoning-lab/blob/main/experiments/results/exp20c_transfer_verification.json)
+are preserved.
 
-The scientific entry point and all 25 frozen source/fixture/protocol files are
-unchanged from preparation commit `e824877`. The original 24 graphs, eight
-samples per graph, rendered prompts/token IDs, parser, binary complete-path
-reward, seeds, ordering, stochastic settings, 256-token maximum and gate remain
-fixed. Only the intended T4/FP16 runtime differs from earlier CPU experiments.
-The original sampler/scorer and EXP-020B's effective-cache checks are reused.
-
-After a separately approved cap alternative or verified cap, a fresh exact
-submission and runtime identity must be frozen before any inference. The same
-preflight permits at most three non-production probes in **300 seconds**,
-including loading/setup, with finite logits, memory headroom, demonstrated
-incremental KV reuse and the conservative full-cap projection at most
-**1,800 seconds**. Failure stops BLOCKED. Production remains one pass with
-its own **1,800-second wall limit**, incremental raw saving and no retry,
-resume, tuning or optimization sweep. No session has consumed that attempt.
+The same 24 graphs (eight each at depths 2/4/6), eight samples per graph,
+rendered prompts/token IDs, parser, binary complete-path reward, seeds, order,
+256-token maximum and gate were retained. The intended runtime remained
+single-device T4 FP16 with effective caching. At most three smoke probes in
+300 seconds must prove finite logits, memory headroom, incremental KV reuse and
+a conservative full-cap projection at most 1,800 seconds. Production remains
+one pass under its own **1,800-second wall limit**, with incremental raw saving
+and no retry, resume, tuning or optimization sweep. None of those phases ran.
 
 ## Reward gate remains unevaluated
 
@@ -108,31 +127,26 @@ resume, tuning or optimization sweep. No session has consumed that attempt.
 | Depth 4 | 0/8 | Not measured | Not measured |
 | Depth 6 | 0/8 | Not measured | Not measured |
 
-No GPU smoke or production data exists. The unchanged GO gate requires all
-24 complete groups, at least 8 mixed, at least 4 mixed in one band, and at least
-144/192 parseable responses. Incomplete production would be INCONCLUSIVE;
-a complete pass would yield GO or NO-GO. No per-group rewards, advantages,
-variance, token stops or GPU runtimes are fabricated from preparation.
+The unchanged GO gate requires all 24 groups, at least 8 mixed, at least 4 mixed
+in one band and at least 144/192 parseable responses. No production began;
+BLOCKED is an access/admission endpoint, not a complete-run NO-GO or an incomplete
+production result. No reward, advantage, variance, token-stop or throughput
+measurements are fabricated.
 
-EXP-020 remains **INCONCLUSIVE** at 19 responses and two complete mixed groups;
-EXP-020B remains **BLOCKED** after CPU cache validation. Both outcomes and all
-scientific artifacts are preserved, with no pooling. Reused fixtures/seeds and
-device/dtype differences do not establish independent replication or exact
-numerical equivalence. No inference result would by itself show RL efficacy or
-training feasibility. **No training or Stage 2 was initiated.**
+EXP-020 stays **INCONCLUSIVE** at 19 responses and two complete mixed groups;
+EXP-020B stays **BLOCKED** after CPU cache validation. Prior results and scientific
+artifacts are preserved without pooling. Reused fixtures/seeds and device/dtype
+differences do not establish independent replication or numerical equivalence.
+This blocked allocation cannot establish RL efficacy, training feasibility or
+the absence of a usable reward signal. Stop this feasibility attempt here;
+there is no retry or automatic follow-up experiment.
 
-## Verification and stopping point
+## Validation and stopping point
 
-Validation passed: **208 Python tests**, Ruff checks and formatting, **11 frontend
-tests**, Astro checking with zero errors/warnings/hints, and the **27-page
-frontend build**. Desktop (1440 px) and mobile (390 px) light/dark inspection
-confirmed readable layouts without page overflow. Remote evidence records
-private visibility, exact contents and round-trip hashes; local admission tests
-cover refusal to launch without cap evidence. Actual CUDA execution and Kaggle
-allocation-cap enforcement were not tested. The source archive still passes
-its isolated import/frozen-file audit. Final deliverable hashes are recorded
-in `experiments/exp20c/artifacts.sha256`.
-
-Stop pending the cap decision specified by the approval comment. No additional
-model transfer, GPU attempt, monitoring infrastructure, paid resource, SFT,
-PPO, GRPO, further sweep or Stage 2 is authorized by this report.
+All **209 Python tests** and Ruff checks pass, including 21 focused admission
+and source-integrity tests. The submission freeze, unchanged scientific files,
+remote script identity and empty-output audit passed. All **11 frontend tests** passed; Astro checking reported zero errors, warnings
+or hints, and the **27-page build** succeeded. Desktop (1440 px) and mobile
+(390 px) light/dark inspection confirmed readable layouts without page overflow.
+Final deliverable hashes are in `experiments/exp20c/artifacts.sha256`. The existing
+Apple-inspired Astro layout is preserved. No paid resources, training or Stage 2.

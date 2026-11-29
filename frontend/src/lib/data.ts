@@ -101,8 +101,8 @@ export const TUTORIALS_METADATA: TutorialMeta[] = [
 export const DOCS_METADATA: DocMeta[] = [
   {
     slug: 'exp20c_report',
-    title: 'EXP-020C: Private Transfer Verified',
-    subtitle: 'Private checkpoint and frozen sources verified; blocked at total allocation-cap admission',
+    title: 'EXP-020C: Queued and Canceled',
+    subtitle: 'Canceled without inference; zero GPU quota consumed; manual-stop deadline missed',
     category: 'audit',
     readingTimeMinutes: 4,
     filePath: 'docs/exp20c_report.md'
