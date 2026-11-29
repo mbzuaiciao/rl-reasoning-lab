@@ -1,0 +1,236 @@
+{
+  "audit_date": "2026-11-29",
+  "status": "research_only_no_inference",
+  "repository_base": "3086097c6a7e75fa488a57d0723cb5618c699478",
+  "fisher_code_revision": "968dd38bea50102a313d7d36843aba564eabc33f",
+  "fisher_7b_revision": "9da72c15ac1420737e6d1283d99a3b76138f7dc5",
+  "backbone_id": "Qwen/Qwen2.5-Coder-7B-Instruct",
+  "backbone_current_revision": "c03e6d358207e414f1eca0bb1891e29f1db0e242",
+  "historical_initialization_revision": "not disclosed",
+  "pbench_revision": "402205db5904b45b3f1f0aca895980f712fd61d3",
+  "category_counts": {
+    "binomial_test": 3,
+    "chi_square_test": 5,
+    "cox_regression": 20,
+    "f_test": 15,
+    "fisher_exact_test": 35,
+    "iv_2sls": 24,
+    "kruskal_wallis_test": 6,
+    "log_rank_test": 35,
+    "logistic_regression": 35,
+    "mann_whitney_test": 35,
+    "mixed_effects": 7,
+    "ols_coefficient_test": 50,
+    "other": 9,
+    "probit": 13,
+    "spearman_correlation": 55,
+    "t_test": 76,
+    "tobit": 2
+  },
+  "split_counts": {
+    "Easy": 203,
+    "Hard": 222
+  },
+  "count_method": "Count tasks/<category>/<task>/answer_key.json entries in Hugging Face dataset API siblings. Counts identify encoded categories, not validated statistical methods.",
+  "explicit_primary_method_overlap_categories": [
+    "t_test",
+    "mann_whitney_test",
+    "iv_2sls",
+    "cox_regression",
+    "mixed_effects"
+  ],
+  "explicit_primary_method_overlap_tasks": 162,
+  "model_parameters": 7615616512,
+  "weights_downloaded": false,
+  "full_task_csvs_downloaded": false,
+  "manifest_parquet_note": "149178 bytes retrieved as a small index; no parquet reader installed and no package installed to parse it. Counts use file inventory and splits JSON, not this parquet.",
+  "instructions_note": "No AGENTS.md found in starting checkout, applicable parents or remote main recursive tree.",
+  "supplementary_evidence": {
+    "original_forum": "https://openreview.net/forum?id=ShMNgympCf",
+    "original_response_example": "https://openreview.net/forum?id=ShMNgympCf&noteId=mjzOQOgXWN",
+    "mirror": "https://acceptodds.com/papers/neurips2026-152494",
+    "status": "Original forum browser-verification blocked; api2 notes HTTP 403. Mirror author-attributed responses are unverified supplementary leads, not verified experimental evidence."
+  },
+  "retrieved_files": [
+    {
+      "source": "https://raw.githubusercontent.com/jmu27/FisherR1/968dd38bea50102a313d7d36843aba564eabc33f/README.md",
+      "bytes": 1703,
+      "sha256": "e3360440fffd2d44441c23f88493c41db09b4ff77c0bd594079f201081cccf95"
+    },
+    {
+      "source": "https://huggingface.co/api/datasets?author=May2222",
+      "bytes": 1228,
+      "sha256": "0b9820f5299ad6298d588cc5272e54b0df8f5149577a5f5b9f693db0ff65291e"
+    },
+    {
+      "source": "https://huggingface.co/api/models?author=May2222",
+      "bytes": 1233,
+      "sha256": "74f0ec91977796586d1623c8637ed04e1fbcb4268ec1b3bc6ffda6a91bad7a6a"
+    },
+    {
+      "source": "https://huggingface.co/api/models/Qwen/Qwen2.5-Coder-7B-Instruct",
+      "bytes": 8088,
+      "sha256": "7cc67e0298c2eee6189dcbbf697a16ae8d4373da4f506ae06d743d1ae31a416b"
+    },
+    {
+      "source": "https://huggingface.co/May2222/Fisher-R1-7B/raw/9da72c15ac1420737e6d1283d99a3b76138f7dc5/config.json",
+      "bytes": 1324,
+      "sha256": "3724f09b06c2a9b81db6ea0bb57c9fd49aaf91b0fbb60bf872f968842199d0b5"
+    },
+    {
+      "source": "https://huggingface.co/datasets/May2222/P-Bench/raw/402205db5904b45b3f1f0aca895980f712fd61d3/README.md",
+      "bytes": 4293,
+      "sha256": "ead65c9724611015a09cfa647dbc6c379b7e83ffad6505bbbdb838c711d1e973"
+    },
+    {
+      "source": "https://huggingface.co/api/datasets/May2222/P-Bench/tree/main",
+      "bytes": 579,
+      "sha256": "8eac8dcd37044c2ed6df9e53c45658096dbd6380bbb5c1805c00b3cdb6614ba5"
+    },
+    {
+      "source": "https://huggingface.co/api/datasets/May2222/P-Bench",
+      "bytes": 104736,
+      "sha256": "ee8179e9c427b4a4571a8b5999e90de0447bf83cbdf25181ccff1f296d138e18"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/jmu27/FisherR1/968dd38bea50102a313d7d36843aba564eabc33f/evaluation/README.md",
+      "bytes": 1161,
+      "sha256": "763887966563f63c16d4d5f208ef3c3ddf87f90cdd9d8ca7f1e061230a157ae2"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/jmu27/FisherR1/968dd38bea50102a313d7d36843aba564eabc33f/evaluation/evaluate.py",
+      "bytes": 6310,
+      "sha256": "26f161f9528eaa875c8752ca68ed8cb73391d99d09f80adc60e8ce42ece60d21"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/jmu27/FisherR1/968dd38bea50102a313d7d36843aba564eabc33f/evaluation/run_benchmark.py",
+      "bytes": 18722,
+      "sha256": "8fbc1770e25d20938e58dee292213599acb3574a5f7652ae63f45ce03def0ffc"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/jmu27/FisherR1/968dd38bea50102a313d7d36843aba564eabc33f/evaluation/run_pbench.sh",
+      "bytes": 1294,
+      "sha256": "bb942045e20edfd55aca0324575c4fca3e4736a75062a40469ff55bf8de36588"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/jmu27/FisherR1/968dd38bea50102a313d7d36843aba564eabc33f/evaluation/verify_pbench.py",
+      "bytes": 3268,
+      "sha256": "0f6c04aef4d1b6419a6d96ffb50e9e11c8f2a634c899a8addad2a42dcefb290a"
+    },
+    {
+      "source": "https://huggingface.co/datasets/May2222/P-Bench/resolve/402205db5904b45b3f1f0aca895980f712fd61d3/data/manifest.parquet",
+      "bytes": 149178,
+      "sha256": "48b4e7e43d2517def416d2136240e932dceee2b6f2a323e4fcad862a8c90ce90"
+    },
+    {
+      "source": "https://huggingface.co/May2222/Fisher-R1-7B/raw/9da72c15ac1420737e6d1283d99a3b76138f7dc5/README.md",
+      "bytes": 1496,
+      "sha256": "8b286ee613084373418820edd70f4bf750b86fc4f78159640e5115385e47961f"
+    },
+    {
+      "source": "https://huggingface.co/api/models/May2222/Fisher-R1-7B",
+      "bytes": 4850,
+      "sha256": "4662d27578e25405d8a09693dc4cc1ff18b21a04abf01deea0d02857a5848d7a"
+    },
+    {
+      "source": "https://huggingface.co/datasets/May2222/P-Bench/raw/402205db5904b45b3f1f0aca895980f712fd61d3/splits.json",
+      "bytes": 24286,
+      "sha256": "455b0b0ed374bbb89d909d3d2f80d7cdc613453eb715fcb1b0a43d4a1f11ed33"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/jmu27/FisherR1/968dd38bea50102a313d7d36843aba564eabc33f/training/README.md",
+      "bytes": 816,
+      "sha256": "fc32bb02380f22e01b3e6a8538dfd385d4d241ce95fa696576edb00352b6abcd"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/jmu27/FisherR1/968dd38bea50102a313d7d36843aba564eabc33f/training/fisher/main.py",
+      "bytes": 2527,
+      "sha256": "ae4ef98025c2097cc102fda6ca6322f88af633252c10281c973a1b7dbced2593"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/jmu27/FisherR1/968dd38bea50102a313d7d36843aba564eabc33f/training/fisher/r_tool.py",
+      "bytes": 7922,
+      "sha256": "99337ff04bd8a9c864623a2172370a5ee2781ed61b16d116ee1c43aa30220fe3"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/jmu27/FisherR1/968dd38bea50102a313d7d36843aba564eabc33f/training/fisher/r_tool.yaml",
+      "bytes": 578,
+      "sha256": "a614400270c14cb83b727e8a4ee12a9cf16a63e7a24d51feeeb58733f8a2821c"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/jmu27/FisherR1/968dd38bea50102a313d7d36843aba564eabc33f/training/fisher/reward.py",
+      "bytes": 5528,
+      "sha256": "b2426375a8d1884394ad4bb9a3e3cfc740fa6808929a1d8d59bf70f9b0f7f364"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/jmu27/FisherR1/968dd38bea50102a313d7d36843aba564eabc33f/training/fisher/reward_manager.py",
+      "bytes": 2921,
+      "sha256": "b491d62540a8628f34d7417786d354113a028103f2ac890ffd62a5d8902bf54f"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/jmu27/FisherR1/968dd38bea50102a313d7d36843aba564eabc33f/training/fisher/trainer.py",
+      "bytes": 21797,
+      "sha256": "f4b607699689de0f480fdbf4a333d8ea96fddbf21727d02ed0b100ba3bec9611"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/jmu27/FisherR1/968dd38bea50102a313d7d36843aba564eabc33f/training/fisher/trainer.yaml",
+      "bytes": 1788,
+      "sha256": "c1ba70431ce95f34e258ce54b7039cb9a7c1813477a3f7a8ad9f9ead6061056c"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/jmu27/FisherR1/968dd38bea50102a313d7d36843aba564eabc33f/training/merge_checkpoint.py",
+      "bytes": 3398,
+      "sha256": "0b53d770094cc98918028dcee046b107eab9e54108b90906a41a77475de6d63d"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/jmu27/FisherR1/968dd38bea50102a313d7d36843aba564eabc33f/training/train.sh",
+      "bytes": 963,
+      "sha256": "51f3742529b1876020b80718453561cac4362d33eaec80b57faa1731d0275e30"
+    },
+    {
+      "source": "https://arxiv.org/html/2608.07437v1",
+      "bytes": 363315,
+      "sha256": "6be246bd82183e46de713639da86561be3d543207cb8857dd8ce2d446cf7e723"
+    },
+    {
+      "source": "https://arxiv.org/html/2608.07437v2",
+      "bytes": 382699,
+      "sha256": "0e0e732b6eeb6425b8573d736e10550b1fc0867e530d6c1357045d65241c8b81"
+    },
+    {
+      "source": "https://arxiv.org/html/2406.07815v2",
+      "bytes": 475681,
+      "sha256": "76cf8c204f501e0d5058b4bd858f3f0537654cbc22ee9872a2edd2e062180331",
+      "review_scope": "selected method, evaluation and limitation passages"
+    },
+    {
+      "source": "https://arxiv.org/html/2504.13837v5",
+      "bytes": 281443,
+      "sha256": "a6f78c9c5d88a2dbabae9181f660c7534393c24b0d50792546bc2948605b0366",
+      "review_scope": "selected method, evaluation and limitation passages"
+    },
+    {
+      "source": "https://arxiv.org/html/2506.10947v2",
+      "bytes": 761091,
+      "sha256": "71d4440c0e3ec08933fab36f077d3af8baa13702f05eda87eb636feaabbb8c52",
+      "review_scope": "selected method, evaluation and limitation passages"
+    },
+    {
+      "source": "https://arxiv.org/html/2509.25084v3",
+      "bytes": 458026,
+      "sha256": "dc4f43c84c4e5400a285cd8bf32cc749f6cb139b3a760ce8013df85bd08d0a08",
+      "review_scope": "selected method, evaluation and limitation passages"
+    },
+    {
+      "source": "https://arxiv.org/html/2603.04743v2",
+      "bytes": 1006595,
+      "sha256": "02c7c773482edcc658a5da8f4a365d35b42e17417482b72ff127160dbf3bd6b6",
+      "review_scope": "selected method, evaluation and limitation passages"
+    }
+  ],
+  "limitations": [
+    "Hashes describe retrieved bytes; dynamic API/HTML responses may change without content revision changes.",
+    "Small source snapshots were inspected in temporary storage; third-party source bodies and weights are not vendored into this repository.",
+    "Absence means not found in inspected release locations as of audit date."
+  ]
+}
