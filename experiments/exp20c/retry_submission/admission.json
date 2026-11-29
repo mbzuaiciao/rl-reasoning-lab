@@ -1,0 +1,23 @@
+{
+  "transfer_approved": true,
+  "checkpoint_attached_verified": true,
+  "allocation_cap_verified": false,
+  "free_gpu_only": true,
+  "accelerator": "NvidiaTeslaT4",
+  "quota_remaining_seconds": 108000,
+  "platform_session_timeout_seconds": 2400,
+  "budget_started_utc": "2026-11-29T18:42:12.772525+00:00",
+  "allocation_deadline_utc": "2026-11-29T19:27:12.772525+00:00",
+  "source_bundle_sha256": "47c84b3617de4f4c466174f347ed338b341f0b684f6b243d250aad7dd04909cc",
+  "source_freeze_sha256": "6fc8e21e4d4f4b571feef8edb4144bbfeba05de550d5b22be8160d6dfc15d160",
+  "attended_exception_approved": true,
+  "manual_stop_committed": true,
+  "setup_deallocation_uncertainty_accepted": true,
+  "startup_deadline_utc": "2026-11-29T18:50:12.772525+00:00",
+  "dataset_version": 1,
+  "attempt_label": "EXP-020C-approved-retry",
+  "expected_kernel_version": 2,
+  "retry_authorized": true,
+  "cancel_promptly_at_startup_expiry": true,
+  "resource_policy": "One explicitly approved attended retry; original 480-second startup window, 2400-second platform timeout, 2700-second absolute deadline"
+}
