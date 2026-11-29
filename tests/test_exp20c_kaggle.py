@@ -155,3 +155,36 @@ def test_kaggle_expanded_sources_require_exact_pinned_contents(tmp_path, mutatio
     else:
         assert launcher.prepare_sources(tmp_path, tmp_path / "unused", evidence) == expanded
     assert not (tmp_path / "unused").exists()
+
+
+def test_attended_exception_preserves_common_limits_without_claiming_guarantee():
+    launcher = load_launcher()
+    data = dict(
+        receipt(),
+        allocation_cap_verified=False,
+        attended_exception_approved=True,
+        manual_stop_committed=True,
+        setup_deallocation_uncertainty_accepted=True,
+    )
+    assert launcher.attended_admission(data, NOW) == 2700
+    assert data["allocation_cap_verified"] is False
+    for key in (
+        "transfer_approved",
+        "checkpoint_attached_verified",
+        "free_gpu_only",
+        "attended_exception_approved",
+        "manual_stop_committed",
+        "setup_deallocation_uncertainty_accepted",
+    ):
+        with pytest.raises(RuntimeError, match="admission pending"):
+            launcher.attended_admission(dict(data, **{key: False}), NOW)
+    for key, value in (
+        ("accelerator", "NvidiaL4"),
+        ("quota_remaining_seconds", 100),
+        ("platform_session_timeout_seconds", 2700),
+        ("allocation_deadline_utc", (NOW + timedelta(seconds=2701)).isoformat()),
+    ):
+        with pytest.raises(ValueError):
+            launcher.attended_admission(dict(data, **{key: value}), NOW)
+    with pytest.raises(ValueError, match="Insufficient time"):
+        launcher.attended_admission(data, NOW + timedelta(seconds=500))

@@ -11,6 +11,7 @@ import runpy
 import shutil
 import sys
 import tarfile
+from datetime import UTC, datetime
 from pathlib import Path
 
 ADMISSION = {
@@ -25,6 +26,9 @@ ADMISSION = {
     "allocation_deadline_utc": None,
     "source_bundle_sha256": None,
     "source_freeze_sha256": None,
+    "attended_exception_approved": False,
+    "manual_stop_committed": False,
+    "setup_deallocation_uncertainty_accepted": False,
 }
 
 
@@ -68,27 +72,54 @@ def prepare_sources(dataset, destination, receipt):
     return root
 
 
-def main():
-    if not all(
-        ADMISSION.get(k) is True
-        for k in ("transfer_approved", "checkpoint_attached_verified", "allocation_cap_verified")
+def attended_admission(receipt, now=None):
+    """Approved resource exception; never represent the total cap as verified."""
+    if (
+        not all(
+            receipt.get(k) is True
+            for k in (
+                "transfer_approved",
+                "checkpoint_attached_verified",
+                "free_gpu_only",
+                "attended_exception_approved",
+                "manual_stop_committed",
+                "setup_deallocation_uncertainty_accepted",
+            )
+        )
+        or receipt.get("allocation_cap_verified") is not False
     ):
         raise RuntimeError("EXP-020C is blocked: transfer and allocation-cap admission pending")
+    if (
+        receipt.get("accelerator") != "NvidiaTeslaT4"
+        or receipt.get("quota_remaining_seconds", 0) < 5400
+        or receipt.get("platform_session_timeout_seconds") != 2400
+    ):
+        raise ValueError("Exact T4, quota reserve and 2,400-second timeout required")
+    start = datetime.fromisoformat(receipt["budget_started_utc"])
+    deadline = datetime.fromisoformat(receipt["allocation_deadline_utc"])
+    now = now or datetime.now(UTC)
+    if start.utcoffset() is None or deadline.utcoffset() is None:
+        raise ValueError("Admission times must include a timezone")
+    if not 0 < (deadline - start).total_seconds() <= 2700 or now < start:
+        raise ValueError("Invalid attended allocation window")
+    remaining = (deadline - now).total_seconds()
+    if remaining < 300 + 1800 + 120:
+        raise ValueError("Insufficient time for setup, smoke and production")
+    return remaining
+
+
+def main():
+    attended_admission(ADMISSION)
     dataset = Path("/kaggle/input/exp20c-smollm3-a07cc9a")
     root = prepare_sources(dataset, Path("/kaggle/working/exp20c-source"), ADMISSION)
     sys.path[:0] = [str(root / "src"), str(root / "experiments")]
     receipt = Path("/kaggle/working/exp20c-admission.json")
     receipt.write_text(json.dumps(ADMISSION, indent=2) + "\n")
-    sys.argv = [
-        str(root / "experiments/exp20c_kaggle.py"),
-        "--snapshot",
-        str(dataset / "checkpoint"),
-        "--output",
-        "/kaggle/working/exp20c-output",
-        "--admission",
-        str(receipt),
-    ]
-    runpy.run_path(sys.argv[0], run_name="__main__")
+    # Only the resource admission policy changes. The hash-verified runner,
+    # scientific gates, generation and scoring remain byte-identical.
+    runner = runpy.run_path(str(root / "experiments/exp20c_kaggle.py"))
+    runner["run"].__globals__["admission"] = attended_admission
+    runner["run"](dataset / "checkpoint", Path("/kaggle/working/exp20c-output"), ADMISSION)
 
 
 if __name__ == "__main__":

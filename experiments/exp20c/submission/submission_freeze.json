@@ -1,0 +1,43 @@
+{
+  "experiment": "EXP-020C",
+  "resource_policy": "approved-attended-exception",
+  "frozen_utc": "2026-11-29T16:24:28.547570+00:00",
+  "platform_timeout_seconds": 2400,
+  "manual_stop_deadline_utc": "2026-11-29T17:09:28.545154+00:00",
+  "scientific_sources": {
+    "docs/exp20c_protocol.md": "fb930aa0c28b839bf15e648672620a73fe3432fa559c982da19954b49a4132ba",
+    "experiments/exp11_preflight.py": "25d56e53a7872dbff623e17607b5d423d96a2bb56490344174994245ef3317c4",
+    "experiments/exp20/graphs.json": "77a7aca7cf872a7044d97229320d4b35567aba3a4d0efc7395f4401aa3456944",
+    "experiments/exp20/model_manifest.json": "803eeb67570d5ecf5f3b236cc9c23d2de829e3b1435762e5de6f62a6b0a2b209",
+    "experiments/exp20/rendered_prompts.json": "cfe4b32e4634c61b89fb70f803536594daf86d21c855f96b15894057a41bc206",
+    "experiments/exp20_reward_feasibility.py": "677c892d23d38352364e6b38df67dd71a0ad2dc260f350be59d98959cd119187",
+    "experiments/exp20_stage1.py": "39aff9634a56de9249acbfd3b72472082619b28abf6971b9fd201ee857d76766",
+    "experiments/exp20b/smoke_fixture.json": "0726925dea6819b8e038d4c59f603107e0dd9dda75b18ce8b225159e77949424",
+    "experiments/exp20b_cached.py": "e02a055f2063ef1977b218886547dd15d0d664655b1bc3c5e2d67c8ff6187d9d",
+    "experiments/exp20c_kaggle.py": "66d51dd649084419d46627c60a7b33189ac3df9014bfd54b326bb73187066846",
+    "src/rl_reasoning_lab/__init__.py": "679b793a13bdd122103c37bbd609e41944661713cc408703103ce0e0205a53a3",
+    "src/rl_reasoning_lab/environments/__init__.py": "623a311ee7bce5365cb4301db3ea6a3237116a010f96bb5900810b3433ad0770",
+    "src/rl_reasoning_lab/environments/bandit.py": "603c49748bf8ae865d26c486f13d5b18738d84b6786f09fe3a68e1f5e8708e38",
+    "src/rl_reasoning_lab/environments/base.py": "7576b6d87c13e0b9704d7f8b6dd535fac5768094b6cff2b2dd0e331952bdc4e4",
+    "src/rl_reasoning_lab/environments/corridor.py": "a2b2b6e9c87ddc0e49a963b832605168341ba5bccb80bc0c5500b80802442f17",
+    "src/rl_reasoning_lab/environments/gridworld.py": "5da69d9367c0308728f54c8524c6046b2262ead353e7780edbb2f7de4eed4bca",
+    "src/rl_reasoning_lab/environments/language_tasks.py": "6c81677e58f29a2ed962665182b2e43b8e4b0de4f1e2c68178914f87629fb90e",
+    "src/rl_reasoning_lab/environments/reasoning_tasks.py": "763a817d809429becb09fcb758c2b7125353f9ee55bf27d1efe27e65d32c9efb",
+    "src/rl_reasoning_lab/verifiers/__init__.py": "72e44cade67c19629efb54baffdd7c53038aa41adcb31575333dfa6f22612f15",
+    "src/rl_reasoning_lab/verifiers/base.py": "67f51ca0f9fba1b2ee853a2b05075487e3f04102ddae813ed1c0ed876ac38a4a",
+    "src/rl_reasoning_lab/verifiers/composite_verifiers.py": "c6a2372554f82ef8326580a2977a2839a447bde15ab7089feb596d01b4981a7d",
+    "src/rl_reasoning_lab/verifiers/learned_verifier.py": "d0188233ccb4faeeace319de3eebba82a1c43238c620ccc4dd853d2b5a5efd3c",
+    "src/rl_reasoning_lab/verifiers/oracle_verifier.py": "b0cabae03ec7609ef362055ac08625f695435f6340a30cc468e789cc3ff9a2c7",
+    "src/rl_reasoning_lab/verifiers/proxy_verifiers.py": "28fdd190c996c237eeb4966ffcaf35cb1fde3243378bb6259eec12a4cb10125c",
+    "src/rl_reasoning_lab/verifiers/trace_evaluator.py": "9927c9ca3ab4d75db6d2a79f4b00f8d3a03bec986f2ddfbbfb36afc98da58e12"
+  },
+  "files": {
+    "docs/exp20c_attended_addendum.md": "686a301e82bc869b5bfbd8efbb13ecf13976fd1487c04352d43ae90ea5ad36b0",
+    "experiments/exp20c/launch.py": "b2d31b696e7cf3270cf241d3e8d0659f98de44ff1d98e3a9b6ceaab819b86bb4",
+    "tests/test_exp20c_kaggle.py": "a967e85947211d84bc62e450d529224b38d3cdbf075eacda0d7f9c2ebf95edfd",
+    "experiments/results/exp20c_quota_before.json": "ecbb7d0c12da865abba38c350772b480044815453e6199e893929dbfecd454c1",
+    "experiments/exp20c/submission/launch.py": "0112f2f7d26d26de5493d30408c6a05847c452f1ddb142772dbdc1dd402efa5d",
+    "experiments/exp20c/submission/kernel-metadata.json": "16a8f7e93185573df6020820508d63280154c11ea40717ee515e6ee9ce8ea572",
+    "experiments/exp20c/submission/admission.json": "dbf7b1d09045465b50f4369f70f6b51ede7eb6f073a190efa4dbe4b6ba0d8baa"
+  }
+}
