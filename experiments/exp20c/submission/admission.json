@@ -1,0 +1,18 @@
+{
+  "transfer_approved": true,
+  "checkpoint_attached_verified": true,
+  "allocation_cap_verified": false,
+  "free_gpu_only": true,
+  "accelerator": "NvidiaTeslaT4",
+  "quota_remaining_seconds": 108000,
+  "platform_session_timeout_seconds": 2400,
+  "budget_started_utc": "2026-11-29T16:24:28.545154+00:00",
+  "allocation_deadline_utc": "2026-11-29T17:09:28.545154+00:00",
+  "source_bundle_sha256": "47c84b3617de4f4c466174f347ed338b341f0b684f6b243d250aad7dd04909cc",
+  "source_freeze_sha256": "6fc8e21e4d4f4b571feef8edb4144bbfeba05de550d5b22be8160d6dfc15d160",
+  "attended_exception_approved": true,
+  "manual_stop_committed": true,
+  "setup_deallocation_uncertainty_accepted": true,
+  "resource_policy": "User-approved attended 40-minute session timeout and manual stop by 45 minutes from submission; setup/deallocation uncertainty accepted",
+  "dataset_version": 1
+}

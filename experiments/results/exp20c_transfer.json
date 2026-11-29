@@ -1,0 +1,52 @@
+{
+  "experiment": "EXP-020C",
+  "approval_url": "https://github.com/mbzuaiciao/rl-reasoning-lab/issues/31#issuecomment-7257935063",
+  "destination": "chingchao/exp20c-smollm3-a07cc9a",
+  "requested_private": true,
+  "started_utc": "2026-11-29T15:35:26.239423+00:00",
+  "files": {
+    "checkpoint/model-00001-of-00002.safetensors": {
+      "bytes": 4966315264,
+      "sha256": "e5eed4113a925264c33e3cdf76cd9f547c06a207ef2270914a7274a2bf685ffd"
+    },
+    "checkpoint/model-00002-of-00002.safetensors": {
+      "bytes": 1183919744,
+      "sha256": "6c3ad90646457295723e4da5ee8afac47006e20407b122df5174693dd8d68a43"
+    },
+    "checkpoint/config.json": {
+      "bytes": 1915,
+      "sha256": "c72b1031274ff4626e434d0019e88e95a767460135db9ee492eb80652b786af1"
+    },
+    "checkpoint/tokenizer.json": {
+      "bytes": 17208819,
+      "sha256": "7b6a500b662a34eb3f0374db856ba4ad7de4c81040571d78dc0d357238930005"
+    },
+    "checkpoint/tokenizer_config.json": {
+      "bytes": 50387,
+      "sha256": "59a64b39f05ee0acf7479bbccf99a44d9e481c1a4a494eb03838ae3c35eb29be"
+    },
+    "checkpoint/special_tokens_map.json": {
+      "bytes": 289,
+      "sha256": "12403efb970f069ba62ddf3b66166a27254be4a198166b61ad1ee604bd3a4515"
+    },
+    "checkpoint/chat_template.jinja": {
+      "bytes": 5598,
+      "sha256": "3e0e275a527f249670056e0078e474eadbdd007c134b4fdfae5a7b3089702814"
+    },
+    "checkpoint/model.safetensors.index.json": {
+      "bytes": 26899,
+      "sha256": "e3a7254c086c4a78f95ad5864f435d165ffed1ed8998326ce5107b4423c15b76"
+    },
+    "source_bundle.tar.gz": {
+      "bytes": 57694,
+      "sha256": "47c84b3617de4f4c466174f347ed338b341f0b684f6b243d250aad7dd04909cc"
+    }
+  },
+  "payload_bytes": 6167586609,
+  "gpu_jobs": 0,
+  "training_steps": 0,
+  "initial_client_error_before_payload": "Installed CLI no_resume skips upload response assignment; zero payload bytes sent",
+  "create_status": "Ok",
+  "dataset_url": "https://www.kaggle.com/datasets/chingchao/exp20c-smollm3-a07cc9a",
+  "completed_utc": "2026-11-29T15:39:35.381369+00:00"
+}

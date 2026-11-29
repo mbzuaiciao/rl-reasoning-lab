@@ -1,0 +1,15 @@
+{
+  "observed_utc": "2026-11-29T16:26:01.265089+00:00",
+  "version": 1,
+  "private": true,
+  "gpu_enabled": true,
+  "internet_enabled": false,
+  "machine_shape": "NvidiaTeslaT4",
+  "dataset_sources": [
+    "chingchao/exp20c-smollm3-a07cc9a"
+  ],
+  "submitted_source_sha256": "0112f2f7d26d26de5493d30408c6a05847c452f1ddb142772dbdc1dd402efa5d",
+  "returned_source_sha256": "0112f2f7d26d26de5493d30408c6a05847c452f1ddb142772dbdc1dd402efa5d",
+  "source_identical": true,
+  "docker_image": ""
+}

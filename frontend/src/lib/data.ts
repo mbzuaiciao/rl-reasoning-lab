@@ -100,6 +100,14 @@ export const TUTORIALS_METADATA: TutorialMeta[] = [
 
 export const DOCS_METADATA: DocMeta[] = [
   {
+    slug: 'exp20c_report',
+    title: 'EXP-020C: Retry Blocked at Bootstrap',
+    subtitle: 'Approved retry ended in ERROR before model loading; 7.82 GPU-seconds consumed',
+    category: 'audit',
+    readingTimeMinutes: 4,
+    filePath: 'docs/exp20c_report.md'
+  },
+  {
     slug: 'exp20b_report',
     title: 'EXP-020B: Cache-Corrected Runtime Feasibility',
     subtitle: 'Measured cache reuse, bounded smoke preflight and production budget gate',

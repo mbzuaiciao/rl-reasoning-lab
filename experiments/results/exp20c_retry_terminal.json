@@ -1,0 +1,20 @@
+{
+  "experiment": "EXP-020C-approved-retry",
+  "observed_utc": "2026-11-29T18:44:18.574035+00:00",
+  "version": 2,
+  "kernel_session_id": 375871268,
+  "status": "ERROR",
+  "failure_message": "",
+  "browser_observation": "Version 2 failed to run after 7.8s",
+  "browser_output_bytes": 0,
+  "gpu_used_seconds": 7.82,
+  "gpu_reserved_seconds": 0.0,
+  "gpu_total_seconds": 108000.0,
+  "files": [],
+  "log_bytes": 2500,
+  "manual_cancel_required": false,
+  "terminal_before_startup_deadline": true,
+  "terminal_before_manual_deadline": true,
+  "additional_submissions": 0,
+  "stage_2": false
+}

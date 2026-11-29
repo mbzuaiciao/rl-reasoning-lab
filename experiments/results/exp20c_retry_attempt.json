@@ -1,0 +1,19 @@
+{
+  "experiment": "EXP-020C-approved-retry",
+  "submission_calls": 1,
+  "expected_version": 2,
+  "status": "SUBMITTED",
+  "submitted_utc": "2026-11-29T18:42:12.773301+00:00",
+  "startup_deadline_utc": "2026-11-29T18:50:12.772525+00:00",
+  "manual_stop_deadline_utc": "2026-11-29T19:27:12.772525+00:00",
+  "timeout_seconds": 2400,
+  "freeze_commit": "a59ef533513f10cc8769de47b7dc34fe4ef09fd3",
+  "training_steps": 0,
+  "response": {
+    "ref": "/code/chingchao/exp-020c-kaggle-reward-feasibility",
+    "url": "https://www.kaggle.com/code/chingchao/exp-020c-kaggle-reward-feasibility",
+    "versionNumber": 2,
+    "kernelId": 148353790
+  },
+  "response_received_utc": "2026-11-29T18:42:14.196933+00:00"
+}

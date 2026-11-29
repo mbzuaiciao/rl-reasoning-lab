@@ -1,0 +1,16 @@
+{
+  "experiment": "EXP-020C-approved-retry",
+  "observed_utc": "2026-11-29T18:40:23.603116+00:00",
+  "previous_version": 1,
+  "previous_status": "CANCEL_ACKNOWLEDGED",
+  "gpu_used_seconds": 0.0,
+  "gpu_reserved_seconds": 0.0,
+  "gpu_total_seconds": 108000.0,
+  "dataset_private": true,
+  "dataset_version": 1,
+  "remote_inventory_matches": true,
+  "prior_remote_hashes_verified": true,
+  "chrome_access_verified": true,
+  "cancellation_route_verified": "Matching EXP-020C version Active Events card > More options > Stop Session",
+  "source_freeze_unchanged": true
+}

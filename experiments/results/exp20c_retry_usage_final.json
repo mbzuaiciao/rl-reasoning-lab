@@ -1,0 +1,10 @@
+{
+  "observed_utc": "2026-11-29T18:47:40.662266+00:00",
+  "version": 2,
+  "session_status": "ERROR",
+  "gpu_used_seconds": 7.82,
+  "gpu_reserved_seconds": 0.0,
+  "gpu_total_seconds": 108000.0,
+  "source_unchanged": true,
+  "current_version": 2
+}
