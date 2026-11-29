@@ -1,0 +1,2234 @@
+[
+  {
+    "id": "d2-01",
+    "depth": 2,
+    "graph_seed": 20002,
+    "example": {
+      "prompt": "S->O; N->Y; S->N; W->M; C->I; J->S; J->W; Q: J->?",
+      "answer": "O",
+      "depth": 2,
+      "path": [
+        "J",
+        "S",
+        "O"
+      ],
+      "edges": [
+        [
+          "J",
+          "S"
+        ],
+        [
+          "S",
+          "O"
+        ]
+      ],
+      "distractor_edges": [
+        [
+          "C",
+          "I"
+        ],
+        [
+          "J",
+          "W"
+        ],
+        [
+          "S",
+          "N"
+        ],
+        [
+          "W",
+          "M"
+        ],
+        [
+          "N",
+          "Y"
+        ]
+      ],
+      "start_node": "J",
+      "target_node": "O",
+      "answer_target": " A: O",
+      "trace_target": " R: J->S; S->O; A: O"
+    },
+    "messages": [
+      {
+        "role": "user",
+        "content": "Find a directed path from Start to Goal using only the listed edges. Output exactly two lines: R: with every traversed edge in order separated by semicolons, then A: with the final node. No explanation.\nExample: edges X->Y; Y->Z; X->W, Start X, Goal Z.\nR: X->Y; Y->Z\nA: Z\nEdges: S->O; N->Y; S->N; W->M; C->I; J->S; J->W\nStart: J\nGoal: O"
+      }
+    ],
+    "seeds": [
+      200000,
+      200001,
+      200002,
+      200003,
+      200004,
+      200005,
+      200006,
+      200007
+    ]
+  },
+  {
+    "id": "d2-02",
+    "depth": 2,
+    "graph_seed": 20002,
+    "example": {
+      "prompt": "Q->L; N->Y; L->D; Q->N; Y->F; W->O; N->C; Q: Q->?",
+      "answer": "C",
+      "depth": 2,
+      "path": [
+        "Q",
+        "N",
+        "C"
+      ],
+      "edges": [
+        [
+          "Q",
+          "N"
+        ],
+        [
+          "N",
+          "C"
+        ]
+      ],
+      "distractor_edges": [
+        [
+          "W",
+          "O"
+        ],
+        [
+          "Q",
+          "L"
+        ],
+        [
+          "N",
+          "Y"
+        ],
+        [
+          "L",
+          "D"
+        ],
+        [
+          "Y",
+          "F"
+        ]
+      ],
+      "start_node": "Q",
+      "target_node": "C",
+      "answer_target": " A: C",
+      "trace_target": " R: Q->N; N->C; A: C"
+    },
+    "messages": [
+      {
+        "role": "user",
+        "content": "Find a directed path from Start to Goal using only the listed edges. Output exactly two lines: R: with every traversed edge in order separated by semicolons, then A: with the final node. No explanation.\nExample: edges X->Y; Y->Z; X->W, Start X, Goal Z.\nR: X->Y; Y->Z\nA: Z\nEdges: Q->L; N->Y; L->D; Q->N; Y->F; W->O; N->C\nStart: Q\nGoal: C"
+      }
+    ],
+    "seeds": [
+      200008,
+      200009,
+      200010,
+      200011,
+      200012,
+      200013,
+      200014,
+      200015
+    ]
+  },
+  {
+    "id": "d2-03",
+    "depth": 2,
+    "graph_seed": 20002,
+    "example": {
+      "prompt": "Y->V; S->K; T->S; I->D; S->I; C->O; T->Y; Q: T->?",
+      "answer": "K",
+      "depth": 2,
+      "path": [
+        "T",
+        "S",
+        "K"
+      ],
+      "edges": [
+        [
+          "T",
+          "S"
+        ],
+        [
+          "S",
+          "K"
+        ]
+      ],
+      "distractor_edges": [
+        [
+          "C",
+          "O"
+        ],
+        [
+          "T",
+          "Y"
+        ],
+        [
+          "S",
+          "I"
+        ],
+        [
+          "Y",
+          "V"
+        ],
+        [
+          "I",
+          "D"
+        ]
+      ],
+      "start_node": "T",
+      "target_node": "K",
+      "answer_target": " A: K",
+      "trace_target": " R: T->S; S->K; A: K"
+    },
+    "messages": [
+      {
+        "role": "user",
+        "content": "Find a directed path from Start to Goal using only the listed edges. Output exactly two lines: R: with every traversed edge in order separated by semicolons, then A: with the final node. No explanation.\nExample: edges X->Y; Y->Z; X->W, Start X, Goal Z.\nR: X->Y; Y->Z\nA: Z\nEdges: Y->V; S->K; T->S; I->D; S->I; C->O; T->Y\nStart: T\nGoal: K"
+      }
+    ],
+    "seeds": [
+      200016,
+      200017,
+      200018,
+      200019,
+      200020,
+      200021,
+      200022,
+      200023
+    ]
+  },
+  {
+    "id": "d2-04",
+    "depth": 2,
+    "graph_seed": 20002,
+    "example": {
+      "prompt": "G->P; I->Y; V->N; Z->D; Y->V; I->G; Y->L; Q: I->?",
+      "answer": "L",
+      "depth": 2,
+      "path": [
+        "I",
+        "Y",
+        "L"
+      ],
+      "edges": [
+        [
+          "I",
+          "Y"
+        ],
+        [
+          "Y",
+          "L"
+        ]
+      ],
+      "distractor_edges": [
+        [
+          "Z",
+          "D"
+        ],
+        [
+          "I",
+          "G"
+        ],
+        [
+          "Y",
+          "V"
+        ],
+        [
+          "G",
+          "P"
+        ],
+        [
+          "V",
+          "N"
+        ]
+      ],
+      "start_node": "I",
+      "target_node": "L",
+      "answer_target": " A: L",
+      "trace_target": " R: I->Y; Y->L; A: L"
+    },
+    "messages": [
+      {
+        "role": "user",
+        "content": "Find a directed path from Start to Goal using only the listed edges. Output exactly two lines: R: with every traversed edge in order separated by semicolons, then A: with the final node. No explanation.\nExample: edges X->Y; Y->Z; X->W, Start X, Goal Z.\nR: X->Y; Y->Z\nA: Z\nEdges: G->P; I->Y; V->N; Z->D; Y->V; I->G; Y->L\nStart: I\nGoal: L"
+      }
+    ],
+    "seeds": [
+      200024,
+      200025,
+      200026,
+      200027,
+      200028,
+      200029,
+      200030,
+      200031
+    ]
+  },
+  {
+    "id": "d2-05",
+    "depth": 2,
+    "graph_seed": 20002,
+    "example": {
+      "prompt": "B->I; Y->U; I->D; S->T; G->V; B->Y; I->S; Q: B->?",
+      "answer": "D",
+      "depth": 2,
+      "path": [
+        "B",
+        "I",
+        "D"
+      ],
+      "edges": [
+        [
+          "B",
+          "I"
+        ],
+        [
+          "I",
+          "D"
+        ]
+      ],
+      "distractor_edges": [
+        [
+          "G",
+          "V"
+        ],
+        [
+          "B",
+          "Y"
+        ],
+        [
+          "I",
+          "S"
+        ],
+        [
+          "Y",
+          "U"
+        ],
+        [
+          "S",
+          "T"
+        ]
+      ],
+      "start_node": "B",
+      "target_node": "D",
+      "answer_target": " A: D",
+      "trace_target": " R: B->I; I->D; A: D"
+    },
+    "messages": [
+      {
+        "role": "user",
+        "content": "Find a directed path from Start to Goal using only the listed edges. Output exactly two lines: R: with every traversed edge in order separated by semicolons, then A: with the final node. No explanation.\nExample: edges X->Y; Y->Z; X->W, Start X, Goal Z.\nR: X->Y; Y->Z\nA: Z\nEdges: B->I; Y->U; I->D; S->T; G->V; B->Y; I->S\nStart: B\nGoal: D"
+      }
+    ],
+    "seeds": [
+      200032,
+      200033,
+      200034,
+      200035,
+      200036,
+      200037,
+      200038,
+      200039
+    ]
+  },
+  {
+    "id": "d2-06",
+    "depth": 2,
+    "graph_seed": 20002,
+    "example": {
+      "prompt": "S->F; S->V; J->C; W->J; M->E; F->Q; W->S; Q: W->?",
+      "answer": "V",
+      "depth": 2,
+      "path": [
+        "W",
+        "S",
+        "V"
+      ],
+      "edges": [
+        [
+          "W",
+          "S"
+        ],
+        [
+          "S",
+          "V"
+        ]
+      ],
+      "distractor_edges": [
+        [
+          "M",
+          "E"
+        ],
+        [
+          "W",
+          "J"
+        ],
+        [
+          "S",
+          "F"
+        ],
+        [
+          "J",
+          "C"
+        ],
+        [
+          "F",
+          "Q"
+        ]
+      ],
+      "start_node": "W",
+      "target_node": "V",
+      "answer_target": " A: V",
+      "trace_target": " R: W->S; S->V; A: V"
+    },
+    "messages": [
+      {
+        "role": "user",
+        "content": "Find a directed path from Start to Goal using only the listed edges. Output exactly two lines: R: with every traversed edge in order separated by semicolons, then A: with the final node. No explanation.\nExample: edges X->Y; Y->Z; X->W, Start X, Goal Z.\nR: X->Y; Y->Z\nA: Z\nEdges: S->F; S->V; J->C; W->J; M->E; F->Q; W->S\nStart: W\nGoal: V"
+      }
+    ],
+    "seeds": [
+      200040,
+      200041,
+      200042,
+      200043,
+      200044,
+      200045,
+      200046,
+      200047
+    ]
+  },
+  {
+    "id": "d2-07",
+    "depth": 2,
+    "graph_seed": 20002,
+    "example": {
+      "prompt": "O->Z; Z->T; D->I; A->E; E->Q; O->A; A->B; Q: O->?",
+      "answer": "B",
+      "depth": 2,
+      "path": [
+        "O",
+        "A",
+        "B"
+      ],
+      "edges": [
+        [
+          "O",
+          "A"
+        ],
+        [
+          "A",
+          "B"
+        ]
+      ],
+      "distractor_edges": [
+        [
+          "D",
+          "I"
+        ],
+        [
+          "O",
+          "Z"
+        ],
+        [
+          "A",
+          "E"
+        ],
+        [
+          "Z",
+          "T"
+        ],
+        [
+          "E",
+          "Q"
+        ]
+      ],
+      "start_node": "O",
+      "target_node": "B",
+      "answer_target": " A: B",
+      "trace_target": " R: O->A; A->B; A: B"
+    },
+    "messages": [
+      {
+        "role": "user",
+        "content": "Find a directed path from Start to Goal using only the listed edges. Output exactly two lines: R: with every traversed edge in order separated by semicolons, then A: with the final node. No explanation.\nExample: edges X->Y; Y->Z; X->W, Start X, Goal Z.\nR: X->Y; Y->Z\nA: Z\nEdges: O->Z; Z->T; D->I; A->E; E->Q; O->A; A->B\nStart: O\nGoal: B"
+      }
+    ],
+    "seeds": [
+      200048,
+      200049,
+      200050,
+      200051,
+      200052,
+      200053,
+      200054,
+      200055
+    ]
+  },
+  {
+    "id": "d2-08",
+    "depth": 2,
+    "graph_seed": 20002,
+    "example": {
+      "prompt": "W->Z; O->H; P->S; O->G; G->M; H->K; G->P; Q: O->?",
+      "answer": "M",
+      "depth": 2,
+      "path": [
+        "O",
+        "G",
+        "M"
+      ],
+      "edges": [
+        [
+          "O",
+          "G"
+        ],
+        [
+          "G",
+          "M"
+        ]
+      ],
+      "distractor_edges": [
+        [
+          "W",
+          "Z"
+        ],
+        [
+          "O",
+          "H"
+        ],
+        [
+          "G",
+          "P"
+        ],
+        [
+          "H",
+          "K"
+        ],
+        [
+          "P",
+          "S"
+        ]
+      ],
+      "start_node": "O",
+      "target_node": "M",
+      "answer_target": " A: M",
+      "trace_target": " R: O->G; G->M; A: M"
+    },
+    "messages": [
+      {
+        "role": "user",
+        "content": "Find a directed path from Start to Goal using only the listed edges. Output exactly two lines: R: with every traversed edge in order separated by semicolons, then A: with the final node. No explanation.\nExample: edges X->Y; Y->Z; X->W, Start X, Goal Z.\nR: X->Y; Y->Z\nA: Z\nEdges: W->Z; O->H; P->S; O->G; G->M; H->K; G->P\nStart: O\nGoal: M"
+      }
+    ],
+    "seeds": [
+      200056,
+      200057,
+      200058,
+      200059,
+      200060,
+      200061,
+      200062,
+      200063
+    ]
+  },
+  {
+    "id": "d4-01",
+    "depth": 4,
+    "graph_seed": 20004,
+    "example": {
+      "prompt": "A->I; D->Y; V->W; G->U; A->Z; Q->B; Z->P; D->A; F->C; I->V; Y->L; I->G; G->Q; Q: D->?",
+      "answer": "U",
+      "depth": 4,
+      "path": [
+        "D",
+        "A",
+        "I",
+        "G",
+        "U"
+      ],
+      "edges": [
+        [
+          "D",
+          "A"
+        ],
+        [
+          "A",
+          "I"
+        ],
+        [
+          "I",
+          "G"
+        ],
+        [
+          "G",
+          "U"
+        ]
+      ],
+      "distractor_edges": [
+        [
+          "F",
+          "C"
+        ],
+        [
+          "D",
+          "Y"
+        ],
+        [
+          "A",
+          "Z"
+        ],
+        [
+          "I",
+          "V"
+        ],
+        [
+          "G",
+          "Q"
+        ],
+        [
+          "Y",
+          "L"
+        ],
+        [
+          "Z",
+          "P"
+        ],
+        [
+          "V",
+          "W"
+        ],
+        [
+          "Q",
+          "B"
+        ]
+      ],
+      "start_node": "D",
+      "target_node": "U",
+      "answer_target": " A: U",
+      "trace_target": " R: D->A; A->I; I->G; G->U; A: U"
+    },
+    "messages": [
+      {
+        "role": "user",
+        "content": "Find a directed path from Start to Goal using only the listed edges. Output exactly two lines: R: with every traversed edge in order separated by semicolons, then A: with the final node. No explanation.\nExample: edges X->Y; Y->Z; X->W, Start X, Goal Z.\nR: X->Y; Y->Z\nA: Z\nEdges: A->I; D->Y; V->W; G->U; A->Z; Q->B; Z->P; D->A; F->C; I->V; Y->L; I->G; G->Q\nStart: D\nGoal: U"
+      }
+    ],
+    "seeds": [
+      200064,
+      200065,
+      200066,
+      200067,
+      200068,
+      200069,
+      200070,
+      200071
+    ]
+  },
+  {
+    "id": "d4-02",
+    "depth": 4,
+    "graph_seed": 20004,
+    "example": {
+      "prompt": "S->Z; J->P; R->S; C->J; C->M; P->Y; U->D; R->T; M->O; B->V; E->R; J->E; E->B; Q: C->?",
+      "answer": "T",
+      "depth": 4,
+      "path": [
+        "C",
+        "J",
+        "E",
+        "R",
+        "T"
+      ],
+      "edges": [
+        [
+          "C",
+          "J"
+        ],
+        [
+          "J",
+          "E"
+        ],
+        [
+          "E",
+          "R"
+        ],
+        [
+          "R",
+          "T"
+        ]
+      ],
+      "distractor_edges": [
+        [
+          "U",
+          "D"
+        ],
+        [
+          "C",
+          "M"
+        ],
+        [
+          "J",
+          "P"
+        ],
+        [
+          "E",
+          "B"
+        ],
+        [
+          "R",
+          "S"
+        ],
+        [
+          "M",
+          "O"
+        ],
+        [
+          "P",
+          "Y"
+        ],
+        [
+          "B",
+          "V"
+        ],
+        [
+          "S",
+          "Z"
+        ]
+      ],
+      "start_node": "C",
+      "target_node": "T",
+      "answer_target": " A: T",
+      "trace_target": " R: C->J; J->E; E->R; R->T; A: T"
+    },
+    "messages": [
+      {
+        "role": "user",
+        "content": "Find a directed path from Start to Goal using only the listed edges. Output exactly two lines: R: with every traversed edge in order separated by semicolons, then A: with the final node. No explanation.\nExample: edges X->Y; Y->Z; X->W, Start X, Goal Z.\nR: X->Y; Y->Z\nA: Z\nEdges: S->Z; J->P; R->S; C->J; C->M; P->Y; U->D; R->T; M->O; B->V; E->R; J->E; E->B\nStart: C\nGoal: T"
+      }
+    ],
+    "seeds": [
+      200072,
+      200073,
+      200074,
+      200075,
+      200076,
+      200077,
+      200078,
+      200079
+    ]
+  },
+  {
+    "id": "d4-03",
+    "depth": 4,
+    "graph_seed": 20004,
+    "example": {
+      "prompt": "D->K; U->R; V->M; X->O; K->Y; D->P; Z->T; P->X; P->U; X->Z; Z->V; C->J; O->L; Q: D->?",
+      "answer": "T",
+      "depth": 4,
+      "path": [
+        "D",
+        "P",
+        "X",
+        "Z",
+        "T"
+      ],
+      "edges": [
+        [
+          "D",
+          "P"
+        ],
+        [
+          "P",
+          "X"
+        ],
+        [
+          "X",
+          "Z"
+        ],
+        [
+          "Z",
+          "T"
+        ]
+      ],
+      "distractor_edges": [
+        [
+          "C",
+          "J"
+        ],
+        [
+          "D",
+          "K"
+        ],
+        [
+          "P",
+          "U"
+        ],
+        [
+          "X",
+          "O"
+        ],
+        [
+          "Z",
+          "V"
+        ],
+        [
+          "K",
+          "Y"
+        ],
+        [
+          "U",
+          "R"
+        ],
+        [
+          "O",
+          "L"
+        ],
+        [
+          "V",
+          "M"
+        ]
+      ],
+      "start_node": "D",
+      "target_node": "T",
+      "answer_target": " A: T",
+      "trace_target": " R: D->P; P->X; X->Z; Z->T; A: T"
+    },
+    "messages": [
+      {
+        "role": "user",
+        "content": "Find a directed path from Start to Goal using only the listed edges. Output exactly two lines: R: with every traversed edge in order separated by semicolons, then A: with the final node. No explanation.\nExample: edges X->Y; Y->Z; X->W, Start X, Goal Z.\nR: X->Y; Y->Z\nA: Z\nEdges: D->K; U->R; V->M; X->O; K->Y; D->P; Z->T; P->X; P->U; X->Z; Z->V; C->J; O->L\nStart: D\nGoal: T"
+      }
+    ],
+    "seeds": [
+      200080,
+      200081,
+      200082,
+      200083,
+      200084,
+      200085,
+      200086,
+      200087
+    ]
+  },
+  {
+    "id": "d4-04",
+    "depth": 4,
+    "graph_seed": 20004,
+    "example": {
+      "prompt": "D->B; P->K; N->W; P->D; S->O; V->J; S->Q; Q->H; L->S; K->L; K->V; T->A; L->N; Q: P->?",
+      "answer": "O",
+      "depth": 4,
+      "path": [
+        "P",
+        "K",
+        "L",
+        "S",
+        "O"
+      ],
+      "edges": [
+        [
+          "P",
+          "K"
+        ],
+        [
+          "K",
+          "L"
+        ],
+        [
+          "L",
+          "S"
+        ],
+        [
+          "S",
+          "O"
+        ]
+      ],
+      "distractor_edges": [
+        [
+          "T",
+          "A"
+        ],
+        [
+          "P",
+          "D"
+        ],
+        [
+          "K",
+          "V"
+        ],
+        [
+          "L",
+          "N"
+        ],
+        [
+          "S",
+          "Q"
+        ],
+        [
+          "D",
+          "B"
+        ],
+        [
+          "V",
+          "J"
+        ],
+        [
+          "N",
+          "W"
+        ],
+        [
+          "Q",
+          "H"
+        ]
+      ],
+      "start_node": "P",
+      "target_node": "O",
+      "answer_target": " A: O",
+      "trace_target": " R: P->K; K->L; L->S; S->O; A: O"
+    },
+    "messages": [
+      {
+        "role": "user",
+        "content": "Find a directed path from Start to Goal using only the listed edges. Output exactly two lines: R: with every traversed edge in order separated by semicolons, then A: with the final node. No explanation.\nExample: edges X->Y; Y->Z; X->W, Start X, Goal Z.\nR: X->Y; Y->Z\nA: Z\nEdges: D->B; P->K; N->W; P->D; S->O; V->J; S->Q; Q->H; L->S; K->L; K->V; T->A; L->N\nStart: P\nGoal: O"
+      }
+    ],
+    "seeds": [
+      200088,
+      200089,
+      200090,
+      200091,
+      200092,
+      200093,
+      200094,
+      200095
+    ]
+  },
+  {
+    "id": "d4-05",
+    "depth": 4,
+    "graph_seed": 20004,
+    "example": {
+      "prompt": "H->R; R->T; J->H; O->V; P->X; X->U; H->P; P->O; N->Q; J->I; G->E; X->N; I->D; Q: J->?",
+      "answer": "U",
+      "depth": 4,
+      "path": [
+        "J",
+        "H",
+        "P",
+        "X",
+        "U"
+      ],
+      "edges": [
+        [
+          "J",
+          "H"
+        ],
+        [
+          "H",
+          "P"
+        ],
+        [
+          "P",
+          "X"
+        ],
+        [
+          "X",
+          "U"
+        ]
+      ],
+      "distractor_edges": [
+        [
+          "G",
+          "E"
+        ],
+        [
+          "J",
+          "I"
+        ],
+        [
+          "H",
+          "R"
+        ],
+        [
+          "P",
+          "O"
+        ],
+        [
+          "X",
+          "N"
+        ],
+        [
+          "I",
+          "D"
+        ],
+        [
+          "R",
+          "T"
+        ],
+        [
+          "O",
+          "V"
+        ],
+        [
+          "N",
+          "Q"
+        ]
+      ],
+      "start_node": "J",
+      "target_node": "U",
+      "answer_target": " A: U",
+      "trace_target": " R: J->H; H->P; P->X; X->U; A: U"
+    },
+    "messages": [
+      {
+        "role": "user",
+        "content": "Find a directed path from Start to Goal using only the listed edges. Output exactly two lines: R: with every traversed edge in order separated by semicolons, then A: with the final node. No explanation.\nExample: edges X->Y; Y->Z; X->W, Start X, Goal Z.\nR: X->Y; Y->Z\nA: Z\nEdges: H->R; R->T; J->H; O->V; P->X; X->U; H->P; P->O; N->Q; J->I; G->E; X->N; I->D\nStart: J\nGoal: U"
+      }
+    ],
+    "seeds": [
+      200096,
+      200097,
+      200098,
+      200099,
+      200100,
+      200101,
+      200102,
+      200103
+    ]
+  },
+  {
+    "id": "d4-06",
+    "depth": 4,
+    "graph_seed": 20004,
+    "example": {
+      "prompt": "Q->A; I->D; S->J; C->S; Y->P; M->U; J->Z; J->M; Y->C; S->Q; C->I; P->W; R->X; Q: Y->?",
+      "answer": "Z",
+      "depth": 4,
+      "path": [
+        "Y",
+        "C",
+        "S",
+        "J",
+        "Z"
+      ],
+      "edges": [
+        [
+          "Y",
+          "C"
+        ],
+        [
+          "C",
+          "S"
+        ],
+        [
+          "S",
+          "J"
+        ],
+        [
+          "J",
+          "Z"
+        ]
+      ],
+      "distractor_edges": [
+        [
+          "R",
+          "X"
+        ],
+        [
+          "Y",
+          "P"
+        ],
+        [
+          "C",
+          "I"
+        ],
+        [
+          "S",
+          "Q"
+        ],
+        [
+          "J",
+          "M"
+        ],
+        [
+          "P",
+          "W"
+        ],
+        [
+          "I",
+          "D"
+        ],
+        [
+          "Q",
+          "A"
+        ],
+        [
+          "M",
+          "U"
+        ]
+      ],
+      "start_node": "Y",
+      "target_node": "Z",
+      "answer_target": " A: Z",
+      "trace_target": " R: Y->C; C->S; S->J; J->Z; A: Z"
+    },
+    "messages": [
+      {
+        "role": "user",
+        "content": "Find a directed path from Start to Goal using only the listed edges. Output exactly two lines: R: with every traversed edge in order separated by semicolons, then A: with the final node. No explanation.\nExample: edges X->Y; Y->Z; X->W, Start X, Goal Z.\nR: X->Y; Y->Z\nA: Z\nEdges: Q->A; I->D; S->J; C->S; Y->P; M->U; J->Z; J->M; Y->C; S->Q; C->I; P->W; R->X\nStart: Y\nGoal: Z"
+      }
+    ],
+    "seeds": [
+      200104,
+      200105,
+      200106,
+      200107,
+      200108,
+      200109,
+      200110,
+      200111
+    ]
+  },
+  {
+    "id": "d4-07",
+    "depth": 4,
+    "graph_seed": 20004,
+    "example": {
+      "prompt": "G->C; A->E; E->N; R->W; V->R; L->T; C->B; V->L; T->O; L->A; A->Z; G->V; K->I; Q: G->?",
+      "answer": "Z",
+      "depth": 4,
+      "path": [
+        "G",
+        "V",
+        "L",
+        "A",
+        "Z"
+      ],
+      "edges": [
+        [
+          "G",
+          "V"
+        ],
+        [
+          "V",
+          "L"
+        ],
+        [
+          "L",
+          "A"
+        ],
+        [
+          "A",
+          "Z"
+        ]
+      ],
+      "distractor_edges": [
+        [
+          "K",
+          "I"
+        ],
+        [
+          "G",
+          "C"
+        ],
+        [
+          "V",
+          "R"
+        ],
+        [
+          "L",
+          "T"
+        ],
+        [
+          "A",
+          "E"
+        ],
+        [
+          "C",
+          "B"
+        ],
+        [
+          "R",
+          "W"
+        ],
+        [
+          "T",
+          "O"
+        ],
+        [
+          "E",
+          "N"
+        ]
+      ],
+      "start_node": "G",
+      "target_node": "Z",
+      "answer_target": " A: Z",
+      "trace_target": " R: G->V; V->L; L->A; A->Z; A: Z"
+    },
+    "messages": [
+      {
+        "role": "user",
+        "content": "Find a directed path from Start to Goal using only the listed edges. Output exactly two lines: R: with every traversed edge in order separated by semicolons, then A: with the final node. No explanation.\nExample: edges X->Y; Y->Z; X->W, Start X, Goal Z.\nR: X->Y; Y->Z\nA: Z\nEdges: G->C; A->E; E->N; R->W; V->R; L->T; C->B; V->L; T->O; L->A; A->Z; G->V; K->I\nStart: G\nGoal: Z"
+      }
+    ],
+    "seeds": [
+      200112,
+      200113,
+      200114,
+      200115,
+      200116,
+      200117,
+      200118,
+      200119
+    ]
+  },
+  {
+    "id": "d4-08",
+    "depth": 4,
+    "graph_seed": 20004,
+    "example": {
+      "prompt": "S->D; R->W; D->U; K->T; Q->S; A->O; P->N; D->P; S->K; U->J; I->L; Q->A; U->R; Q: Q->?",
+      "answer": "J",
+      "depth": 4,
+      "path": [
+        "Q",
+        "S",
+        "D",
+        "U",
+        "J"
+      ],
+      "edges": [
+        [
+          "Q",
+          "S"
+        ],
+        [
+          "S",
+          "D"
+        ],
+        [
+          "D",
+          "U"
+        ],
+        [
+          "U",
+          "J"
+        ]
+      ],
+      "distractor_edges": [
+        [
+          "I",
+          "L"
+        ],
+        [
+          "Q",
+          "A"
+        ],
+        [
+          "S",
+          "K"
+        ],
+        [
+          "D",
+          "P"
+        ],
+        [
+          "U",
+          "R"
+        ],
+        [
+          "A",
+          "O"
+        ],
+        [
+          "K",
+          "T"
+        ],
+        [
+          "P",
+          "N"
+        ],
+        [
+          "R",
+          "W"
+        ]
+      ],
+      "start_node": "Q",
+      "target_node": "J",
+      "answer_target": " A: J",
+      "trace_target": " R: Q->S; S->D; D->U; U->J; A: J"
+    },
+    "messages": [
+      {
+        "role": "user",
+        "content": "Find a directed path from Start to Goal using only the listed edges. Output exactly two lines: R: with every traversed edge in order separated by semicolons, then A: with the final node. No explanation.\nExample: edges X->Y; Y->Z; X->W, Start X, Goal Z.\nR: X->Y; Y->Z\nA: Z\nEdges: S->D; R->W; D->U; K->T; Q->S; A->O; P->N; D->P; S->K; U->J; I->L; Q->A; U->R\nStart: Q\nGoal: J"
+      }
+    ],
+    "seeds": [
+      200120,
+      200121,
+      200122,
+      200123,
+      200124,
+      200125,
+      200126,
+      200127
+    ]
+  },
+  {
+    "id": "d6-01",
+    "depth": 6,
+    "graph_seed": 20006,
+    "example": {
+      "prompt": "W->A; D->F; E->D; T->G; J->X; E->U; A->T; Y->J; K->V; U->I; U->S; Q->N; I->O; W->C; A->E; C->H; B->Q; B->W; Y->B; Q: Y->?",
+      "answer": "S",
+      "depth": 6,
+      "path": [
+        "Y",
+        "B",
+        "W",
+        "A",
+        "E",
+        "U",
+        "S"
+      ],
+      "edges": [
+        [
+          "Y",
+          "B"
+        ],
+        [
+          "B",
+          "W"
+        ],
+        [
+          "W",
+          "A"
+        ],
+        [
+          "A",
+          "E"
+        ],
+        [
+          "E",
+          "U"
+        ],
+        [
+          "U",
+          "S"
+        ]
+      ],
+      "distractor_edges": [
+        [
+          "K",
+          "V"
+        ],
+        [
+          "Y",
+          "J"
+        ],
+        [
+          "B",
+          "Q"
+        ],
+        [
+          "W",
+          "C"
+        ],
+        [
+          "A",
+          "T"
+        ],
+        [
+          "E",
+          "D"
+        ],
+        [
+          "U",
+          "I"
+        ],
+        [
+          "J",
+          "X"
+        ],
+        [
+          "Q",
+          "N"
+        ],
+        [
+          "C",
+          "H"
+        ],
+        [
+          "T",
+          "G"
+        ],
+        [
+          "D",
+          "F"
+        ],
+        [
+          "I",
+          "O"
+        ]
+      ],
+      "start_node": "Y",
+      "target_node": "S",
+      "answer_target": " A: S",
+      "trace_target": " R: Y->B; B->W; W->A; A->E; E->U; U->S; A: S"
+    },
+    "messages": [
+      {
+        "role": "user",
+        "content": "Find a directed path from Start to Goal using only the listed edges. Output exactly two lines: R: with every traversed edge in order separated by semicolons, then A: with the final node. No explanation.\nExample: edges X->Y; Y->Z; X->W, Start X, Goal Z.\nR: X->Y; Y->Z\nA: Z\nEdges: W->A; D->F; E->D; T->G; J->X; E->U; A->T; Y->J; K->V; U->I; U->S; Q->N; I->O; W->C; A->E; C->H; B->Q; B->W; Y->B\nStart: Y\nGoal: S"
+      }
+    ],
+    "seeds": [
+      200128,
+      200129,
+      200130,
+      200131,
+      200132,
+      200133,
+      200134,
+      200135
+    ]
+  },
+  {
+    "id": "d6-02",
+    "depth": 6,
+    "graph_seed": 20006,
+    "example": {
+      "prompt": "E->D; E->O; K->G; V->M; N->A; Y->N; U->V; T->K; D->B; U->E; S->X; W->J; Y->T; O->W; O->Z; Z->Y; T->Q; I->H; Z->S; Q: U->?",
+      "answer": "Q",
+      "depth": 6,
+      "path": [
+        "U",
+        "E",
+        "O",
+        "Z",
+        "Y",
+        "T",
+        "Q"
+      ],
+      "edges": [
+        [
+          "U",
+          "E"
+        ],
+        [
+          "E",
+          "O"
+        ],
+        [
+          "O",
+          "Z"
+        ],
+        [
+          "Z",
+          "Y"
+        ],
+        [
+          "Y",
+          "T"
+        ],
+        [
+          "T",
+          "Q"
+        ]
+      ],
+      "distractor_edges": [
+        [
+          "I",
+          "H"
+        ],
+        [
+          "U",
+          "V"
+        ],
+        [
+          "E",
+          "D"
+        ],
+        [
+          "O",
+          "W"
+        ],
+        [
+          "Z",
+          "S"
+        ],
+        [
+          "Y",
+          "N"
+        ],
+        [
+          "T",
+          "K"
+        ],
+        [
+          "V",
+          "M"
+        ],
+        [
+          "D",
+          "B"
+        ],
+        [
+          "W",
+          "J"
+        ],
+        [
+          "S",
+          "X"
+        ],
+        [
+          "N",
+          "A"
+        ],
+        [
+          "K",
+          "G"
+        ]
+      ],
+      "start_node": "U",
+      "target_node": "Q",
+      "answer_target": " A: Q",
+      "trace_target": " R: U->E; E->O; O->Z; Z->Y; Y->T; T->Q; A: Q"
+    },
+    "messages": [
+      {
+        "role": "user",
+        "content": "Find a directed path from Start to Goal using only the listed edges. Output exactly two lines: R: with every traversed edge in order separated by semicolons, then A: with the final node. No explanation.\nExample: edges X->Y; Y->Z; X->W, Start X, Goal Z.\nR: X->Y; Y->Z\nA: Z\nEdges: E->D; E->O; K->G; V->M; N->A; Y->N; U->V; T->K; D->B; U->E; S->X; W->J; Y->T; O->W; O->Z; Z->Y; T->Q; I->H; Z->S\nStart: U\nGoal: Q"
+      }
+    ],
+    "seeds": [
+      200136,
+      200137,
+      200138,
+      200139,
+      200140,
+      200141,
+      200142,
+      200143
+    ]
+  },
+  {
+    "id": "d6-03",
+    "depth": 6,
+    "graph_seed": 20006,
+    "example": {
+      "prompt": "T->O; Y->W; S->Y; I->Q; Y->T; S->E; L->G; W->L; P->D; R->X; W->H; E->V; N->F; H->R; H->P; R->I; M->J; N->S; F->B; Q: N->?",
+      "answer": "X",
+      "depth": 6,
+      "path": [
+        "N",
+        "S",
+        "Y",
+        "W",
+        "H",
+        "R",
+        "X"
+      ],
+      "edges": [
+        [
+          "N",
+          "S"
+        ],
+        [
+          "S",
+          "Y"
+        ],
+        [
+          "Y",
+          "W"
+        ],
+        [
+          "W",
+          "H"
+        ],
+        [
+          "H",
+          "R"
+        ],
+        [
+          "R",
+          "X"
+        ]
+      ],
+      "distractor_edges": [
+        [
+          "M",
+          "J"
+        ],
+        [
+          "N",
+          "F"
+        ],
+        [
+          "S",
+          "E"
+        ],
+        [
+          "Y",
+          "T"
+        ],
+        [
+          "W",
+          "L"
+        ],
+        [
+          "H",
+          "P"
+        ],
+        [
+          "R",
+          "I"
+        ],
+        [
+          "F",
+          "B"
+        ],
+        [
+          "E",
+          "V"
+        ],
+        [
+          "T",
+          "O"
+        ],
+        [
+          "L",
+          "G"
+        ],
+        [
+          "P",
+          "D"
+        ],
+        [
+          "I",
+          "Q"
+        ]
+      ],
+      "start_node": "N",
+      "target_node": "X",
+      "answer_target": " A: X",
+      "trace_target": " R: N->S; S->Y; Y->W; W->H; H->R; R->X; A: X"
+    },
+    "messages": [
+      {
+        "role": "user",
+        "content": "Find a directed path from Start to Goal using only the listed edges. Output exactly two lines: R: with every traversed edge in order separated by semicolons, then A: with the final node. No explanation.\nExample: edges X->Y; Y->Z; X->W, Start X, Goal Z.\nR: X->Y; Y->Z\nA: Z\nEdges: T->O; Y->W; S->Y; I->Q; Y->T; S->E; L->G; W->L; P->D; R->X; W->H; E->V; N->F; H->R; H->P; R->I; M->J; N->S; F->B\nStart: N\nGoal: X"
+      }
+    ],
+    "seeds": [
+      200144,
+      200145,
+      200146,
+      200147,
+      200148,
+      200149,
+      200150,
+      200151
+    ]
+  },
+  {
+    "id": "d6-04",
+    "depth": 6,
+    "graph_seed": 20006,
+    "example": {
+      "prompt": "V->C; H->N; F->M; E->K; U->B; H->E; T->G; N->F; Q->A; M->V; L->P; V->W; L->H; P->O; F->Q; W->X; J->S; N->U; M->T; Q: L->?",
+      "answer": "C",
+      "depth": 6,
+      "path": [
+        "L",
+        "H",
+        "N",
+        "F",
+        "M",
+        "V",
+        "C"
+      ],
+      "edges": [
+        [
+          "L",
+          "H"
+        ],
+        [
+          "H",
+          "N"
+        ],
+        [
+          "N",
+          "F"
+        ],
+        [
+          "F",
+          "M"
+        ],
+        [
+          "M",
+          "V"
+        ],
+        [
+          "V",
+          "C"
+        ]
+      ],
+      "distractor_edges": [
+        [
+          "J",
+          "S"
+        ],
+        [
+          "L",
+          "P"
+        ],
+        [
+          "H",
+          "E"
+        ],
+        [
+          "N",
+          "U"
+        ],
+        [
+          "F",
+          "Q"
+        ],
+        [
+          "M",
+          "T"
+        ],
+        [
+          "V",
+          "W"
+        ],
+        [
+          "P",
+          "O"
+        ],
+        [
+          "E",
+          "K"
+        ],
+        [
+          "U",
+          "B"
+        ],
+        [
+          "Q",
+          "A"
+        ],
+        [
+          "T",
+          "G"
+        ],
+        [
+          "W",
+          "X"
+        ]
+      ],
+      "start_node": "L",
+      "target_node": "C",
+      "answer_target": " A: C",
+      "trace_target": " R: L->H; H->N; N->F; F->M; M->V; V->C; A: C"
+    },
+    "messages": [
+      {
+        "role": "user",
+        "content": "Find a directed path from Start to Goal using only the listed edges. Output exactly two lines: R: with every traversed edge in order separated by semicolons, then A: with the final node. No explanation.\nExample: edges X->Y; Y->Z; X->W, Start X, Goal Z.\nR: X->Y; Y->Z\nA: Z\nEdges: V->C; H->N; F->M; E->K; U->B; H->E; T->G; N->F; Q->A; M->V; L->P; V->W; L->H; P->O; F->Q; W->X; J->S; N->U; M->T\nStart: L\nGoal: C"
+      }
+    ],
+    "seeds": [
+      200152,
+      200153,
+      200154,
+      200155,
+      200156,
+      200157,
+      200158,
+      200159
+    ]
+  },
+  {
+    "id": "d6-05",
+    "depth": 6,
+    "graph_seed": 20006,
+    "example": {
+      "prompt": "V->E; K->S; S->X; B->U; H->J; X->H; O->M; R->Q; S->R; A->V; V->K; Y->T; K->C; C->F; A->G; G->L; Y->B; X->Y; E->P; Q: A->?",
+      "answer": "T",
+      "depth": 6,
+      "path": [
+        "A",
+        "V",
+        "K",
+        "S",
+        "X",
+        "Y",
+        "T"
+      ],
+      "edges": [
+        [
+          "A",
+          "V"
+        ],
+        [
+          "V",
+          "K"
+        ],
+        [
+          "K",
+          "S"
+        ],
+        [
+          "S",
+          "X"
+        ],
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "Y",
+          "T"
+        ]
+      ],
+      "distractor_edges": [
+        [
+          "O",
+          "M"
+        ],
+        [
+          "A",
+          "G"
+        ],
+        [
+          "V",
+          "E"
+        ],
+        [
+          "K",
+          "C"
+        ],
+        [
+          "S",
+          "R"
+        ],
+        [
+          "X",
+          "H"
+        ],
+        [
+          "Y",
+          "B"
+        ],
+        [
+          "G",
+          "L"
+        ],
+        [
+          "E",
+          "P"
+        ],
+        [
+          "C",
+          "F"
+        ],
+        [
+          "R",
+          "Q"
+        ],
+        [
+          "H",
+          "J"
+        ],
+        [
+          "B",
+          "U"
+        ]
+      ],
+      "start_node": "A",
+      "target_node": "T",
+      "answer_target": " A: T",
+      "trace_target": " R: A->V; V->K; K->S; S->X; X->Y; Y->T; A: T"
+    },
+    "messages": [
+      {
+        "role": "user",
+        "content": "Find a directed path from Start to Goal using only the listed edges. Output exactly two lines: R: with every traversed edge in order separated by semicolons, then A: with the final node. No explanation.\nExample: edges X->Y; Y->Z; X->W, Start X, Goal Z.\nR: X->Y; Y->Z\nA: Z\nEdges: V->E; K->S; S->X; B->U; H->J; X->H; O->M; R->Q; S->R; A->V; V->K; Y->T; K->C; C->F; A->G; G->L; Y->B; X->Y; E->P\nStart: A\nGoal: T"
+      }
+    ],
+    "seeds": [
+      200160,
+      200161,
+      200162,
+      200163,
+      200164,
+      200165,
+      200166,
+      200167
+    ]
+  },
+  {
+    "id": "d6-06",
+    "depth": 6,
+    "graph_seed": 20006,
+    "example": {
+      "prompt": "W->O; M->R; N->Q; O->G; A->K; X->F; B->I; Q->B; I->D; J->W; T->H; K->E; B->J; W->A; A->S; J->L; L->C; Q->T; N->M; Q: N->?",
+      "answer": "S",
+      "depth": 6,
+      "path": [
+        "N",
+        "Q",
+        "B",
+        "J",
+        "W",
+        "A",
+        "S"
+      ],
+      "edges": [
+        [
+          "N",
+          "Q"
+        ],
+        [
+          "Q",
+          "B"
+        ],
+        [
+          "B",
+          "J"
+        ],
+        [
+          "J",
+          "W"
+        ],
+        [
+          "W",
+          "A"
+        ],
+        [
+          "A",
+          "S"
+        ]
+      ],
+      "distractor_edges": [
+        [
+          "X",
+          "F"
+        ],
+        [
+          "N",
+          "M"
+        ],
+        [
+          "Q",
+          "T"
+        ],
+        [
+          "B",
+          "I"
+        ],
+        [
+          "J",
+          "L"
+        ],
+        [
+          "W",
+          "O"
+        ],
+        [
+          "A",
+          "K"
+        ],
+        [
+          "M",
+          "R"
+        ],
+        [
+          "T",
+          "H"
+        ],
+        [
+          "I",
+          "D"
+        ],
+        [
+          "L",
+          "C"
+        ],
+        [
+          "O",
+          "G"
+        ],
+        [
+          "K",
+          "E"
+        ]
+      ],
+      "start_node": "N",
+      "target_node": "S",
+      "answer_target": " A: S",
+      "trace_target": " R: N->Q; Q->B; B->J; J->W; W->A; A->S; A: S"
+    },
+    "messages": [
+      {
+        "role": "user",
+        "content": "Find a directed path from Start to Goal using only the listed edges. Output exactly two lines: R: with every traversed edge in order separated by semicolons, then A: with the final node. No explanation.\nExample: edges X->Y; Y->Z; X->W, Start X, Goal Z.\nR: X->Y; Y->Z\nA: Z\nEdges: W->O; M->R; N->Q; O->G; A->K; X->F; B->I; Q->B; I->D; J->W; T->H; K->E; B->J; W->A; A->S; J->L; L->C; Q->T; N->M\nStart: N\nGoal: S"
+      }
+    ],
+    "seeds": [
+      200168,
+      200169,
+      200170,
+      200171,
+      200172,
+      200173,
+      200174,
+      200175
+    ]
+  },
+  {
+    "id": "d6-07",
+    "depth": 6,
+    "graph_seed": 20006,
+    "example": {
+      "prompt": "O->Y; J->W; Z->H; A->X; E->T; M->L; M->C; I->Z; Q->J; V->G; L->U; Z->A; H->O; I->S; C->V; H->R; S->F; Q->M; C->I; Q: Q->?",
+      "answer": "R",
+      "depth": 6,
+      "path": [
+        "Q",
+        "M",
+        "C",
+        "I",
+        "Z",
+        "H",
+        "R"
+      ],
+      "edges": [
+        [
+          "Q",
+          "M"
+        ],
+        [
+          "M",
+          "C"
+        ],
+        [
+          "C",
+          "I"
+        ],
+        [
+          "I",
+          "Z"
+        ],
+        [
+          "Z",
+          "H"
+        ],
+        [
+          "H",
+          "R"
+        ]
+      ],
+      "distractor_edges": [
+        [
+          "E",
+          "T"
+        ],
+        [
+          "Q",
+          "J"
+        ],
+        [
+          "M",
+          "L"
+        ],
+        [
+          "C",
+          "V"
+        ],
+        [
+          "I",
+          "S"
+        ],
+        [
+          "Z",
+          "A"
+        ],
+        [
+          "H",
+          "O"
+        ],
+        [
+          "J",
+          "W"
+        ],
+        [
+          "L",
+          "U"
+        ],
+        [
+          "V",
+          "G"
+        ],
+        [
+          "S",
+          "F"
+        ],
+        [
+          "A",
+          "X"
+        ],
+        [
+          "O",
+          "Y"
+        ]
+      ],
+      "start_node": "Q",
+      "target_node": "R",
+      "answer_target": " A: R",
+      "trace_target": " R: Q->M; M->C; C->I; I->Z; Z->H; H->R; A: R"
+    },
+    "messages": [
+      {
+        "role": "user",
+        "content": "Find a directed path from Start to Goal using only the listed edges. Output exactly two lines: R: with every traversed edge in order separated by semicolons, then A: with the final node. No explanation.\nExample: edges X->Y; Y->Z; X->W, Start X, Goal Z.\nR: X->Y; Y->Z\nA: Z\nEdges: O->Y; J->W; Z->H; A->X; E->T; M->L; M->C; I->Z; Q->J; V->G; L->U; Z->A; H->O; I->S; C->V; H->R; S->F; Q->M; C->I\nStart: Q\nGoal: R"
+      }
+    ],
+    "seeds": [
+      200176,
+      200177,
+      200178,
+      200179,
+      200180,
+      200181,
+      200182,
+      200183
+    ]
+  },
+  {
+    "id": "d6-08",
+    "depth": 6,
+    "graph_seed": 20006,
+    "example": {
+      "prompt": "A->F; A->I; C->O; F->Q; V->S; N->X; Q->C; Q->T; I->J; N->V; X->A; X->B; F->M; P->H; D->G; B->U; M->K; T->D; T->L; Q: N->?",
+      "answer": "L",
+      "depth": 6,
+      "path": [
+        "N",
+        "X",
+        "A",
+        "F",
+        "Q",
+        "T",
+        "L"
+      ],
+      "edges": [
+        [
+          "N",
+          "X"
+        ],
+        [
+          "X",
+          "A"
+        ],
+        [
+          "A",
+          "F"
+        ],
+        [
+          "F",
+          "Q"
+        ],
+        [
+          "Q",
+          "T"
+        ],
+        [
+          "T",
+          "L"
+        ]
+      ],
+      "distractor_edges": [
+        [
+          "P",
+          "H"
+        ],
+        [
+          "N",
+          "V"
+        ],
+        [
+          "X",
+          "B"
+        ],
+        [
+          "A",
+          "I"
+        ],
+        [
+          "F",
+          "M"
+        ],
+        [
+          "Q",
+          "C"
+        ],
+        [
+          "T",
+          "D"
+        ],
+        [
+          "V",
+          "S"
+        ],
+        [
+          "B",
+          "U"
+        ],
+        [
+          "I",
+          "J"
+        ],
+        [
+          "M",
+          "K"
+        ],
+        [
+          "C",
+          "O"
+        ],
+        [
+          "D",
+          "G"
+        ]
+      ],
+      "start_node": "N",
+      "target_node": "L",
+      "answer_target": " A: L",
+      "trace_target": " R: N->X; X->A; A->F; F->Q; Q->T; T->L; A: L"
+    },
+    "messages": [
+      {
+        "role": "user",
+        "content": "Find a directed path from Start to Goal using only the listed edges. Output exactly two lines: R: with every traversed edge in order separated by semicolons, then A: with the final node. No explanation.\nExample: edges X->Y; Y->Z; X->W, Start X, Goal Z.\nR: X->Y; Y->Z\nA: Z\nEdges: A->F; A->I; C->O; F->Q; V->S; N->X; Q->C; Q->T; I->J; N->V; X->A; X->B; F->M; P->H; D->G; B->U; M->K; T->D; T->L\nStart: N\nGoal: L"
+      }
+    ],
+    "seeds": [
+      200184,
+      200185,
+      200186,
+      200187,
+      200188,
+      200189,
+      200190,
+      200191
+    ]
+  }
+]

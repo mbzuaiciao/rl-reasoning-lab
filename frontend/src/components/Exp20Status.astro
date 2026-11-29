@@ -1,0 +1,37 @@
+---
+import result from '../../../experiments/results/exp20_stage1.json';
+const summary = result.summary;
+const n = summary.completed_completions;
+const fraction = (count: number | null, denominator: number) =>
+  count === null || denominator === 0 ? 'Not measured' : `${count}/${denominator}`;
+---
+<section class="exp20-status mb-10 p-5 sm:p-7 rounded-2xl" aria-labelledby="exp20-gate">
+  <p class="text-xs font-semibold uppercase tracking-wider mb-2">EXP-020 · Stage 1</p>
+  <h2 id="exp20-gate" class="text-xl sm:text-2xl font-bold tracking-tight mb-4">
+    Gate status: {summary.status}
+  </h2>
+  <p class="text-sm leading-relaxed mb-5">{result.reason}</p>
+  <dl class="grid grid-cols-1 sm:grid-cols-3 gap-5 mb-6 text-sm">
+    <div><dt>Completed groups</dt><dd class="font-semibold mt-1">{summary.completed_groups}/{summary.planned_groups}</dd></div>
+    <div><dt>Completions</dt><dd class="font-semibold mt-1">{n}/{summary.planned_completions}</dd></div>
+    <div><dt>Mixed groups / complete groups</dt><dd class="font-semibold mt-1">{fraction(summary.mixed_groups, summary.completed_groups)}</dd></div>
+    <div><dt>Complete-path successes</dt><dd class="font-semibold mt-1">{fraction(summary.successes, n)}</dd></div>
+    <div><dt>Parseable responses</dt><dd class="font-semibold mt-1">{fraction(summary.parseable, n)}</dd></div>
+    <div><dt>Token-limit stops</dt><dd class="font-semibold mt-1">{fraction(summary.truncated, n)}</dd></div>
+  </dl>
+  <div class="overflow-x-auto">
+    <table class="w-full text-left text-sm">
+      <caption class="text-left font-semibold mb-3">Development difficulty breakdown</caption>
+      <thead><tr><th scope="col">Depth</th><th scope="col">Complete groups</th><th scope="col">Mixed / complete</th><th scope="col">Successes / responses</th></tr></thead>
+      <tbody>{summary.difficulty.map(band => (
+        <tr><th scope="row">{band.depth}</th><td>{band.completed_groups}/{band.planned_groups}</td><td>{fraction(band.mixed_groups, band.completed_groups)}</td><td>{fraction(band.successes, band.completions)}</td></tr>
+      ))}</tbody>
+    </table>
+  </div>
+  <p class="mt-5 text-sm leading-relaxed">The run is finished; there will be no retries or extra sampling. These are development-only observations from one checkpoint. GPU feasibility and RL efficacy remain unmeasured. No training or Stage 2 work was performed.</p>
+  <p class="mt-3 text-sm leading-relaxed">Runtime deviation: Transformers resolved the requested per-call KV cache setting to off. The frozen runner and all outcomes were retained. See the report for the effect on completion and interpretation.</p>
+</section>
+<style>
+  .exp20-status { background: var(--bg-surface-elevated); color: var(--text-primary); border: 1px solid var(--border-medium); }
+  th, td { padding: 0.65rem 0.75rem 0.65rem 0; border-bottom: 1px solid var(--border-medium); }
+</style>

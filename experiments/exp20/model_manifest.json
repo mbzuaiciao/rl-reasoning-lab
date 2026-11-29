@@ -1,0 +1,162 @@
+{
+  "model": "HuggingFaceTB/SmolLM3-3B",
+  "revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+  "tokenizer_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+  "license": "apache-2.0",
+  "license_source": "https://huggingface.co/HuggingFaceTB/SmolLM3-3B/blob/a07cc9a04f16550a088caea529712d1d335b0ac1/README.md",
+  "files": {
+    "model-00001-of-00002.safetensors": {
+      "sha256": "e5eed4113a925264c33e3cdf76cd9f547c06a207ef2270914a7274a2bf685ffd",
+      "bytes": 4966315264,
+      "lfs_sha256": "e5eed4113a925264c33e3cdf76cd9f547c06a207ef2270914a7274a2bf685ffd"
+    },
+    "model-00002-of-00002.safetensors": {
+      "sha256": "6c3ad90646457295723e4da5ee8afac47006e20407b122df5174693dd8d68a43",
+      "bytes": 1183919744,
+      "lfs_sha256": "6c3ad90646457295723e4da5ee8afac47006e20407b122df5174693dd8d68a43"
+    },
+    "config.json": {
+      "sha256": "c72b1031274ff4626e434d0019e88e95a767460135db9ee492eb80652b786af1",
+      "bytes": 1915,
+      "git_blob_sha1": "89ad848b8bbebe0ae085847b7b2e010a4aa1b408"
+    },
+    "tokenizer.json": {
+      "sha256": "7b6a500b662a34eb3f0374db856ba4ad7de4c81040571d78dc0d357238930005",
+      "bytes": 17208819,
+      "lfs_sha256": "7b6a500b662a34eb3f0374db856ba4ad7de4c81040571d78dc0d357238930005"
+    },
+    "tokenizer_config.json": {
+      "sha256": "59a64b39f05ee0acf7479bbccf99a44d9e481c1a4a494eb03838ae3c35eb29be",
+      "bytes": 50387,
+      "git_blob_sha1": "61910c2db5cbdc9e6a6f37e14aaf00584cc6ad47"
+    },
+    "special_tokens_map.json": {
+      "sha256": "12403efb970f069ba62ddf3b66166a27254be4a198166b61ad1ee604bd3a4515",
+      "bytes": 289,
+      "git_blob_sha1": "190d5624dbbc1ad56f2f34c9d58e03fef7e5328b"
+    },
+    "chat_template.jinja": {
+      "sha256": "3e0e275a527f249670056e0078e474eadbdd007c134b4fdfae5a7b3089702814",
+      "bytes": 5598,
+      "git_blob_sha1": "e01e3a1bca00ae47bca8326b38cc397729f87481"
+    },
+    "model.safetensors.index.json": {
+      "sha256": "e3a7254c086c4a78f95ad5864f435d165ffed1ed8998326ce5107b4423c15b76",
+      "bytes": 26899,
+      "git_blob_sha1": "ee6c028c012814d385be51c1d537c345c9fa9457"
+    }
+  },
+  "indexed_tensor_count": 326,
+  "indexed_weight_bytes": 6150197248,
+  "runtime": {
+    "python": "3.13.12",
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "packages": {
+      "torch": "2.15.0",
+      "transformers": "4.57.6",
+      "numpy": "2.5.4",
+      "safetensors": "0.8.0",
+      "tokenizers": "0.22.2",
+      "huggingface-hub": "0.36.2"
+    },
+    "device": "cpu",
+    "dtype": "float32",
+    "attention": "sdpa",
+    "threads": 4,
+    "interop_threads": 1,
+    "deterministic_algorithms": true,
+    "transformers_offline": true,
+    "trust_remote_code": false
+  },
+  "generation": {
+    "max_new_tokens": 256,
+    "do_sample": true,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "top_k": 0,
+    "repetition_penalty": 1.0,
+    "num_beams": 1,
+    "eos_token_id": 128012,
+    "pad_token_id": 128004,
+    "bos_token_id": 128000,
+    "use_cache": true
+  },
+  "context": 4096,
+  "budget_seconds": 1800,
+  "template": {
+    "enable_thinking": false,
+    "add_generation_prompt": true,
+    "strftime_now": "2026-11-28",
+    "date_override_only": true
+  },
+  "parameter_updates": 0,
+  "generation_effective": {
+    "max_length": 20,
+    "max_new_tokens": 256,
+    "min_length": 0,
+    "min_new_tokens": null,
+    "early_stopping": false,
+    "max_time": null,
+    "stop_strings": null,
+    "do_sample": true,
+    "num_beams": 1,
+    "use_cache": true,
+    "cache_implementation": null,
+    "cache_config": null,
+    "return_legacy_cache": null,
+    "prefill_chunk_size": null,
+    "temperature": 0.8,
+    "top_k": 0,
+    "top_p": 0.95,
+    "min_p": null,
+    "typical_p": 1.0,
+    "epsilon_cutoff": 0.0,
+    "eta_cutoff": 0.0,
+    "repetition_penalty": 1.0,
+    "encoder_repetition_penalty": 1.0,
+    "length_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "bad_words_ids": null,
+    "renormalize_logits": false,
+    "forced_bos_token_id": null,
+    "forced_eos_token_id": null,
+    "remove_invalid_values": false,
+    "exponential_decay_length_penalty": null,
+    "suppress_tokens": null,
+    "begin_suppress_tokens": null,
+    "sequence_bias": null,
+    "token_healing": false,
+    "guidance_scale": null,
+    "watermarking_config": null,
+    "num_return_sequences": 1,
+    "output_attentions": false,
+    "output_hidden_states": false,
+    "output_scores": false,
+    "output_logits": null,
+    "return_dict_in_generate": false,
+    "pad_token_id": 128004,
+    "bos_token_id": 128000,
+    "eos_token_id": 128012,
+    "encoder_no_repeat_ngram_size": 0,
+    "decoder_start_token_id": null,
+    "is_assistant": false,
+    "num_assistant_tokens": 20,
+    "num_assistant_tokens_schedule": "constant",
+    "assistant_confidence_threshold": 0.4,
+    "prompt_lookup_num_tokens": null,
+    "max_matching_ngram_size": null,
+    "assistant_early_exit": null,
+    "assistant_lookbehind": 10,
+    "target_lookbehind": 10,
+    "disable_compile": false,
+    "low_memory": null,
+    "penalty_alpha": null,
+    "dola_layers": null,
+    "diversity_penalty": 0.0,
+    "num_beam_groups": 1,
+    "constraints": null,
+    "force_words_ids": null,
+    "_from_model_config": false,
+    "transformers_version": "4.57.6"
+  }
+}

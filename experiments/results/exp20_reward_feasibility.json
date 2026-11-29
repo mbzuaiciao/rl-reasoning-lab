@@ -1,0 +1,260 @@
+{
+  "experiment": "EXP-020",
+  "status": "BLOCKED",
+  "selected_model": null,
+  "reason": "SmolLM3-3B approval and complete weight/runtime freeze pending; no selected complete 1\u20134B trainable instruction snapshot at the recorded preflight.",
+  "recommendation": {
+    "model": "HuggingFaceTB/SmolLM3-3B",
+    "revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+    "cached_metadata_sha256": {
+      "chat_template.jinja": "3e0e275a527f249670056e0078e474eadbdd007c134b4fdfae5a7b3089702814",
+      "config.json": "c72b1031274ff4626e434d0019e88e95a767460135db9ee492eb80652b786af1",
+      "model.safetensors.index.json": "e3a7254c086c4a78f95ad5864f435d165ffed1ed8998326ce5107b4423c15b76",
+      "special_tokens_map.json": "12403efb970f069ba62ddf3b66166a27254be4a198166b61ad1ee604bd3a4515",
+      "tokenizer.json": "7b6a500b662a34eb3f0374db856ba4ad7de4c81040571d78dc0d357238930005",
+      "tokenizer_config.json": "59a64b39f05ee0acf7479bbccf99a44d9e481c1a4a494eb03838ae3c35eb29be"
+    },
+    "indexed_weight_bytes": 6150197248
+  },
+  "inventory": [
+    {
+      "model": "HuggingFaceTB/SmolLM2-135M",
+      "revision": "93efa2f097d58c2a74874c7e644dbc9b0cee75a2",
+      "architectures": [
+        "LlamaForCausalLM"
+      ],
+      "present": [
+        "model.safetensors"
+      ],
+      "missing": []
+    },
+    {
+      "model": "HuggingFaceTB/SmolLM2-135M-Instruct",
+      "revision": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+      "architectures": [
+        "LlamaForCausalLM"
+      ],
+      "present": [
+        "model.safetensors"
+      ],
+      "missing": []
+    },
+    {
+      "model": "HuggingFaceTB/SmolLM3-3B",
+      "revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+      "architectures": [
+        "SmolLM3ForCausalLM"
+      ],
+      "present": [
+        "model-00002-of-00002.safetensors"
+      ],
+      "missing": [
+        "model-00001-of-00002.safetensors"
+      ]
+    },
+    {
+      "model": "HuggingFaceTB/SmolLM3-3B-Base",
+      "revision": "d78a42f79198603e614095753484a04c10c2b940",
+      "architectures": [
+        "SmolLM3ForCausalLM"
+      ],
+      "present": [],
+      "missing": [
+        "model-00001-of-00002.safetensors",
+        "model-00002-of-00002.safetensors"
+      ]
+    },
+    {
+      "model": "ProsusAI/finbert",
+      "revision": "4556d13015211d73dccd3fdd39d39232506f3e43",
+      "architectures": [
+        "BertForSequenceClassification"
+      ],
+      "present": [],
+      "missing": [
+        "model.safetensors"
+      ]
+    },
+    {
+      "model": "distilbert-base-uncased",
+      "revision": "12040accade4e8a0f71eabdb258fecc2e7e948be",
+      "architectures": [
+        "DistilBertForMaskedLM"
+      ],
+      "present": [
+        "model.safetensors"
+      ],
+      "missing": []
+    },
+    {
+      "model": "distilgpt2",
+      "revision": "2290a62682d06624634c1f46a6ad5be0f47f38aa",
+      "architectures": [
+        "GPT2LMHeadModel"
+      ],
+      "present": [
+        "model.safetensors"
+      ],
+      "missing": []
+    },
+    {
+      "model": "google/flan-t5-large",
+      "revision": "0613663d0d48ea86ba8cb3d7a44f0f65dc596a2a",
+      "architectures": [
+        "T5ForConditionalGeneration"
+      ],
+      "present": [
+        "model.safetensors"
+      ],
+      "missing": []
+    },
+    {
+      "model": "google/flan-t5-small",
+      "revision": "0fc9ddf78a1e988dac52e2dac162b0ede4fd74ab",
+      "architectures": [
+        "T5ForConditionalGeneration"
+      ],
+      "present": [
+        "model.safetensors"
+      ],
+      "missing": []
+    },
+    {
+      "model": "sshleifer/tiny-gpt2",
+      "revision": "5f91d94bd9cd7190a9f3216ff93cd1dd95f2c7be",
+      "architectures": [
+        "GPT2LMHeadModel"
+      ],
+      "present": [],
+      "missing": [
+        "model.safetensors"
+      ]
+    }
+  ],
+  "other_local_formats": [
+    {
+      "format": "GGUF",
+      "file": "bge-m3-Q8_0.gguf",
+      "bytes": 634553856
+    },
+    {
+      "format": "GGUF",
+      "file": "Qwen3.5-4B-UD-Q4_K_XL.gguf",
+      "bytes": 2912109728
+    },
+    {
+      "format": "GGUF",
+      "file": "mmproj-BF16.gguf",
+      "bytes": 675569344
+    },
+    {
+      "format": "GGUF",
+      "file": "gemma-4-E4B-it-UD-Q4_K_XL.gguf",
+      "bytes": 5101718208
+    },
+    {
+      "format": "GGUF",
+      "file": "mmproj-BF16.gguf",
+      "bytes": 991552448
+    },
+    {
+      "model": "Qwen3-14B-MLX-4bit",
+      "format": "MLX",
+      "quantization": {
+        "bits": 4,
+        "group_size": 64
+      },
+      "per_module_overrides": 0
+    },
+    {
+      "model": "gemma-4-E4B-it-MLX-4bit",
+      "format": "MLX",
+      "quantization": {
+        "bits": 4,
+        "group_size": 64,
+        "mode": "affine"
+      },
+      "per_module_overrides": 126
+    },
+    {
+      "model": "registry.ollama.ai/library/beam/cloud",
+      "format": "Ollama manifest"
+    },
+    {
+      "model": "registry.ollama.ai/library/gemma3/12b",
+      "format": "Ollama manifest"
+    }
+  ],
+  "runtime": {
+    "python": "3.13.12",
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "packages": {
+      "torch": "2.15.0",
+      "transformers": "4.57.6",
+      "peft": "0.18.1",
+      "trl": null,
+      "pytest": "9.2.0",
+      "ruff": "0.17.4"
+    }
+  },
+  "fixture_checks": {
+    "graphs": 24,
+    "oracle_valid": 24,
+    "shortest_depths": [
+      2,
+      4,
+      6
+    ],
+    "backbone_out_degree": 2,
+    "shortcut_free": true
+  },
+  "frozen": {
+    "docs/exp20_reward_protocol.md": "de3b345eb5a2d8801508ad18cb0cbc2c8626b770c2270fd813e478ed577553b2",
+    "experiments/exp20/graphs.json": "77a7aca7cf872a7044d97229320d4b35567aba3a4d0efc7395f4401aa3456944",
+    "experiments/exp20_reward_feasibility.py": "677c892d23d38352364e6b38df67dd71a0ad2dc260f350be59d98959cd119187",
+    "experiments/exp11_preflight.py": "25d56e53a7872dbff623e17607b5d423d96a2bb56490344174994245ef3317c4",
+    "src/rl_reasoning_lab/environments/reasoning_tasks.py": "763a817d809429becb09fcb758c2b7125353f9ee55bf27d1efe27e65d32c9efb",
+    "src/rl_reasoning_lab/verifiers/trace_evaluator.py": "9927c9ca3ab4d75db6d2a79f4b00f8d3a03bec986f2ddfbbfb36afc98da58e12"
+  },
+  "rows": [],
+  "summary": {
+    "status": "BLOCKED",
+    "completed_completions": 0,
+    "planned_completions": 192,
+    "completed_groups": 0,
+    "planned_groups": 24,
+    "mixed_groups": null,
+    "mixed_fraction": null,
+    "successes": null,
+    "success_fraction": null,
+    "parseable": null,
+    "malformed": null,
+    "truncated": null,
+    "difficulty": [
+      {
+        "depth": 2,
+        "completed_groups": 0,
+        "planned_groups": 8,
+        "mixed_groups": null,
+        "mixed_fraction": null
+      },
+      {
+        "depth": 4,
+        "completed_groups": 0,
+        "planned_groups": 8,
+        "mixed_groups": null,
+        "mixed_fraction": null
+      },
+      {
+        "depth": 6,
+        "completed_groups": 0,
+        "planned_groups": 8,
+        "mixed_groups": null,
+        "mixed_fraction": null
+      }
+    ],
+    "groups": []
+  },
+  "training_steps": 0,
+  "inference_calls": 0
+}

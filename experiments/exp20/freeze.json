@@ -1,0 +1,8 @@
+{
+  "docs/exp20_reward_protocol.md": "de3b345eb5a2d8801508ad18cb0cbc2c8626b770c2270fd813e478ed577553b2",
+  "experiments/exp20/graphs.json": "77a7aca7cf872a7044d97229320d4b35567aba3a4d0efc7395f4401aa3456944",
+  "experiments/exp20_reward_feasibility.py": "677c892d23d38352364e6b38df67dd71a0ad2dc260f350be59d98959cd119187",
+  "experiments/exp11_preflight.py": "25d56e53a7872dbff623e17607b5d423d96a2bb56490344174994245ef3317c4",
+  "src/rl_reasoning_lab/environments/reasoning_tasks.py": "763a817d809429becb09fcb758c2b7125353f9ee55bf27d1efe27e65d32c9efb",
+  "src/rl_reasoning_lab/verifiers/trace_evaluator.py": "9927c9ca3ab4d75db6d2a79f4b00f8d3a03bec986f2ddfbbfb36afc98da58e12"
+}

@@ -1,6 +1,7 @@
 ---
 // docs/[slug].astro
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import Exp20Status from '../../components/Exp20Status.astro';
 import TableOfContents from '../../components/TableOfContents.astro';
 import { DOCS_METADATA, getDocMarkdown } from '../../lib/data';
 import { processMarkdown } from '../../lib/markdown';
@@ -64,8 +65,9 @@ const { doc, processed, prev, next } = Astro.props;
     <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 xl:gap-14">
       <!-- Article Column (Left 8 cols, max-w-3xl reading measure) -->
       <article class="lg:col-span-8 xl:col-span-8 min-w-0">
+        {doc.slug === 'exp20_reward_report' && <Exp20Status />}
         <!-- Rendered Prose HTML with KaTeX and Shiki -->
-        <div class="prose-lab mx-auto lg:mx-0" set:html={processed.html} />
+        <div class:list={['prose-lab mx-auto lg:mx-0', { 'exp20-report': doc.slug === 'exp20_reward_report' }]} set:html={processed.html} />
 
         <!-- Bottom Navigation Controls -->
         <div class="mt-16 pt-8 border-t border-black/[0.06] dark:border-white/[0.08] flex flex-col sm:flex-row items-center justify-between gap-4">
@@ -119,3 +121,7 @@ const { doc, processed, prev, next } = Astro.props;
     </div>
   </div>
 </BaseLayout>
+
+<style>
+  .exp20-report :global(p code) { overflow-wrap: anywhere; }
+</style>

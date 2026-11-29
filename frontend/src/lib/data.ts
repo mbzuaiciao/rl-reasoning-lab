@@ -100,6 +100,14 @@ export const TUTORIALS_METADATA: TutorialMeta[] = [
 
 export const DOCS_METADATA: DocMeta[] = [
   {
+    slug: 'exp20_reward_report',
+    title: 'EXP-020: GRPO Reward-Signal Feasibility',
+    subtitle: 'Bounded Stage 1 results, reward mixtures and runtime limitations',
+    category: 'audit',
+    readingTimeMinutes: 4,
+    filePath: 'docs/exp20_stage1_report.md'
+  },
+  {
     slug: 'research_summary',
     title: 'Executive Research Summary',
     subtitle: 'Core findings, non-obvious dynamics, null results, and operational boundaries',
