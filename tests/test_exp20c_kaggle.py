@@ -157,6 +157,34 @@ def test_kaggle_expanded_sources_require_exact_pinned_contents(tmp_path, mutatio
     assert not (tmp_path / "unused").exists()
 
 
+def test_main_uses_cpu_verified_mount_and_frozen_checksum(tmp_path, monkeypatch):
+    launcher = load_launcher()
+    check = json.loads((run.ROOT / "experiments/results/exp20c_cpu_path_check.json").read_text())
+    (match,) = check["matches"]
+    assert check["status"] == "PASS" and match["checksum_matches"]
+    verified_mount = Path(match["path"]).parents[3]
+    local_mount = tmp_path / verified_mount.relative_to("/kaggle/input")
+    launcher.extract_sources(run.DIRECTORY / "source_bundle.tar.gz", local_mount / "source_bundle")
+    evidence = json.loads((run.DIRECTORY / "retry_submission/admission.json").read_text())
+    assert evidence["source_freeze_sha256"] == check["expected_sha256"] == match["sha256"]
+    prepare_sources = launcher.prepare_sources
+
+    class SourcesVerified(Exception):
+        pass
+
+    def check_sources(dataset, _destination, receipt):
+        assert dataset == verified_mount
+        root = prepare_sources(local_mount, tmp_path / "unused", receipt)
+        assert run.old.digest(root / "experiments/exp20c/source_freeze.json") == match["sha256"]
+        raise SourcesVerified  # Stop before working-file writes or runner/model imports.
+
+    monkeypatch.setattr(launcher, "ADMISSION", evidence)
+    monkeypatch.setattr(launcher, "attended_admission", lambda _receipt: 2700)
+    monkeypatch.setattr(launcher, "prepare_sources", check_sources)
+    with pytest.raises(SourcesVerified):
+        launcher.main()
+
+
 def test_attended_exception_preserves_common_limits_without_claiming_guarantee():
     launcher = load_launcher()
     data = dict(

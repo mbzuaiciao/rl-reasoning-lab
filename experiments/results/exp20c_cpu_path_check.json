@@ -1,0 +1,17 @@
+{
+  "experiment": "EXP-020C CPU-only source path check",
+  "expected_sha256": "6fc8e21e4d4f4b571feef8edb4144bbfeba05de550d5b22be8160d6dfc15d160",
+  "checksum_source": "a59ef53:experiments/exp20c/retry_submission/admission.json",
+  "matches": [
+    {
+      "path": "/kaggle/input/datasets/chingchao/exp20c-smollm3-a07cc9a/source_bundle/experiments/exp20c/source_freeze.json",
+      "resolved_path": "/kaggle/input/datasets/chingchao/exp20c-smollm3-a07cc9a/source_bundle/experiments/exp20c/source_freeze.json",
+      "bytes": 2855,
+      "sha256": "6fc8e21e4d4f4b571feef8edb4144bbfeba05de550d5b22be8160d6dfc15d160",
+      "checksum_matches": true
+    }
+  ],
+  "model_loads": 0,
+  "inference_calls": 0,
+  "status": "PASS"
+}
