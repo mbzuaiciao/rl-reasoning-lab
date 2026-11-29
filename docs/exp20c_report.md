@@ -152,9 +152,25 @@ training feasibility, independent replication or the absence of a reward signal.
 The explicitly approved retry is exhausted. **No additional retry, training or
 Stage 2 is initiated.**
 
+## Verified CPU mount and local bootstrap fix
+
+The separate [private CPU-only check](https://www.kaggle.com/code/chingchao/exp-020c-cpu-source-path-check)
+found the 2,855-byte source manifest at:
+
+`/kaggle/input/datasets/chingchao/exp20c-smollm3-a07cc9a/source_bundle/experiments/exp20c/source_freeze.json`
+
+Its SHA-256 matches the frozen checksum:
+`6fc8e21e4d4f4b571feef8edb4144bbfeba05de550d5b22be8160d6dfc15d160`.
+The [CPU result](https://github.com/mbzuaiciao/rl-reasoning-lab/blob/main/experiments/results/exp20c_cpu_path_check.json)
+is preserved. The prospective bootstrap now uses that verified dataset mount.
+A local regression test reconstructs the same layout from the unchanged source
+archive, checks the path passed by `main()`, validates the pinned manifest checksum
+and stops before runner/model imports. This fix submits no Kaggle job. Both prior
+attempts, their frozen submissions and their recorded outcomes remain unchanged.
+
 ## Validation
 
-All **209 Python tests** passed, including 21 focused EXP-020C tests. Ruff checks
+All **210 Python tests** passed, including 22 focused EXP-020C tests. Ruff checks
 passed. The frozen scientific files, retry submission identity, preserved prior
 results and failure-log audit passed. All **11 frontend tests** passed; Astro
 checking reported zero errors, warnings or hints, and the **27-page build**

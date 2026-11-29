@@ -110,7 +110,7 @@ def attended_admission(receipt, now=None):
 
 def main():
     attended_admission(ADMISSION)
-    dataset = Path("/kaggle/input/exp20c-smollm3-a07cc9a")
+    dataset = Path("/kaggle/input/datasets/chingchao/exp20c-smollm3-a07cc9a")
     root = prepare_sources(dataset, Path("/kaggle/working/exp20c-source"), ADMISSION)
     sys.path[:0] = [str(root / "src"), str(root / "experiments")]
     receipt = Path("/kaggle/working/exp20c-admission.json")
