@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "class_name": "SmolLM3ForCausalLM",
+  "parameter_count": 3075098624,
+  "trainable_parameters": 0,
+  "loading_info": {
+    "missing_keys": [],
+    "unexpected_keys": [],
+    "mismatched_keys": [],
+    "error_msgs": []
+  },
+  "dtype": "torch.float32",
+  "max_prompt_tokens": 233,
+  "eos_token_id": 128012,
+  "seconds": 23.92759741586633,
+  "peak_rss_bytes": 6225330176,
+  "model_forward_calls": 0,
+  "generation_calls": 0,
+  "fixture_checks": {
+    "graphs": 24,
+    "oracle_valid": 24,
+    "shortest_depths": [
+      2,
+      4,
+      6
+    ],
+    "backbone_out_degree": 2,
+    "shortcut_free": true
+  }
+}

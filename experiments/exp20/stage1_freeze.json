@@ -1,0 +1,17 @@
+{
+  "docs/exp20_reward_protocol.md": "de3b345eb5a2d8801508ad18cb0cbc2c8626b770c2270fd813e478ed577553b2",
+  "experiments/exp20/graphs.json": "77a7aca7cf872a7044d97229320d4b35567aba3a4d0efc7395f4401aa3456944",
+  "experiments/exp20_reward_feasibility.py": "677c892d23d38352364e6b38df67dd71a0ad2dc260f350be59d98959cd119187",
+  "experiments/exp11_preflight.py": "25d56e53a7872dbff623e17607b5d423d96a2bb56490344174994245ef3317c4",
+  "src/rl_reasoning_lab/environments/reasoning_tasks.py": "763a817d809429becb09fcb758c2b7125353f9ee55bf27d1efe27e65d32c9efb",
+  "src/rl_reasoning_lab/verifiers/trace_evaluator.py": "9927c9ca3ab4d75db6d2a79f4b00f8d3a03bec986f2ddfbbfb36afc98da58e12",
+  "experiments/exp20/freeze.json": "bd48dda94b9c143e62fe7e894fbebe1ed9939404c02a515fa437257c3cff8efb",
+  "experiments/exp20_stage1.py": "39aff9634a56de9249acbfd3b72472082619b28abf6971b9fd201ee857d76766",
+  "tests/test_exp20_stage1.py": "aca8d9379a8731f92e0766797487212d16cadf50a77069b2154acd051c732a7c",
+  "docs/exp20_stage1_protocol.md": "5b645c17941b43c969a861ffa1e857fb1b02ebe33bcb1437243140e0a7931c7f",
+  "experiments/exp20/model_manifest.json": "803eeb67570d5ecf5f3b236cc9c23d2de829e3b1435762e5de6f62a6b0a2b209",
+  "experiments/exp20/rendered_prompts.json": "cfe4b32e4634c61b89fb70f803536594daf86d21c855f96b15894057a41bc206",
+  "experiments/exp20/model_load_preflight.json": "f18df22b055b1cf1c63344da774d50e07cc4f2375b5b7bc8a03b1b6af353a763",
+  "experiments/exp20/download_receipt.json": "5451b99f702a800a67d53850d2bfadbbe4f19d83fc55669faf3637f8c84633a5",
+  "experiments/results/exp20_reward_feasibility.json": "6300fc518449602fe47e9daa6b962fae64befe8651aa08246c9218a44cd6e14e"
+}
