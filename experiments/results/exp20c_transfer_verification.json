@@ -1,0 +1,190 @@
+{
+  "experiment": "EXP-020C",
+  "dataset": "chingchao/exp20c-smollm3-a07cc9a",
+  "version": 1,
+  "is_private": true,
+  "verified_utc": "2026-11-29T15:45:06.302109+00:00",
+  "remote_files": {
+    "checkpoint/chat_template.jinja": 5598,
+    "checkpoint/config.json": 1915,
+    "checkpoint/model-00001-of-00002.safetensors": 4966315264,
+    "checkpoint/model-00002-of-00002.safetensors": 1183919744,
+    "checkpoint/model.safetensors.index.json": 26899,
+    "checkpoint/special_tokens_map.json": 289,
+    "checkpoint/tokenizer.json": 17208819,
+    "checkpoint/tokenizer_config.json": 50387,
+    "source_bundle/docs/exp20c_protocol.md": 8913,
+    "source_bundle/experiments/exp11_preflight.py": 16691,
+    "source_bundle/experiments/exp20/graphs.json": 42579,
+    "source_bundle/experiments/exp20/model_manifest.json": 5222,
+    "source_bundle/experiments/exp20/rendered_prompts.json": 77683,
+    "source_bundle/experiments/exp20_reward_feasibility.py": 14334,
+    "source_bundle/experiments/exp20_stage1.py": 19467,
+    "source_bundle/experiments/exp20b/smoke_fixture.json": 5653,
+    "source_bundle/experiments/exp20b_cached.py": 14073,
+    "source_bundle/experiments/exp20c/source_freeze.json": 2855,
+    "source_bundle/experiments/exp20c_kaggle.py": 16063,
+    "source_bundle/src/rl_reasoning_lab/__init__.py": 107,
+    "source_bundle/src/rl_reasoning_lab/environments/__init__.py": 713,
+    "source_bundle/src/rl_reasoning_lab/environments/bandit.py": 3249,
+    "source_bundle/src/rl_reasoning_lab/environments/base.py": 2828,
+    "source_bundle/src/rl_reasoning_lab/environments/corridor.py": 5550,
+    "source_bundle/src/rl_reasoning_lab/environments/gridworld.py": 10897,
+    "source_bundle/src/rl_reasoning_lab/environments/language_tasks.py": 2610,
+    "source_bundle/src/rl_reasoning_lab/environments/reasoning_tasks.py": 9877,
+    "source_bundle/src/rl_reasoning_lab/verifiers/__init__.py": 1334,
+    "source_bundle/src/rl_reasoning_lab/verifiers/base.py": 2016,
+    "source_bundle/src/rl_reasoning_lab/verifiers/composite_verifiers.py": 11311,
+    "source_bundle/src/rl_reasoning_lab/verifiers/learned_verifier.py": 5180,
+    "source_bundle/src/rl_reasoning_lab/verifiers/oracle_verifier.py": 2592,
+    "source_bundle/src/rl_reasoning_lab/verifiers/proxy_verifiers.py": 12327,
+    "source_bundle/src/rl_reasoning_lab/verifiers/trace_evaluator.py": 6395
+  },
+  "verified_files": {
+    "checkpoint/model-00001-of-00002.safetensors": {
+      "bytes": 4966315264,
+      "sha256": "e5eed4113a925264c33e3cdf76cd9f547c06a207ef2270914a7274a2bf685ffd"
+    },
+    "checkpoint/model-00002-of-00002.safetensors": {
+      "bytes": 1183919744,
+      "sha256": "6c3ad90646457295723e4da5ee8afac47006e20407b122df5174693dd8d68a43"
+    },
+    "checkpoint/config.json": {
+      "bytes": 1915,
+      "sha256": "c72b1031274ff4626e434d0019e88e95a767460135db9ee492eb80652b786af1"
+    },
+    "checkpoint/tokenizer.json": {
+      "bytes": 17208819,
+      "sha256": "7b6a500b662a34eb3f0374db856ba4ad7de4c81040571d78dc0d357238930005"
+    },
+    "checkpoint/tokenizer_config.json": {
+      "bytes": 50387,
+      "sha256": "59a64b39f05ee0acf7479bbccf99a44d9e481c1a4a494eb03838ae3c35eb29be"
+    },
+    "checkpoint/special_tokens_map.json": {
+      "bytes": 289,
+      "sha256": "12403efb970f069ba62ddf3b66166a27254be4a198166b61ad1ee604bd3a4515"
+    },
+    "checkpoint/chat_template.jinja": {
+      "bytes": 5598,
+      "sha256": "3e0e275a527f249670056e0078e474eadbdd007c134b4fdfae5a7b3089702814"
+    },
+    "checkpoint/model.safetensors.index.json": {
+      "bytes": 26899,
+      "sha256": "e3a7254c086c4a78f95ad5864f435d165ffed1ed8998326ce5107b4423c15b76"
+    },
+    "source_bundle/docs/exp20c_protocol.md": {
+      "bytes": 8913,
+      "sha256": "fb930aa0c28b839bf15e648672620a73fe3432fa559c982da19954b49a4132ba"
+    },
+    "source_bundle/experiments/exp11_preflight.py": {
+      "bytes": 16691,
+      "sha256": "25d56e53a7872dbff623e17607b5d423d96a2bb56490344174994245ef3317c4"
+    },
+    "source_bundle/experiments/exp20/graphs.json": {
+      "bytes": 42579,
+      "sha256": "77a7aca7cf872a7044d97229320d4b35567aba3a4d0efc7395f4401aa3456944"
+    },
+    "source_bundle/experiments/exp20/model_manifest.json": {
+      "bytes": 5222,
+      "sha256": "803eeb67570d5ecf5f3b236cc9c23d2de829e3b1435762e5de6f62a6b0a2b209"
+    },
+    "source_bundle/experiments/exp20/rendered_prompts.json": {
+      "bytes": 77683,
+      "sha256": "cfe4b32e4634c61b89fb70f803536594daf86d21c855f96b15894057a41bc206"
+    },
+    "source_bundle/experiments/exp20_reward_feasibility.py": {
+      "bytes": 14334,
+      "sha256": "677c892d23d38352364e6b38df67dd71a0ad2dc260f350be59d98959cd119187"
+    },
+    "source_bundle/experiments/exp20_stage1.py": {
+      "bytes": 19467,
+      "sha256": "39aff9634a56de9249acbfd3b72472082619b28abf6971b9fd201ee857d76766"
+    },
+    "source_bundle/experiments/exp20b/smoke_fixture.json": {
+      "bytes": 5653,
+      "sha256": "0726925dea6819b8e038d4c59f603107e0dd9dda75b18ce8b225159e77949424"
+    },
+    "source_bundle/experiments/exp20b_cached.py": {
+      "bytes": 14073,
+      "sha256": "e02a055f2063ef1977b218886547dd15d0d664655b1bc3c5e2d67c8ff6187d9d"
+    },
+    "source_bundle/experiments/exp20c/source_freeze.json": {
+      "bytes": 2855,
+      "sha256": "6fc8e21e4d4f4b571feef8edb4144bbfeba05de550d5b22be8160d6dfc15d160"
+    },
+    "source_bundle/experiments/exp20c_kaggle.py": {
+      "bytes": 16063,
+      "sha256": "66d51dd649084419d46627c60a7b33189ac3df9014bfd54b326bb73187066846"
+    },
+    "source_bundle/src/rl_reasoning_lab/__init__.py": {
+      "bytes": 107,
+      "sha256": "679b793a13bdd122103c37bbd609e41944661713cc408703103ce0e0205a53a3"
+    },
+    "source_bundle/src/rl_reasoning_lab/environments/__init__.py": {
+      "bytes": 713,
+      "sha256": "623a311ee7bce5365cb4301db3ea6a3237116a010f96bb5900810b3433ad0770"
+    },
+    "source_bundle/src/rl_reasoning_lab/environments/bandit.py": {
+      "bytes": 3249,
+      "sha256": "603c49748bf8ae865d26c486f13d5b18738d84b6786f09fe3a68e1f5e8708e38"
+    },
+    "source_bundle/src/rl_reasoning_lab/environments/base.py": {
+      "bytes": 2828,
+      "sha256": "7576b6d87c13e0b9704d7f8b6dd535fac5768094b6cff2b2dd0e331952bdc4e4"
+    },
+    "source_bundle/src/rl_reasoning_lab/environments/corridor.py": {
+      "bytes": 5550,
+      "sha256": "a2b2b6e9c87ddc0e49a963b832605168341ba5bccb80bc0c5500b80802442f17"
+    },
+    "source_bundle/src/rl_reasoning_lab/environments/gridworld.py": {
+      "bytes": 10897,
+      "sha256": "5da69d9367c0308728f54c8524c6046b2262ead353e7780edbb2f7de4eed4bca"
+    },
+    "source_bundle/src/rl_reasoning_lab/environments/language_tasks.py": {
+      "bytes": 2610,
+      "sha256": "6c81677e58f29a2ed962665182b2e43b8e4b0de4f1e2c68178914f87629fb90e"
+    },
+    "source_bundle/src/rl_reasoning_lab/environments/reasoning_tasks.py": {
+      "bytes": 9877,
+      "sha256": "763a817d809429becb09fcb758c2b7125353f9ee55bf27d1efe27e65d32c9efb"
+    },
+    "source_bundle/src/rl_reasoning_lab/verifiers/__init__.py": {
+      "bytes": 1334,
+      "sha256": "72e44cade67c19629efb54baffdd7c53038aa41adcb31575333dfa6f22612f15"
+    },
+    "source_bundle/src/rl_reasoning_lab/verifiers/base.py": {
+      "bytes": 2016,
+      "sha256": "67f51ca0f9fba1b2ee853a2b05075487e3f04102ddae813ed1c0ed876ac38a4a"
+    },
+    "source_bundle/src/rl_reasoning_lab/verifiers/composite_verifiers.py": {
+      "bytes": 11311,
+      "sha256": "c6a2372554f82ef8326580a2977a2839a447bde15ab7089feb596d01b4981a7d"
+    },
+    "source_bundle/src/rl_reasoning_lab/verifiers/learned_verifier.py": {
+      "bytes": 5180,
+      "sha256": "d0188233ccb4faeeace319de3eebba82a1c43238c620ccc4dd853d2b5a5efd3c"
+    },
+    "source_bundle/src/rl_reasoning_lab/verifiers/oracle_verifier.py": {
+      "bytes": 2592,
+      "sha256": "b0cabae03ec7609ef362055ac08625f695435f6340a30cc468e789cc3ff9a2c7"
+    },
+    "source_bundle/src/rl_reasoning_lab/verifiers/proxy_verifiers.py": {
+      "bytes": 12327,
+      "sha256": "28fdd190c996c237eeb4966ffcaf35cb1fde3243378bb6259eec12a4cb10125c"
+    },
+    "source_bundle/src/rl_reasoning_lab/verifiers/trace_evaluator.py": {
+      "bytes": 6395,
+      "sha256": "9927c9ca3ab4d75db6d2a79f4b00f8d3a03bec986f2ddfbbfb36afc98da58e12"
+    }
+  },
+  "all_hashes_match": true,
+  "notebook_attached": false,
+  "gpu_jobs": 0,
+  "source_representation": "Kaggle automatically expanded source_bundle.tar.gz into source_bundle/",
+  "original_archive_available": false,
+  "uploaded_payload_bytes": 6167586609,
+  "verified_bytes": 6167829434,
+  "checkpoint_hashes_match": true,
+  "expanded_source_hashes_match": true
+}

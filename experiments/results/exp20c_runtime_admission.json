@@ -1,0 +1,54 @@
+{
+  "experiment": "EXP-020C",
+  "checked_utc": "2026-11-29T15:45:37.147139+00:00",
+  "approval_url": "https://github.com/mbzuaiciao/rl-reasoning-lab/issues/31#issuecomment-7257935063",
+  "status": "BLOCKED",
+  "reason": "Existing platform controls do not establish coverage of setup and GPU deallocation within the total 2700-second allocation budget",
+  "transfer_approved": true,
+  "allocation_cap_verified": false,
+  "controls": {
+    "cli_version": "2.2.5",
+    "timeout_option": "kernels push --timeout",
+    "request_field": "session_timeout_seconds",
+    "sdk_semantics": "Terminate kernel session after specified seconds of runtime; below global maximum",
+    "suggested_timeout_seconds": 2400,
+    "setup_coverage_documented": false,
+    "deallocation_latency_bound_documented": false
+  },
+  "official_documentation": "https://github.com/Kaggle/kaggle-cli/blob/main/docs/kernels.md",
+  "installed_source_sha256": {
+    "kaggle/api/kaggle_api_extended.py": "87fac121033a45f689803b62ae5bdfe879b094ae540a55902a46bb6cd5359b4d",
+    "kagglesdk/kernels/types/kernels_api_service.py": "a7dd65206e7fc27950385e7b163cda48a40766eb8ff7f89d7a334b9bfb151b5c"
+  },
+  "alternative": {
+    "status": "PENDING_EXPLICIT_APPROVAL",
+    "proposal": "One attended attempt using the existing 2400-second platform session timeout; manually stop the Kaggle session by 2700 seconds from submission. Accept that platform setup and deallocation latency are not guaranteed within that window.",
+    "production_seconds": 1800,
+    "smoke_seconds": 300,
+    "no_monitoring_infrastructure": true
+  },
+  "gpu_device": null,
+  "gpu_memory_bytes": null,
+  "runtime_feasibility": null,
+  "notebooks_submitted": 0,
+  "gpu_jobs_started": 0,
+  "gpu_seconds_consumed": 0,
+  "smoke_completions": 0,
+  "production_completions": 0,
+  "training_steps": 0,
+  "stage_2": false,
+  "gpu_quota": {
+    "resource": "GPU",
+    "used": "0.00h",
+    "remaining": "30.00h",
+    "total": "30.00h",
+    "refreshAt": "2026-12-05T00:00:00+00:00"
+  },
+  "local_disk_available_gib_before_transfer": 85,
+  "remote_dataset_private_verified": true,
+  "remote_checkpoint_hashes_verified": true,
+  "remote_source_hashes_verified": true,
+  "notebook_attachment_verified": false,
+  "source_freeze_sha256": "6fc8e21e4d4f4b571feef8edb4144bbfeba05de550d5b22be8160d6dfc15d160",
+  "bootstrap_layout": "Hash-verified read-only source_bundle/ tree; original archive unchanged"
+}

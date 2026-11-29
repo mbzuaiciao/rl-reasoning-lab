@@ -24,6 +24,7 @@ ADMISSION = {
     "budget_started_utc": None,
     "allocation_deadline_utc": None,
     "source_bundle_sha256": None,
+    "source_freeze_sha256": None,
 }
 
 
@@ -41,6 +42,32 @@ def extract_sources(archive, destination):
                 shutil.copyfileobj(incoming, outgoing)
 
 
+def prepare_sources(dataset, destination, receipt):
+    """Accept the original archive or Kaggle's hash-identical expanded layout."""
+    archive = dataset / "source_bundle.tar.gz"
+    if archive.is_file():
+        with archive.open("rb") as handle:
+            if hashlib.file_digest(handle, "sha256").hexdigest() != receipt["source_bundle_sha256"]:
+                raise ValueError("Source transfer hash mismatch")
+        extract_sources(archive, destination)
+        return destination
+    root = dataset / "source_bundle"
+    freeze_name = "experiments/exp20c/source_freeze.json"
+    content = (root / freeze_name).read_bytes()
+    if hashlib.sha256(content).hexdigest() != receipt["source_freeze_sha256"]:
+        raise ValueError("Expanded source manifest hash mismatch")
+    pins = json.loads(content)
+    paths = list(root.rglob("*"))
+    if any(p.is_symlink() for p in paths) or {
+        p.relative_to(root).as_posix() for p in paths if p.is_file()
+    } != {*pins, freeze_name}:
+        raise ValueError("Unexpected expanded source inventory")
+    for name, expected in pins.items():
+        if hashlib.sha256((root / name).read_bytes()).hexdigest() != expected:
+            raise ValueError(f"Expanded source hash mismatch: {name}")
+    return root
+
+
 def main():
     if not all(
         ADMISSION.get(k) is True
@@ -48,12 +75,7 @@ def main():
     ):
         raise RuntimeError("EXP-020C is blocked: transfer and allocation-cap admission pending")
     dataset = Path("/kaggle/input/exp20c-smollm3-a07cc9a")
-    archive = dataset / "source_bundle.tar.gz"
-    with archive.open("rb") as handle:
-        if hashlib.file_digest(handle, "sha256").hexdigest() != ADMISSION["source_bundle_sha256"]:
-            raise ValueError("Source transfer hash mismatch")
-    root = Path("/kaggle/working/exp20c-source")
-    extract_sources(archive, root)
+    root = prepare_sources(dataset, Path("/kaggle/working/exp20c-source"), ADMISSION)
     sys.path[:0] = [str(root / "src"), str(root / "experiments")]
     receipt = Path("/kaggle/working/exp20c-admission.json")
     receipt.write_text(json.dumps(ADMISSION, indent=2) + "\n")

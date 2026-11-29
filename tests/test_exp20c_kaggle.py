@@ -132,3 +132,26 @@ def test_prepared_metadata_has_no_network_or_alternate_device():
     assert metadata["machine_shape"] == "NvidiaTeslaT4"
     assert metadata["model_sources"] == []
     assert metadata["dataset_sources"] == ["chingchao/exp20c-smollm3-a07cc9a"]
+
+
+@pytest.mark.parametrize("mutation", [None, "source", "manifest", "extra", "symlink"])
+def test_kaggle_expanded_sources_require_exact_pinned_contents(tmp_path, mutation):
+    launcher = load_launcher()
+    expanded = tmp_path / "source_bundle"
+    launcher.extract_sources(run.DIRECTORY / "source_bundle.tar.gz", expanded)
+    freeze = expanded / "experiments/exp20c/source_freeze.json"
+    evidence = dict(source_freeze_sha256=run.old.digest(freeze))
+    if mutation == "source":
+        (expanded / "experiments/exp20c_kaggle.py").write_text("changed")
+    elif mutation == "manifest":
+        freeze.write_text("{}")
+    elif mutation == "extra":
+        (expanded / "extra.py").write_text("unapproved")
+    elif mutation == "symlink":
+        (expanded / "alias.py").symlink_to(freeze)
+    if mutation:
+        with pytest.raises(ValueError, match="source"):
+            launcher.prepare_sources(tmp_path, tmp_path / "unused", evidence)
+    else:
+        assert launcher.prepare_sources(tmp_path, tmp_path / "unused", evidence) == expanded
+    assert not (tmp_path / "unused").exists()

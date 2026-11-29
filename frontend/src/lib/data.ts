@@ -101,8 +101,8 @@ export const TUTORIALS_METADATA: TutorialMeta[] = [
 export const DOCS_METADATA: DocMeta[] = [
   {
     slug: 'exp20c_report',
-    title: 'EXP-020C: Prepared Kaggle GPU Pilot',
-    subtitle: 'Verified quota and local checkpoint; transfer and allocation-cap admission pending',
+    title: 'EXP-020C: Private Transfer Verified',
+    subtitle: 'Private checkpoint and frozen sources verified; blocked at total allocation-cap admission',
     category: 'audit',
     readingTimeMinutes: 4,
     filePath: 'docs/exp20c_report.md'
