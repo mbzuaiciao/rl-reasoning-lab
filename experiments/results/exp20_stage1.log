@@ -1,0 +1,5 @@
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:03<00:03,  3.11s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:04<00:00,  1.95s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:04<00:00,  2.12s/it]
+`generation_config` default values have been modified to match model-specific defaults: {'use_cache': False}. If this is not desired, please set these values explicitly.
+d2-01: 8/8 completed
+d2-02: 8/8 completed
+{"status": "INCONCLUSIVE", "stop_reason": "TimeoutError: Frozen 1,800-second model-load + sampling deadline reached", "attempted_slots": 20, "elapsed_seconds": 1800.0121521670371}

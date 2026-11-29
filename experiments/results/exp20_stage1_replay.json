@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "rows": 19,
+  "gate": "INCONCLUSIVE",
+  "raw_sha256": "0e21a9b43466cd39b3e01b42a2d462a5d72f9f5569e5d1dbe517da1873b1e350",
+  "inference_calls": 0,
+  "original_preflight_commit": "e4bcdd7bea192b6bef0500031ee617b5083f5d98",
+  "original_artifact_manifest_verified_against_commit": {
+    "docs/exp20_reward_protocol.md": "de3b345eb5a2d8801508ad18cb0cbc2c8626b770c2270fd813e478ed577553b2",
+    "docs/exp20_reward_report.md": "67b377268a4758e4b6a31995776efed56b231a49216bcd462f12cdff76a67423",
+    "experiments/exp20/graphs.json": "77a7aca7cf872a7044d97229320d4b35567aba3a4d0efc7395f4401aa3456944",
+    "experiments/exp20/freeze.json": "bd48dda94b9c143e62fe7e894fbebe1ed9939404c02a515fa437257c3cff8efb",
+    "experiments/exp20_reward_feasibility.py": "677c892d23d38352364e6b38df67dd71a0ad2dc260f350be59d98959cd119187",
+    "experiments/results/exp20_reward_feasibility.json": "6300fc518449602fe47e9daa6b962fae64befe8651aa08246c9218a44cd6e14e",
+    "tests/test_exp20_reward_feasibility.py": "31c219d2f544a6c661287fc04e8bafcdf5dc21df4bd47f351c01e92b3637baee",
+    "frontend/src/components/Exp20Status.astro": "c633ab1197e7bae9b6537558dc9d3d13f3eeba3b3ce1e1733d22236d5c2b61e5",
+    "frontend/src/lib/data.ts": "23f8503da5d9c30abe04b7291eba10dbf771a226b9057ed955bf25774aa1dd12",
+    "frontend/src/pages/docs/[slug].astro": "37f6ce65f308d015c62057c06db86ada7d32f2a1ef9f81883be59070c9832e01",
+    "frontend/tests/frontend.test.ts": "21d0e50b240fc00642f5da53672ec79625c3c303c5ddb7ea8d25d53b91549115",
+    "README.md": "886d1953fd8d685d9d42174868001e65bf473248a0fd4540217dd490cff71875"
+  },
+  "observed_runtime_resolution_sha256": "8b27a9475f41a0429907b30dfd20f3b31774924493366ae8724853533426faeb",
+  "original_blocked_json_unchanged": true
+}
