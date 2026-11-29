@@ -100,6 +100,14 @@ export const TUTORIALS_METADATA: TutorialMeta[] = [
 
 export const DOCS_METADATA: DocMeta[] = [
   {
+    slug: 'exp20_reward_report',
+    title: 'EXP-020: GRPO Reward-Signal Feasibility',
+    subtitle: 'Stage 1 blocked preflight, checkpoint inventory and development-only protocol',
+    category: 'audit',
+    readingTimeMinutes: 4,
+    filePath: 'docs/exp20_reward_report.md'
+  },
+  {
     slug: 'research_summary',
     title: 'Executive Research Summary',
     subtitle: 'Core findings, non-obvious dynamics, null results, and operational boundaries',

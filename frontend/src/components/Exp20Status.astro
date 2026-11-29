@@ -1,0 +1,30 @@
+---
+import result from '../../../experiments/results/exp20_reward_feasibility.json';
+const summary = result.summary;
+---
+<section class="exp20-status mb-10 p-5 sm:p-7 rounded-2xl" aria-labelledby="exp20-gate">
+  <p class="text-xs font-semibold uppercase tracking-wider mb-2">EXP-020 · Stage 1</p>
+  <h2 id="exp20-gate" class="text-xl sm:text-2xl font-bold tracking-tight mb-4">
+    Gate status: {summary.status}
+  </h2>
+  <p class="text-sm leading-relaxed mb-5">{result.reason}</p>
+  <dl class="grid grid-cols-1 sm:grid-cols-3 gap-5 mb-6 text-sm">
+    <div><dt>Completed groups</dt><dd class="font-semibold mt-1">{summary.completed_groups}/{summary.planned_groups}</dd></div>
+    <div><dt>Completions</dt><dd class="font-semibold mt-1">{summary.completed_completions}/{summary.planned_completions}</dd></div>
+    <div><dt>Mixed-reward groups</dt><dd class="font-semibold mt-1">{summary.mixed_groups ?? 'Not sampled'}</dd></div>
+  </dl>
+  <div class="overflow-x-auto">
+    <table class="w-full text-left text-sm">
+      <caption class="text-left font-semibold mb-3">Development difficulty breakdown</caption>
+      <thead><tr><th scope="col">Shortest depth</th><th scope="col">Complete groups</th><th scope="col">Mixed groups</th></tr></thead>
+      <tbody>{summary.difficulty.map(band => (
+        <tr><th scope="row">{band.depth}</th><td>{band.completed_groups}/{band.planned_groups}</td><td>{band.mixed_groups ?? 'Not sampled'}</td></tr>
+      ))}</tbody>
+    </table>
+  </div>
+  <p class="mt-5 text-sm leading-relaxed">No success, parseability or reward-variance estimates are available. GPU feasibility and RL efficacy remain unmeasured. No training or Stage 2 work was performed.</p>
+</section>
+<style>
+  .exp20-status { background: var(--bg-surface-elevated); color: var(--text-primary); border: 1px solid var(--border-medium); }
+  th, td { padding: 0.65rem 0.75rem 0.65rem 0; border-bottom: 1px solid var(--border-medium); }
+</style>
