@@ -1,0 +1,22 @@
+[{"stream_name":"stderr","time":1.237818301,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":1.238476757,"data":"  File \"/kaggle/src/script.py\", line 132, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":1.238486481,"data":"    main()\n"}
+,{"stream_name":"stderr","time":1.238490084,"data":"    ~~~~^^\n"}
+,{"stream_name":"stderr","time":1.238493425,"data":"  File \"/kaggle/src/script.py\", line 120, in main\n"}
+,{"stream_name":"stderr","time":1.238496839,"data":"    root = prepare_sources(dataset, Path(\"/kaggle/working/exp20c-source\"), ADMISSION)\n"}
+,{"stream_name":"stderr","time":1.238500375,"data":"  File \"/kaggle/src/script.py\", line 66, in prepare_sources\n"}
+,{"stream_name":"stderr","time":1.23850426,"data":"    content = (root / freeze_name).read_bytes()\n"}
+,{"stream_name":"stderr","time":1.238514182,"data":"  File \"/usr/lib/python3.13/pathlib/_abc.py\", line 625, in read_bytes\n"}
+,{"stream_name":"stderr","time":1.238516849,"data":"    with self.open(mode='rb') as f:\n"}
+,{"stream_name":"stderr","time":1.23851942,"data":"         ~~~~~~~~~^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":1.238521662,"data":"  File \"/usr/lib/python3.13/pathlib/_local.py\", line 537, in open\n"}
+,{"stream_name":"stderr","time":1.238523985,"data":"    return io.open(self, mode, buffering, encoding, errors, newline)\n"}
+,{"stream_name":"stderr","time":1.238526324,"data":"           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":1.238528655,"data":"FileNotFoundError: [Errno 2] No such file or directory: '/kaggle/input/exp20c-smollm3-a07cc9a/source_bundle/experiments/exp20c/source_freeze.json'\n"}
+,{"stream_name":"stderr","time":3.755566975,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":3.755594672,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":4.084316325,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":4.084342357,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":6.107744779,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":7.123628776,"data":"[NbConvertApp] Writing 295992 bytes to __results__.html\n"}
+]

@@ -1,0 +1,17 @@
+{
+  "experiment": "EXP-020C-approved-retry",
+  "observed_utc": "2026-11-29T18:42:54.407884+00:00",
+  "version": 2,
+  "kernel_id": 148353790,
+  "kernel_session_id": 375871268,
+  "identity_source": "Chrome current EXP-020C Edit link /edit/run/375871268 after version 2 accepted; UI Running for 4.7s",
+  "source_sha256": "69a0b1561c83f62841e6052a5c9f9b186d886a6796c59050409dff425834651a",
+  "source_identical": true,
+  "private": true,
+  "machine_shape": "NvidiaTeslaT4",
+  "internet_enabled": false,
+  "status": "ERROR",
+  "gpu_used_seconds": 7.82,
+  "gpu_reserved_seconds": 0.0,
+  "cancellation_ready": true
+}

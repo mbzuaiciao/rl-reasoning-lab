@@ -101,8 +101,8 @@ export const TUTORIALS_METADATA: TutorialMeta[] = [
 export const DOCS_METADATA: DocMeta[] = [
   {
     slug: 'exp20c_report',
-    title: 'EXP-020C: Queued and Canceled',
-    subtitle: 'Canceled without inference; zero GPU quota consumed; manual-stop deadline missed',
+    title: 'EXP-020C: Retry Blocked at Bootstrap',
+    subtitle: 'Approved retry ended in ERROR before model loading; 7.82 GPU-seconds consumed',
     category: 'audit',
     readingTimeMinutes: 4,
     filePath: 'docs/exp20c_report.md'
