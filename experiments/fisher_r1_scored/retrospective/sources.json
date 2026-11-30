@@ -1,0 +1,17 @@
+{
+  "base_commit": "78ffd8e13e67380783fa8a9f40d2182fc73cf4c0",
+  "rule_commit": "b3d79bf",
+  "sources_sha256": {
+    "rules": "d463fdba72c39cec97a4a1ad406b08d9a503212e92018537ebb14c793da9a4b7",
+    "PR42_records": "0b47599491c17aae83f851beb7f0245637ee0a2757b928d622945bf160dab481",
+    "PR42_analysis": "a0ad91e60d10e03b19df34d5152ebdabe8ce6e82879ff60b001e26cb7443f855",
+    "trajectories": "8445fce770994a0ecb768b39dc1e1bde00cb89635a6a34373bffc262bffc57f9",
+    "first_review": "42f1c7ec86dcdc89c2dd7fc428b1851fc24a805c429d7719021cea2b76083518",
+    "numerical_sidecar": "cca3af51304ef3599644fc8b44c0133606633d7e5322d68a52c9d2297580cf2f",
+    "investigator_lock": "c81ca352e252d5b7e21be3e86c9c1608f4ea99c485200ee166089ac2bedb990e"
+  },
+  "classification_sha256": "516fb88cd0f9594a3dc6530d78a91e43a24f348622cf4870689c19b8c628634d",
+  "source_archive_published": false,
+  "publication_scope": "Compact derived classifications and aggregates only; no bulk archive export.",
+  "new_reference_calculations": false
+}

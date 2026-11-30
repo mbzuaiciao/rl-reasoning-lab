@@ -1,0 +1,25 @@
+{
+  "version": "fisher-r1-retrospective-issue43-1.0.0",
+  "date": "2026-11-30",
+  "timezone": "America/Los_Angeles",
+  "base_commit": "78ffd8e13e67380783fa8a9f40d2182fc73cf4c0",
+  "rule_commit": "b3d79bf3b8239c6a67e21d94a9d82b0b8192493e",
+  "rules_fixed_before_new_outcomes": true,
+  "post_unblinding_exploratory": true,
+  "single_hypothetical_sensitivity": true,
+  "original_scores_judgments_contract_unchanged": true,
+  "source_archive_exported": false,
+  "files": {
+    "docs/fisher_r1_adjudicated_synthesis.md": "a9c2d65e1e5e5573978f8382dcfac9b39980fc02a825c78f466e66c1cc9411c3",
+    "docs/fisher_r1_reporting_retrospective.md": "b4581993b2615fb309d8e98f4457585ef08438206c3883a3999219b7980839c6",
+    "experiments/fisher_r1_scored/retrospective/classifications.jsonl": "516fb88cd0f9594a3dc6530d78a91e43a24f348622cf4870689c19b8c628634d",
+    "experiments/fisher_r1_scored/retrospective/response-measures.csv": "88426e2084d26c4eb32413cec5170262030e475acb3589d5b8cf1f61f929eeec",
+    "experiments/fisher_r1_scored/retrospective/results.json": "68bc5eacf3c0d315f14e5650baf81baa7d2f7839948e0eeaa4bcaa3ca2c61ab3",
+    "experiments/fisher_r1_scored/retrospective/rules.md": "d463fdba72c39cec97a4a1ad406b08d9a503212e92018537ebb14c793da9a4b7",
+    "experiments/fisher_r1_scored/retrospective/sources.json": "a648ee349b635eab1c9c4324e131b1b22bc420e6237a65a60072d99fa7623a9e",
+    "experiments/fisher_r1_scored/retrospective/validation.json": "f773db42466b2eb2bd9ac7442dba2bbf623285368dfc1111010c3023ceb80027",
+    "experiments/fisher_r1_scored/retrospective_analysis.py": "8abb8f5d015cdea9c3619e4f58427954b12847a7d2db0624ba345cada2725a0a",
+    "tests/test_fisher_r1_retrospective.py": "03b1b0a65b9bb8d51ebdf59ef3f9f37946c6e480f54cc53e731b76074e7406cb",
+    ".gitattributes": "acea80307ed53988e3437a08ecac47d5b041310274ef78b229bdd510ebadb783"
+  }
+}
