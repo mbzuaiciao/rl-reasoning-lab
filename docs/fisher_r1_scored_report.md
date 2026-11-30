@@ -105,3 +105,7 @@ Inference has stopped permanently for this authorization. No tuning, reruns, ext
 [Evidence README](https://github.com/mbzuaiciao/rl-reasoning-lab/blob/main/experiments/fisher_r1_scored/README.md) describes retained private raw outputs, compact trajectories, input staging, submitted code, manifests and review files. Recompute offline with the already-saved receipt: `python -m experiments.fisher_r1_scored.analyze --receipt /path/to/private-results/scored-receipt.json`. This command never submits jobs or executes model-generated code. Original reference evidence can be reused only after proving the chosen procedure/parameterization matches; otherwise follow v2's independent verification recipes, keeping unavailable/unlisted rulings pending.
 
 Checks: bank/contract integrity; 22 focused packaging/v2 tests; Astro type check, frontend tests and production build. No dataset regeneration or new inference is required to reproduce the arithmetic.
+
+## Subsequent locked-review analysis
+
+The original operational and canonical findings above are preserved. Investigator adjudication and authorized unblinding now support a separate [locked-review synthesis](fisher_r1_adjudicated_synthesis.md). Its partial-identification bounds are supplementary; 51 substantive adjudications remain pending and the completed full-bank primary result remains unavailable.

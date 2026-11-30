@@ -1,0 +1,29 @@
+{
+  "version": "fisher-locked-review-analysis-1.0.0",
+  "date": "2026-11-30",
+  "timezone": "America/Los_Angeles",
+  "purpose": "Authorized offline synthesis and supplementary partial identification; completed primary unavailable",
+  "parent_experiment_commit": "28067528e2e2d1d6a760328cae5d0fd79c52727e",
+  "original_release_manifest_sha256": "fbd98962defac8aacfe81631941c2aa9c2b62fa18b08b2807f3671082fbd9ef7",
+  "judgment_lock_sha256": "c81ca352e252d5b7e21be3e86c9c1608f4ea99c485200ee166089ac2bedb990e",
+  "files": {
+    ".gitattributes": "c1dcdaa5fbdc5ae57fbbe226fc2d977f8e2da4e10a848071038c33b7cfb165f4",
+    "docs/fisher_r1_adjudicated_synthesis.md": "67575437c2e215109fc62a9b70c4205fa749abeb4b38b5a29c4132423e6730a4",
+    "docs/fisher_r1_scored_report.md": "8d6a159a0a515492435ded027bfc13395ad04353f385510e0cd1a2c426dd09cc",
+    "docs/research_summary.md": "b397102b6beac40024526a2b0396f91331cb674a39f9411a34113683bcbbf360",
+    "experiments/fisher_r1_scored/adjudicated/README.md": "ec8ac429bcaa59ad165c0f984a66cf044b760d410811293717582d672da32b7a",
+    "experiments/fisher_r1_scored/adjudicated/analysis.json": "a0ad91e60d10e03b19df34d5152ebdabe8ce6e82879ff60b001e26cb7443f855",
+    "experiments/fisher_r1_scored/adjudicated/authorization.json": "aa942d02ad1ff035f38775c1a27878cb4b7aafc3fa718e7bb8f5c3b81644a168",
+    "experiments/fisher_r1_scored/adjudicated/unblinded-records.jsonl": "0b47599491c17aae83f851beb7f0245637ee0a2757b928d622945bf160dab481",
+    "experiments/fisher_r1_scored/adjudicated/validation.json": "d9400ba9db73ebb2bb00ea95a1a716a2ebc998ec975e2157fa758c2afc187ec2",
+    "experiments/fisher_r1_scored/adjudicated_analysis.py": "4075123dbb413684dbe2e4cd4c0b4be789113409b4f6bfa950d41f129fb8b1d7",
+    "frontend/src/components/FisherStatus.astro": "7b0617e4f8ed0f3bcbbb08b6fc7672764f9d5b9136cfad6aea94d1b7089201b5",
+    "frontend/src/lib/data.ts": "f3f13515d2a17056e46fbf3c6064df60240def3b62e8446a8447f55d42d9c179",
+    "frontend/tests/frontend.test.ts": "226d3c92e04f946820a499c9bf70dfb364e1b49b9dd227c2f9d519d66682b61f",
+    "tests/test_fisher_r1_adjudicated.py": "d2d485315e0739ccd294da25196b765ffb82c982c655d7165e54087cde8a168b"
+  },
+  "original_bank_contract_judgments_modified": false,
+  "private_key_file_included": false,
+  "publication_scope": "15 analysis/publication files; no bulk review packets or detailed adjudication archive.",
+  "retained_archive_commit_local_only": "e6f8f26"
+}
