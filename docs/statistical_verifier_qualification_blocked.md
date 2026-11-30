@@ -1,5 +1,7 @@
 # Statistical verifier qualification: contract review blocked
 
+**Historical checkpoint:** the investigator subsequently approved the proposed separation and clarified truncation in this chat. See the [qualification report](statistical_verifier_qualification.md) and versioned contract for the approval and completed CPU qualification. The original blocked findings below describe the earlier state.
+
 November 30, 2026 · [Issue #47](https://github.com/mbzuaiciao/rl-reasoning-lab/issues/47) · Base `8289099` (merged PR #46).
 
 **BLOCKED before implementation.** The [design memo](outcome_rl_evidence_design.md#minimal-task-and-verifier-contract) leaves a consequential ambiguity about whether complete-format violations also invalidate the primary evidence endpoint E. No scoring policy was selected, no verifier or executable tests were implemented, and no R qualification was performed. This report requests investigator resolution, not a qualification pass or permission for model work.

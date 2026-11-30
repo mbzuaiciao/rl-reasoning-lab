@@ -1,0 +1,337 @@
+{
+  "description": "Thirteen fixed hand-constructed raw-data fixtures, no random generation or production bank. Displayed summaries are finite decimals; 1e-8 absolute gate checks correspondence to R raw-data summaries.",
+  "fixtures": [
+    {
+      "id": "hand_zero",
+      "x": [
+        -0.7071067811865476,
+        0.7071067811865476
+      ],
+      "y": [
+        -0.7071067811865476,
+        0.7071067811865476
+      ],
+      "summary": {
+        "design": "independent_gaussian_equal_variance",
+        "nx": 2,
+        "ny": 2,
+        "mean_x": 0.0,
+        "mean_y": 0.0,
+        "sd_x": 1.0,
+        "sd_y": 1.0
+      }
+    },
+    {
+      "id": "hand_df2",
+      "x": [
+        1.2928932188134525,
+        2.7071067811865475
+      ],
+      "y": [
+        -0.7071067811865476,
+        0.7071067811865476
+      ],
+      "summary": {
+        "design": "independent_gaussian_equal_variance",
+        "nx": 2,
+        "ny": 2,
+        "mean_x": 2.0,
+        "mean_y": 0.0,
+        "sd_x": 1.0,
+        "sd_y": 1.0
+      }
+    },
+    {
+      "id": "pooled_positive",
+      "x": [
+        2.0,
+        3.0,
+        4.0
+      ],
+      "y": [
+        -1.0,
+        0.0,
+        1.0
+      ],
+      "summary": {
+        "design": "independent_gaussian_equal_variance",
+        "nx": 3,
+        "ny": 3,
+        "mean_x": 3.0,
+        "mean_y": 0.0,
+        "sd_x": 1.0,
+        "sd_y": 1.0
+      }
+    },
+    {
+      "id": "pooled_negative",
+      "x": [
+        -4.0,
+        -3.0,
+        -2.0
+      ],
+      "y": [
+        -1.0,
+        0.0,
+        1.0
+      ],
+      "summary": {
+        "design": "independent_gaussian_equal_variance",
+        "nx": 3,
+        "ny": 3,
+        "mean_x": -3.0,
+        "mean_y": 0.0,
+        "sd_x": 1.0,
+        "sd_y": 1.0
+      }
+    },
+    {
+      "id": "pooled_unequal_n_sd",
+      "x": [
+        -3.0,
+        -1.0,
+        1.0,
+        3.0
+      ],
+      "y": [
+        -1.0,
+        0.0,
+        1.0
+      ],
+      "summary": {
+        "design": "independent_gaussian_equal_variance",
+        "nx": 4,
+        "ny": 3,
+        "mean_x": 0.0,
+        "mean_y": 0.0,
+        "sd_x": 2.581988897471611,
+        "sd_y": 1.0
+      }
+    },
+    {
+      "id": "pooled_scaled_offset",
+      "x": [
+        98.9,
+        99.1,
+        99.3,
+        99.5,
+        99.7,
+        99.9,
+        100.1,
+        100.3,
+        100.5,
+        100.7,
+        100.9,
+        101.1
+      ],
+      "y": [
+        97.35,
+        97.65,
+        97.95,
+        98.25,
+        98.55,
+        98.85,
+        99.15,
+        99.45,
+        99.75,
+        100.05,
+        100.35,
+        100.65
+      ],
+      "summary": {
+        "design": "independent_gaussian_equal_variance",
+        "nx": 12,
+        "ny": 12,
+        "mean_x": 100.0,
+        "mean_y": 99.0,
+        "sd_x": 0.7211102550927977,
+        "sd_y": 1.0816653826391969
+      }
+    },
+    {
+      "id": "paired_zero",
+      "x": [
+        -1.0,
+        -1.0,
+        1.0,
+        1.0
+      ],
+      "y": [
+        -1.0,
+        1.0,
+        -1.0,
+        1.0
+      ],
+      "summary": {
+        "design": "paired_gaussian",
+        "nx": 4,
+        "ny": 4,
+        "mean_x": 0.0,
+        "mean_y": 0.0,
+        "sd_x": 1.1547005383792515,
+        "sd_y": 1.1547005383792515,
+        "rho": 0.0
+      }
+    },
+    {
+      "id": "paired_covariance_reject",
+      "x": [
+        -1.0,
+        -1.0,
+        1.0,
+        1.0
+      ],
+      "y": [
+        -1.5,
+        -1.2999999999999998,
+        0.30000000000000004,
+        0.5
+      ],
+      "summary": {
+        "design": "paired_gaussian",
+        "nx": 4,
+        "ny": 4,
+        "mean_x": 0.0,
+        "mean_y": -0.5,
+        "sd_x": 1.1547005383792515,
+        "sd_y": 1.0456258094238748,
+        "rho": 0.9938837346736188
+      }
+    },
+    {
+      "id": "paired_covariance_negative",
+      "x": [
+        -1.0,
+        -1.0,
+        1.0,
+        1.0
+      ],
+      "y": [
+        -0.5,
+        -0.30000000000000004,
+        1.2999999999999998,
+        1.5
+      ],
+      "summary": {
+        "design": "paired_gaussian",
+        "nx": 4,
+        "ny": 4,
+        "mean_x": 0.0,
+        "mean_y": 0.49999999999999994,
+        "sd_x": 1.1547005383792515,
+        "sd_y": 1.0456258094238748,
+        "rho": 0.9938837346736188
+      }
+    },
+    {
+      "id": "paired_negative_correlation",
+      "x": [
+        -1.0,
+        -1.0,
+        1.0,
+        1.0
+      ],
+      "y": [
+        -0.09999999999999998,
+        0.9,
+        -1.1,
+        -0.09999999999999998
+      ],
+      "summary": {
+        "design": "paired_gaussian",
+        "nx": 4,
+        "ny": 4,
+        "mean_x": 0.0,
+        "mean_y": -0.1,
+        "sd_x": 1.1547005383792515,
+        "sd_y": 0.816496580927726,
+        "rho": -0.7071067811865475
+      }
+    },
+    {
+      "id": "paired_scaled_offset",
+      "x": [
+        49.45,
+        49.55,
+        49.65,
+        49.75,
+        49.85,
+        49.95,
+        50.05,
+        50.15,
+        50.25,
+        50.35,
+        50.45,
+        50.55
+      ],
+      "y": [
+        49.74,
+        49.86000000000001,
+        49.9,
+        50.02,
+        50.06,
+        50.18000000000001,
+        50.22,
+        50.34,
+        50.38,
+        50.50000000000001,
+        50.54,
+        50.660000000000004
+      ],
+      "summary": {
+        "design": "paired_gaussian",
+        "nx": 12,
+        "ny": 12,
+        "mean_x": 50.0,
+        "mean_y": 50.199999999999996,
+        "sd_x": 0.36055512754639885,
+        "sd_y": 0.2922016738176192,
+        "rho": 0.9974951055653395
+      }
+    },
+    {
+      "id": "alpha_below",
+      "x": [
+        1.266959531445083,
+        2.266959531445083,
+        3.266959531445083
+      ],
+      "y": [
+        -1.0,
+        0.0,
+        1.0
+      ],
+      "summary": {
+        "design": "independent_gaussian_equal_variance",
+        "nx": 3,
+        "ny": 3,
+        "mean_x": 2.266959531445083,
+        "mean_y": 0.0,
+        "sd_x": 1.0,
+        "sd_y": 1.0
+      }
+    },
+    {
+      "id": "alpha_above",
+      "x": [
+        1.266956339613663,
+        2.266956339613663,
+        3.266956339613663
+      ],
+      "y": [
+        -1.0,
+        0.0,
+        1.0
+      ],
+      "summary": {
+        "design": "independent_gaussian_equal_variance",
+        "nx": 3,
+        "ny": 3,
+        "mean_x": 2.266956339613663,
+        "mean_y": 0.0,
+        "sd_x": 1.0,
+        "sd_y": 1.0
+      }
+    }
+  ]
+}
