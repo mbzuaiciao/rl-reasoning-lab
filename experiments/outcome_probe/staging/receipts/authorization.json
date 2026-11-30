@@ -1,0 +1,18 @@
+{
+  "date": "2026-11-30",
+  "approval_source": "Explicit investigator instruction in this chat",
+  "approved": [
+    "budget amendment to 2 device-GPU-hours",
+    "CPython 3.11.14",
+    "pinned dependencies and CPU-only resolution/installation/import/tokenizer/provenance checks",
+    "hosted checkpoint verification; exact nine-file pinned fallback if needed",
+    "18 GiB working and 6 GiB download-tree bounds"
+  ],
+  "not_authorized": [
+    "GPU allocation",
+    "model inference",
+    "training/optimizer updates",
+    "paid compute"
+  ],
+  "original_freeze_sha256": "4e1e92f2cb8b1b0994cf9c0e588b8265e1d075f5ff9e8fb925a281d38f02ccd7"
+}

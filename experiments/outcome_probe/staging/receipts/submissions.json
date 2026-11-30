@@ -1,0 +1,20 @@
+[
+  {
+    "phase": "checkpoint",
+    "notebook": "https://www.kaggle.com/code/chingchao/outcome-probe-cpu-checkpoint-verification",
+    "version": 1,
+    "source_sha256": "bb5e8612cd600ab3542c3814c29b4ae3cf9bad0f0c081010dcacf75cae8091d2",
+    "cpu_only_verified": true,
+    "docker_image": "gcr.io/kaggle-images/python@sha256:7de5e1496c568335455c8bb1f86f5c36f0591e87e92e9aa9f0eefcd07f227c66",
+    "platform_timeout_seconds": 1800
+  },
+  {
+    "phase": "environment",
+    "notebook": "https://www.kaggle.com/code/chingchao/outcome-probe-cpu-environment-staging",
+    "version": 1,
+    "source_sha256": "b867df9be7d93a2cdfdfb7d6add258469b3815aef0b583545a77611f59d2791d",
+    "cpu_only_verified": true,
+    "docker_image": "gcr.io/kaggle-images/python@sha256:7de5e1496c568335455c8bb1f86f5c36f0591e87e92e9aa9f0eefcd07f227c66",
+    "platform_timeout_seconds": 3600
+  }
+]
