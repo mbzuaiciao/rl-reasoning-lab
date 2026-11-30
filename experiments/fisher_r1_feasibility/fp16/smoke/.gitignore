@@ -1,0 +1,3 @@
+# Preserve the original locally; private Kaggle output and summary pin its digest.
+# The review copy trajectory-records.json retains all outputs without repeated prompts.
+/smoke-receipt.json

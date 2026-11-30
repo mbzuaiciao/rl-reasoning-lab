@@ -1,0 +1,18 @@
+{
+  "id": "chingchao/fisher-r1-fp16-unscored-smoke",
+  "title": "Fisher R1 FP16 Unscored Smoke",
+  "code_file": "run.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": false,
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": [
+    "chingchao/fisher-r1-fp16-stage-fisher",
+    "chingchao/fisher-r1-fp16-stage-qwen",
+    "chingchao/fisher-r1-fp16-development-inputs"
+  ],
+  "model_sources": []
+}

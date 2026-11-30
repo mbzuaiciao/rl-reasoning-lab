@@ -1,0 +1,10 @@
+{
+  "purpose": "Install pinned official backend and test import/FP16 primitive only; no model weights, model outputs or benchmark tasks. Internet enabled solely for package installation, not model/R-agent execution.",
+  "vllm_version": "0.26.0",
+  "platform_timeout_seconds": 600,
+  "controller_stop_after_seconds": 720,
+  "files": {
+    "backend_probe.py": "f5960c246b388e308ecd869f668408cbb8a63cbd941bceecf4fe83bba17b22b1",
+    "kernel-metadata.json": "7939bfbc788deb0bfd8cc8804b910b69f6cfc109407a87ff6e457764c1a901cb"
+  }
+}

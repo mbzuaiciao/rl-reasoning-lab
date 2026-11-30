@@ -1,0 +1,13 @@
+{
+  "submitted_utc": "2026-11-30T01:22:16.993013+00:00",
+  "submitted_epoch": 1796001736.9944232,
+  "gpu_requested": false,
+  "timeout_seconds": 300,
+  "response": {
+    "ref": "/code/chingchao/fisher-r1-fp16-development-inputs",
+    "url": "https://www.kaggle.com/code/chingchao/fisher-r1-fp16-development-inputs",
+    "version_number": 1,
+    "error": "",
+    "kernel_id": 148438206
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "submitted_utc": "2026-11-30T01:09:27.976770+00:00",
+  "submitted_epoch": 1796000967.97722,
+  "gpu_count_charged": 2,
+  "timeout_seconds": 300,
+  "controller_stop_after_seconds": 600,
+  "prelaunch_active_events": 0,
+  "quota_before": {
+    "used_seconds": 7.82,
+    "reserved_seconds": 0.0,
+    "total_seconds": 108000.0,
+    "paid_scaling_enabled": false
+  },
+  "source_sha256": "db0a7ea3b7cbaf359e8a999714bb26b7e4dc2ec7357564f07ed9c29396dcce90",
+  "response": {
+    "ref": "/code/chingchao/fisher-r1-fp16-runtime-preflight",
+    "url": "https://www.kaggle.com/code/chingchao/fisher-r1-fp16-runtime-preflight",
+    "version_number": 1,
+    "error": "",
+    "kernel_id": 148436444
+  },
+  "accepted_utc": "2026-11-30T01:09:29.280711+00:00"
+}

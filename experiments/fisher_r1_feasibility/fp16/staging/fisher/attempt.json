@@ -1,0 +1,14 @@
+{
+  "submitted_utc": "2026-11-30T01:17:41.245283+00:00",
+  "submitted_epoch": 1796001461.245945,
+  "gpu_requested": false,
+  "timeout_seconds": 1800,
+  "response": {
+    "ref": "/code/chingchao/fisher-r1-fp16-stage-fisher",
+    "url": "https://www.kaggle.com/code/chingchao/fisher-r1-fp16-stage-fisher",
+    "version_number": 1,
+    "error": "",
+    "kernel_id": 148437584
+  },
+  "accepted_utc": "2026-11-30T01:17:42.500954+00:00"
+}

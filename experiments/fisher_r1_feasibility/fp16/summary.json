@@ -1,0 +1,97 @@
+{
+  "status": "SMOKE_COMPLETE_UNSCORED",
+  "scope": "Operational evidence only; no statistical validity scores or benchmark conclusions.",
+  "raw_receipt_sha256": "8c7fc4895cc058b0d484f818bf45620be0e05abb1ecb42a324af44f78f8f444e",
+  "private_notebook": "https://www.kaggle.com/code/chingchao/fisher-r1-fp16-unscored-smoke",
+  "private_raw_filename": "smoke-receipt.json",
+  "models": [
+    {
+      "model": "qwen",
+      "trajectories": 4,
+      "final_reports": 4,
+      "parse_successes": 4,
+      "generated_tokens": 1921,
+      "prefill_tokens": 8236,
+      "load_warmup_seconds": 147.12732337399996,
+      "trajectory_wall_seconds": 116.97125316999984,
+      "mean_trajectory_seconds": 29.24281329249996,
+      "max_trajectory_seconds": 37.64314054499994,
+      "max_prompt_tokens": 1248,
+      "max_prompt_plus_completion_tokens": 1546,
+      "api_wall_seconds": 114.82977049800002,
+      "output_tokens_per_api_second": 16.729111202338057,
+      "output_tokens_per_trajectory_second": 16.422838500397358,
+      "r_calls": 5,
+      "r_errors": 1,
+      "r_wall_seconds": 0.09447922599997582,
+      "r_nonfinite_text_flags": 0
+    },
+    {
+      "model": "fisher",
+      "trajectories": 4,
+      "final_reports": 4,
+      "parse_successes": 4,
+      "generated_tokens": 4784,
+      "prefill_tokens": 27529,
+      "load_warmup_seconds": 148.09387910200007,
+      "trajectory_wall_seconds": 289.4044973319999,
+      "mean_trajectory_seconds": 72.35112433299997,
+      "max_trajectory_seconds": 90.59873089200005,
+      "max_prompt_tokens": 2594,
+      "max_prompt_plus_completion_tokens": 2945,
+      "api_wall_seconds": 287.3659199340002,
+      "output_tokens_per_api_second": 16.647763941871567,
+      "output_tokens_per_trajectory_second": 16.53049639554107,
+      "r_calls": 16,
+      "r_errors": 1,
+      "r_wall_seconds": 0.16076056900010371,
+      "r_nonfinite_text_flags": 0
+    }
+  ],
+  "initial_prompt_text_and_length_equal": {
+    "d01": true,
+    "d02": true,
+    "d03": true,
+    "d04": true
+  },
+  "gpu_peak_sampled_mib": {
+    "0": 12925.0,
+    "1": 12945.0
+  },
+  "gpu_samples_per_card": 682,
+  "sampling_note": "Approximately one-second NVML observations; not an instantaneous allocator peak or full-context stress trace.",
+  "resource_accounting": {
+    "conservative_device_gpu_seconds_charged": 2849.3057351112366,
+    "conservative_device_gpu_hours_charged": 0.7914738153086768,
+    "accounted_session_wall_seconds": 2123.772933959961,
+    "gpu_hours_remaining": 11.208526184691323,
+    "wall_hours_remaining": 15.41006307390001,
+    "platform_quota_delta_seconds": 1202.3020000000001,
+    "platform_quota_note": "Raw provider quota units retained separately; never substituted for both-device budget accounting.",
+    "gpu_reserved_seconds_at_terminal": 0.0,
+    "paid_spend_usd": 0
+  },
+  "projection": {
+    "additional_scored_trajectories": 192,
+    "per_model": 96,
+    "headroom_fraction": 0.25,
+    "fixed_setup_load_unload_seconds": 604.6347043120003,
+    "formula": "1.25 * [observed fixed session overhead + 96*mean(Qwen trajectory wall) + 96*mean(Fisher trajectory wall)]",
+    "base_wall_seconds": 10357.652716359993,
+    "wall_hours_with_headroom": 3.5964071931805535,
+    "device_gpu_hours_with_headroom": 7.192814386361107,
+    "total_device_gpu_hours_including_consumed": 7.984288201669783,
+    "max_observed_duration_scenario_device_gpu_hours": 8.969343307127778,
+    "token_count_sensitivity_device_gpu_hours": {
+      "2000": 16.399107325640895,
+      "4000": 32.37832943995401,
+      "8192": 65.8707789915543
+    },
+    "token_scenario_disposition": "REVISE under the prior 2000-4000 tokens/trajectory planning range: these scenarios exceed remaining GPU allocation. The primary observed-workload projection fits; no scenario authorizes execution.",
+    "token_sensitivity_note": "Uses observed combined API output rate (includes observed prefill/latency), fixed overhead and 25% headroom; hypothetical lengths, not guarantees or separate pure-decode measurements. Future longer prompts/tool time can add cost.",
+    "paid_cost_usd_if_free_quota_available": 0,
+    "fits_remaining_gpu_budget": true,
+    "fits_remaining_wall_budget": true
+  },
+  "recommendation": "GO for operational feasibility under observed-workload projection, conditional on later human statistical review and separate scored-run authorization; no further inference authorized now."
+}

@@ -1,0 +1,42 @@
+{
+  "purpose": "Approved bounded unscored operational test, no benchmark data/keys; official vLLM PP2 only.",
+  "vllm": "0.26.0",
+  "precision": "FP16 weights/KV",
+  "attention_backend": "TRITON_ATTN",
+  "pipeline_parallel_size": 2,
+  "tensor_parallel_size": 1,
+  "context_tokens": 24576,
+  "concurrency": 1,
+  "model_order": [
+    "qwen",
+    "fisher"
+  ],
+  "task_order": [
+    "d01",
+    "d02",
+    "d03",
+    "d04"
+  ],
+  "max_trajectories_per_model": 4,
+  "max_trajectories_total": 8,
+  "max_turns": 10,
+  "new_tokens_per_turn": 2048,
+  "total_tokens_per_trajectory": 8192,
+  "temperature": 0.3,
+  "top_p": 0.9,
+  "r_seconds": 30,
+  "trajectory_wall_seconds": 720,
+  "platform_timeout_seconds": 9000,
+  "controller_submission_stop_after_seconds": 9600,
+  "initial_prior_gpu_seconds_charged": 643.6890273094177,
+  "expected_input_receipt_sha256": {
+    "fisher": "c6fd3229d363a2b0579761e7d892723a0bb9ab710121aebbe9107e7004587110",
+    "qwen": "dae4b0c32165fcc5e85376807058258f97da7ad95612dc29dc467cfe74c67c08",
+    "inputs": "ecb3b8888dd9cd8facdbd549734544b3f935c6457b68a7fef0861ea8bfb5d2bc"
+  },
+  "files": {
+    "run.py": "a0831900245b00ebda39c6fd49eb23efb8aaea1b38cd75ba888825584ebf9701",
+    "kernel-metadata.json": "9c4e926c8a26fa1284c16b66cac1be92786e12bc470a6775296460dee9b209db"
+  },
+  "interpretation": "No statistical performance scores or benchmark scientific conclusions; conversion finiteness does not imply activation stability or BF16 equivalence."
+}

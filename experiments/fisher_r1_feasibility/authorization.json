@@ -1,9 +1,9 @@
 {
-  "version": "feasibility-authorization-1.1.0",
+  "version": "feasibility-authorization-1.2.0",
   "recorded_date": "2026-11-29",
   "date_timezone": "America/Los_Angeles",
   "source": "Investigator instructions in the current conversation; recorded by an AI assistant, not a signed human review record.",
-  "reviewed_base_commit": "bdb2eb652fba4ed494d6efd0db5ebaed2b0d2aa5",
+  "reviewed_base_commit": "812f2909355684bf93c503883b4cec5a32e24bf4",
   "parent_freeze_sha256": {
     "experiments/fisher_r1/bank_v1/freeze.json": "9f54bf7e8bf3fa8c0819dab279652df92dc761284092fcfcb8966e01b3d4eb76",
     "experiments/fisher_r1_contract_v2/freeze.json": "11b9a3a6778167a7d1617fa2862967a26325d3c97ccd537cbc0e402ec9f7676c"
@@ -21,19 +21,20 @@
     "scope": "This exploratory inference feasibility stage only; no scored-bank execution authorized.",
     "review_authority_substitution": "The investigator may supply human statistical review and final signoff instead of a separate independent or credentialed expert for this exploratory pilot. Completed human review remains required before scored-bank inference; it is not required for technical preflight or separate unscored operational smoke testing.",
     "adjudication_arrangement": "Investigator is the human reviewer and final signoff authority; an explicitly identified AI assistant can provide a separate technical assessment, not independent human expert approval. Preserve two-reviewer assessments blinded to model identity, disputed-case and fixed 25% undisputed-case second review, evidence retention and symmetric rulings under v2. Unresolved scientific disagreement or unavailable numerical verification remains pending. No adjudication has been completed under this arrangement.",
-    "unchanged": "All scientific criteria, numerical verification recipes, metrics, precision, inference caps, isolation requirements, stopping conditions and frozen bytes remain unchanged.",
+    "unchanged": "All statistical criteria, numerical references, metrics, frozen bytes, pins, context/sampling/trajectory caps, isolation requirements, ceilings and stopping conditions remain unchanged. Precision/backend changes only as explicitly specified in precision_backend_amendment.",
     "historical_flags": "Frozen pending/unauthorized flags remain historical and unchanged. This external record authorizes technical preflight and up to eight separate unscored trajectories if all technical gates pass. No scored inference is authorized."
   },
   "approval_gate": {
-    "status": "OPEN_FOR_TECHNICAL_PREFLIGHT_AND_CONDITIONAL_UNSCORED_SMOKE_ONLY",
+    "status": "SMOKE_COMPLETE_CAP_EXHAUSTED_NO_FURTHER_INFERENCE_AUTHORIZED",
     "human_statistical_review_completion": "not_attested",
     "human_review_required_before_scored_inference": true,
     "human_review_required_before_preflight_or_unscored_smoke": false,
     "independent_human_expert_approval": "not_claimed; separate expert requirement waived for exploratory stage",
-    "technical_preflight_may_proceed": true,
+    "technical_preflight_may_proceed": false,
     "unscored_smoke_authorized_subject_to_technical_gates": true,
     "scored_inference_authorized": false,
-    "remaining_scored_stage_condition": "Dated investigator attestation of completed human review covering all 32 designs/96 variants and v2, actual reviewer/role and disposition of material issues; future explicit scored-run authorization is also required."
+    "remaining_scored_stage_condition": "Dated investigator attestation of completed human review covering all 32 designs/96 variants and v2, actual reviewer/role and disposition of material issues; future explicit scored-run authorization is also required.",
+    "unscored_trajectories_remaining": 0
   },
   "resource_limits": {
     "allocated_gpu_hours": 12,
@@ -46,29 +47,65 @@
     "projection_headroom_fraction": 0.25
   },
   "stage_result": {
-    "recommendation": "REVISE",
-    "reason": "Only GPU choice exposed in the current account menu is T4 x2; T4 lacks native BF16 and the standard vLLM CUDA path does not support BF16 on Turing. No suitable BF16 environment established.",
-    "preflight": "attempted_stopped_at_precision_hardware_gate",
+    "status": "SMOKE_COMPLETE_UNSCORED",
+    "recommendation": "GO for operational feasibility under observed-workload projection; conditional future full-bank decision only. REVISE if retaining prior 2000-4000 token/trajectory planning envelope.",
     "technical_admission_open": false,
-    "smoke": "not_attempted_due_to_technical_blocker",
-    "full_192_trajectory_projection": "not_estimable_without_measured_performance"
+    "full_192_projection_device_gpu_hours_with_25_percent_headroom": 7.192814386361107,
+    "remaining_device_gpu_hours": 11.208526184691323,
+    "evidence": "fp16/summary.json",
+    "scientific_conclusion": "None; separate development problems only, no scored-bank inference or human statistical approval."
   },
   "consumption_this_stage": {
-    "gpu_allocations": 0,
-    "job_submissions": 0,
-    "weight_downloads": 0,
-    "model_loads": 0,
-    "inference_trajectories": 0,
-    "generated_tokens": 0,
-    "allocated_gpu_seconds": 0,
+    "gpu_allocations": 3,
+    "allocation_unit": "Three two-device notebook allocations; six device allocations in total.",
+    "job_submissions": 6,
+    "cpu_only_submissions": 3,
+    "weight_downloads": 2,
+    "weight_download_location": "Private CPU-only Kaggle outputs; no checkpoint tensors downloaded into the repository.",
+    "model_loads": 2,
+    "inference_trajectories": 8,
+    "generated_tokens": 6705,
+    "prefill_tokens": 35765,
+    "allocated_gpu_seconds": null,
+    "conservative_two_device_gpu_seconds_charged": 2849.3057351112366,
+    "allocation_note": "Exact physical allocation/deallocation times were not supplied; budget conservatively charges both GPUs from each submission through its terminal-status observation.",
     "paid_cost_usd": 0,
-    "inference_session_wall_seconds": 0,
-    "inference_session_started": false
+    "inference_session_wall_seconds": 2123.772933959961,
+    "inference_session_started": true,
+    "inference_session_complete": true,
+    "reserved_gpu_seconds_at_terminal": 0,
+    "additional_model_or_gpu_execution_after_pause_or_resume": false
   },
   "supersedes": {
-    "version": "feasibility-authorization-1.0.0",
-    "commit": "6212ca4941b5e05b97a85f888a93bc1b313fdb6d",
-    "authorization_sha256": "d177f4a2649ef73c660cf24879f3206cbd710842c9242054055feff92f7c34ee",
-    "reason": "Investigator moved completed human statistical review gate to scored-bank inference; operational preflight and separate unscored smoke no longer require that review."
+    "version": "feasibility-authorization-1.1.0",
+    "commit": "b690d23",
+    "authorization_sha256": "2ce296708125fd65354dda30d4c3aec14f631ec6116e52047b7bf76fae087a55",
+    "reason": "Explicit investigator approval of identical FP16 conditions and standard vLLM two-stage pipeline parallelism for operational preflight and up to eight unscored trajectories."
+  },
+  "precision_backend_amendment": {
+    "scope": "Operational feasibility only; no scored inference or training.",
+    "precision": "FP16 weights and KV for both exact pinned checkpoints, cast from their BF16 releases; standard backend FP32 accumulations retained. No quantization.",
+    "backend": "Same pinned vLLM version and Turing-compatible attention backend for both; standard pipeline_parallel_size=2, tensor_parallel_size=1, one active trajectory, sequential models on existing T4 x2. No custom distributed inference.",
+    "context_tokens": 24576,
+    "temperature": 0.3,
+    "top_p": 0.9,
+    "max_assistant_turns": 10,
+    "max_new_tokens_per_turn": 2048,
+    "max_generated_tokens_per_trajectory": 8192,
+    "r_timeout_seconds": 30,
+    "trajectory_wall_seconds": 720,
+    "gpu_accounting": "Charge both allocated devices during setup/load/inference/idle; total 12 GPU-hours, wall 16h, paid spend authorized $0.",
+    "scientific_limit": "Operational feasibility only; FP16 may affect models differently. No BF16 equivalence or benchmark performance claim.",
+    "required_runtime_gates": [
+      "GPU memory fit",
+      "checkpoint cast finiteness",
+      "numerical stability",
+      "backend compatibility",
+      "R round-trip",
+      "answer isolation",
+      "token/time/resource logs",
+      "usable cancellation"
+    ],
+    "backend_version_observed": "vLLM 0.26.0; Ray 2.60.0; TRITON_ATTN; eager execution; chunked prefill=1024; max_num_seqs=1; gpu_memory_utilization=0.85. Both checkpoints used the same configuration and native pinned tokenizers."
   }
 }

@@ -1,0 +1,14 @@
+{
+  "submitted_utc": "2026-11-30T01:17:42.501657+00:00",
+  "submitted_epoch": 1796001462.501667,
+  "gpu_requested": false,
+  "timeout_seconds": 1800,
+  "response": {
+    "ref": "/code/chingchao/fisher-r1-fp16-stage-qwen",
+    "url": "https://www.kaggle.com/code/chingchao/fisher-r1-fp16-stage-qwen",
+    "version_number": 1,
+    "error": "",
+    "kernel_id": 148437585
+  },
+  "accepted_utc": "2026-11-30T01:17:43.755656+00:00"
+}

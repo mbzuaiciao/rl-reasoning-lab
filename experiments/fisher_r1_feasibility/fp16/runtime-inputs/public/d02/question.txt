@@ -1,0 +1,1 @@
+Rows are independent participants measured twice. Values 0 and 1 indicate absence and presence of the same event. Test equality of the two population discordant-transition probabilities against a two-sided alternative at alpha 0.05. Use every pair.

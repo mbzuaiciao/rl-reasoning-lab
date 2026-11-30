@@ -1,0 +1,1 @@
+Rows are independent sampled units. Both variables are ordered categories, with higher codes meaning higher categories. Test the independence null using average-rank correlation and a two-sided large-sample reference at alpha 0.05. Retain ties and all rows; the target is monotone rank association.

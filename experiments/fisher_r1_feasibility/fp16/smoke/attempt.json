@@ -1,0 +1,24 @@
+{
+  "submitted_utc": "2026-11-30T01:26:28.939937+00:00",
+  "submitted_epoch": 1796001988.941836,
+  "gpu_count_charged": 2,
+  "timeout_seconds": 9000,
+  "controller_stop_after_seconds": 9600,
+  "quota_before": {
+    "used_seconds": 191.332,
+    "reserved_seconds": 0.0,
+    "paid_scaling_enabled": false
+  },
+  "source_sha256": "a0831900245b00ebda39c6fd49eb23efb8aaea1b38cd75ba888825584ebf9701",
+  "artifact_versions_verified": 1,
+  "response": {
+    "ref": "/code/chingchao/fisher-r1-fp16-unscored-smoke",
+    "url": "https://www.kaggle.com/code/chingchao/fisher-r1-fp16-unscored-smoke",
+    "version_number": 1,
+    "error": "",
+    "kernel_id": 148438791
+  },
+  "accepted_utc": "2026-11-30T01:26:30.346764+00:00",
+  "kernel_session_id": 375975948,
+  "identity_source": "Authenticated Chrome notebook Edit link /edit/run/375975948, GPU T4 x2; current Active Events Stop Session control verified."
+}
