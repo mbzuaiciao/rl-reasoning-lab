@@ -1,0 +1,107 @@
+{
+  "status": "STATIC_SOURCE_CHECK_ONLY; NO_IMPORT_RESOLUTION_OR_RUNTIME_EXECUTION",
+  "sources": {
+    "grpo_config.py": {
+      "url": "https://raw.githubusercontent.com/huggingface/trl/v0.22.2/trl/trainer/grpo_config.py",
+      "sha256": "27d0ebdb1a552cb607c662ead72c18d3d84cddb8cb64cafe5a182acf89f0172a"
+    },
+    "grpo_trainer.py": {
+      "url": "https://raw.githubusercontent.com/huggingface/trl/v0.22.2/trl/trainer/grpo_trainer.py",
+      "sha256": "87c08587d7395a3ad15ed5bf42b571715dc8f0a4540455d6d29efd830dbf4654"
+    },
+    "trl_pyproject.toml": {
+      "url": "https://raw.githubusercontent.com/huggingface/trl/v0.22.2/pyproject.toml",
+      "sha256": "8b26466e30ed21a84daf3a1c2afa43cf6f82a32863a943669556faef1ac950d2"
+    },
+    "trl_utils.py": {
+      "url": "https://raw.githubusercontent.com/huggingface/trl/v0.22.2/trl/trainer/utils.py",
+      "sha256": "1712d810d78bd91b94c6462e13ff6a0dbdd5f7d21e41c1e28983d0159f5c14b3"
+    },
+    "transformers_deps.py": {
+      "url": "https://raw.githubusercontent.com/huggingface/transformers/v4.56.2/src/transformers/dependency_versions_table.py",
+      "sha256": "0d736e22741ee564d0120b694e2088de87ebb315bd9346cb4baf21e710db0ab4"
+    },
+    "training_args.py": {
+      "url": "https://raw.githubusercontent.com/huggingface/transformers/v4.56.2/src/transformers/training_args.py",
+      "sha256": "f59195dc3f3d2dba7da87e85e60ea6b1907d0fa3ae6eba228a6f9a56cef1e836"
+    },
+    "trainer.py": {
+      "url": "https://raw.githubusercontent.com/huggingface/transformers/v4.56.2/src/transformers/trainer.py",
+      "sha256": "67d86e8dddc37e6c6fc611d595166eb7956afb1faa07633008033e43ac04d095"
+    },
+    "peft_setup.py": {
+      "url": "https://raw.githubusercontent.com/huggingface/peft/v0.17.1/setup.py",
+      "sha256": "a8e4498b0adca48f4622792136a3db2c38f00d49219af81f81d20aed6da32015"
+    },
+    "trl_setup.cfg": {
+      "url": "https://raw.githubusercontent.com/huggingface/trl/v0.22.2/setup.cfg",
+      "sha256": "63bcb1a1d11d5350baa556e12e35a160e92378bfe6f7a1002463d4f24400ddf0"
+    },
+    "peft_model.py": {
+      "url": "https://raw.githubusercontent.com/huggingface/peft/v0.17.1/src/peft/peft_model.py",
+      "sha256": "2307ebeb101baff53b19ce5a0f109885d99b64ab147d67cba19719b6097c3e10"
+    },
+    "torch_previous.html": {
+      "url": "https://pytorch.org/get-started/previous-versions/",
+      "sha256": "a4662a0350d095d9d20c8334a4fca01bab8f63aa09e3b616872fbb3bce6aaeaa"
+    }
+  },
+  "configured_grpo_and_training_argument_names": [
+    "beta",
+    "bf16",
+    "data_seed",
+    "dataloader_num_workers",
+    "dataloader_pin_memory",
+    "disable_dropout",
+    "epsilon",
+    "epsilon_high",
+    "eval_strategy",
+    "fp16",
+    "generation_batch_size",
+    "generation_kwargs",
+    "gradient_accumulation_steps",
+    "gradient_checkpointing",
+    "gradient_checkpointing_kwargs",
+    "learning_rate",
+    "logging_nan_inf_filter",
+    "logging_steps",
+    "loss_type",
+    "lr_scheduler_type",
+    "mask_truncated_completions",
+    "max_completion_length",
+    "max_grad_norm",
+    "max_prompt_length",
+    "max_steps",
+    "min_p",
+    "num_generations",
+    "num_iterations",
+    "optim",
+    "per_device_train_batch_size",
+    "push_to_hub",
+    "remove_unused_columns",
+    "repetition_penalty",
+    "report_to",
+    "save_strategy",
+    "scale_rewards",
+    "seed",
+    "shuffle_dataset",
+    "temperature",
+    "top_k",
+    "top_p",
+    "use_transformers_paged",
+    "use_vllm",
+    "warmup_steps",
+    "weight_decay"
+  ],
+  "unsupported_argument_names": [],
+  "observations": [
+    "TRL 0.22.2 requires accelerate>=1.4.0, datasets>=3.0.0, transformers>=4.55.0; peft extra>=0.8.0.",
+    "Transformers 4.56.2 declares torch>=2.2, accelerate>=0.26.0, huggingface-hub>=0.34.0,<1.0, tokenizers>=0.22.0,<=0.23.0.",
+    "GRPO PEFT path uses ref_model=None and disables adapters for reference logprobs with nonzero beta.",
+    "Non-vLLM generation builds GenerationConfig with tokenizer EOS, do_sample=True and supplied generation kwargs.",
+    "RepeatSampler uses mini_repeat_count=4, batch_size=16/4=4, repeat_count=num_iterations*steps_per_generation=16; no shuffling.",
+    "Generation batch 16 is split into 16 microbatches; gradient accumulation 16 produces one update per four unique prompts.",
+    "No reward-SD scaling with scale_rewards=none; advantages are rewards minus group mean; no dynamic resampling.",
+    "TrainerCallback on_pre_optimizer_step is after gradient clipping; on_optimizer_step is after optimizer.step; fp16 skipped-step behavior unverified."
+  ]
+}

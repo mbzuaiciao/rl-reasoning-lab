@@ -1,0 +1,16 @@
+{
+  "version": "1.0.0-preparation",
+  "scope": "Only sixteen permanently development-only prompts. No execution authorization.",
+  "sha256": {
+    "config.json": "efcb36113e7e4908bf22ec7592cb6733087a16098e35cbe6a74db104f0ec5433",
+    "development.json": "c14447759c7faeaf7429ad7e044fe0aed9e8b36d270f58dd549682f696489aec",
+    "prompts.json": "cd57122a6685e9b4b72d96268cc835d28d7e1cf31a8617921aae685768db67a8",
+    "api_audit.json": "9aca9d1483febdd9c45516add169ace1eb882d2efe09e18546d5558a8350e3a9",
+    "admission.example.json": "fa9c2e022cb9ea005141cadb7f8784ffc5b0e9515dee43a06407a0d75e4a48a0",
+    "probe.py": "862e88d3d9676b0c308b9e42343af105270d0a9016779e0c395fcb61b46a4a65",
+    "run.py": "397bf71dd91b3298dc504a5b8587c6e5d81d0e5e70d623fff590985941fb8a71",
+    "check_development.mjs": "38a934f6d0c374fe8aca6af6a5df78dda1025a5efc0b5a4c7252e187501ce8d5",
+    "cpu_validation/development_r.tsv": "8d8eac77c5f2ddd037d6e7078b80bf7cf89e7f4376e38148432afd13abd5ba47",
+    "cpu_validation/runtime.json": "087a940e82e5c81460497406ea477103f1b5f1e1bdf0ec3edc61ee78509bf8af"
+  }
+}

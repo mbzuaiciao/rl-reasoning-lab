@@ -1,0 +1,10 @@
+{
+  "status": "CPU_PREPARATION_ONLY",
+  "prompts": 16,
+  "max_R_error": 1.176836406102666e-14,
+  "train_completions": 32,
+  "diagnostic_completions": 32,
+  "max_updates": 2,
+  "native_token_lengths": "UNVERIFIED",
+  "execution": "BLOCKED pending separate approval/admission"
+}
