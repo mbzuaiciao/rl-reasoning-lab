@@ -1,0 +1,15 @@
+{
+  "frozen_utc": "2026-11-30T02:36:14.940355+00:00",
+  "files": {
+    "attestation.json": "e2facf1c2c02ee2b3b82d9d4590585fbcbdacb17b405e293bf57887fbf7aeeee",
+    "plan.json": "9c8328dccb67a3f318276be5c197ab7311558384124c8bd447797d623edbb8c1",
+    "run/run.py": "9b9c6ae59e2f52414bcf58992cc4e4569eb07ad241520b63935ee4b46351258c",
+    "run/kernel-metadata.json": "f053a8f0ea47baaa804389dfc8dd7509f21a2bbea67d937375944450fc397000"
+  },
+  "input_receipts": {
+    "fisher": "c6fd3229d363a2b0579761e7d892723a0bb9ab710121aebbe9107e7004587110",
+    "qwen": "dae4b0c32165fcc5e85376807058258f97da7ad95612dc29dc467cfe74c67c08",
+    "inputs": "1a24674aa3ae5d3460596cecfd0909ac1efd99f15ac1e906ff046bdfabbfc71d"
+  },
+  "no_scored_output_seen": true
+}

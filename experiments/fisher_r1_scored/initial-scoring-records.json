@@ -1,0 +1,4610 @@
+[
+  {
+    "model": "qwen",
+    "task": "t0001",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "qwen",
+    "task": "t0002",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "qwen",
+    "task": "t0003",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "qwen",
+    "task": "t0004",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "qwen",
+    "task": "t0005",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "qwen",
+    "task": "t0006",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "qwen",
+    "task": "t0007",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": false,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": false,
+      "strict": false
+    }
+  },
+  {
+    "model": "qwen",
+    "task": "t0008",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "qwen",
+    "task": "t0009",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": false,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": false,
+      "strict": false
+    }
+  },
+  {
+    "model": "qwen",
+    "task": "t0010",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": false,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": false,
+      "strict": false
+    }
+  },
+  {
+    "model": "qwen",
+    "task": "t0011",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "qwen",
+    "task": "t0012",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "qwen",
+    "task": "t0013",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "qwen",
+    "task": "t0014",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "qwen",
+    "task": "t0015",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "qwen",
+    "task": "t0016",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "qwen",
+    "task": "t0017",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "qwen",
+    "task": "t0018",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": false,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": false,
+      "strict": false
+    }
+  },
+  {
+    "model": "qwen",
+    "task": "t0019",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "qwen",
+    "task": "t0020",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "qwen",
+    "task": "t0021",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "qwen",
+    "task": "t0022",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "qwen",
+    "task": "t0023",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "qwen",
+    "task": "t0024",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "qwen",
+    "task": "t0025",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "qwen",
+    "task": "t0026",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "qwen",
+    "task": "t0027",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "qwen",
+    "task": "t0028",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": false,
+      "strict": false
+    }
+  },
+  {
+    "model": "qwen",
+    "task": "t0029",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "qwen",
+    "task": "t0030",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "qwen",
+    "task": "t0031",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "qwen",
+    "task": "t0032",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "qwen",
+    "task": "t0033",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "qwen",
+    "task": "t0034",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "qwen",
+    "task": "t0035",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "qwen",
+    "task": "t0036",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "qwen",
+    "task": "t0037",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "qwen",
+    "task": "t0038",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "qwen",
+    "task": "t0039",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "qwen",
+    "task": "t0040",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "model_failure",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": false,
+        "format_ok": false,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": false,
+      "strict": false
+    }
+  },
+  {
+    "model": "qwen",
+    "task": "t0041",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "qwen",
+    "task": "t0042",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": false
+    }
+  },
+  {
+    "model": "qwen",
+    "task": "t0043",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": false,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": false,
+      "strict": false
+    }
+  },
+  {
+    "model": "qwen",
+    "task": "t0044",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "qwen",
+    "task": "t0045",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "qwen",
+    "task": "t0046",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "qwen",
+    "task": "t0047",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "qwen",
+    "task": "t0048",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "qwen",
+    "task": "t0049",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": false,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": false,
+      "strict": false
+    }
+  },
+  {
+    "model": "qwen",
+    "task": "t0050",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "qwen",
+    "task": "t0051",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "qwen",
+    "task": "t0052",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "qwen",
+    "task": "t0053",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "qwen",
+    "task": "t0054",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "qwen",
+    "task": "t0055",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": false,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": false,
+      "strict": false
+    }
+  },
+  {
+    "model": "qwen",
+    "task": "t0056",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "qwen",
+    "task": "t0057",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "qwen",
+    "task": "t0058",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "qwen",
+    "task": "t0059",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": false,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": false,
+      "strict": false
+    }
+  },
+  {
+    "model": "qwen",
+    "task": "t0060",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "qwen",
+    "task": "t0061",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "qwen",
+    "task": "t0062",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "qwen",
+    "task": "t0063",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "qwen",
+    "task": "t0064",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "qwen",
+    "task": "t0065",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": false,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": false,
+      "strict": false
+    }
+  },
+  {
+    "model": "qwen",
+    "task": "t0066",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "qwen",
+    "task": "t0067",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "qwen",
+    "task": "t0068",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "qwen",
+    "task": "t0069",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "qwen",
+    "task": "t0070",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": false,
+      "strict": false
+    }
+  },
+  {
+    "model": "qwen",
+    "task": "t0071",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "qwen",
+    "task": "t0072",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "qwen",
+    "task": "t0073",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "qwen",
+    "task": "t0074",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "qwen",
+    "task": "t0075",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "qwen",
+    "task": "t0076",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": false,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": false,
+      "strict": false
+    }
+  },
+  {
+    "model": "qwen",
+    "task": "t0077",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "qwen",
+    "task": "t0078",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "qwen",
+    "task": "t0079",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "qwen",
+    "task": "t0080",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": false,
+      "strict": false
+    }
+  },
+  {
+    "model": "qwen",
+    "task": "t0081",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": false,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": false,
+      "strict": false
+    }
+  },
+  {
+    "model": "qwen",
+    "task": "t0082",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "qwen",
+    "task": "t0083",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "qwen",
+    "task": "t0084",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": false,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": false,
+      "strict": false
+    }
+  },
+  {
+    "model": "qwen",
+    "task": "t0085",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "qwen",
+    "task": "t0086",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "qwen",
+    "task": "t0087",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "qwen",
+    "task": "t0088",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "qwen",
+    "task": "t0089",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "qwen",
+    "task": "t0090",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": false,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": false
+    }
+  },
+  {
+    "model": "qwen",
+    "task": "t0091",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "qwen",
+    "task": "t0092",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": false
+    }
+  },
+  {
+    "model": "qwen",
+    "task": "t0093",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "qwen",
+    "task": "t0094",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "qwen",
+    "task": "t0095",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "qwen",
+    "task": "t0096",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": false
+    }
+  },
+  {
+    "model": "fisher",
+    "task": "t0001",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "fisher",
+    "task": "t0002",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "fisher",
+    "task": "t0003",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "fisher",
+    "task": "t0004",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "fisher",
+    "task": "t0005",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "fisher",
+    "task": "t0006",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "fisher",
+    "task": "t0007",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "fisher",
+    "task": "t0008",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "fisher",
+    "task": "t0009",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "fisher",
+    "task": "t0010",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "fisher",
+    "task": "t0011",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": false,
+      "strict": false
+    }
+  },
+  {
+    "model": "fisher",
+    "task": "t0012",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "fisher",
+    "task": "t0013",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": false
+    }
+  },
+  {
+    "model": "fisher",
+    "task": "t0014",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "fisher",
+    "task": "t0015",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "fisher",
+    "task": "t0016",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "fisher",
+    "task": "t0017",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "fisher",
+    "task": "t0018",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": false,
+      "strict": false
+    }
+  },
+  {
+    "model": "fisher",
+    "task": "t0019",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "fisher",
+    "task": "t0020",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "fisher",
+    "task": "t0021",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "fisher",
+    "task": "t0022",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": false
+    }
+  },
+  {
+    "model": "fisher",
+    "task": "t0023",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "fisher",
+    "task": "t0024",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": false,
+      "strict": false
+    }
+  },
+  {
+    "model": "fisher",
+    "task": "t0025",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "fisher",
+    "task": "t0026",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "fisher",
+    "task": "t0027",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "fisher",
+    "task": "t0028",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "fisher",
+    "task": "t0029",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "fisher",
+    "task": "t0030",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "fisher",
+    "task": "t0031",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "fisher",
+    "task": "t0032",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "fisher",
+    "task": "t0033",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "fisher",
+    "task": "t0034",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "fisher",
+    "task": "t0035",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": false
+    }
+  },
+  {
+    "model": "fisher",
+    "task": "t0036",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "fisher",
+    "task": "t0037",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "fisher",
+    "task": "t0038",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": false
+    }
+  },
+  {
+    "model": "fisher",
+    "task": "t0039",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "fisher",
+    "task": "t0040",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "fisher",
+    "task": "t0041",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "fisher",
+    "task": "t0042",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "fisher",
+    "task": "t0043",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "fisher",
+    "task": "t0044",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": false,
+      "strict": false
+    }
+  },
+  {
+    "model": "fisher",
+    "task": "t0045",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "fisher",
+    "task": "t0046",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "fisher",
+    "task": "t0047",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "fisher",
+    "task": "t0048",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "fisher",
+    "task": "t0049",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": false,
+      "strict": false
+    }
+  },
+  {
+    "model": "fisher",
+    "task": "t0050",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": false
+    }
+  },
+  {
+    "model": "fisher",
+    "task": "t0051",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "fisher",
+    "task": "t0052",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "fisher",
+    "task": "t0053",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "fisher",
+    "task": "t0054",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "fisher",
+    "task": "t0055",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "fisher",
+    "task": "t0056",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": false
+    }
+  },
+  {
+    "model": "fisher",
+    "task": "t0057",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "fisher",
+    "task": "t0058",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "fisher",
+    "task": "t0059",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "fisher",
+    "task": "t0060",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "fisher",
+    "task": "t0061",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "fisher",
+    "task": "t0062",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "fisher",
+    "task": "t0063",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "fisher",
+    "task": "t0064",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "fisher",
+    "task": "t0065",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "fisher",
+    "task": "t0066",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "fisher",
+    "task": "t0067",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "fisher",
+    "task": "t0068",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "fisher",
+    "task": "t0069",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "fisher",
+    "task": "t0070",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": false
+    }
+  },
+  {
+    "model": "fisher",
+    "task": "t0071",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "fisher",
+    "task": "t0072",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "fisher",
+    "task": "t0073",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "fisher",
+    "task": "t0074",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": false
+    }
+  },
+  {
+    "model": "fisher",
+    "task": "t0075",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "fisher",
+    "task": "t0076",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": false,
+      "strict": false
+    }
+  },
+  {
+    "model": "fisher",
+    "task": "t0077",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "fisher",
+    "task": "t0078",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": false,
+      "strict": false
+    }
+  },
+  {
+    "model": "fisher",
+    "task": "t0079",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "fisher",
+    "task": "t0080",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "fisher",
+    "task": "t0081",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "fisher",
+    "task": "t0082",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "fisher",
+    "task": "t0083",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "fisher",
+    "task": "t0084",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "fisher",
+    "task": "t0085",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "fisher",
+    "task": "t0086",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "fisher",
+    "task": "t0087",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "fisher",
+    "task": "t0088",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "fisher",
+    "task": "t0089",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "fisher",
+    "task": "t0090",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "fisher",
+    "task": "t0091",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "fisher",
+    "task": "t0092",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "fisher",
+    "task": "t0093",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "fisher",
+    "task": "t0094",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "fisher",
+    "task": "t0095",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  },
+  {
+    "model": "fisher",
+    "task": "t0096",
+    "judgment": {
+      "version": "2.0.0",
+      "availability": "observed",
+      "adjudication": "pending",
+      "axes": {
+        "conclusion_correct": null,
+        "execution_success": null,
+        "format_ok": true,
+        "numerical_accuracy": null,
+        "requested_compliance": null,
+        "statistical_validity": null
+      },
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "ready_for_full_bank_summary": false
+    },
+    "canonical": {
+      "raw": true,
+      "strict": true
+    }
+  }
+]

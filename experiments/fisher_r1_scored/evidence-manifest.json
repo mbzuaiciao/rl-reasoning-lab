@@ -1,0 +1,60 @@
+{
+  "version": "scored-results-evidence-1.0.0",
+  "purpose": "Results/provenance manifest; no changes to bank or v2 scoring freeze",
+  "files": {
+    "README.md": "ed83eb15534b96802bc6381ad0c1aa24785c18d4b3c4dcf37e1561f0db157424",
+    "docs/fisher_r1_scored_report.md": "d89b8c8ac65ad274a562e7dedd7c4cac70a9df7ac375ec9e960cf891899ecb6a",
+    "docs/research_summary.md": "7256da48644cc68d486ef74d5d74419cbd0b2f825c1e5c61a07cf91e45cdf79d",
+    "experiments/fisher_r1_scored/.gitignore": "a5d83773f4597e75565b9a33d5218cc073aa9ab7a651d979540db12da54c425b",
+    "experiments/fisher_r1_scored/README.md": "dfb2899319feae1f2b3d991fc58866bc58a90ebc80b6dc2cc674d687db4d5680",
+    "experiments/fisher_r1_scored/analyze.py": "d2767860a40fe34ff482941814205a741108acee2342aa96c1c28b14866a66fb",
+    "experiments/fisher_r1_scored/attestation.json": "e2facf1c2c02ee2b3b82d9d4590585fbcbdacb17b405e293bf57887fbf7aeeee",
+    "experiments/fisher_r1_scored/initial-scoring-records.json": "779f0521b85b9288c6bce6958de1ac9842b8620bcd99b0cdaa8feec64462eada",
+    "experiments/fisher_r1_scored/input_stage/attempt.json": "5af344af7cfd113ab91bf5bde59871e5e4bd6c37e8997cb58ba73c6a78a395fe",
+    "experiments/fisher_r1_scored/input_stage/kernel-metadata.json": "3db2dbbbdddf78f7daf1fb802022800800b086bf91857c9ce78337b25164c060",
+    "experiments/fisher_r1_scored/input_stage/public-manifest.json": "1a24674aa3ae5d3460596cecfd0909ac1efd99f15ac1e906ff046bdfabbfc71d",
+    "experiments/fisher_r1_scored/input_stage/stage.py": "f032fa838a499347b12d3c33223ed2f5bac254c9f96469ae8c65998c0bd46ad0",
+    "experiments/fisher_r1_scored/input_stage/submission.json": "c474dda36c8c2a6af1d795aab8cf5b11b6202309c05b9256a6417b45f235b1fc",
+    "experiments/fisher_r1_scored/operations/fisher-server.log": "1a5acd02afc7a9bc536359f0855355062463c99192822a7e897d69a3e0800b96",
+    "experiments/fisher_r1_scored/operations/gpu-memory.csv": "0ceafc2221605c1de4b1052bf6fb37822b740d83f12c8dc1976af03c273906fc",
+    "experiments/fisher_r1_scored/operations/offline-install.log": "ffb29ce88fc3d09b59e90f3bcaccf5ebff7076971c81805d255d22dcaaabbcfa",
+    "experiments/fisher_r1_scored/operations/qwen-server.log": "b2b9040fc222a8445086248be00a7e95f2d96610095fc07021ddf616d3fec7ff",
+    "experiments/fisher_r1_scored/plan.json": "9c8328dccb67a3f318276be5c197ab7311558384124c8bd447797d623edbb8c1",
+    "experiments/fisher_r1_scored/review/README.md": "e99408d898c9ab8e7d07080b7bf4dbe4a261911d426634f74fb66c6ab2e6769f",
+    "experiments/fisher_r1_scored/review/blinded-responses.jsonl": "2385e38a21a43c01efcf87e99e195fb10b00714154fe64665c636dbcbfcf8557",
+    "experiments/fisher_r1_scored/review/judgments-pending.csv": "eb49f7f5a0be063722f8d3ec49e74da6ff7cc814e13a28b0284adc376a1d86aa",
+    "experiments/fisher_r1_scored/run/attempt.json": "704f564122b11c0c840c6e2009ea375e2a4d645296e46477a80e9459d9732d56",
+    "experiments/fisher_r1_scored/run/kernel-metadata.json": "f053a8f0ea47baaa804389dfc8dd7509f21a2bbea67d937375944450fc397000",
+    "experiments/fisher_r1_scored/run/monitor.jsonl": "0f830f1367b04f277f1378dff655f4f412ad3b42b1ba237e85a2232ad47d1a2e",
+    "experiments/fisher_r1_scored/run/monitor.py": "4f202091362d805acbda9b4ac4d6bc6b4a0a6b2b825a88496ac5c4a0ca3a5cc9",
+    "experiments/fisher_r1_scored/run/run.py": "9b9c6ae59e2f52414bcf58992cc4e4569eb07ad241520b63935ee4b46351258c",
+    "experiments/fisher_r1_scored/run/runtime-metadata.json": "790a270e482fb920b3a7f50e0cc0166572dc930b2f3d01a8ad06995c5828a956",
+    "experiments/fisher_r1_scored/run/terminal.json": "bd6d701ef60c27fe748959bca92fcf71bf3b3e96f17a26a945891b6650bb5d26",
+    "experiments/fisher_r1_scored/run-freeze.json": "929b8a6301852bffc66da01fdaf6e2609f098def59511359fc53b7926097fbe2",
+    "experiments/fisher_r1_scored/run-template.py": "01141842700b07c1544ae0bb4bffcf2b0b5d4120d3c3234dc1ae6087811bb6ea",
+    "experiments/fisher_r1_scored/summary.json": "96c080c69ccba31ba482329b123c7c75cb2fd1cf15e5ffda9680428029565dff",
+    "experiments/fisher_r1_scored/trajectory-records.json": "8445fce770994a0ecb768b39dc1e1bde00cb89635a6a34373bffc262bffc57f9",
+    "experiments/fisher_r1_scored/validation.json": "5356fe6ecca9f8384244fb384c4bbf064c1d8ef8755949acdd754c064f7a60c4",
+    "frontend/src/components/FisherStatus.astro": "bb145c9ea9619e88296869986c5dbb653a3111e8c0b70b851eab373922a2fd10",
+    "frontend/src/lib/data.ts": "4e9b097906b2dabece563d2aecd1bcea3a10cde675cfe2cc2f37881b684dfe0a",
+    "frontend/src/pages/index.astro": "3cfaa5fedcde4f6a60ae6942585a45bfd5b4044e6ffe885ac6dc9c31cadaf18a",
+    "frontend/src/pages/results.astro": "8b1ef3e6d8582253ad4a76815013e9e79f0ce10a98450feca39593fba332e257",
+    "frontend/tests/frontend.test.ts": "5e16c8599dc690326e05b4c119e1873f6fb838cf7917a0b31b898be867863843",
+    "tests/test_fisher_r1_scored.py": "e0c952d5ea48fdc497de03e1688799823971e449e9e441a14bbc6b027de2848b"
+  },
+  "private_originals": {
+    "/tmp/fisher-scored-output/private-results/scored-receipt.json": {
+      "sha256": "0b3fa51b836a4f869c6c8c8711672ecbdf8cbb13306053483418e8661e6c1715",
+      "bytes": 5631455
+    },
+    "/tmp/fisher-scored-output/fisher-r1-scored-comparison.log": {
+      "sha256": "9796d80662e1dc2816a2eeedba850f9e8bd158f3d3e0792857052d2203d291be",
+      "bytes": 6126403
+    },
+    "locally retained response-unblinding key, excluded from PR": {
+      "sha256": "95b5a845b168a98a858ad21365c4e55a264a6e52161b3e6ce982b70879c182ee",
+      "bytes": 14595
+    }
+  },
+  "parent_run_freeze_sha256": "929b8a6301852bffc66da01fdaf6e2609f098def59511359fc53b7926097fbe2"
+}

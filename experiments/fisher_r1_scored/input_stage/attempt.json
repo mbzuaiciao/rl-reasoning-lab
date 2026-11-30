@@ -1,0 +1,14 @@
+{
+  "submitted_utc": "2026-11-30T02:30:05.448711+00:00",
+  "submitted_epoch": 1796005805.449791,
+  "gpu_requested": false,
+  "timeout_seconds": 300,
+  "prior_staged_checkpoints_verified": "Private, version1, COMPLETE; reused without downloads or cast rechecks.",
+  "response": {
+    "ref": "/code/chingchao/fisher-r1-scored-public-inputs",
+    "url": "https://www.kaggle.com/code/chingchao/fisher-r1-scored-public-inputs",
+    "version_number": 1,
+    "error": "",
+    "kernel_id": 148448912
+  }
+}

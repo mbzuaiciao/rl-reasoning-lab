@@ -2,6 +2,7 @@
 // results.astro
 import BaseLayout from '../layouts/BaseLayout.astro';
 import MetricCard from '../components/MetricCard.astro';
+import FisherStatus from '../components/FisherStatus.astro';
 import LimitationBanner from '../components/LimitationBanner.astro';
 import { loadCapstoneResults, RESEARCH_CLAIMS } from '../lib/data';
 
@@ -30,6 +31,8 @@ const compute = capstone.compute_frontier;
         Explore empirical findings verified across <span class="font-serif italic">n</span> = 10 paired training seeds and 7 distribution splits. Every figure is grounded in committed artifacts with exact confidence intervals and effect sizes.
       </p>
     </div>
+
+    <FisherStatus />
 
     <!-- Provenance & Audit Header Banner -->
     <div class="p-4 rounded-2xl bg-white dark:bg-apple-gray-900 border border-black/[0.06] dark:border-white/[0.08] shadow-subtle mb-10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs">

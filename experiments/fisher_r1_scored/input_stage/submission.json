@@ -1,0 +1,8 @@
+{
+  "scope": "CPU-only public-input unpacking",
+  "files": {
+    "stage.py": "f032fa838a499347b12d3c33223ed2f5bac254c9f96469ae8c65998c0bd46ad0",
+    "kernel-metadata.json": "3db2dbbbdddf78f7daf1fb802022800800b086bf91857c9ce78337b25164c060"
+  },
+  "payload_sha256": "937e7cfcfd975bf295dc8d8b2d854f927e7d76f516eae62eee2b4ec961c271c0"
+}

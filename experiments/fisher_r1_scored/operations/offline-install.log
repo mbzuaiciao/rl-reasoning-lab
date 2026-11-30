@@ -1,0 +1,121 @@
+Looking in links: /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/wheels
+Processing /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/wheels/pynvvideocodec-2.0.4-cp313-cp313-manylinux_2_28_x86_64.whl (from -r /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/offline-requirements.txt (line 1))
+Processing /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/wheels/agent_detector-2.0.0-py3-none-any.whl (from -r /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/offline-requirements.txt (line 2))
+Processing /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/wheels/anthropic-2.14.0-py3-none-any.whl (from -r /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/offline-requirements.txt (line 3))
+Processing /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/wheels/apache_tvm_ffi-0.1.10-cp312-abi3-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (from -r /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/offline-requirements.txt (line 4))
+Processing /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/wheels/astor-0.8.1-py2.py3-none-any.whl (from -r /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/offline-requirements.txt (line 5))
+Processing /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/wheels/cbor2-6.3.0-cp313-cp313-manylinux_2_28_x86_64.whl (from -r /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/offline-requirements.txt (line 6))
+Processing /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/wheels/compressed_tensors-0.17.0-py3-none-any.whl (from -r /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/offline-requirements.txt (line 7))
+Processing /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/wheels/cuda_tile-1.8.1-cp313-cp313-manylinux2014_x86_64.whl (from -r /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/offline-requirements.txt (line 8))
+Processing /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/wheels/depyf-0.20.0-py3-none-any.whl (from -r /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/offline-requirements.txt (line 9))
+Processing /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/wheels/detect_installer-0.2.1-py3-none-any.whl (from -r /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/offline-requirements.txt (line 10))
+Processing /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/wheels/fastapi-0.136.3-py3-none-any.whl (from -r /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/offline-requirements.txt (line 11))
+Processing /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/wheels/fastapi_cli-0.0.34-py3-none-any.whl (from -r /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/offline-requirements.txt (line 12))
+Processing /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/wheels/fastapi_cloud_cli-0.28.1-py3-none-any.whl (from -r /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/offline-requirements.txt (line 13))
+Processing /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/wheels/fastar-0.12.0-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (from -r /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/offline-requirements.txt (line 14))
+Processing /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/wheels/fastsafetensors-0.5.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (from -r /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/offline-requirements.txt (line 15))
+Processing /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/wheels/flashinfer_python-0.6.14-py3-none-any.whl (from -r /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/offline-requirements.txt (line 16))
+Processing /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/wheels/humming_kernels-0.1.10-py3-none-any.whl (from -r /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/offline-requirements.txt (line 17))
+Processing /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/wheels/ijson-3.6.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (from -r /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/offline-requirements.txt (line 18))
+Processing /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/wheels/interegular-0.3.3-py37-none-any.whl (from -r /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/offline-requirements.txt (line 19))
+Processing /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/wheels/lark-1.2.2-py3-none-any.whl (from -r /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/offline-requirements.txt (line 20))
+Processing /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/wheels/llguidance-1.7.6-cp39-abi3-manylinux_2_31_x86_64.whl (from -r /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/offline-requirements.txt (line 21))
+Processing /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/wheels/llvmlite-0.47.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (from -r /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/offline-requirements.txt (line 22))
+Processing /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/wheels/lm_format_enforcer-0.11.3-py3-none-any.whl (from -r /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/offline-requirements.txt (line 23))
+Processing /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/wheels/loguru-0.8.0-py3-none-any.whl (from -r /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/offline-requirements.txt (line 24))
+Processing /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/wheels/mcp-2.3.0-py3-none-any.whl (from -r /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/offline-requirements.txt (line 25))
+Processing /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/wheels/mcp_types-2.3.0-py3-none-any.whl (from -r /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/offline-requirements.txt (line 26))
+Processing /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/wheels/mistral_common-1.13.1-py3-none-any.whl (from -r /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/offline-requirements.txt (line 27))
+Processing /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/wheels/model_hosting_container_standards-0.1.16-py3-none-any.whl (from -r /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/offline-requirements.txt (line 28))
+Processing /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/wheels/msgspec-0.23.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (from -r /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/offline-requirements.txt (line 29))
+Processing /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/wheels/numba-0.65.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (from -r /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/offline-requirements.txt (line 30))
+Processing /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/wheels/nvidia_cuda_nvdisasm-13.5.37-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (from -r /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/offline-requirements.txt (line 31))
+Processing /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/wheels/nvidia_cudnn_frontend-1.28.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (from -r /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/offline-requirements.txt (line 32))
+Processing /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/wheels/nvidia_cutlass_dsl-4.6.0-py3-none-any.whl (from -r /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/offline-requirements.txt (line 33))
+Processing /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/wheels/nvidia_cutlass_dsl_libs_base-4.6.0-cp313-cp313-manylinux_2_28_x86_64.whl (from -r /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/offline-requirements.txt (line 34))
+Processing /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/wheels/nvidia_cutlass_dsl_libs_core-4.6.0-py3-none-any.whl (from -r /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/offline-requirements.txt (line 35))
+Processing /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/wheels/nvidia_cutlass_dsl_libs_cu12-4.6.0-cp313-cp313-manylinux_2_28_x86_64.whl (from -r /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/offline-requirements.txt (line 36))
+Processing /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/wheels/nvidia_cutlass_dsl_libs_cu13-4.6.0-cp313-cp313-manylinux_2_28_x86_64.whl (from -r /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/offline-requirements.txt (line 37))
+Processing /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/wheels/nvtx-0.2.15-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (from -r /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/offline-requirements.txt (line 38))
+Processing /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/wheels/openai_harmony-0.0.8-cp38-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (from -r /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/offline-requirements.txt (line 39))
+Processing /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/wheels/opentelemetry_api-1.45.2-py3-none-any.whl (from -r /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/offline-requirements.txt (line 40))
+Processing /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/wheels/opentelemetry_exporter_http_transport-0.66b2-py3-none-any.whl (from -r /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/offline-requirements.txt (line 41))
+Processing /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/wheels/opentelemetry_exporter_otlp-1.45.2-py3-none-any.whl (from -r /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/offline-requirements.txt (line 42))
+Processing /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/wheels/opentelemetry_exporter_otlp_common-0.66b2-py3-none-any.whl (from -r /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/offline-requirements.txt (line 43))
+Processing /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/wheels/opentelemetry_exporter_otlp_proto_common-1.45.2-py3-none-any.whl (from -r /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/offline-requirements.txt (line 44))
+Processing /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/wheels/opentelemetry_exporter_otlp_proto_grpc-1.45.2-py3-none-any.whl (from -r /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/offline-requirements.txt (line 45))
+Processing /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/wheels/opentelemetry_exporter_otlp_proto_http-1.45.2-py3-none-any.whl (from -r /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/offline-requirements.txt (line 46))
+Processing /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/wheels/opentelemetry_proto-1.45.2-py3-none-any.whl (from -r /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/offline-requirements.txt (line 47))
+Processing /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/wheels/opentelemetry_sdk-1.45.2-py3-none-any.whl (from -r /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/offline-requirements.txt (line 48))
+Processing /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/wheels/opentelemetry_semantic_conventions-0.66b2-py3-none-any.whl (from -r /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/offline-requirements.txt (line 49))
+Processing /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/wheels/opentelemetry_semantic_conventions_ai-0.5.1-py3-none-any.whl (from -r /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/offline-requirements.txt (line 50))
+Processing /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/wheels/outlines_core-0.2.14-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (from -r /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/offline-requirements.txt (line 51))
+Processing /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/wheels/partial_json_parser-0.2.1.1.post7-py3-none-any.whl (from -r /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/offline-requirements.txt (line 52))
+Processing /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/wheels/prometheus_fastapi_instrumentator-8.1.0-py3-none-any.whl (from -r /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/offline-requirements.txt (line 53))
+Processing /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/wheels/protobuf-6.33.6-cp39-abi3-manylinux2014_x86_64.whl (from -r /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/offline-requirements.txt (line 54))
+Processing /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/wheels/pybase64-1.5.2-cp313-cp313-manylinux1_x86_64.manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_5_x86_64.whl (from -r /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/offline-requirements.txt (line 55))
+Processing /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/wheels/pycountry-26.2.16-py3-none-any.whl (from -r /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/offline-requirements.txt (line 56))
+Processing /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/wheels/pydantic_extra_types-2.11.1-py3-none-any.whl (from -r /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/offline-requirements.txt (line 57))
+Processing /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/wheels/pyelftools-0.33-py3-none-any.whl (from -r /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/offline-requirements.txt (line 58))
+Processing /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/wheels/quack_kernels-0.6.3-py3-none-any.whl (from -r /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/offline-requirements.txt (line 59))
+Processing /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/wheels/rich_toolkit-0.20.6-py3-none-any.whl (from -r /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/offline-requirements.txt (line 60))
+Processing /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/wheels/rignore-0.8.1-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (from -r /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/offline-requirements.txt (line 61))
+Processing /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/wheels/setproctitle-1.3.8-cp313-cp313-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (from -r /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/offline-requirements.txt (line 62))
+Processing /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/wheels/setuptools-80.10.2-py3-none-any.whl (from -r /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/offline-requirements.txt (line 63))
+Processing /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/wheels/sse_starlette-3.7.1-py3-none-any.whl (from -r /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/offline-requirements.txt (line 64))
+Processing /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/wheels/supervisor-4.3.0-py2.py3-none-any.whl (from -r /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/offline-requirements.txt (line 65))
+Processing /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/wheels/tilelang-0.1.9-cp38-abi3-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (from -r /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/offline-requirements.txt (line 66))
+Processing /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/wheels/tokenspeed_mla-0.1.8-py3-none-manylinux_2_28_x86_64.whl (from -r /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/offline-requirements.txt (line 67))
+Processing /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/wheels/tokenspeed_triton-3.9.10.post20261028-cp312-abi3-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (from -r /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/offline-requirements.txt (line 68))
+Processing /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/wheels/torch_c_dlpack_ext-0.1.5-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (from -r /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/offline-requirements.txt (line 69))
+Processing /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/wheels/torchcodec-0.17.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (from -r /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/offline-requirements.txt (line 70))
+Processing /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/wheels/vllm-0.26.0-cp38-abi3-manylinux_2_28_x86_64.whl (from -r /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/offline-requirements.txt (line 71))
+Processing /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/wheels/xgrammar-0.2.7-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (from -r /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/offline-requirements.txt (line 72))
+Processing /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/wheels/z3_solver-4.15.4.0-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (from -r /kaggle/input/notebooks/chingchao/fisher-r1-fp16-stage-fisher/offline-requirements.txt (line 73))
+Installing collected packages: z3-solver, supervisor, nvtx, compressed-tensors, xgrammar, vllm, torchcodec, torch-c-dlpack-ext, tokenspeed-triton, tokenspeed-mla, tilelang, sse-starlette, setuptools, setproctitle, rignore, rich-toolkit, quack-kernels, PyNvVideoCodec, pyelftools, pydantic-extra-types, pycountry, pybase64, protobuf, prometheus-fastapi-instrumentator, partial-json-parser, outlines_core, opentelemetry-semantic-conventions-ai, opentelemetry-semantic-conventions, opentelemetry-sdk, opentelemetry-proto, opentelemetry-exporter-otlp-proto-http, opentelemetry-exporter-otlp-proto-grpc, opentelemetry-exporter-otlp-proto-common, opentelemetry-exporter-otlp-common, opentelemetry-exporter-otlp, opentelemetry-exporter-http-transport, opentelemetry-api, openai-harmony, nvidia-cutlass-dsl-libs-cu13, nvidia-cutlass-dsl-libs-cu12, nvidia-cutlass-dsl-libs-core, nvidia-cutlass-dsl-libs-base, nvidia-cutlass-dsl, nvidia-cudnn-frontend, nvidia-cuda-nvdisasm, numba, msgspec, model-hosting-container-standards, mistral_common, mcp-types, mcp, loguru, lm-format-enforcer, llvmlite, llguidance, lark, interegular, ijson, humming-kernels, flashinfer-python, fastsafetensors, fastar, fastapi-cloud-cli, fastapi-cli, fastapi, detect-installer, depyf, cuda-tile, cbor2, astor, apache-tvm-ffi, anthropic, agent-detector
+  Attempting uninstall: nvtx
+    Found existing installation: nvtx 0.2.16
+    Uninstalling nvtx-0.2.16:
+      Successfully uninstalled nvtx-0.2.16
+  Attempting uninstall: torchcodec
+    Found existing installation: torchcodec 0.11.0+cu130
+    Uninstalling torchcodec-0.11.0+cu130:
+      Successfully uninstalled torchcodec-0.11.0+cu130
+  Attempting uninstall: setuptools
+    Found existing installation: setuptools 81.0.0
+    Uninstalling setuptools-81.0.0:
+      Successfully uninstalled setuptools-81.0.0
+  Attempting uninstall: protobuf
+    Found existing installation: protobuf 7.36.2
+    Uninstalling protobuf-7.36.2:
+      Successfully uninstalled protobuf-7.36.2
+  Attempting uninstall: opentelemetry-semantic-conventions
+    Found existing installation: opentelemetry-semantic-conventions 0.63b1
+    Uninstalling opentelemetry-semantic-conventions-0.63b1:
+      Successfully uninstalled opentelemetry-semantic-conventions-0.63b1
+  Attempting uninstall: opentelemetry-sdk
+    Found existing installation: opentelemetry-sdk 1.42.1
+    Uninstalling opentelemetry-sdk-1.42.1:
+      Successfully uninstalled opentelemetry-sdk-1.42.1
+  Attempting uninstall: opentelemetry-api
+    Found existing installation: opentelemetry-api 1.42.1
+    Uninstalling opentelemetry-api-1.42.1:
+      Successfully uninstalled opentelemetry-api-1.42.1
+  Attempting uninstall: numba
+    Found existing installation: numba 0.61.2
+    Uninstalling numba-0.61.2:
+      Successfully uninstalled numba-0.61.2
+  Attempting uninstall: llvmlite
+    Found existing installation: llvmlite 0.44.0
+    Uninstalling llvmlite-0.44.0:
+      Successfully uninstalled llvmlite-0.44.0
+  Attempting uninstall: lark
+    Found existing installation: lark 1.3.1
+    Uninstalling lark-1.3.1:
+      Successfully uninstalled lark-1.3.1
+  Attempting uninstall: fastapi
+    Found existing installation: fastapi 0.141.1
+    Uninstalling fastapi-0.141.1:
+      Successfully uninstalled fastapi-0.141.1
+
+Successfully installed PyNvVideoCodec-2.0.4 agent-detector-2.0.0 anthropic-2.14.0 apache-tvm-ffi-0.1.10 astor-0.8.1 cbor2-6.3.0 compressed-tensors-0.17.0 cuda-tile-1.8.1 depyf-0.20.0 detect-installer-0.2.1 fastapi-0.136.3 fastapi-cli-0.0.34 fastapi-cloud-cli-0.28.1 fastar-0.12.0 fastsafetensors-0.5.0 flashinfer-python-0.6.14 humming-kernels-0.1.10 ijson-3.6.0 interegular-0.3.3 lark-1.2.2 llguidance-1.7.6 llvmlite-0.47.0 lm-format-enforcer-0.11.3 loguru-0.8.0 mcp-2.3.0 mcp-types-2.3.0 mistral_common-1.13.1 model-hosting-container-standards-0.1.16 msgspec-0.23.0 numba-0.65.0 nvidia-cuda-nvdisasm-13.5.37 nvidia-cudnn-frontend-1.28.0 nvidia-cutlass-dsl-4.6.0 nvidia-cutlass-dsl-libs-base-4.6.0 nvidia-cutlass-dsl-libs-core-4.6.0 nvidia-cutlass-dsl-libs-cu12-4.6.0 nvidia-cutlass-dsl-libs-cu13-4.6.0 nvtx-0.2.15 openai-harmony-0.0.8 opentelemetry-api-1.45.2 opentelemetry-exporter-http-transport-0.66b2 opentelemetry-exporter-otlp-1.45.2 opentelemetry-exporter-otlp-common-0.66b2 opentelemetry-exporter-otlp-proto-common-1.45.2 opentelemetry-exporter-otlp-proto-grpc-1.45.2 opentelemetry-exporter-otlp-proto-http-1.45.2 opentelemetry-proto-1.45.2 opentelemetry-sdk-1.45.2 opentelemetry-semantic-conventions-0.66b2 opentelemetry-semantic-conventions-ai-0.5.1 outlines_core-0.2.14 partial-json-parser-0.2.1.1.post7 prometheus-fastapi-instrumentator-8.1.0 protobuf-6.33.6 pybase64-1.5.2 pycountry-26.2.16 pydantic-extra-types-2.11.1 pyelftools-0.33 quack-kernels-0.6.3 rich-toolkit-0.20.6 rignore-0.8.1 setproctitle-1.3.8 setuptools-80.10.2 sse-starlette-3.7.1 supervisor-4.3.0 tilelang-0.1.9 tokenspeed-mla-0.1.8 tokenspeed-triton-3.9.10.post20261028 torch-c-dlpack-ext-0.1.5 torchcodec-0.17.0 vllm-0.26.0 xgrammar-0.2.7 z3-solver-4.15.4.0

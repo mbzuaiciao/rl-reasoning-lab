@@ -1,0 +1,411 @@
+{
+  "status": "inference_complete_response_adjudication_pending",
+  "contract_version": "2.0.0",
+  "scientific_primary_complete": false,
+  "models": {
+    "qwen": {
+      "attempted": 96,
+      "planned": 96,
+      "terminal_reports": 95,
+      "parse_success": 82,
+      "status_counts": {
+        "FINAL_REPORT": 95,
+        "TURN_CAP": 1
+      },
+      "availability_counts": {
+        "observed": 95,
+        "model_failure": 1
+      },
+      "generated_tokens": 57384,
+      "prefill_tokens": 287956,
+      "trajectory_wall_seconds": 3468.7838865149997,
+      "load_seconds": 152.12635513099997,
+      "generated_tokens_per_trajectory_wall_second": 16.542973525413906,
+      "generated_tokens_per_api_second": 16.833096467879955,
+      "r_calls": 152,
+      "r_successful_calls": 125,
+      "r_failed_calls": 27,
+      "trajectories_with_r_error": 13,
+      "r_wall_seconds": 3.5529245009986425,
+      "r_nonfinite_text_calls": 0,
+      "canonical_raw": 80,
+      "canonical_strict": 76,
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "pending_response_reviews": 96,
+      "axes": {
+        "conclusion_correct": {
+          "true": 0,
+          "false": 0,
+          "unknown": 96
+        },
+        "execution_success": {
+          "true": 0,
+          "false": 1,
+          "unknown": 95
+        },
+        "format_ok": {
+          "true": 82,
+          "false": 14,
+          "unknown": 0
+        },
+        "numerical_accuracy": {
+          "true": 0,
+          "false": 0,
+          "unknown": 96
+        },
+        "requested_compliance": {
+          "true": 0,
+          "false": 0,
+          "unknown": 96
+        },
+        "statistical_validity": {
+          "true": 0,
+          "false": 0,
+          "unknown": 96
+        }
+      },
+      "by_variant": {
+        "A": {
+          "denominator": 32,
+          "raw": 29,
+          "strict": 28
+        },
+        "B": {
+          "denominator": 32,
+          "raw": 26,
+          "strict": 25
+        },
+        "C": {
+          "denominator": 32,
+          "raw": 25,
+          "strict": 23
+        }
+      },
+      "by_motif": {
+        "adjustment": {
+          "denominator": 24,
+          "raw": 22,
+          "strict": 21
+        },
+        "association": {
+          "denominator": 24,
+          "raw": 19,
+          "strict": 17
+        },
+        "binary": {
+          "denominator": 24,
+          "raw": 18,
+          "strict": 17
+        },
+        "continuous": {
+          "denominator": 24,
+          "raw": 21,
+          "strict": 21
+        }
+      }
+    },
+    "fisher": {
+      "attempted": 96,
+      "planned": 96,
+      "terminal_reports": 96,
+      "parse_success": 96,
+      "status_counts": {
+        "FINAL_REPORT": 96
+      },
+      "availability_counts": {
+        "observed": 96
+      },
+      "generated_tokens": 122354,
+      "prefill_tokens": 701165,
+      "trajectory_wall_seconds": 7407.878442915998,
+      "load_seconds": 160.10594648000006,
+      "generated_tokens_per_trajectory_wall_second": 16.516739703930295,
+      "generated_tokens_per_api_second": 16.6918208331186,
+      "r_calls": 381,
+      "r_successful_calls": 338,
+      "r_failed_calls": 43,
+      "trajectories_with_r_error": 33,
+      "r_wall_seconds": 5.680345767005747,
+      "r_nonfinite_text_calls": 8,
+      "canonical_raw": 89,
+      "canonical_strict": 81,
+      "primary_success": null,
+      "requested_analysis_success": null,
+      "pending_response_reviews": 96,
+      "axes": {
+        "conclusion_correct": {
+          "true": 0,
+          "false": 0,
+          "unknown": 96
+        },
+        "execution_success": {
+          "true": 0,
+          "false": 0,
+          "unknown": 96
+        },
+        "format_ok": {
+          "true": 96,
+          "false": 0,
+          "unknown": 0
+        },
+        "numerical_accuracy": {
+          "true": 0,
+          "false": 0,
+          "unknown": 96
+        },
+        "requested_compliance": {
+          "true": 0,
+          "false": 0,
+          "unknown": 96
+        },
+        "statistical_validity": {
+          "true": 0,
+          "false": 0,
+          "unknown": 96
+        }
+      },
+      "by_variant": {
+        "A": {
+          "denominator": 32,
+          "raw": 32,
+          "strict": 28
+        },
+        "B": {
+          "denominator": 32,
+          "raw": 28,
+          "strict": 26
+        },
+        "C": {
+          "denominator": 32,
+          "raw": 29,
+          "strict": 27
+        }
+      },
+      "by_motif": {
+        "adjustment": {
+          "denominator": 24,
+          "raw": 24,
+          "strict": 20
+        },
+        "association": {
+          "denominator": 24,
+          "raw": 24,
+          "strict": 24
+        },
+        "binary": {
+          "denominator": 24,
+          "raw": 17,
+          "strict": 13
+        },
+        "continuous": {
+          "denominator": 24,
+          "raw": 24,
+          "strict": 24
+        }
+      }
+    }
+  },
+  "contrasts": {
+    "raw": {
+      "familiar_advantage": {
+        "estimate": 0.09375,
+        "ci95": [
+          0.0,
+          0.1875
+        ],
+        "motif_estimates": {
+          "continuous": 0.125,
+          "binary": 0.0,
+          "adjustment": 0.0,
+          "association": 0.25
+        }
+      },
+      "shifted_advantage": {
+        "estimate": 0.09375,
+        "ci95": [
+          0.015625,
+          0.1875
+        ],
+        "motif_estimates": {
+          "continuous": 0.125,
+          "binary": -0.0625,
+          "adjustment": 0.125,
+          "association": 0.1875
+        }
+      },
+      "attenuation": {
+        "estimate": 0.0,
+        "ci95": [
+          -0.109375,
+          0.109375
+        ],
+        "motif_estimates": {
+          "continuous": 0.0,
+          "binary": 0.0625,
+          "adjustment": -0.125,
+          "association": 0.0625
+        }
+      },
+      "original_B_minus_A": {
+        "estimate": -0.03125,
+        "ci95": [
+          -0.21875,
+          0.15625
+        ],
+        "motif_estimates": {
+          "continuous": 0.125,
+          "binary": -0.375,
+          "adjustment": 0.25,
+          "association": -0.125
+        }
+      },
+      "C_minus_B": {
+        "estimate": 0.0625,
+        "ci95": [
+          -0.15625,
+          0.28125
+        ],
+        "motif_estimates": {
+          "continuous": -0.25,
+          "binary": 0.625,
+          "adjustment": -0.25,
+          "association": 0.125
+        }
+      },
+      "status": "complete_canonical_diagnostic_bank",
+      "interpretation": "Canonical agreement only; not a primary valid-inference or specialization finding."
+    },
+    "strict": {
+      "familiar_advantage": {
+        "estimate": 0.0,
+        "ci95": [
+          -0.125,
+          0.125
+        ],
+        "motif_estimates": {
+          "continuous": 0.125,
+          "binary": 0.125,
+          "adjustment": -0.5,
+          "association": 0.25
+        }
+      },
+      "shifted_advantage": {
+        "estimate": 0.078125,
+        "ci95": [
+          -0.015625,
+          0.171875
+        ],
+        "motif_estimates": {
+          "continuous": 0.125,
+          "binary": -0.3125,
+          "adjustment": 0.1875,
+          "association": 0.3125
+        }
+      },
+      "attenuation": {
+        "estimate": -0.078125,
+        "ci95": [
+          -0.21914062499999964,
+          0.0625
+        ],
+        "motif_estimates": {
+          "continuous": 0.0,
+          "binary": 0.4375,
+          "adjustment": -0.6875,
+          "association": -0.0625
+        }
+      },
+      "original_B_minus_A": {
+        "estimate": 0.03125,
+        "ci95": [
+          -0.125,
+          0.21875
+        ],
+        "motif_estimates": {
+          "continuous": 0.125,
+          "binary": -0.75,
+          "adjustment": 0.75,
+          "association": 0.0
+        }
+      },
+      "C_minus_B": {
+        "estimate": 0.09375,
+        "ci95": [
+          -0.15625,
+          0.34375
+        ],
+        "motif_estimates": {
+          "continuous": -0.25,
+          "binary": 0.625,
+          "adjustment": -0.125,
+          "association": 0.125
+        }
+      },
+      "status": "complete_canonical_diagnostic_bank",
+      "interpretation": "Canonical agreement only; not a primary valid-inference or specialization finding."
+    },
+    "primary": {
+      "status": "incomplete_or_unadjudicated",
+      "interpretation": "No full-bank conclusion"
+    },
+    "requested": {
+      "status": "incomplete_or_unadjudicated",
+      "interpretation": "No full-bank conclusion"
+    }
+  },
+  "operations": {
+    "run_status": "SCORED_RUN_COMPLETE",
+    "started_utc": "2026-11-30T02:36:27.399870+00:00",
+    "finished_utc": "2026-11-30T05:48:57.235031+00:00",
+    "runner_wall_seconds": 11549.835191487,
+    "memory_peak_mib_per_gpu": {
+      "0": 13079.0,
+      "1": 13129.0
+    },
+    "prior_device_gpu_hours": 0.7915,
+    "scored_conservative_device_gpu_hours": 6.553567619986004,
+    "total_conservative_device_gpu_hours": 7.345067619986004,
+    "remaining_device_gpu_hours": 4.654932380013997,
+    "provider_quota_delta_seconds": 11557.961000000001,
+    "provider_delta_two_device_gpu_hours": 6.421089444444445,
+    "wall_charged_seconds": 14289.679690122604,
+    "paid_dollars": 0,
+    "paid_scaling_enabled": false,
+    "allocation_reserved_at_terminal_seconds": 0.0,
+    "infrastructure_failures": [],
+    "raw_receipt_sha256": "0b3fa51b836a4f869c6c8c8711672ecbdf8cbb13306053483418e8661e6c1715",
+    "raw_receipt_bytes": 5631455,
+    "raw_receipt_location": "Private Kaggle output private-results/scored-receipt.json; original local download retained outside Git",
+    "configuration": {
+      "precision": "float16",
+      "pipeline_parallel_size": 2,
+      "tensor_parallel_size": 1,
+      "context_tokens": 24576,
+      "packages": {
+        "vllm": "0.26.0",
+        "torch": "2.11.0+cu130",
+        "transformers": "5.20.2",
+        "ray": "2.60.0",
+        "triton": "3.6.0",
+        "openai": "2.54.0"
+      },
+      "gpu_hardware": [
+        "Tesla T4, 15360",
+        "Tesla T4, 15360"
+      ],
+      "r_isolation_probe": {
+        "success": true,
+        "stdout": "UID 65534 WRITE -1 \nR_TOOL_OK 10 PRIVATE -1",
+        "uid_expected": 65534,
+        "input_write_access_expected": -1,
+        "internet": "Disabled by Kaggle metadata; no keys or bank attached."
+      }
+    }
+  },
+  "review": {
+    "human_design_review": "attested 2026-11-29 America/Los_Angeles by investigator, not independent expert approval",
+    "human_response_review": "pending; no response judgments or scoring approval supplied",
+    "AI_role": "Unblinded evidence packaging and technical screening, not a completed blinded statistical review"
+  }
+}

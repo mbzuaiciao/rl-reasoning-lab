@@ -100,6 +100,14 @@ export const TUTORIALS_METADATA: TutorialMeta[] = [
 
 export const DOCS_METADATA: DocMeta[] = [
   {
+    slug: 'fisher_r1_scored_report',
+    title: 'Fisher-R1: Scored Inference Complete',
+    subtitle: '192 trajectories within budget; primary statistical results await blinded adjudication',
+    category: 'audit',
+    readingTimeMinutes: 10,
+    filePath: 'docs/fisher_r1_scored_report.md'
+  },
+  {
     slug: 'exp20c_report',
     title: 'EXP-020C: Retry Blocked at Bootstrap',
     subtitle: 'Approved retry ended in ERROR before model loading; 7.82 GPU-seconds consumed',
