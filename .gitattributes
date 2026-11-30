@@ -1,3 +1,4 @@
 # Preserve frozen review evidence and hashed analysis artifacts byte-for-byte.
 experiments/fisher_r1_scored/review/** -text
 experiments/fisher_r1_scored/adjudicated/** -text
+experiments/fisher_r1_scored/retrospective/** -text

@@ -1,0 +1,27 @@
+{
+  "python_tests": {
+    "passed": 33,
+    "command": "python -m pytest tests/test_fisher_r1_retrospective.py tests/test_fisher_r1_adjudicated.py tests/test_fisher_r1_contract_v2.py tests/test_fisher_r1_scored.py -q",
+    "scope": "Full research suite not invoked: includes dataset calibration/reference regeneration prohibited in this stage."
+  },
+  "ruff_check": "passed for new script/tests",
+  "ruff_format_check": "passed for new script/tests",
+  "frontend_tests": 11,
+  "astro_check": {
+    "errors": 0,
+    "warnings": 0,
+    "hints": 0
+  },
+  "production_pages": 29,
+  "source_verification": {
+    "investigator_lock_files": 386,
+    "original_first_review_and_numerical_files": 220,
+    "all_192_trajectory_keys_verified": true,
+    "token_totals_and_R_call_totals_verified": true,
+    "rule_unchanged_from_pre_analysis_commit": true,
+    "original_report_prefix_preserved": true
+  },
+  "reproduction": "byte-identical results.json and response-measures.csv",
+  "new_statistical_reference_execution": false,
+  "new_inference_training_GPU": false
+}
