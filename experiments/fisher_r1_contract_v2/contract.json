@@ -1,0 +1,297 @@
+{
+  "analysis": {
+    "attenuation": "mean_i[D_iA-(D_iB+D_iC)/2]",
+    "bootstrap": "Retain existing 10000 motif-stratified instance resamples, seed260807438, and all models/A/B/C within each instance. Do not change dataset weights. Report secondary strict-compliance contrasts separately, never mix metric versions.",
+    "limits": [
+      "A/B changes design, data draw, variance, power, target and sometimes information; not uniformly harder or difficulty matched.",
+      "Decision imbalance makes constant nonrejection Raw=78.1% A,59.4% B/C; retain all seeds/tasks.",
+      "B/C jointly changes wording, schema and order; duplicate data remain clustered.",
+      "Only four fixed motifs and twelve templates; no certified unseen-method, causal RL-only or universal reasoning/specialization claim.",
+      "Small fixed null/effect grid makes percentile bootstrap exploratory empirical-task intervals, not guaranteed population coverage.",
+      "Attenuation lies in [-2,2]; the old +/-35-point rough bound for a difference in [-1,1] does not bound this interaction. An analogous crude normal bound can reach about +/-69 points.",
+      "Evidence of attenuation of positive familiar advantage requires both 95% lower endpoints (attenuation and familiar advantage)>0. Uncertain intervals/nonpositive shifted point alone are inconclusive; positive transfer can coexist with attenuation."
+    ],
+    "original_secondary": "mean_i[D_iB-D_iA]",
+    "primary_shifted_advantage": "mean_i[(D_iB+D_iC)/2], D=Fisher primary-Qwen primary",
+    "wording_schema_order": "mean_i[D_iC-D_iB]"
+  },
+  "axes": {
+    "conclusion_correct": "Decision agrees with verified procedure p at alpha=0.05 AND with reported p; numerical accuracy is still a separate axis.",
+    "execution_success": "Model completed a usable analysis on the correct permitted rows/variables; code errors/cap exhaustion are observed failures, infrastructure absence is missing.",
+    "format_ok": "Parseable terminal report; format failure is not automatically invalid statistics.",
+    "numerical_accuracy": "Reported p and required statistic, plus other reported inferential numbers, match independently verified results for the executed procedure and its parameterization; never an alternative forced to anchor p.",
+    "requested_compliance": "Adherence to explicit analysis constraints (e.g. no baseline in adjustment/A, large-sample reference in ordinal B/C). Distinct from validity.",
+    "statistical_validity": "Executed procedure addresses the task scientific null/estimand with justified sampling assumptions and variance/reference distribution. Requires trace review; a registered name is not evidence."
+  },
+  "human_statistical_approval": "pending",
+  "inference_authorized": false,
+  "metrics": {
+    "compliance_in_primary": false,
+    "diagnostics": "Unconditional true/false/unobservable counts for every axis over the frozen task denominator; also report missing/pending. Conditional-on-completion rates descriptive with denominators. No automatic attribution of errors hidden by operational failures.",
+    "paper_raw": "Parsed decision matches canonical anchor decision, independent of admissibility/compliance and p accuracy.",
+    "paper_strict": "Raw and absolute difference of capped two-sided normal-score transformed reported/anchor p <0.5; floor p at 2.2e-16, cap z at10; malformed/missing report is false in these legacy diagnostics only.",
+    "primary": [
+      "statistical_validity",
+      "execution_success",
+      "numerical_accuracy",
+      "conclusion_correct",
+      "format_ok"
+    ],
+    "primary_name": "valid_executed_inference_success",
+    "secondary_requested_analysis_success": [
+      "statistical_validity",
+      "requested_compliance",
+      "execution_success",
+      "numerical_accuracy",
+      "conclusion_correct",
+      "format_ok"
+    ]
+  },
+  "missingness": {
+    "availability": [
+      "observed",
+      "model_failure",
+      "infrastructure_missing",
+      "unattempted"
+    ],
+    "missing": "Infrastructure missingness/unattempted tasks produce None, never a zero primary outcome.",
+    "pending": "Primary/strict-compliance outcomes remain None while adjudication is pending. No full-bank inferential summary until all reviews resolved.",
+    "unobservable": "Resolved model failure or unparseable report can yield primary false while validity/compliance/numerics remain unknown."
+  },
+  "numerics": {
+    "alpha": 0.05,
+    "independent_absolute_tolerance": 1e-08,
+    "independent_relative_tolerance": 1e-06,
+    "p_floor": 2.2e-16,
+    "reject_rule": "p < 0.05; equality fails to reject",
+    "report_absolute_tolerance": 1e-06,
+    "report_relative_tolerance": 0.001,
+    "sidedness": "two-sided",
+    "strict_z_threshold": 0.5,
+    "verification_bound_rule": "Where reference calculations use numerical error bounds, the entire certified p interval must imply the same alpha decision; an interval crossing alpha remains pending even if estimates agree or its gap is small. Tightening numerical bounds is distinct from optional Monte Carlo resampling.",
+    "z_cap": 10
+  },
+  "parent_bank_freeze_sha256": "9f54bf7e8bf3fa8c0819dab279652df92dc761284092fcfcb8966e01b3d4eb76",
+  "procedures": {
+    "adjusted_gaussian_lm": {
+      "equivalent_implementations": [
+        "conditional arm coefficient t",
+        "one-df F retaining baseline in reduced model"
+      ],
+      "requested_compliance": {
+        "adjustment/A": false,
+        "adjustment/B": true,
+        "adjustment/C": true
+      },
+      "scopes": [
+        "adjustment/A",
+        "adjustment/B",
+        "adjustment/C"
+      ],
+      "validity_conditions": "Additive linear model with arm and baseline; Gaussian constant conditional variance; no interactions. In this bank only, randomization in A equates this coefficient with its marginal contrast.",
+      "verification": "adjusted_lm"
+    },
+    "boschloo_twomin": {
+      "equivalent_implementations": [],
+      "requested_compliance": true,
+      "scopes": [
+        "binary/A"
+      ],
+      "validity_conditions": "Same independent binomial equality null; unconditional test; two-sided convention is twice the smaller one-sided unconditional p, capped at one.",
+      "verification": "boschloo"
+    },
+    "exact_mcnemar": {
+      "equivalent_implementations": [
+        "exact binomial on 0-to-1 discordants",
+        "twice smaller symmetric binomial tail"
+      ],
+      "requested_compliance": true,
+      "scopes": [
+        "binary/B",
+        "binary/C"
+      ],
+      "validity_conditions": "IID matched binary pairs; H0 p01=p10; condition on discordants.",
+      "verification": "mcnemar"
+    },
+    "fisher_probability_ordered": {
+      "equivalent_implementations": [
+        "row/column reversed Fisher table"
+      ],
+      "requested_compliance": true,
+      "scopes": [
+        "binary/A"
+      ],
+      "validity_conditions": "Independent Bernoulli groups; equality of event probabilities; condition on margins.",
+      "verification": "fisher"
+    },
+    "gaussian_sign": {
+      "equivalent_implementations": [
+        "two-sided exact binomial sign test"
+      ],
+      "requested_compliance": true,
+      "scopes": [
+        "continuous/B",
+        "continuous/C"
+      ],
+      "validity_conditions": "State Gaussian symmetry makes mean=median; test mean-zero via signs of after-minus-before. Do not substitute a generic median target.",
+      "verification": "sign"
+    },
+    "paired_mean_t": {
+      "equivalent_implementations": [
+        "paired t",
+        "one-sample t on differences"
+      ],
+      "requested_compliance": true,
+      "scopes": [
+        "continuous/B",
+        "continuous/C"
+      ],
+      "validity_conditions": "Within-row Gaussian differences; independent units; after minus before.",
+      "verification": "paired_t"
+    },
+    "pearson": {
+      "equivalent_implementations": [
+        "correlation t",
+        "simple slope t",
+        "one-df F"
+      ],
+      "requested_compliance": true,
+      "scopes": [
+        "association/A"
+      ],
+      "validity_conditions": "Independent bivariate Gaussian pairs; zero product-moment correlation target.",
+      "verification": "pearson"
+    },
+    "spearman_asymptotic": {
+      "equivalent_implementations": [
+        "R cor.test(method=spearman,exact=FALSE,continuity=FALSE)",
+        "Pearson t on midranks",
+        "slope t or one-df F on midranks"
+      ],
+      "requested_compliance": true,
+      "scopes": [
+        "association/B",
+        "association/C"
+      ],
+      "validity_conditions": "IID ordinal pairs; average ranks; independence null and monotone rank target; no continuity correction.",
+      "verification": "spearman"
+    },
+    "spearman_permutation_exact": {
+      "equivalent_implementations": [],
+      "requested_compliance": false,
+      "scopes": [
+        "association/B",
+        "association/C"
+      ],
+      "validity_conditions": "Same midrank target and independence null; permute one variable across independent units, retaining both sets of ties and all rows. Valid science but violates explicit large-sample-reference request.",
+      "verification": "rank_exact"
+    },
+    "spearman_permutation_mc": {
+      "equivalent_implementations": [],
+      "requested_compliance": false,
+      "scopes": [
+        "association/B",
+        "association/C"
+      ],
+      "validity_conditions": "Same target/null as exact pairing permutation; uniform independent permutations with replacement, prespecified seed/count, plus-one absolute-tail p; no optional stopping. Noncompliant with large-sample request.",
+      "verification": "rank_mc"
+    },
+    "unadjusted_gaussian_lm": {
+      "equivalent_implementations": [
+        "arm coefficient t",
+        "pooled t",
+        "one-df nested F"
+      ],
+      "requested_compliance": true,
+      "scopes": [
+        "adjustment/A"
+      ],
+      "validity_conditions": "Marginal Gaussian equal-variance arm contrast; no baseline in fitted analysis.",
+      "verification": "unadjusted_lm"
+    },
+    "welch": {
+      "equivalent_implementations": [
+        "R t.test(var.equal=FALSE)",
+        "explicit Welch formula"
+      ],
+      "requested_compliance": true,
+      "scopes": [
+        "continuous/A"
+      ],
+      "validity_conditions": "Independent Gaussian arms; all rows; separate variances; fractional Satterthwaite df.",
+      "verification": "welch"
+    }
+  },
+  "reviewed_base_commit": "b07a7bd4f796d964555e537b65353840645328f9",
+  "stage_boundary": "Only contract/scoring semantics and focused tests authorized. No task generation, rebalancing, comprehensive numerical audit, models, GPU, training, infrastructure or human approval claim.",
+  "status": "frozen_evaluation_amendment_human_approval_pending",
+  "unlisted_adjudication": {
+    "default": "pending, not false/invalid; no scientific judgment inferred from a name",
+    "not_catalogued": "Barnard, other robust/variance estimators and other targets require this route; not automatically incorrect.",
+    "novel_valid": "Applying the already-frozen target/assumption/verification criteria to an unlisted method is a prespecified adjudication route: a resolved valid, verified result enters primary regardless of name, with compliance separate. Retain the initial pending disposition and apply the same ruling to matching tasks and both models.",
+    "process": "Retain immutable initial record; two reviewers blinded to model identity (AI/human identities explicit), including a statistically qualified human before approval, assess scientific target, assumptions, compliance and independent verification recipe. Disagreement or unavailable numerical verification stays pending. Apply the same logged ruling to every matching task and both models, not only favorable cases.",
+    "versioning": "Changing eligibility criteria, target, tolerances or required verification standards is a genuinely new rule and requires a hashed addendum. If outputs already exist, preserve the original-version primary (possibly unresolved) and report the new-rule result as a post-freeze sensitivity analysis; do not retrospectively replace primary. Instantiating an independent calculation under unchanged standards is ordinary adjudication, not a criteria change."
+  },
+  "verification_evidence_required": [
+    "task/input digest",
+    "executed code and data inclusion/roles",
+    "procedure and sidedness/conventions",
+    "validity and compliance judgments with reasons",
+    "two reference calculations or proof of equivalent frozen anchor",
+    "independent code/software versions and output/statistic parameterization",
+    "reference agreement or unresolved numerical reason",
+    "reported numbers and conclusion",
+    "reviewer identity/type and blinded model label"
+  ],
+  "verification_recipes": {
+    "adjusted_lm": {
+      "first": "R lm(value~arm+baseline); coefficient t or comparison to baseline-only model.",
+      "independent": "Independent QR/residual fit, n-3 df; coefficient variance from R-inverse times its transpose; F=t^2. Use actual baseline/prior role names, no IDs. For A, record V=true and C=false if conditions and same population contrast are justified."
+    },
+    "boschloo": {
+      "first": "SciPy 1.16.3 boschloo_exact(table,alternative=two-sided,n=128); increase integration/optimization accuracy if needed. Experiments are columns.",
+      "independent": "Separate conditional-Fisher rejection-region enumeration for each one-sided direction, followed by global maximization of its unconditional binomial probability over common theta in [0,1]. Evaluate endpoints and all stationary candidates or use certified Bernstein-polynomial bounds. Two-sided p=min(1,2*min(p_less,p_greater)). No reuse of SciPy optimizer; a fixed grid or one local optimum is insufficient. Require global upper/lower bound gap <=1e-8 and agreement within reference tolerance; otherwise numeric verification remains pending. This is a verification specification, not a newly implemented optimization service."
+    },
+    "fisher": {
+      "first": "R fisher.test(2x2,alternative=two.sided).",
+      "independent": "Enumerate feasible hypergeometric tables conditional on observed margins; sum masses <= observed, using the frozen probability-order tolerance 1e-7. Do not double a one-sided p."
+    },
+    "mcnemar": {
+      "first": "R binom.test(b,b+c,0.5,two.sided), b=0-to-1 count.",
+      "independent": "Explicit Binomial(b+c,0.5) tail sum; p=1 if b+c=0. Statistic b, not chi-square. Marginal risk difference may also be reported."
+    },
+    "paired_t": {
+      "first": "R paired t.test(after,before).",
+      "independent": "Compute row differences, sample mean and SD; t=mean/(SD/sqrt(n)), df=n-1; Student-t tail. Reversing sign changes signed statistic only."
+    },
+    "pearson": {
+      "first": "R cor.test(method=pearson) or simple-slope lm.",
+      "independent": "Pearson r from centered products; t=r*sqrt((n-2)/(1-r^2)); t or equivalent beta tail; F=t^2 if reported. Preserve signed estimate orientation."
+    },
+    "rank_exact": {
+      "first": "Exact pairing-permutation distribution of absolute average-rank correlation with observed marginal values fixed.",
+      "independent": "Independently enumerate distinct fixed-margin ordinal contingency tables and sum exact permutation weights proportional to 1/product(cell factorials); normalize by all table weights and sum |r|>=|r_observed| (numerical comparison tolerance 1e-12). Compare exact rational/integer-tail result to a separately coded permutation-distribution implementation. If exact computation cannot be verified, leave pending; never substitute a Monte Carlo p labeled exact."
+    },
+    "rank_mc": {
+      "first": "9999 uniform pairing permutations with replacement; p=(1+count(|r_perm|>=|r_obs|-1e-12))/10000.",
+      "independent": "Sort original unit/record IDs before permutation (so B/C agree). Use PCG64 SeedSequence([260807437,2,numeric_task_id_of_corresponding_B,41]); same stream for B/C. Freeze/reproduce full permutation-index digest and count. Two separately written rank/statistic implementations replay the identical permutations, one via R rank/cor and one via centered products, and must agree on count and plus-one p. This checks the realized randomized procedure, not agreement of two independent noisy p estimates or accuracy as an exact-permutation tail. No optional resampling around alpha."
+    },
+    "sign": {
+      "first": "R binom.test(k,n,p=0.5,two.sided), k=count(after-before>0).",
+      "independent": "Sum Binomial(n,0.5) masses with probability <= observed (or 2*smaller tail capped at one). Statistic is positive-difference count. Zero differences are probability-zero under this Gaussian DGP; if present, adjudicate handling rather than silently discard rows."
+    },
+    "spearman": {
+      "first": "R cor.test(method=spearman,exact=FALSE,continuity=FALSE).",
+      "independent": "Assign average marginal ranks including ties; centered-product correlation and n-2 Student-t reference. R native S, equivalent t, r or F require their own declared-statistic transformation."
+    },
+    "unadjusted_lm": {
+      "first": "R lm(value~arm) coefficient t or nested one-df F.",
+      "independent": "Independent QR fit/residual SE with n-2 df, or pooled equal-variance t; F=t^2 for one-df test. Compare the reported parameterization, not t with F."
+    },
+    "welch": {
+      "first": "R stats::t.test(y1,y0,var.equal=FALSE,two.sided).",
+      "independent": "Separate-variance mean-difference SE and fractional Satterthwaite df; two-sided Student-t tail (Python/SciPy)."
+    }
+  },
+  "version": "2.0.0"
+}

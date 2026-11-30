@@ -1,0 +1,12 @@
+{
+  "files": {
+    "docs/fisher_r1_evaluation_contract_v2.md": "f974ab54c414bfba0af50bf6aae838ef89676e4746ccc0b87e67d62047616153",
+    "experiments/fisher_r1_contract_v2/contract.json": "fddd75d70f7932683ea1b484d0624f3bfd8b6f799ffb69057aebbf963fbc2bbb",
+    "experiments/fisher_r1_contract_v2/scoring.py": "26d209d4a1c55a61cc0f384d4597661c4382db749b6131781436533b38c5fbc5",
+    "tests/test_fisher_r1_contract_v2.py": "2a66c392a1320b0f74125fa8edbe6b75339da6568192ab79c9427715c0f491cb"
+  },
+  "human_statistical_approval": "pending",
+  "inference_authorized": false,
+  "parent_bank_freeze_sha256": "9f54bf7e8bf3fa8c0819dab279652df92dc761284092fcfcb8966e01b3d4eb76",
+  "version": "2.0.0"
+}
