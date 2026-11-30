@@ -1,0 +1,372 @@
+{
+  "status": "PASS on constructed numerical fixtures only; not model/training feasibility",
+  "tolerance_absolute": 1e-08,
+  "fixture_count": 13,
+  "max_input_error": 7.105427357601002e-15,
+  "max_reference_error": 3.552713678800501e-13,
+  "python": "3.13.12",
+  "numpy": "2.2.6",
+  "scipy": "1.16.3",
+  "R": "R version 4.6.0 (2026-04-24)",
+  "contract_sha256": "0b98e96079d9996224977fe8d66d2ecae38de481cb252dfbda915d3d648c5a89",
+  "verifier_sha256": "3e17154a7789562ae1855432cd3e7c137f3139b1300476d1677e24e250cd9781",
+  "comparison_source_sha256": "32e938c8c0801cbd4498309321f6b0b406950ee5910eca8d3f7c59737b6c989c",
+  "results": [
+    {
+      "id": "hand_zero",
+      "input_errors": {
+        "nx": 0.0,
+        "ny": 0.0,
+        "mean_x": 0.0,
+        "mean_y": 0.0,
+        "sd_x": 0.0,
+        "sd_y": 0.0
+      },
+      "reference_errors": {
+        "effect": 0.0,
+        "se": 0.0,
+        "statistic": 0.0,
+        "df": 0.0,
+        "p": 0.0
+      },
+      "reference": {
+        "test": "pooled_t",
+        "effect": 0.0,
+        "se": 1.0,
+        "statistic": 0.0,
+        "p": 1.0,
+        "df": 2,
+        "decision": "fail_to_reject"
+      }
+    },
+    {
+      "id": "hand_df2",
+      "input_errors": {
+        "nx": 0.0,
+        "ny": 0.0,
+        "mean_x": 0.0,
+        "mean_y": 0.0,
+        "sd_x": 0.0,
+        "sd_y": 0.0
+      },
+      "reference_errors": {
+        "effect": 0.0,
+        "se": 0.0,
+        "statistic": 0.0,
+        "df": 0.0,
+        "p": 8.326672684688674e-17
+      },
+      "reference": {
+        "test": "pooled_t",
+        "effect": 2.0,
+        "se": 1.0,
+        "statistic": 2.0,
+        "p": 0.1835034190722739,
+        "df": 2,
+        "decision": "fail_to_reject"
+      }
+    },
+    {
+      "id": "pooled_positive",
+      "input_errors": {
+        "nx": 0.0,
+        "ny": 0.0,
+        "mean_x": 0.0,
+        "mean_y": 0.0,
+        "sd_x": 0.0,
+        "sd_y": 0.0
+      },
+      "reference_errors": {
+        "effect": 0.0,
+        "se": 0.0,
+        "statistic": 2.6645352591003757e-15,
+        "df": 0.0,
+        "p": 2.7755575615628914e-17
+      },
+      "reference": {
+        "test": "pooled_t",
+        "effect": 3.0,
+        "se": 0.816496580927726,
+        "statistic": 3.6742346141747673,
+        "p": 0.021311641128756727,
+        "df": 4,
+        "decision": "reject"
+      }
+    },
+    {
+      "id": "pooled_negative",
+      "input_errors": {
+        "nx": 0.0,
+        "ny": 0.0,
+        "mean_x": 0.0,
+        "mean_y": 0.0,
+        "sd_x": 0.0,
+        "sd_y": 0.0
+      },
+      "reference_errors": {
+        "effect": 0.0,
+        "se": 0.0,
+        "statistic": 2.6645352591003757e-15,
+        "df": 0.0,
+        "p": 2.7755575615628914e-17
+      },
+      "reference": {
+        "test": "pooled_t",
+        "effect": -3.0,
+        "se": 0.816496580927726,
+        "statistic": -3.6742346141747673,
+        "p": 0.021311641128756727,
+        "df": 4,
+        "decision": "reject"
+      }
+    },
+    {
+      "id": "pooled_unequal_n_sd",
+      "input_errors": {
+        "nx": 0.0,
+        "ny": 0.0,
+        "mean_x": 0.0,
+        "mean_y": 0.0,
+        "sd_x": 1.3322676295501878e-15,
+        "sd_y": 0.0
+      },
+      "reference_errors": {
+        "effect": 0.0,
+        "se": 1.9984014443252818e-15,
+        "statistic": 0.0,
+        "df": 0.0,
+        "p": 0.0
+      },
+      "reference": {
+        "test": "pooled_t",
+        "effect": 0.0,
+        "se": 1.602081978759722,
+        "statistic": 0.0,
+        "p": 1.0,
+        "df": 5,
+        "decision": "fail_to_reject"
+      }
+    },
+    {
+      "id": "pooled_scaled_offset",
+      "input_errors": {
+        "nx": 0.0,
+        "ny": 0.0,
+        "mean_x": 0.0,
+        "mean_y": 0.0,
+        "sd_x": 3.3306690738754696e-16,
+        "sd_y": 3.1086244689504383e-15
+      },
+      "reference_errors": {
+        "effect": 0.0,
+        "se": 2.7755575615628914e-16,
+        "statistic": 5.329070518200751e-15,
+        "df": 0.0,
+        "p": 3.469446951953614e-18
+      },
+      "reference": {
+        "test": "pooled_t",
+        "effect": 1.0,
+        "se": 0.3752776749732567,
+        "statistic": 2.6646935501059654,
+        "p": 0.014154493330438297,
+        "df": 22,
+        "decision": "reject"
+      }
+    },
+    {
+      "id": "paired_zero",
+      "input_errors": {
+        "nx": 0.0,
+        "ny": 0.0,
+        "mean_x": 0.0,
+        "mean_y": 0.0,
+        "sd_x": 1.5543122344752192e-15,
+        "sd_y": 1.5543122344752192e-15,
+        "rho": 0.0
+      },
+      "reference_errors": {
+        "effect": 0.0,
+        "se": 0.0,
+        "statistic": 0.0,
+        "df": 0.0,
+        "p": 0.0
+      },
+      "reference": {
+        "test": "paired_t",
+        "effect": 0.0,
+        "se": 0.816496580927726,
+        "statistic": 0.0,
+        "p": 1.0,
+        "df": 3,
+        "decision": "fail_to_reject"
+      }
+    },
+    {
+      "id": "paired_covariance_reject",
+      "input_errors": {
+        "nx": 0.0,
+        "ny": 0.0,
+        "mean_x": 0.0,
+        "mean_y": 0.0,
+        "sd_x": 1.5543122344752192e-15,
+        "sd_y": 4.884981308350689e-15,
+        "rho": 2.220446049250313e-16
+      },
+      "reference_errors": {
+        "effect": 0.0,
+        "se": 3.608224830031759e-16,
+        "statistic": 2.1316282072803006e-14,
+        "df": 0.0,
+        "p": 9.540979117872439e-17
+      },
+      "reference": {
+        "test": "paired_t",
+        "effect": 0.5,
+        "se": 0.08164965809277296,
+        "statistic": 6.1237243569579185,
+        "p": 0.008754412359024496,
+        "df": 3,
+        "decision": "reject"
+      }
+    },
+    {
+      "id": "paired_covariance_negative",
+      "input_errors": {
+        "nx": 0.0,
+        "ny": 0.0,
+        "mean_x": 0.0,
+        "mean_y": 5.551115123125783e-17,
+        "sd_x": 1.5543122344752192e-15,
+        "sd_y": 4.884981308350689e-15,
+        "rho": 2.220446049250313e-16
+      },
+      "reference_errors": {
+        "effect": 5.551115123125783e-17,
+        "se": 3.608224830031759e-16,
+        "statistic": 2.1316282072803006e-14,
+        "df": 0.0,
+        "p": 9.540979117872439e-17
+      },
+      "reference": {
+        "test": "paired_t",
+        "effect": -0.49999999999999994,
+        "se": 0.08164965809277296,
+        "statistic": -6.1237243569579185,
+        "p": 0.008754412359024496,
+        "df": 3,
+        "decision": "reject"
+      }
+    },
+    {
+      "id": "paired_negative_correlation",
+      "input_errors": {
+        "nx": 0.0,
+        "ny": 0.0,
+        "mean_x": 0.0,
+        "mean_y": 0.0,
+        "sd_x": 1.5543122344752192e-15,
+        "sd_y": 0.0,
+        "rho": 5.551115123125783e-16
+      },
+      "reference_errors": {
+        "effect": 0.0,
+        "se": 2.220446049250313e-16,
+        "statistic": 2.3592239273284576e-16,
+        "df": 0.0,
+        "p": 3.3306690738754696e-16
+      },
+      "reference": {
+        "test": "paired_t",
+        "effect": 0.1,
+        "se": 0.9128709291752768,
+        "statistic": 0.10954451150103324,
+        "p": 0.9196872284813387,
+        "df": 3,
+        "decision": "fail_to_reject"
+      }
+    },
+    {
+      "id": "paired_scaled_offset",
+      "input_errors": {
+        "nx": 0.0,
+        "ny": 0.0,
+        "mean_x": 0.0,
+        "mean_y": 7.105427357601002e-15,
+        "sd_x": 1.6653345369377348e-16,
+        "sd_y": 1.6653345369377348e-16,
+        "rho": 5.551115123125783e-16
+      },
+      "reference_errors": {
+        "effect": 7.271960811294775e-15,
+        "se": 6.245004513516506e-17,
+        "statistic": 3.552713678800501e-13,
+        "df": 0.0,
+        "p": 4.095404299974542e-19
+      },
+      "reference": {
+        "test": "paired_t",
+        "effect": -0.19999999999999574,
+        "se": 0.020816659994661563,
+        "statistic": -9.607689228304915,
+        "p": 1.1011779718641595e-06,
+        "df": 11,
+        "decision": "reject"
+      }
+    },
+    {
+      "id": "alpha_below",
+      "input_errors": {
+        "nx": 0.0,
+        "ny": 0.0,
+        "mean_x": 3.1086244689504383e-15,
+        "mean_y": 0.0,
+        "sd_x": 0.0,
+        "sd_y": 0.0
+      },
+      "reference_errors": {
+        "effect": 3.1086244689504383e-15,
+        "se": 0.0,
+        "statistic": 4.440892098500626e-15,
+        "df": 0.0,
+        "p": 2.0816681711721685e-17
+      },
+      "reference": {
+        "test": "pooled_t",
+        "effect": 2.266959531445083,
+        "se": 0.816496580927726,
+        "statistic": 2.7764470597896453,
+        "p": 0.04999989999999972,
+        "df": 4,
+        "decision": "reject"
+      }
+    },
+    {
+      "id": "alpha_above",
+      "input_errors": {
+        "nx": 0.0,
+        "ny": 0.0,
+        "mean_x": 3.1086244689504383e-15,
+        "mean_y": 0.0,
+        "sd_x": 0.0,
+        "sd_y": 0.0
+      },
+      "reference_errors": {
+        "effect": 3.1086244689504383e-15,
+        "se": 0.0,
+        "statistic": 3.1086244689504383e-15,
+        "df": 0.0,
+        "p": 3.469446951953614e-17
+      },
+      "reference": {
+        "test": "pooled_t",
+        "effect": 2.266956339613663,
+        "se": 0.816496580927726,
+        "statistic": 2.776443150610483,
+        "p": 0.050000099999999735,
+        "df": 4,
+        "decision": "fail_to_reject"
+      }
+    }
+  ]
+}

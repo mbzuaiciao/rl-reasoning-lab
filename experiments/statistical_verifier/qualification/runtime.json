@@ -1,0 +1,11 @@
+{
+  "backend": "WebR CPU WebAssembly",
+  "webr": "0.6.1",
+  "node": "v26.13.1",
+  "fixtures_sha256": "fbb5a2271d47946a0bc27b233b35b4e69fd63750d2b773b609255db3e3e74c71",
+  "R_source_sha256": "e7d598ef129b9d4c6c763af7f90b64416d4781d6f04271f3cc5730cc1f227cf7",
+  "bridge_sha256": "84be6ee82a428862d1f66259c341fca08ccbcff4d4e12202260d477d753d0dac",
+  "wasm_sha256": "8111f2043558ffccd1f5230786c34405b000936e02da4847373d15229449fdb6",
+  "raw_tsv_sha256": "eb75c5038db582af4ea3f93ef329694855fe880b84f9d1eefa4a587d6a79c5ff",
+  "reference_sha256": "872c635e52d72f49225d01f3288c167b4f5395521a48e2e4623d6a1b3234ffcf"
+}
