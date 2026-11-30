@@ -5,6 +5,7 @@ The latter retain negative judgments without clearing pending adjudications.
 """
 from __future__ import annotations
 
+import argparse
 import hashlib
 import json
 import platform
@@ -75,8 +76,8 @@ def verify_review():
     records = [json.loads(s) for s in
                (REVIEW / 'locked/judgments-consolidated-blinded.jsonl').read_text().splitlines()]
     plan = read(REVIEW / 'review-plan.json')
-    first = HERE / 'review/first-review-2026-11-30'
-    numerical = HERE / 'review/numerical-verification-2026-11-30'
+    first = REVIEW.parent / 'first-review-2026-11-30'
+    numerical = REVIEW.parent / 'numerical-verification-2026-11-30'
     for path, name in [(first / 'lock-manifest.json', 'first_review'),
                        (first / 'sample-selection.json', 'sample_selection'),
                        (numerical / 'evidence-manifest.json', 'numerical_manifest'),
@@ -113,16 +114,35 @@ def load_mapping():
     return mapping, key
 
 
-def analyze():
-    records, coverage = verify_review()
-    # Both first private-key access and public mapping reuse follow lock verification.
-    mapping, key = load_mapping()
+def analyze(*, published=False):
+    if published:
+        # Reproduce from the already authorized compact release, not a new unblinding.
+        release = read(HERE / 'adjudicated/evidence-manifest.json')
+        path = HERE / 'adjudicated/unblinded-records.jsonl'
+        assert digest(path) == release['files'][str(path.relative_to(ROOT))]
+        records = [json.loads(line) for line in path.read_text().splitlines()]
+        previous = read(HERE / 'adjudicated/analysis.json')
+        coverage = previous['coverage']
+        authorization = read(HERE / 'adjudicated/authorization.json')
+        assert authorization['pre_key_checks']['adjudication_lock_sha256'] == previous['provenance']['judgment_lock_sha256']
+        assert len(records) == 192 and coverage['completed_investigator_coverage'] == 127
+        assert sum(x['investigator_approval'] is not None for x in records) == 127
+        verify()
+        mapping = records
+        key = {x['review_id']: {k: x[k] for k in ('review_id', 'model', 'task')} for x in records}
+        first = {x['review_id']: {'flags': x['archived_first_review_flags']} for x in records}
+        lock_digest = authorization['pre_key_checks']['adjudication_lock_sha256']
+    else:
+        records, coverage = verify_review()
+        # First private-key access follows full retained-archive verification.
+        mapping, key = load_mapping()
+        first = {x['review_id']: x for x in map(json.loads,
+                 (REVIEW.parent / 'first-review-2026-11-30/judgments-first-review.jsonl').read_text().splitlines())}
+        lock_digest = digest(REVIEW / 'locked/adjudication-lock-manifest.json')
     assert len(mapping) == len(key) == 192
     assert set(key) == {x['review_id'] for x in records}
     tasks = {x['task_id']: x for x in read(ROOT / 'experiments/fisher_r1/bank_v1/private/tasks.json')}
     initial = {(x['model'], x['task']): x['canonical'] for x in read(HERE / 'initial-scoring-records.json')}
-    first = {x['review_id']: x for x in map(json.loads,
-             (HERE / 'review/first-review-2026-11-30/judgments-first-review.jsonl').read_text().splitlines())}
     rows = []
     for x in records:
         k = key[x['review_id']]
@@ -138,7 +158,8 @@ def analyze():
                      'contract_secondary': values['secondary'],
                      'supplementary_bounds': {m: outcome_bounds(values[m], x['axes'], fields)
                                                for m, fields in METRICS.items()},
-                     'canonical': initial[k['model'], k['task']]})
+                     'canonical': initial[k['model'], k['task']],
+                     'archived_first_review_flags': first[x['review_id']]['flags']})
     assert len({(x['model'], x['task']) for x in rows}) == 192
     result = {
         'status': 'completed_full_bank_primary_unavailable', 'coverage': coverage,
@@ -196,7 +217,8 @@ def analyze():
         'model/task coordinates. Marginal contrast extrema need not occur jointly.'
     )
     result['provenance'] = {
-        'judgment_lock_sha256': digest(REVIEW / 'locked/adjudication-lock-manifest.json'),
+        'judgment_lock_sha256': lock_digest,
+        'verification_mode': 'published_scored_records' if published else 'retained_review_archive',
         'canonical_records_sha256': digest(HERE / 'initial-scoring-records.json'),
         'canonical_summary_sha256': digest(HERE / 'summary.json'),
         'python': platform.python_version(), 'numpy': np.__version__,
@@ -211,5 +233,11 @@ def analyze():
 
 
 if __name__ == '__main__':
-    analysis = analyze()
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--published', action='store_true', help='Reproduce using compact published records; does not reverify the unpublished review archive')
+    parser.add_argument('--review-bundle', type=Path, help='Path to retained case-adjudication bundle for full source-lock verification')
+    args = parser.parse_args()
+    if args.review_bundle is not None:
+        REVIEW = args.review_bundle
+    analysis = analyze(published=args.published)
     print(json.dumps({'status': analysis['status'], 'models': analysis['models']}, indent=2))

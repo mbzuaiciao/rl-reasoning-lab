@@ -809,6 +809,7 @@
   "bounds_assumptions": "No imputation. Frozen-contract pending outcomes remain unknown. Supplementary conservative outer bounds fix resolved outcomes and enforce locked negative required axes as upper=0; all other pending outcomes allow [0,1]. They do not assert sharpness under additional cross-response/adjudication restrictions. Signed linear optimization preserves paired model/task coordinates. Marginal contrast extrema need not occur jointly.",
   "provenance": {
     "judgment_lock_sha256": "c81ca352e252d5b7e21be3e86c9c1608f4ea99c485200ee166089ac2bedb990e",
+    "verification_mode": "published_scored_records",
     "canonical_records_sha256": "779f0521b85b9288c6bce6958de1ac9842b8620bcd99b0cdaa8feec64462eada",
     "canonical_summary_sha256": "96c080c69ccba31ba482329b123c7c75cb2fd1cf15e5ffda9680428029565dff",
     "python": "3.13.12",

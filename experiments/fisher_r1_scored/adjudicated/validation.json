@@ -18,5 +18,7 @@
   "offline_reproduction": "byte-identical after extended source-lock verification",
   "original_judgment_lock_files_verified": 386,
   "source_first_review_and_numerical_files_verified": 220,
-  "no_inference_or_statistical_reference_execution": true
+  "no_inference_or_statistical_reference_execution": true,
+  "publication_scope": "Compact scored records and results; extensive review archive retained locally and not exported.",
+  "reproduction_routes": "Published-record and retained-archive routes produced identical scientific outputs; verification-mode provenance explicitly differs."
 }

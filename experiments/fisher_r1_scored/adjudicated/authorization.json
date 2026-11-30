@@ -12,5 +12,6 @@
   },
   "human_review_type": "Actual investigator adjudication under the agreed authority amendment, not independent expert approval.",
   "completed_primary_available": false,
-  "original_locks_and_unknowns_preserved": true
+  "original_locks_and_unknowns_preserved": true,
+  "publication_scope": "Compact 192 scored records, aggregates, synthesis and analysis/frontend code only. Original extensive review archive and private key retained locally, not exported."
 }
