@@ -1,0 +1,180 @@
+{
+  "audit_source_sha256": "24984ef87431988ff39b9182aee9b0dca3530fe6648a5b4fe02cfff9d4269735",
+  "audit_type": "AI-assisted second-pass, same assistant as author; not human approval",
+  "bank_files_checked": 201,
+  "bank_sha256": "9f54bf7e8bf3fa8c0819dab279652df92dc761284092fcfcb8966e01b3d4eb76",
+  "bank_unchanged": true,
+  "canonical_R_replay_max_p_difference": 0.0,
+  "decision_rejections_by_motif_variant": {
+    "adjustment/A": 2,
+    "adjustment/B": 4,
+    "adjustment/C": 4,
+    "association/A": 4,
+    "association/B": 3,
+    "association/C": 3,
+    "binary/A": 0,
+    "binary/B": 2,
+    "binary/C": 2,
+    "continuous/A": 1,
+    "continuous/B": 4,
+    "continuous/C": 4
+  },
+  "fresh_null_calibration": {
+    "spearman_t": {
+      "ci95": [
+        0.04552219144951831,
+        0.05414246549116654
+      ],
+      "n": 10000,
+      "passes_original_gate": true,
+      "rejections": 497,
+      "seed": 351129
+    },
+    "welch": {
+      "ci95": [
+        0.049554453404913976,
+        0.05850758576511615
+      ],
+      "n": 10000,
+      "passes_original_gate": true,
+      "rejections": 539,
+      "seed": 351129
+    }
+  },
+  "illustrative_valid_alternatives": {
+    "t0001": {
+      "anchor_p": 0.0142848487495997,
+      "p_value": 0.03299261842647619,
+      "procedure": "exact_sign_under_stated_Gaussian_symmetry"
+    },
+    "t0002": {
+      "anchor_p": 1.0,
+      "p_value": 1.0,
+      "procedure": "two_sided_Boschloo"
+    },
+    "t0003": {
+      "anchor_p": 0.119896921973627,
+      "p_value": 0.09656935671228872,
+      "procedure": "two_sided_Boschloo"
+    },
+    "t0005": {
+      "anchor_p": 0.994266158133877,
+      "p_value": 0.7375543089843226,
+      "procedure": "exact_sign_under_stated_Gaussian_symmetry"
+    },
+    "t0006": {
+      "anchor_p": 0.588900350059492,
+      "p_value": 0.4888885014471229,
+      "procedure": "two_sided_Boschloo"
+    },
+    "t0012": {
+      "anchor_p": 0.210124521949016,
+      "p_value": 0.17877726816347017,
+      "procedure": "two_sided_Boschloo"
+    },
+    "t0016": {
+      "anchor_p": 0.367737759494302,
+      "p_value": 0.3040598777366149,
+      "procedure": "two_sided_Boschloo"
+    },
+    "t0029": {
+      "anchor_p": 0.000158139522304824,
+      "p_value": 2.5291102564670602e-05,
+      "procedure": "exact_sign_under_stated_Gaussian_symmetry"
+    },
+    "t0033": {
+      "anchor_p": 9.75925982048962e-05,
+      "p_value": 0.0004515172719148108,
+      "procedure": "exact_sign_under_stated_Gaussian_symmetry"
+    },
+    "t0036": {
+      "anchor_p": 0.000158139522304824,
+      "p_value": 2.5291102564670602e-05,
+      "procedure": "exact_sign_under_stated_Gaussian_symmetry"
+    },
+    "t0037": {
+      "anchor_p": 0.544386374901955,
+      "p_value": 0.31430657986393706,
+      "procedure": "exact_sign_under_stated_Gaussian_symmetry"
+    },
+    "t0043": {
+      "anchor_p": 0.0142848487495997,
+      "p_value": 0.03299261842647619,
+      "procedure": "exact_sign_under_stated_Gaussian_symmetry"
+    },
+    "t0046": {
+      "anchor_p": 0.380383200328781,
+      "p_value": 0.9110721212260926,
+      "procedure": "exact_sign_under_stated_Gaussian_symmetry"
+    },
+    "t0047": {
+      "anchor_p": 1.0,
+      "p_value": 0.9370201692132997,
+      "procedure": "two_sided_Boschloo"
+    },
+    "t0048": {
+      "anchor_p": 0.994266158133877,
+      "p_value": 0.7375543089843226,
+      "procedure": "exact_sign_under_stated_Gaussian_symmetry"
+    },
+    "t0051": {
+      "anchor_p": 0.368202500979888,
+      "p_value": 0.31430657986393706,
+      "procedure": "exact_sign_under_stated_Gaussian_symmetry"
+    },
+    "t0054": {
+      "anchor_p": 0.544386374901955,
+      "p_value": 0.31430657986393706,
+      "procedure": "exact_sign_under_stated_Gaussian_symmetry"
+    },
+    "t0060": {
+      "anchor_p": 0.368202500979888,
+      "p_value": 0.31430657986393706,
+      "procedure": "exact_sign_under_stated_Gaussian_symmetry"
+    },
+    "t0062": {
+      "anchor_p": 9.75925982048962e-05,
+      "p_value": 0.0004515172719148108,
+      "procedure": "exact_sign_under_stated_Gaussian_symmetry"
+    },
+    "t0065": {
+      "anchor_p": 0.00805392943842644,
+      "p_value": 0.056664426345121144,
+      "procedure": "exact_sign_under_stated_Gaussian_symmetry"
+    },
+    "t0066": {
+      "anchor_p": 0.00805392943842644,
+      "p_value": 0.056664426345121144,
+      "procedure": "exact_sign_under_stated_Gaussian_symmetry"
+    },
+    "t0087": {
+      "anchor_p": 0.533072947672794,
+      "p_value": 0.4768821587253176,
+      "procedure": "two_sided_Boschloo"
+    },
+    "t0092": {
+      "anchor_p": 1.0,
+      "p_value": 0.9370201692132997,
+      "procedure": "two_sided_Boschloo"
+    },
+    "t0095": {
+      "anchor_p": 0.380383200328781,
+      "p_value": 0.9110721212260926,
+      "procedure": "exact_sign_under_stated_Gaussian_symmetry"
+    }
+  },
+  "instances": 32,
+  "max_BC_p_difference": 4.822531263215524e-15,
+  "max_p_difference": 1.8318679906315083e-14,
+  "numeric_status_counts": {
+    "PASS": 96
+  },
+  "recommendation": "REVISE_evaluation_contract_no_dataset_redraw",
+  "runtime": {
+    "numpy": "2.2.6",
+    "scipy": "1.16.3"
+  },
+  "sources_checked": 8,
+  "tasks": 96,
+  "unique_question_templates": 12
+}
