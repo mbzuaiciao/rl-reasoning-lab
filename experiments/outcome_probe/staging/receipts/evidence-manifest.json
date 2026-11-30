@@ -1,0 +1,20 @@
+{
+  "base_commit": "f6989d9a9c9335a5abb0a9806aec4f11f8ea58bf",
+  "scope": "CPU-only staging evidence; no GPU/inference/training authorization",
+  "sha256": {
+    "authorization.json": "505e5d8e18d3a22e2eb3a40c8719df8124378838200dbf3bfda5cc70203557e0",
+    "checkpoint/checkpoint-manifest.json": "7faff540011cd7df4d03deda717078f6bfea5d32ad8452c2770acf7bcb605c73",
+    "checkpoint/checkpoint-receipt.json": "78160449735faef341ce5ed47f6c3c6e2a21a5e6644043be0c19c8c16dab8294",
+    "checkpoint/submitted-metadata.json": "3180c4d6edab6beee4dd80e6c4f98476919e61abd38dceb1c31f3fcdf7866a13",
+    "environment/compatibility.json": "3547e8878987c8acf626ffc595d3ccc10774f063af50804ba37225cb26d88ac2",
+    "environment/direct-pins.txt": "efff83e8358566203621498e4196dc9d346703ad7cca5d26a2faade7dfebebcd",
+    "environment/environment-receipt.json": "59ba60d68d32b5ab02072daca80687cace671f4d92f89d4014932bbe4beccd41",
+    "environment/pip-check.log": "9261363b733079a641c2e4cc9bc46ffa1d8336945a87f807b6cf68847dbc9b09",
+    "environment/requirements-lock.txt": "98d760b230846a8cc0f9cee98917ddb489196f51f496543410869d47718c8bb4",
+    "environment/restored-compatibility.json": "498aeddb363c8afaa5502f3523334bcf165540db05d6ed638741ee2a6baf0868",
+    "environment/submitted-metadata.json": "480788ed8fb15fb069e60b3bc2bded3365e972cd72a59f7e2fa8c4afcf45d088",
+    "environment/wheel-manifest.json": "9865a4506e60c7939e342003945cdef5fe68df8bfadd8f87ea6f020374002463",
+    "submissions.json": "975503889669c148b077540d26a06ffbd23537de243802172f35ec0f3c2c16bf",
+    "terminal-resource-audit.json": "69a93ca2f675c614e3237fc876abde718442274ffd163ea1906414a6d893ac61"
+  }
+}

@@ -20,6 +20,8 @@ from experiments.statistical_verifier.verifier import (
 
 HERE = Path(__file__).resolve().parent
 CONFIG = json.loads((HERE / "config.json").read_text())
+OPERATIONS = json.loads((HERE / "operational_amendment.json").read_text())
+CONFIG["limits"]["device_gpu_seconds"] = OPERATIONS["device_gpu_seconds"]
 SYSTEM = (
     "Return exactly one JSON object, without prose or code fences, with exactly these fields: "
     "test, effect, se, statistic, p, decision. test must be pooled_t or paired_t; decision must "
@@ -108,8 +110,8 @@ def admission_errors(admission, now):
 
     if type(devices) is not int or devices not in (1, 2):
         errors.append("allocated_device_count")
-    if not numeric(quota) or quota < 0.5:
-        errors.append("free quota >=0.5 device-hours")
+    if not numeric(quota) or quota < OPERATIONS["minimum_free_device_gpu_hours"]:
+        errors.append("free quota >=2 device-hours")
     if not numeric(checked) or not 0 <= now - checked <= 300:
         errors.append("fresh quota check")
     if not numeric(start) or not 0 <= now - start:
@@ -121,7 +123,7 @@ def admission_errors(admission, now):
     if any(not numeric(v) or v <= 0 for v in phases):
         errors.append("complete remaining forecast")
     elif type(devices) is int and devices in (1, 2) and numeric(start):
-        if now - start + 1.25 * sum(phases) + 120 > 1800 / devices:
+        if now - start + 1.25 * sum(phases) + 120 > OPERATIONS["device_gpu_seconds"] / devices:
             errors.append("forecast exceeds cap including contingency/shutdown")
     return errors
 
@@ -130,7 +132,9 @@ def check_deadline(admission, now):
     """Cooperative work cutoff only; cannot guarantee platform resource release."""
     if (
         now
-        >= admission["allocation_start_epoch"] + 1800 / admission["allocated_device_count"] - 120
+        >= admission["allocation_start_epoch"]
+        + OPERATIONS["device_gpu_seconds"] / admission["allocated_device_count"]
+        - 120
     ):
         raise RuntimeError("Work deadline reached; external controller must release allocation")
 
@@ -145,7 +149,13 @@ def validate_cpu():
     """Recheck retained, independently executed R outputs and policy-only prompts."""
     items = load_bank()
     freeze = json.loads((HERE / "freeze.json").read_text())
+    if (
+        hashlib.sha256((HERE / "freeze.json").read_bytes()).hexdigest()
+        != OPERATIONS["base_freeze_sha256"]
+    ):
+        raise ValueError("Original freeze changed")
     for name, expected in freeze["sha256"].items():
+        expected = OPERATIONS["amended_source_sha256"].get(name, expected)
         if hashlib.sha256((HERE / name).read_bytes()).hexdigest() != expected:
             raise ValueError(f"Prepared input/source drift: {name}")
     verified = HERE.parent / "statistical_verifier"

@@ -56,7 +56,7 @@ def good_admission(devices=1):
         "investigator_approved": True,
         "approval_record": "CPU MOCK ONLY",
         "free_only": True,
-        "current_free_device_gpu_hours": 0.5,
+        "current_free_device_gpu_hours": 2.0,
         "quota_checked_epoch": 1000,
         "allocated_device_count": devices,
         "allocation_start_epoch": 900,
@@ -80,12 +80,78 @@ def good_admission(devices=1):
 def test_device_time_counts_startup_and_idle_allocated_cards(devices):
     a = good_admission(devices)
     assert p.admission_errors(a, 1000) == []
-    cutoff = 900 + 1800 / devices - 120
+    cutoff = 900 + 7200 / devices - 120
     p.check_deadline(a, cutoff - 0.001)
     with pytest.raises(RuntimeError, match="deadline"):
         p.check_deadline(a, cutoff)
-    a["remaining_forecast_seconds"]["train"] = 1500
+    a["remaining_forecast_seconds"]["train"] = 6000
     assert any("forecast" in x for x in p.admission_errors(a, 1000))
+
+
+def test_operational_amendment_preserves_original_freeze_and_scientific_configuration():
+    original = json.loads((p.HERE / "config.json").read_text())
+    assert original["limits"]["device_gpu_seconds"] == 1800
+    effective = json.loads(json.dumps(original))
+    effective["limits"]["device_gpu_seconds"] = 7200
+    assert p.CONFIG == effective
+    freeze = p.HERE / "freeze.json"
+    assert hashlib.sha256(freeze.read_bytes()).hexdigest() == p.OPERATIONS["base_freeze_sha256"]
+    assert set(p.OPERATIONS["amended_source_sha256"]) == {"probe.py"}
+    assert not p.OPERATIONS["execution_authorized"]
+
+
+def test_two_device_forecast_boundary_still_reserves_shutdown_and_contingency():
+    a = good_admission(2)
+    a["remaining_forecast_seconds"]["train"] = 2464
+    assert p.admission_errors(a, 1000) == []
+    a["remaining_forecast_seconds"]["train"] += 0.001
+    assert any("forecast" in x for x in p.admission_errors(a, 1000))
+    a["remaining_forecast_seconds"]["train"] = 120
+    a["external_hard_stop_verified"] = False
+    assert "external_hard_stop_verified" in p.admission_errors(a, 1000)
+
+
+def test_staging_submissions_are_private_cpu_only_and_separate_from_probe():
+    for phase in ("checkpoint", "environment"):
+        metadata = json.loads((p.HERE / "staging" / phase / "kernel-metadata.json").read_text())
+        assert metadata["enable_gpu"] is False and metadata["enable_tpu"] is False
+        assert metadata["is_private"] is True
+        assert metadata["code_file"] == "stage.py"
+
+
+def test_cpu_staging_receipts_close_only_cpu_gates_and_preserve_provenance():
+    root = p.HERE / "staging/receipts"
+    checkpoint = json.loads((root / "checkpoint/checkpoint-receipt.json").read_text())
+    manifest = json.loads((root / "checkpoint/checkpoint-manifest.json").read_text())
+    env = json.loads((root / "environment/environment-receipt.json").read_text())
+    assert checkpoint["status"] == "CHECKPOINT_IDENTITY_VERIFIED_CPU_ONLY"
+    assert checkpoint["source"] == "verified_existing_kaggle_model"
+    assert checkpoint["checkpoint_bytes"] == 3098971928
+    assert manifest["revision"] == p.CONFIG["revision"]
+    assert env["status"] == "CPU_ENVIRONMENT_STAGED_AND_VERIFIED"
+    assert env["gpu_requested"] is False and env["model_inference"] is False
+    assert env["optimizer_updates"] == 0 and env["restore_verified"] is True
+    assert env["compatibility"]["packages"] == p.CONFIG["packages"]
+    assert env["compatibility"]["cuda_devices"] == 0
+    assert env["compatibility"]["torch_cuda"] == "12.8"
+    assert env["compatibility"]["cpu_cast"]["nonfinite_source"] == 0
+    assert env["compatibility"]["cpu_cast"]["nonfinite_fp16"] == 0
+    assert env["compatibility"]["tokenizer"] == env["restored_compatibility"]["tokenizer"]
+    assert len(env["compatibility"]["tokenizer"]["lengths"]) == 16
+    assert env["compatibility"]["tokenizer"]["max_length"] == 214
+    assert env["runtime_unpacked_bytes"] <= 12 * 1024**3
+    assert env["environment_archive"]["bytes"] <= 5 * 1024**3
+    assert env["max_observed_working_bytes"] <= 18 * 1024**3
+    assert env["max_observed_scratch_bytes"] <= 6 * 1024**3
+    assert len(env["wheels"]) == 61
+    assert sum(x["bytes"] for x in env["wheels"]) == env["wheel_bytes"]
+    lock = (root / "environment/requirements-lock.txt").read_text()
+    assert all(
+        f"{w['name']}=={w['version']} --hash=sha256:{w['sha256']}" in lock for w in env["wheels"]
+    )
+    for submission in json.loads((root / "submissions.json").read_text()):
+        source = p.HERE / "staging" / submission["phase"] / "stage.py"
+        assert hashlib.sha256(source.read_bytes()).hexdigest() == submission["source_sha256"]
 
 
 @pytest.mark.parametrize(
@@ -94,7 +160,7 @@ def test_device_time_counts_startup_and_idle_allocated_cards(devices):
         ("investigator_approved", False),
         ("external_hard_stop_verified", False),
         ("free_only", False),
-        ("current_free_device_gpu_hours", 0.49),
+        ("current_free_device_gpu_hours", 1.99),
         ("allocated_device_count", True),
         ("allocated_device_count", 3),
         ("quota_checked_epoch", 600),

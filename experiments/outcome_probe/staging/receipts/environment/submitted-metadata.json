@@ -1,0 +1,23 @@
+{
+  "id": "chingchao/outcome-probe-cpu-environment-staging",
+  "id_no": 148666321,
+  "title": "Outcome Probe CPU Environment Staging",
+  "code_file": "outcome-probe-cpu-environment-staging.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "keywords": [],
+  "dataset_sources": [],
+  "kernel_sources": [
+    "chingchao/outcome-probe-cpu-checkpoint-verification"
+  ],
+  "competition_sources": [],
+  "model_sources": [
+    "qwen-lm/qwen2.5/Transformers/1.5b-instruct/1"
+  ],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:7de5e1496c568335455c8bb1f86f5c36f0591e87e92e9aa9f0eefcd07f227c66",
+  "machine_shape": "None"
+}
