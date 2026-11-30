@@ -1,0 +1,10 @@
+{
+  "purpose": "Only device/runtime probe submitted; not a model trajectory.",
+  "platform_runtime_timeout_seconds": 300,
+  "controller_startup_stop_after_seconds": 600,
+  "allocation_deadline_policy": "Both GPUs charged from submission conservatively; cancel this probe by 600s if not terminal, well before 6h maximum for two GPUs.",
+  "files": {
+    "probe.py": "db0a7ea3b7cbaf359e8a999714bb26b7e4dc2ec7357564f07ed9c29396dcce90",
+    "kernel-metadata.json": "1be1d172a7ce2ebcd1c93e27ef6718c5f405f7264326744917f189872d36daf7"
+  }
+}

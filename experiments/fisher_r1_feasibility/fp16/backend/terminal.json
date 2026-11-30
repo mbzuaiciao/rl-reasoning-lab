@@ -1,0 +1,11 @@
+{
+  "observed_utc": "2026-11-30T01:16:32.369453+00:00",
+  "status": "KernelWorkerStatus.COMPLETE",
+  "quota_after": {
+    "used_seconds": 191.332,
+    "reserved_seconds": 0.0,
+    "paid_scaling_enabled": false
+  },
+  "conservative_two_device_gpu_seconds_charged": 475.7954716682434,
+  "charge_basis": "Both devices from submission through terminal observation; includes setup, idle and controller delay."
+}

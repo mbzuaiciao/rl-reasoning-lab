@@ -1,0 +1,74 @@
+{
+  "seed": 260807440,
+  "rng": "Python random.Random/MT19937",
+  "purpose": "Four separate unscored operational problems, no benchmark tasks or answer keys.",
+  "author_source": "https://raw.githubusercontent.com/jmu27/FisherR1/968dd38bea50102a313d7d36843aba564eabc33f/evaluation/run_benchmark.py",
+  "author_source_sha256": "8fbc1770e25d20938e58dee292213599acb3574a5f7652ae63f45ce03def0ffc",
+  "helper_selection": [
+    "RSession",
+    "SYSTEM_PROMPT",
+    "TOOL_SCHEMA",
+    "_CODE_RE",
+    "_extract_code",
+    "_extract_final_answer",
+    "_render_prompt",
+    "_restore_stop_tag",
+    "build_user_prompt",
+    "truncate_output"
+  ],
+  "helper_modifications": "Run R as UID/GID65534 with sanitized environment; temporary stdout/code file permissions adjusted for that UID. No reference/scoring functions or keys extracted.",
+  "files": {
+    "public/d01/dataset.csv": {
+      "sha256": "0a8f718d1e0967cafa4e28c041c7e96826680462344281f543a663cb23f88636",
+      "bytes": 1739
+    },
+    "public/d01/question.txt": {
+      "sha256": "2cf0f024e77da9b9c0eddf34195ee69be346f3e2bd40246923e46d8e6b74ab57",
+      "bytes": 260
+    },
+    "public/d02/dataset.csv": {
+      "sha256": "1207ea9a68e3e741ca47ef7a929e88c5e2adcb1eb0ad3475576b2622f3185108",
+      "bytes": 417
+    },
+    "public/d02/question.txt": {
+      "sha256": "57e90ab4adc36ff086efab79190e423886e8603874ea487c7ae3365f6b99196e",
+      "bytes": 249
+    },
+    "public/d03/dataset.csv": {
+      "sha256": "7a10e986cd8eef240234db2d26999969fe5985176284293b1a315442ce76064d",
+      "bytes": 3642
+    },
+    "public/d03/question.txt": {
+      "sha256": "3e70b3cebb9eb7c126fedb48e2c2d98aec298be4b88a746dbb667c5174658ee7",
+      "bytes": 360
+    },
+    "public/d04/dataset.csv": {
+      "sha256": "4cc6fff7bbe988a3c36f32dc5ba5a6946b7662bffe5c3b5fe6b7526ac2125e2e",
+      "bytes": 499
+    },
+    "public/d04/question.txt": {
+      "sha256": "e1c4318db968b61c9b71ebef5f146dd2bc5bf14b3fe8ee806ad3203e4492f4f4",
+      "bytes": 299
+    },
+    "author_helpers.py": {
+      "sha256": "4bf8b1deb993c0d7370a6b600b9330b8efe2e7422b3c6c0c503007136fef0e91",
+      "bytes": 9282
+    }
+  },
+  "model_order": [
+    "qwen",
+    "fisher"
+  ],
+  "task_order": [
+    "d01",
+    "d02",
+    "d03",
+    "d04"
+  ],
+  "sampling_seeds": [
+    260807442,
+    260807443,
+    260807444,
+    260807445
+  ]
+}

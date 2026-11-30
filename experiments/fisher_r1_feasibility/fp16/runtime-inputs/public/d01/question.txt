@@ -1,0 +1,1 @@
+Each row is one independent unit sampled from a Gaussian population. The two measurements are paired within that unit. Test whether the population mean of followup minus initial is zero, against a two-sided alternative, at alpha 0.05. Use every complete pair.

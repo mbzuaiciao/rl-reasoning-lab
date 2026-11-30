@@ -1,0 +1,8 @@
+{
+  "purpose": "CPU-only public smoke-input/dependency preparation. No scientific reference answers generated.",
+  "platform_timeout_seconds": 300,
+  "files": {
+    "prepare.py": "5d351e78555add5d6cf17b1adf56c28cc6a632f46bb9c3fbce4087b96c1bf256",
+    "kernel-metadata.json": "9f90fb53e003062aa309d09c1ca1994e30c4b8456047c08e736f7375c291b942"
+  }
+}

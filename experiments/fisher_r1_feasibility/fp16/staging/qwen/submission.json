@@ -1,0 +1,8 @@
+{
+  "purpose": "CPU-only standard artifact staging, not inference infrastructure or a model trajectory.",
+  "platform_timeout_seconds": 1800,
+  "files": {
+    "stage.py": "1d310f48c959be4d2d9f4a145fbc3cda02ebb1aaaa4bbf6a2f1a1ed9d97510d8",
+    "kernel-metadata.json": "9c0f80720422724475fec5f47c80515e1cfb5a6e5c2ce4503d8eb94a2e0470d4"
+  }
+}

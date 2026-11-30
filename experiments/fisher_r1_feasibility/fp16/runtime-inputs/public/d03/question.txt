@@ -1,0 +1,1 @@
+Independent sampled units follow an additive model: score = intercept + beta*exposed + gamma*baseline + error, with independent constant-variance Gaussian errors conditional on the predictors. Exposure is observational and may depend on baseline. Test beta=0 against beta!=0, conditioning on baseline, at alpha 0.05. Interpret this as conditional association.
