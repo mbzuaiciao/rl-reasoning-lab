@@ -1,0 +1,41 @@
+{
+  "version": "scored-investigator-attestation-1.0.0",
+  "attestation_date": "2026-11-29",
+  "timezone": "America/Los_Angeles",
+  "source": "Explicit investigator confirmation in the current conversation; recorded by an AI assistant.",
+  "reviewer": "Investigator (conversation user; personal name not supplied)",
+  "authority": "Previously agreed investigator review-authority amendment; not independent expert approval.",
+  "review_completion_attested": true,
+  "review_scope": {
+    "statistical_designs": 32,
+    "task_variants": 96,
+    "evaluation_contract": "2.0.0"
+  },
+  "accepted": [
+    "Documented scientific limitations",
+    "Measured workload projection and risk of budget exhaustion",
+    "Historical Qwen initialization-revision uncertainty as previously disclosed"
+  ],
+  "execution_authorization": {
+    "scored_trajectories": 192,
+    "model_tasks_each": 96,
+    "additional_smoke_trajectories": 0,
+    "precision": "FP16",
+    "backend": "vLLM 0.26.0, standard Ray two-stage pipeline parallelism, TP=1",
+    "resource_gpu_hours_total": 12,
+    "prior_gpu_hours_charged": 0.7915,
+    "remaining_gpu_hours": 11.2085,
+    "wall_hours_total": 16,
+    "prior_session_wall_seconds": 2123.772933959961,
+    "paid_allocation_usd": 0,
+    "training_authorized": false,
+    "quantization_authorized": false
+  },
+  "frozen_targets": {
+    "experiments/fisher_r1/bank_v1/freeze.json": "9f54bf7e8bf3fa8c0819dab279652df92dc761284092fcfcb8966e01b3d4eb76",
+    "experiments/fisher_r1_contract_v2/freeze.json": "11b9a3a6778167a7d1617fa2862967a26325d3c97ccd537cbc0e402ec9f7676c"
+  },
+  "response_scoring_human_approval": "Not supplied: no model-response scoring/adjudication review has yet occurred. Pending judgments must remain pending.",
+  "prior_authorization": "feasibility-authorization-1.2.0",
+  "base_commit": "05c9a494d74c255198c0df57247f9cd56b0c3220"
+}

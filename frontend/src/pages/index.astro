@@ -3,6 +3,7 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import LimitationBanner from '../components/LimitationBanner.astro';
 import MetricCard from '../components/MetricCard.astro';
+import FisherStatus from '../components/FisherStatus.astro';
 import { TUTORIALS_METADATA } from '../lib/data';
 ---
 
@@ -10,6 +11,9 @@ import { TUTORIALS_METADATA } from '../lib/data';
   title="RL Reasoning Lab | Genuine Reasoning Improvement vs Reward Exploitation"
   description="An inspectable, first-principles research laboratory investigating when reinforcement learning produces genuine multi-step reasoning improvement versus reward exploitation."
 >
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8">
+    <FisherStatus />
+  </div>
   <!-- Hero Section -->
   <section class="relative pt-14 pb-18 sm:pt-24 sm:pb-28 overflow-hidden border-b border-black/[0.04] dark:border-white/[0.06]">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">

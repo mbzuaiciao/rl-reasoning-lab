@@ -1,0 +1,14 @@
+{
+  "id": 148449931,
+  "ref": "chingchao/fisher-r1-scored-comparison",
+  "is_private": true,
+  "current_version_number": 1,
+  "enable_internet": false,
+  "machine_shape": "NvidiaTeslaT4",
+  "docker_image": "gcr.io/kaggle-private-byod/python@sha256:fc720c15545eb096a510e1f085b17fc118387a007599424d953a4f327b71cacf",
+  "kernel_data_sources": [
+    "chingchao/fisher-r1-fp16-stage-fisher",
+    "chingchao/fisher-r1-fp16-stage-qwen",
+    "chingchao/fisher-r1-scored-public-inputs"
+  ]
+}

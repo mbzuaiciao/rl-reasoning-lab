@@ -42,8 +42,9 @@ describe('Tutorials Curriculum Verification', () => {
 });
 
 describe('Research Documentation Verification', () => {
-  it('should define all 13 core research documents', () => {
-    expect(DOCS_METADATA).toHaveLength(13);
+  it('should define all 14 core research documents', () => {
+    expect(DOCS_METADATA).toHaveLength(14);
+    expect(DOCS_METADATA.map(d => d.slug)).toContain('fisher_r1_scored_report');
     const slugs = DOCS_METADATA.map(d => d.slug);
     expect(slugs).toContain('phase10_capstone_report');
     expect(slugs).toContain('claims');
@@ -54,7 +55,7 @@ describe('Research Documentation Verification', () => {
     expect(slugs).toContain('phase10_hypotheses');
   });
 
-  it('should successfully load raw markdown for all 13 research docs from disk', () => {
+  it('should successfully load raw markdown for all 14 research docs from disk', () => {
     for (const doc of DOCS_METADATA) {
       const raw = getDocMarkdown(doc.slug);
       expect(raw).toBeTruthy();

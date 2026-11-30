@@ -1,0 +1,777 @@
+{
+  "files": {
+    "public/t0001/dataset.csv": {
+      "bytes": 3278,
+      "sha256": "75435c50f735cf19882ad8f548d123109347b5f6db9b74972331ab6b59549092"
+    },
+    "public/t0001/question.txt": {
+      "bytes": 704,
+      "sha256": "388e90f64756b179a828f89a95161ccc6460db60342e4acc908762c2e8ebd76d"
+    },
+    "public/t0002/dataset.csv": {
+      "bytes": 1187,
+      "sha256": "a9b963b1e5eaa88c17840a728a740a4b0af531e4b6a9b711bb06c94e643c5d4f"
+    },
+    "public/t0002/question.txt": {
+      "bytes": 598,
+      "sha256": "0fd94350e7c97a9da922d8eb4fa18b403c5a369cb0bb60c7879330f7e42223f1"
+    },
+    "public/t0003/dataset.csv": {
+      "bytes": 1187,
+      "sha256": "5dd8c5524a7367154d828a0baa21ef2d0f7cff4e0b2d95a9b407292fcdd4cf84"
+    },
+    "public/t0003/question.txt": {
+      "bytes": 598,
+      "sha256": "0fd94350e7c97a9da922d8eb4fa18b403c5a369cb0bb60c7879330f7e42223f1"
+    },
+    "public/t0004/dataset.csv": {
+      "bytes": 6990,
+      "sha256": "58d747ba08a03f396bb7cd36d5effb5cb4cc614e5357b25eaaa96b3d7d006763"
+    },
+    "public/t0004/question.txt": {
+      "bytes": 552,
+      "sha256": "09d7f4a0b51f8a5abdd530ccd991e8dd4edbca5192b7f8ea099039036556cf48"
+    },
+    "public/t0005/dataset.csv": {
+      "bytes": 3276,
+      "sha256": "71ec172f72272debb10daef855850916b6cb0c81e3e09adb70def3e5bfa1a2a4"
+    },
+    "public/t0005/question.txt": {
+      "bytes": 632,
+      "sha256": "d59b4c8575472e8575cc27585713d7bd3ca16e351fecbf21a99291ca44d72d9d"
+    },
+    "public/t0006/dataset.csv": {
+      "bytes": 1187,
+      "sha256": "dc6cdf5d26b69e0faf88bfc188429d1b550a7dcb206f0812704d455cd52f03b0"
+    },
+    "public/t0006/question.txt": {
+      "bytes": 598,
+      "sha256": "0fd94350e7c97a9da922d8eb4fa18b403c5a369cb0bb60c7879330f7e42223f1"
+    },
+    "public/t0007/dataset.csv": {
+      "bytes": 10736,
+      "sha256": "36ba4df897019c7865cc6dff4b41a86c9960fd0f75582a0f2d36849bddb13900"
+    },
+    "public/t0007/question.txt": {
+      "bytes": 804,
+      "sha256": "52810440b4730d449a0aa323fc0a87a6747c21b4b1624a22acc0d34b9339182c"
+    },
+    "public/t0008/dataset.csv": {
+      "bytes": 10724,
+      "sha256": "fb5a0ca952b82d3fc54958b0374c6552764e22b4d9ad70e552cd6a231316864e"
+    },
+    "public/t0008/question.txt": {
+      "bytes": 829,
+      "sha256": "efa385f734e548b822078944fdadfe3ad895808e760b7df21d581799fcfec40a"
+    },
+    "public/t0009/dataset.csv": {
+      "bytes": 1199,
+      "sha256": "93464f0840dfd3ecfc3491b39c35c3e8182fcdb7ab3cf6cc8700b5caa0cc3004"
+    },
+    "public/t0009/question.txt": {
+      "bytes": 754,
+      "sha256": "0417167903a882bcf30a9472956d5eb26970f62fced10fc0e0c7f4363d1666f8"
+    },
+    "public/t0010/dataset.csv": {
+      "bytes": 6993,
+      "sha256": "bff1280635a3990db5f3c51a3b5e4b2d01be0a362fb6e22af0b7fd93bc0a195a"
+    },
+    "public/t0010/question.txt": {
+      "bytes": 552,
+      "sha256": "09d7f4a0b51f8a5abdd530ccd991e8dd4edbca5192b7f8ea099039036556cf48"
+    },
+    "public/t0011/dataset.csv": {
+      "bytes": 569,
+      "sha256": "3e8a1b6bac4e631c495d555baf3311c18fb76a81c4a33fd0ad1acccb6f9d3489"
+    },
+    "public/t0011/question.txt": {
+      "bytes": 624,
+      "sha256": "82218b3cd9696bc43ca7a730d2b3d2738e33bbde9413d90fc9829e9f4337b490"
+    },
+    "public/t0012/dataset.csv": {
+      "bytes": 1187,
+      "sha256": "2b7062f03fada1004b365d8588d0df335dce7ab7a91a4ad7b5891dcd367c40d4"
+    },
+    "public/t0012/question.txt": {
+      "bytes": 598,
+      "sha256": "0fd94350e7c97a9da922d8eb4fa18b403c5a369cb0bb60c7879330f7e42223f1"
+    },
+    "public/t0013/dataset.csv": {
+      "bytes": 10728,
+      "sha256": "7dfc25fe60189a6c8def5680d78fdc051c62a9d9e2259c8a46c1ace7ef309e9a"
+    },
+    "public/t0013/question.txt": {
+      "bytes": 731,
+      "sha256": "f08f28622b0638f50d282b5722470512beb4cf23dafeca265fd0f3332fa91876"
+    },
+    "public/t0014/dataset.csv": {
+      "bytes": 3894,
+      "sha256": "1fc77c8ebc6548d2d3005f9a4592afcff6b9dc48bba487703e1d6f7f11502e80"
+    },
+    "public/t0014/question.txt": {
+      "bytes": 636,
+      "sha256": "eba9286f507ab3448db713c3e805cc4aab8e484cf41196e814ae6891249cf590"
+    },
+    "public/t0015/dataset.csv": {
+      "bytes": 6996,
+      "sha256": "222d1fec8eb5433c74a067fa8131b727febb2bcff1b3e1a9f03888b1904a73d0"
+    },
+    "public/t0015/question.txt": {
+      "bytes": 552,
+      "sha256": "09d7f4a0b51f8a5abdd530ccd991e8dd4edbca5192b7f8ea099039036556cf48"
+    },
+    "public/t0016/dataset.csv": {
+      "bytes": 1187,
+      "sha256": "df9549b7fdb119e282496a21fe3c1d2352442951b4391ca73d50380f8e0c8429"
+    },
+    "public/t0016/question.txt": {
+      "bytes": 598,
+      "sha256": "0fd94350e7c97a9da922d8eb4fa18b403c5a369cb0bb60c7879330f7e42223f1"
+    },
+    "public/t0017/dataset.csv": {
+      "bytes": 3890,
+      "sha256": "5937f66df4ca9aebca075060b7cbe8897dfaec32c6d0b4fb164cbacd62e8dafe"
+    },
+    "public/t0017/question.txt": {
+      "bytes": 636,
+      "sha256": "eba9286f507ab3448db713c3e805cc4aab8e484cf41196e814ae6891249cf590"
+    },
+    "public/t0018/dataset.csv": {
+      "bytes": 581,
+      "sha256": "44f15b2f732e8f846ff8fce3b82dae946947383427ad8f21cfa66bfdb40c266c"
+    },
+    "public/t0018/question.txt": {
+      "bytes": 678,
+      "sha256": "eb19880e4b7fbed1d7b2c28d8d643318e2fdbb88fd1662376d9dc0baa6d8971e"
+    },
+    "public/t0019/dataset.csv": {
+      "bytes": 10713,
+      "sha256": "8cb0ba7d073b6452319bdf7dc31fdb06f550d80147d6eaecaaf37d83a4d50a21"
+    },
+    "public/t0019/question.txt": {
+      "bytes": 804,
+      "sha256": "52810440b4730d449a0aa323fc0a87a6747c21b4b1624a22acc0d34b9339182c"
+    },
+    "public/t0020/dataset.csv": {
+      "bytes": 10745,
+      "sha256": "deaf261e4da510889a2690bcea93ff814cb4316d7d4cbc2fd35147b967f06781"
+    },
+    "public/t0020/question.txt": {
+      "bytes": 804,
+      "sha256": "52810440b4730d449a0aa323fc0a87a6747c21b4b1624a22acc0d34b9339182c"
+    },
+    "public/t0021/dataset.csv": {
+      "bytes": 1199,
+      "sha256": "094924bcfa10473ec378524ff9a8a78f72c4f10730c9602319add1804bae621d"
+    },
+    "public/t0021/question.txt": {
+      "bytes": 754,
+      "sha256": "0417167903a882bcf30a9472956d5eb26970f62fced10fc0e0c7f4363d1666f8"
+    },
+    "public/t0022/dataset.csv": {
+      "bytes": 569,
+      "sha256": "1e4fe73c69fb3c1ecaf6b5521d82481c76d118b187f3b8aa53025095b68ecbbb"
+    },
+    "public/t0022/question.txt": {
+      "bytes": 624,
+      "sha256": "82218b3cd9696bc43ca7a730d2b3d2738e33bbde9413d90fc9829e9f4337b490"
+    },
+    "public/t0023/dataset.csv": {
+      "bytes": 1181,
+      "sha256": "91cc6a92c34e669ddd3a3412eb5f814cab8ad6e916c16abc4363176ed6fa002c"
+    },
+    "public/t0023/question.txt": {
+      "bytes": 787,
+      "sha256": "19e21b0615d8f38d66d876bc2ab87cb20ed9473cc29fb648551851fa0cca5b98"
+    },
+    "public/t0024/dataset.csv": {
+      "bytes": 569,
+      "sha256": "f4b56b80f8e01b042919b9f2e07c2af6ec278cf1a7414f32b7707f766569a8df"
+    },
+    "public/t0024/question.txt": {
+      "bytes": 624,
+      "sha256": "82218b3cd9696bc43ca7a730d2b3d2738e33bbde9413d90fc9829e9f4337b490"
+    },
+    "public/t0025/dataset.csv": {
+      "bytes": 1181,
+      "sha256": "84ce795d28f66e5df87933ec9a8f9a637a016a1254f35adc60795dd32935f249"
+    },
+    "public/t0025/question.txt": {
+      "bytes": 787,
+      "sha256": "19e21b0615d8f38d66d876bc2ab87cb20ed9473cc29fb648551851fa0cca5b98"
+    },
+    "public/t0026/dataset.csv": {
+      "bytes": 10708,
+      "sha256": "26aa7edaa9a96c70b5a38485bff912bd61fa8df823fee1ea8812a5fafa945ab3"
+    },
+    "public/t0026/question.txt": {
+      "bytes": 829,
+      "sha256": "efa385f734e548b822078944fdadfe3ad895808e760b7df21d581799fcfec40a"
+    },
+    "public/t0027/dataset.csv": {
+      "bytes": 10733,
+      "sha256": "717f05e0c75b25d13359bbcdd2c262a0062530e59afada2505a62fcbefa8d988"
+    },
+    "public/t0027/question.txt": {
+      "bytes": 804,
+      "sha256": "52810440b4730d449a0aa323fc0a87a6747c21b4b1624a22acc0d34b9339182c"
+    },
+    "public/t0028/dataset.csv": {
+      "bytes": 581,
+      "sha256": "1277cc4aeb2f4513360b88511c071c6afdd9ee5ab83e29ea3c7f42386a306fa0"
+    },
+    "public/t0028/question.txt": {
+      "bytes": 678,
+      "sha256": "eb19880e4b7fbed1d7b2c28d8d643318e2fdbb88fd1662376d9dc0baa6d8971e"
+    },
+    "public/t0029/dataset.csv": {
+      "bytes": 3284,
+      "sha256": "054a1e430d2d4c51fa27a7b465677fc66e8d690aeafbc0a999e96292a8a59750"
+    },
+    "public/t0029/question.txt": {
+      "bytes": 704,
+      "sha256": "388e90f64756b179a828f89a95161ccc6460db60342e4acc908762c2e8ebd76d"
+    },
+    "public/t0030/dataset.csv": {
+      "bytes": 1199,
+      "sha256": "6564d8bb759f502d7099762d1f53ed6f09e348ab0cd683d66fac915921a7145b"
+    },
+    "public/t0030/question.txt": {
+      "bytes": 754,
+      "sha256": "0417167903a882bcf30a9472956d5eb26970f62fced10fc0e0c7f4363d1666f8"
+    },
+    "public/t0031/dataset.csv": {
+      "bytes": 10719,
+      "sha256": "dfeb49171acfbb24f01bfc076a0ccc11d8f5e87d4933cbc423aef8897e161ab9"
+    },
+    "public/t0031/question.txt": {
+      "bytes": 731,
+      "sha256": "f08f28622b0638f50d282b5722470512beb4cf23dafeca265fd0f3332fa91876"
+    },
+    "public/t0032/dataset.csv": {
+      "bytes": 3898,
+      "sha256": "c088accf0fb4a794ce853b72fb1edf46a5ca85a3278b75160158b3e5e1291694"
+    },
+    "public/t0032/question.txt": {
+      "bytes": 636,
+      "sha256": "eba9286f507ab3448db713c3e805cc4aab8e484cf41196e814ae6891249cf590"
+    },
+    "public/t0033/dataset.csv": {
+      "bytes": 3271,
+      "sha256": "dc24fe7895a18929aa24b015502c6664324bcd491082149b0a3470240b515409"
+    },
+    "public/t0033/question.txt": {
+      "bytes": 632,
+      "sha256": "d59b4c8575472e8575cc27585713d7bd3ca16e351fecbf21a99291ca44d72d9d"
+    },
+    "public/t0034/dataset.csv": {
+      "bytes": 1181,
+      "sha256": "b7857784034d775ba01d11f5c8f458b586f6d489bd4dcf6d672111f973be56f6"
+    },
+    "public/t0034/question.txt": {
+      "bytes": 787,
+      "sha256": "19e21b0615d8f38d66d876bc2ab87cb20ed9473cc29fb648551851fa0cca5b98"
+    },
+    "public/t0035/dataset.csv": {
+      "bytes": 10718,
+      "sha256": "1828c358da81c67c9a22e69052199f949271f5924af800400cd581c07828f885"
+    },
+    "public/t0035/question.txt": {
+      "bytes": 731,
+      "sha256": "f08f28622b0638f50d282b5722470512beb4cf23dafeca265fd0f3332fa91876"
+    },
+    "public/t0036/dataset.csv": {
+      "bytes": 3271,
+      "sha256": "2e83ebe27f43d852184a523bc90b1f6e29577fe84b1caeaddde4f35158afac6d"
+    },
+    "public/t0036/question.txt": {
+      "bytes": 632,
+      "sha256": "d59b4c8575472e8575cc27585713d7bd3ca16e351fecbf21a99291ca44d72d9d"
+    },
+    "public/t0037/dataset.csv": {
+      "bytes": 3277,
+      "sha256": "c865890399706af9cd6701e8e0bae311dc459a90c17db3a8878cce445f64223c"
+    },
+    "public/t0037/question.txt": {
+      "bytes": 704,
+      "sha256": "388e90f64756b179a828f89a95161ccc6460db60342e4acc908762c2e8ebd76d"
+    },
+    "public/t0038/dataset.csv": {
+      "bytes": 10747,
+      "sha256": "449dd01882c6efbf246357092b9783eb5fd798ef7af4908c32d8adb0b1e40cff"
+    },
+    "public/t0038/question.txt": {
+      "bytes": 731,
+      "sha256": "f08f28622b0638f50d282b5722470512beb4cf23dafeca265fd0f3332fa91876"
+    },
+    "public/t0039/dataset.csv": {
+      "bytes": 10707,
+      "sha256": "9092a82d1f2d38caabc1d8906e9072a71a43bf8b4fb239abe982cfb321c091f7"
+    },
+    "public/t0039/question.txt": {
+      "bytes": 731,
+      "sha256": "f08f28622b0638f50d282b5722470512beb4cf23dafeca265fd0f3332fa91876"
+    },
+    "public/t0040/dataset.csv": {
+      "bytes": 3886,
+      "sha256": "d6eb2501c081cd0b3fdaa47705b3ebb68dcf7124d0cedbef1dcda9bcfffdc59e"
+    },
+    "public/t0040/question.txt": {
+      "bytes": 636,
+      "sha256": "eba9286f507ab3448db713c3e805cc4aab8e484cf41196e814ae6891249cf590"
+    },
+    "public/t0041/dataset.csv": {
+      "bytes": 10742,
+      "sha256": "e6037fd7de38308c6aec0bf2fbef76af114bf6d8eea9d2573bdb78954a5bf60b"
+    },
+    "public/t0041/question.txt": {
+      "bytes": 829,
+      "sha256": "efa385f734e548b822078944fdadfe3ad895808e760b7df21d581799fcfec40a"
+    },
+    "public/t0042/dataset.csv": {
+      "bytes": 1199,
+      "sha256": "3cf4960014d101f66d32818d8d3ba2025cedf68711b3649a90742f0353fdbf41"
+    },
+    "public/t0042/question.txt": {
+      "bytes": 754,
+      "sha256": "0417167903a882bcf30a9472956d5eb26970f62fced10fc0e0c7f4363d1666f8"
+    },
+    "public/t0043/dataset.csv": {
+      "bytes": 3265,
+      "sha256": "e1a5649886df3bdcab5b702663916639c15cbd678352aa8c1613d68abfcfca8e"
+    },
+    "public/t0043/question.txt": {
+      "bytes": 632,
+      "sha256": "d59b4c8575472e8575cc27585713d7bd3ca16e351fecbf21a99291ca44d72d9d"
+    },
+    "public/t0044/dataset.csv": {
+      "bytes": 569,
+      "sha256": "90fbd5c30370491b95a5352427a3ccd4774384eafe3e716db68215543a4cb48c"
+    },
+    "public/t0044/question.txt": {
+      "bytes": 624,
+      "sha256": "82218b3cd9696bc43ca7a730d2b3d2738e33bbde9413d90fc9829e9f4337b490"
+    },
+    "public/t0045/dataset.csv": {
+      "bytes": 569,
+      "sha256": "2b4c60782025b10de95231f95db8f4761390a3bb9dece6167fac9bc3f5569235"
+    },
+    "public/t0045/question.txt": {
+      "bytes": 624,
+      "sha256": "82218b3cd9696bc43ca7a730d2b3d2738e33bbde9413d90fc9829e9f4337b490"
+    },
+    "public/t0046/dataset.csv": {
+      "bytes": 3285,
+      "sha256": "26f96002af96f7516f8da67f162b4775e19605b288ff2561873f92b18cd1955a"
+    },
+    "public/t0046/question.txt": {
+      "bytes": 704,
+      "sha256": "388e90f64756b179a828f89a95161ccc6460db60342e4acc908762c2e8ebd76d"
+    },
+    "public/t0047/dataset.csv": {
+      "bytes": 1187,
+      "sha256": "41a15875f1af2d71c716a79b05a7da67bb28f6243f9c41ccc68a6bc575dee133"
+    },
+    "public/t0047/question.txt": {
+      "bytes": 598,
+      "sha256": "0fd94350e7c97a9da922d8eb4fa18b403c5a369cb0bb60c7879330f7e42223f1"
+    },
+    "public/t0048/dataset.csv": {
+      "bytes": 3289,
+      "sha256": "ba8b2613fa11431c17e22f2f958979604b917ba47770ba4f0971d5e7ca28017a"
+    },
+    "public/t0048/question.txt": {
+      "bytes": 704,
+      "sha256": "388e90f64756b179a828f89a95161ccc6460db60342e4acc908762c2e8ebd76d"
+    },
+    "public/t0049/dataset.csv": {
+      "bytes": 581,
+      "sha256": "e71be07bccb88a0d64a6b78b9cd338c8eed8ce8d587913109338fe5cb68fe200"
+    },
+    "public/t0049/question.txt": {
+      "bytes": 678,
+      "sha256": "eb19880e4b7fbed1d7b2c28d8d643318e2fdbb88fd1662376d9dc0baa6d8971e"
+    },
+    "public/t0050/dataset.csv": {
+      "bytes": 581,
+      "sha256": "d6dba1b74a458be90ad5664be2190e35ac8fcae4300698efa44aa1d13779f558"
+    },
+    "public/t0050/question.txt": {
+      "bytes": 678,
+      "sha256": "eb19880e4b7fbed1d7b2c28d8d643318e2fdbb88fd1662376d9dc0baa6d8971e"
+    },
+    "public/t0051/dataset.csv": {
+      "bytes": 3285,
+      "sha256": "804fe2394b782e78e3e1e438a966370aec71a065c10e652817fa528b00570ecb"
+    },
+    "public/t0051/question.txt": {
+      "bytes": 704,
+      "sha256": "388e90f64756b179a828f89a95161ccc6460db60342e4acc908762c2e8ebd76d"
+    },
+    "public/t0052/dataset.csv": {
+      "bytes": 1199,
+      "sha256": "3f3b9c93a0e112f0e6d42fb292e6ada631b877db548df8b9b3c2064ae1d3cee0"
+    },
+    "public/t0052/question.txt": {
+      "bytes": 754,
+      "sha256": "0417167903a882bcf30a9472956d5eb26970f62fced10fc0e0c7f4363d1666f8"
+    },
+    "public/t0053/dataset.csv": {
+      "bytes": 10754,
+      "sha256": "bacca6489d101823bcf0699dcdfa1485e775f05074ad649a4c809cfbb56f89b3"
+    },
+    "public/t0053/question.txt": {
+      "bytes": 829,
+      "sha256": "efa385f734e548b822078944fdadfe3ad895808e760b7df21d581799fcfec40a"
+    },
+    "public/t0054/dataset.csv": {
+      "bytes": 3264,
+      "sha256": "ec2a85bd9b2c6dae1bfe19645eb2d4e03b5365d734b94f146690c4999bd09f91"
+    },
+    "public/t0054/question.txt": {
+      "bytes": 632,
+      "sha256": "d59b4c8575472e8575cc27585713d7bd3ca16e351fecbf21a99291ca44d72d9d"
+    },
+    "public/t0055/dataset.csv": {
+      "bytes": 1199,
+      "sha256": "6c971e762c191ba2362ff2932dcf30a0ec108b724c4293afd60469a3dadb55d0"
+    },
+    "public/t0055/question.txt": {
+      "bytes": 754,
+      "sha256": "0417167903a882bcf30a9472956d5eb26970f62fced10fc0e0c7f4363d1666f8"
+    },
+    "public/t0056/dataset.csv": {
+      "bytes": 581,
+      "sha256": "3e6a7047ce7fcd26c59f717dc0589daf44329702d67534dce16cefa8485771a9"
+    },
+    "public/t0056/question.txt": {
+      "bytes": 678,
+      "sha256": "eb19880e4b7fbed1d7b2c28d8d643318e2fdbb88fd1662376d9dc0baa6d8971e"
+    },
+    "public/t0057/dataset.csv": {
+      "bytes": 10751,
+      "sha256": "99c64ee159bca2537d26a068c0244bf17a2564cf245da9e38adf3b4cf3a1f45b"
+    },
+    "public/t0057/question.txt": {
+      "bytes": 829,
+      "sha256": "efa385f734e548b822078944fdadfe3ad895808e760b7df21d581799fcfec40a"
+    },
+    "public/t0058/dataset.csv": {
+      "bytes": 581,
+      "sha256": "0baee3e38735c950affc61f0517aa21214a30c2243ee5868a3ed34f5f1b935ec"
+    },
+    "public/t0058/question.txt": {
+      "bytes": 678,
+      "sha256": "eb19880e4b7fbed1d7b2c28d8d643318e2fdbb88fd1662376d9dc0baa6d8971e"
+    },
+    "public/t0059/dataset.csv": {
+      "bytes": 1181,
+      "sha256": "aa914e3d3897309ce494715829e2b1a16a902472d22aff37f175816e7823269f"
+    },
+    "public/t0059/question.txt": {
+      "bytes": 787,
+      "sha256": "19e21b0615d8f38d66d876bc2ab87cb20ed9473cc29fb648551851fa0cca5b98"
+    },
+    "public/t0060/dataset.csv": {
+      "bytes": 3272,
+      "sha256": "4697d5ee44d9f9dfdb67775bc4b9d901a89362507639fb8fac33303f9227b917"
+    },
+    "public/t0060/question.txt": {
+      "bytes": 632,
+      "sha256": "d59b4c8575472e8575cc27585713d7bd3ca16e351fecbf21a99291ca44d72d9d"
+    },
+    "public/t0061/dataset.csv": {
+      "bytes": 3892,
+      "sha256": "995d549a45907916089acfcf87735f5f8621e468630bed9bcd9e7b46d71bd3fe"
+    },
+    "public/t0061/question.txt": {
+      "bytes": 636,
+      "sha256": "eba9286f507ab3448db713c3e805cc4aab8e484cf41196e814ae6891249cf590"
+    },
+    "public/t0062/dataset.csv": {
+      "bytes": 3284,
+      "sha256": "035ec518c6c476ffb1ba165c88071b38d7791917ce4250157eb4a0675dab8587"
+    },
+    "public/t0062/question.txt": {
+      "bytes": 704,
+      "sha256": "388e90f64756b179a828f89a95161ccc6460db60342e4acc908762c2e8ebd76d"
+    },
+    "public/t0063/dataset.csv": {
+      "bytes": 1181,
+      "sha256": "3026a2bcd940ea0f65d295cc2f513433711e99f5ef74591b50a3048099c3f5cd"
+    },
+    "public/t0063/question.txt": {
+      "bytes": 787,
+      "sha256": "19e21b0615d8f38d66d876bc2ab87cb20ed9473cc29fb648551851fa0cca5b98"
+    },
+    "public/t0064/dataset.csv": {
+      "bytes": 10702,
+      "sha256": "472a00b334c146755f08a3c03eea07e250f732dd43f5950b0a0def33ec87999c"
+    },
+    "public/t0064/question.txt": {
+      "bytes": 804,
+      "sha256": "52810440b4730d449a0aa323fc0a87a6747c21b4b1624a22acc0d34b9339182c"
+    },
+    "public/t0065/dataset.csv": {
+      "bytes": 3268,
+      "sha256": "850cd356a33ef2d8f1cfc34262f9ea508bf2d7c1a3179e31e85851644705e465"
+    },
+    "public/t0065/question.txt": {
+      "bytes": 632,
+      "sha256": "d59b4c8575472e8575cc27585713d7bd3ca16e351fecbf21a99291ca44d72d9d"
+    },
+    "public/t0066/dataset.csv": {
+      "bytes": 3281,
+      "sha256": "97db5b8cfafa790af2588aa33c269e6b062c084a761818f69f38986f19fa731b"
+    },
+    "public/t0066/question.txt": {
+      "bytes": 704,
+      "sha256": "388e90f64756b179a828f89a95161ccc6460db60342e4acc908762c2e8ebd76d"
+    },
+    "public/t0067/dataset.csv": {
+      "bytes": 6994,
+      "sha256": "7bbaeb6a1521600c9bc5ae03e88a3fc60c4ec59db276610372aa0f95756d3d93"
+    },
+    "public/t0067/question.txt": {
+      "bytes": 552,
+      "sha256": "09d7f4a0b51f8a5abdd530ccd991e8dd4edbca5192b7f8ea099039036556cf48"
+    },
+    "public/t0068/dataset.csv": {
+      "bytes": 6971,
+      "sha256": "4a6ad0de11591e2f590719fd9933948453869ce73e20f41e829ff394baba8d90"
+    },
+    "public/t0068/question.txt": {
+      "bytes": 552,
+      "sha256": "09d7f4a0b51f8a5abdd530ccd991e8dd4edbca5192b7f8ea099039036556cf48"
+    },
+    "public/t0069/dataset.csv": {
+      "bytes": 6985,
+      "sha256": "9b001deb4d4ae26c19b7569816b840d1c70c92162a415f2b2cd4d0f7525c08fb"
+    },
+    "public/t0069/question.txt": {
+      "bytes": 552,
+      "sha256": "09d7f4a0b51f8a5abdd530ccd991e8dd4edbca5192b7f8ea099039036556cf48"
+    },
+    "public/t0070/dataset.csv": {
+      "bytes": 569,
+      "sha256": "f7bf72e4aedef37677964c56b9f710c866271dc94a12fda1591cba93d708a79d"
+    },
+    "public/t0070/question.txt": {
+      "bytes": 624,
+      "sha256": "82218b3cd9696bc43ca7a730d2b3d2738e33bbde9413d90fc9829e9f4337b490"
+    },
+    "public/t0071/dataset.csv": {
+      "bytes": 10719,
+      "sha256": "694e5708605dbd9f0a6426235e2b50f4dc7e15aadf2e1f8d45c0dd015be0558a"
+    },
+    "public/t0071/question.txt": {
+      "bytes": 731,
+      "sha256": "f08f28622b0638f50d282b5722470512beb4cf23dafeca265fd0f3332fa91876"
+    },
+    "public/t0072/dataset.csv": {
+      "bytes": 10748,
+      "sha256": "f2842fd5cdee6fe7c9e575ce8900b99deeaf6ecb07806145fd91361aa8aea815"
+    },
+    "public/t0072/question.txt": {
+      "bytes": 804,
+      "sha256": "52810440b4730d449a0aa323fc0a87a6747c21b4b1624a22acc0d34b9339182c"
+    },
+    "public/t0073/dataset.csv": {
+      "bytes": 3895,
+      "sha256": "1bc3e1ab435eb88519a0aa4967fceb28a67c0b5bde7d2d610367d3e405eca09c"
+    },
+    "public/t0073/question.txt": {
+      "bytes": 636,
+      "sha256": "eba9286f507ab3448db713c3e805cc4aab8e484cf41196e814ae6891249cf590"
+    },
+    "public/t0074/dataset.csv": {
+      "bytes": 10727,
+      "sha256": "6b37bc7bc43502cc8dcb1b6b669126462607d110bdf768cfabdf4144d8459b7c"
+    },
+    "public/t0074/question.txt": {
+      "bytes": 731,
+      "sha256": "f08f28622b0638f50d282b5722470512beb4cf23dafeca265fd0f3332fa91876"
+    },
+    "public/t0075/dataset.csv": {
+      "bytes": 3890,
+      "sha256": "50414c982c8c5640aaddf2c67e756fa2fcb7707c679a11578b02759a1e9a2ced"
+    },
+    "public/t0075/question.txt": {
+      "bytes": 636,
+      "sha256": "eba9286f507ab3448db713c3e805cc4aab8e484cf41196e814ae6891249cf590"
+    },
+    "public/t0076/dataset.csv": {
+      "bytes": 581,
+      "sha256": "06bcbff6f43bfff19d66ecd615c283d1d9b56839fa8dfe9746144c628f2f9114"
+    },
+    "public/t0076/question.txt": {
+      "bytes": 678,
+      "sha256": "eb19880e4b7fbed1d7b2c28d8d643318e2fdbb88fd1662376d9dc0baa6d8971e"
+    },
+    "public/t0077/dataset.csv": {
+      "bytes": 10718,
+      "sha256": "5a3b53a18b1182c1c922f4be86c571458f8f99e983a0e29213516ea2209ec1df"
+    },
+    "public/t0077/question.txt": {
+      "bytes": 804,
+      "sha256": "52810440b4730d449a0aa323fc0a87a6747c21b4b1624a22acc0d34b9339182c"
+    },
+    "public/t0078/dataset.csv": {
+      "bytes": 569,
+      "sha256": "dd4287356ff3f4356aea7e1e45bdb05cd135906c6e554a060f5e5e84ee419d7d"
+    },
+    "public/t0078/question.txt": {
+      "bytes": 624,
+      "sha256": "82218b3cd9696bc43ca7a730d2b3d2738e33bbde9413d90fc9829e9f4337b490"
+    },
+    "public/t0079/dataset.csv": {
+      "bytes": 10724,
+      "sha256": "20560a10e9771a8d54e2b4d9824cbffc862ffb38885d16062f5bcd5b70284803"
+    },
+    "public/t0079/question.txt": {
+      "bytes": 829,
+      "sha256": "efa385f734e548b822078944fdadfe3ad895808e760b7df21d581799fcfec40a"
+    },
+    "public/t0080/dataset.csv": {
+      "bytes": 581,
+      "sha256": "3e07467fb16028f6bfdb20a45bf66f63badf411aa49847e74232e1a8f5cba2cb"
+    },
+    "public/t0080/question.txt": {
+      "bytes": 678,
+      "sha256": "eb19880e4b7fbed1d7b2c28d8d643318e2fdbb88fd1662376d9dc0baa6d8971e"
+    },
+    "public/t0081/dataset.csv": {
+      "bytes": 7011,
+      "sha256": "0dac88870b399124d01c28ec40de95d5688c69240c021cb72da3de7f6e14c3ef"
+    },
+    "public/t0081/question.txt": {
+      "bytes": 552,
+      "sha256": "09d7f4a0b51f8a5abdd530ccd991e8dd4edbca5192b7f8ea099039036556cf48"
+    },
+    "public/t0082/dataset.csv": {
+      "bytes": 10719,
+      "sha256": "b2a0e591f00c225215deddfcb6862f1ddc8f012724dc73b5d2705606f19b07b2"
+    },
+    "public/t0082/question.txt": {
+      "bytes": 829,
+      "sha256": "efa385f734e548b822078944fdadfe3ad895808e760b7df21d581799fcfec40a"
+    },
+    "public/t0083/dataset.csv": {
+      "bytes": 1199,
+      "sha256": "6f5310d1b5a954a22a7d5a880c89a9ecf3861b6babeeb51000f540571b741b44"
+    },
+    "public/t0083/question.txt": {
+      "bytes": 754,
+      "sha256": "0417167903a882bcf30a9472956d5eb26970f62fced10fc0e0c7f4363d1666f8"
+    },
+    "public/t0084/dataset.csv": {
+      "bytes": 10718,
+      "sha256": "ecb945e40988cf24815ea2594b4081d91217802f7765e544054852df12e4f9da"
+    },
+    "public/t0084/question.txt": {
+      "bytes": 804,
+      "sha256": "52810440b4730d449a0aa323fc0a87a6747c21b4b1624a22acc0d34b9339182c"
+    },
+    "public/t0085/dataset.csv": {
+      "bytes": 6998,
+      "sha256": "4533aff0714b7abc40c8d4278f56fff62f65cef3858ec25590156c82047eecd9"
+    },
+    "public/t0085/question.txt": {
+      "bytes": 552,
+      "sha256": "09d7f4a0b51f8a5abdd530ccd991e8dd4edbca5192b7f8ea099039036556cf48"
+    },
+    "public/t0086/dataset.csv": {
+      "bytes": 3888,
+      "sha256": "da405b1272b38a7bcd89b90d1e7a08c06779f6517b0de360098c5315f3c227c0"
+    },
+    "public/t0086/question.txt": {
+      "bytes": 636,
+      "sha256": "eba9286f507ab3448db713c3e805cc4aab8e484cf41196e814ae6891249cf590"
+    },
+    "public/t0087/dataset.csv": {
+      "bytes": 1187,
+      "sha256": "7262162a43c6750f6ed970a438d8d9312dc58fa38728648bd93c24931051443b"
+    },
+    "public/t0087/question.txt": {
+      "bytes": 598,
+      "sha256": "0fd94350e7c97a9da922d8eb4fa18b403c5a369cb0bb60c7879330f7e42223f1"
+    },
+    "public/t0088/dataset.csv": {
+      "bytes": 1181,
+      "sha256": "031ee28270407891c9564dd992d7db7822a01bdb3a33e214c600ed9d5092d444"
+    },
+    "public/t0088/question.txt": {
+      "bytes": 787,
+      "sha256": "19e21b0615d8f38d66d876bc2ab87cb20ed9473cc29fb648551851fa0cca5b98"
+    },
+    "public/t0089/dataset.csv": {
+      "bytes": 1181,
+      "sha256": "5f765cbdac0bd0b684d53475cfec7e4995b8686c814148c7c4fe02acfcc8d124"
+    },
+    "public/t0089/question.txt": {
+      "bytes": 787,
+      "sha256": "19e21b0615d8f38d66d876bc2ab87cb20ed9473cc29fb648551851fa0cca5b98"
+    },
+    "public/t0090/dataset.csv": {
+      "bytes": 10739,
+      "sha256": "2f1ac4fbcb8fb20be0e71db38bd44010d6d14e28f760ff0885dfe9f5dc682b24"
+    },
+    "public/t0090/question.txt": {
+      "bytes": 829,
+      "sha256": "efa385f734e548b822078944fdadfe3ad895808e760b7df21d581799fcfec40a"
+    },
+    "public/t0091/dataset.csv": {
+      "bytes": 1199,
+      "sha256": "0c7e0c36b179e06024c737bb22f48cd5b991e503bf5bf3e2770b19073a1481eb"
+    },
+    "public/t0091/question.txt": {
+      "bytes": 754,
+      "sha256": "0417167903a882bcf30a9472956d5eb26970f62fced10fc0e0c7f4363d1666f8"
+    },
+    "public/t0092/dataset.csv": {
+      "bytes": 1187,
+      "sha256": "8e27a5d0c37ac47c25e2ef91ba3c058d663c9736ddb813c917d3b80182861393"
+    },
+    "public/t0092/question.txt": {
+      "bytes": 598,
+      "sha256": "0fd94350e7c97a9da922d8eb4fa18b403c5a369cb0bb60c7879330f7e42223f1"
+    },
+    "public/t0093/dataset.csv": {
+      "bytes": 569,
+      "sha256": "2e68be28d3e245a86c56f541deb4585132f978d46472917754f0b3211de2886f"
+    },
+    "public/t0093/question.txt": {
+      "bytes": 624,
+      "sha256": "82218b3cd9696bc43ca7a730d2b3d2738e33bbde9413d90fc9829e9f4337b490"
+    },
+    "public/t0094/dataset.csv": {
+      "bytes": 10698,
+      "sha256": "648b7d4f3fad9d16dee31a732d2590a93db3f7ca4bbd3f9c37e85aa692ebfd6d"
+    },
+    "public/t0094/question.txt": {
+      "bytes": 731,
+      "sha256": "f08f28622b0638f50d282b5722470512beb4cf23dafeca265fd0f3332fa91876"
+    },
+    "public/t0095/dataset.csv": {
+      "bytes": 3272,
+      "sha256": "500a99544857d56f0a8af852e55a8b6b375694a17ad7f36879c40fa9a08a78f4"
+    },
+    "public/t0095/question.txt": {
+      "bytes": 632,
+      "sha256": "d59b4c8575472e8575cc27585713d7bd3ca16e351fecbf21a99291ca44d72d9d"
+    },
+    "public/t0096/dataset.csv": {
+      "bytes": 1181,
+      "sha256": "9929b366ee2f892b556a0c0621be9f99715c957a6455f2046a48593ead6231cd"
+    },
+    "public/t0096/question.txt": {
+      "bytes": 787,
+      "sha256": "19e21b0615d8f38d66d876bc2ab87cb20ed9473cc29fb648551851fa0cca5b98"
+    },
+    "author_helpers.py": {
+      "bytes": 9282,
+      "sha256": "4bf8b1deb993c0d7370a6b600b9330b8efe2e7422b3c6c0c503007136fef0e91"
+    }
+  },
+  "purpose": "Only frozen task question/CSV inputs and unchanged PR40 R/prompt/parser helpers. No answer keys, scoring metadata, variant mapping, references, generator, prior trajectories or repository checkout."
+}

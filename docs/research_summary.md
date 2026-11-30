@@ -102,3 +102,8 @@ When optimizing against an imperfect proxy verifier, the policy rapidly exploite
 Reinforcement learning produces **genuine improvement in a reasoning procedure**—as opposed to superficial reward satisfaction—only when optimization is constrained by step-level process feedback or topological invariant gates. When evaluated purely on final answer accuracy, RL policies routinely sacrifice procedural validity in pursuit of reward shortcuts. 
 
 For the complete technical paper, methodology, and 19 empirical answers, consult the [`Phase 10 Capstone Report`](phase10_capstone_report.md).
+
+
+## Fisher-R1 exploratory pilot — November 29, 2026
+
+The [scored Fisher-R1 comparison](fisher_r1_scored_report.md) completed all 192 frozen trajectories under the approved FP16 T4 x2 configuration. Canonical Raw/Strict were 89/96 and 81/96 for Fisher, versus 80/96 and 76/96 for pinned Qwen. These are answer/anchor diagnostics, not established statistical-validity gains. Primary valid executed inference success, requested-analysis success and their paired contrasts remain pending blinded response adjudication. The investigator attested human design review; no human response-scoring approval or independent expert approval is recorded. Conservative cumulative consumption was 7.3451 of 12 device-GPU-hours, paid cost $0. Existing experiments and their conclusions remain unchanged.

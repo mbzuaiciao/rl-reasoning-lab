@@ -1,0 +1,40 @@
+---
+import result from '../../../experiments/fisher_r1_scored/summary.json';
+const { fisher, qwen } = result.models;
+const operations = result.operations;
+---
+<section class="fisher-status mb-10 p-5 sm:p-7 rounded-2xl" aria-labelledby="fisher-status-heading">
+  <p class="text-xs font-semibold uppercase tracking-wider mb-2">Fisher-R1 · Exploratory pilot · November 29, 2026</p>
+  <h2 id="fisher-status-heading" class="text-xl sm:text-2xl font-bold tracking-tight mb-4">
+    Inference complete · Statistical adjudication pending
+  </h2>
+  <p class="text-sm leading-relaxed mb-5">
+    All {fisher.attempted + qwen.attempted}/192 authorized trajectories finished under the approved FP16 configuration.
+    Primary valid executed inference success and requested-analysis success are pending blinded response review.
+    Human design review was attested by the investigator; response-scoring approval remains pending.
+  </p>
+  <div class="overflow-x-auto">
+    <table class="w-full text-left text-sm">
+      <caption class="text-left font-semibold mb-3">Canonical diagnostics · Agreement does not establish statistical validity</caption>
+      <thead><tr><th scope="col">Model</th><th scope="col">Raw</th><th scope="col">Strict</th><th scope="col">Parseable p + conclusion</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Fisher-R1-7B</th><td>{fisher.canonical_raw}/96</td><td>{fisher.canonical_strict}/96</td><td>{fisher.parse_success}/96</td></tr>
+        <tr><th scope="row">Pinned Qwen backbone</th><td>{qwen.canonical_raw}/96</td><td>{qwen.canonical_strict}/96</td><td>{qwen.parse_success}/96</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="mt-4 text-sm leading-relaxed">
+    Canonical attenuation intervals include zero. Primary familiar/shifted advantages and attenuation remain unestimated pending adjudication.
+    A/B difficulty differs; these observations do not establish specialization or transferable statistical reasoning.
+    Longer traces do not establish better reasoning.
+  </p>
+  <p class="mt-3 text-sm leading-relaxed">
+    Conservative cumulative use: {operations.total_conservative_device_gpu_hours.toFixed(4)}/12 device-GPU-hours · $0 paid · No active GPU job or further inference.
+    This is AI-assisted evidence preparation, not independent expert scoring approval.
+  </p>
+  <a href="/docs/fisher_r1_scored_report" class="inline-block mt-4 text-sm font-semibold underline">Read evidence, uncertainty and adjudication queue →</a>
+</section>
+<style>
+  .fisher-status { background: var(--bg-surface-elevated); color: var(--text-primary); border: 1px solid var(--border-medium); }
+  th, td { padding: 0.65rem 0.75rem 0.65rem 0; border-bottom: 1px solid var(--border-medium); }
+</style>

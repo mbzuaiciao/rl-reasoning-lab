@@ -1,0 +1,23 @@
+{
+  "submitted_utc": "2026-11-30T02:36:14.942131+00:00",
+  "submitted_epoch": 1796006174.9348311,
+  "gpu_count_charged": 2,
+  "timeout_seconds": 19200,
+  "controller_stop_after_seconds": 19800,
+  "quota_before": {
+    "used_seconds": 1210.122,
+    "reserved_seconds": 0.0,
+    "paid_scaling_enabled": false
+  },
+  "source_sha256": "9b9c6ae59e2f52414bcf58992cc4e4569eb07ad241520b63935ee4b46351258c",
+  "response": {
+    "ref": "/code/chingchao/fisher-r1-scored-comparison",
+    "url": "https://www.kaggle.com/code/chingchao/fisher-r1-scored-comparison",
+    "version_number": 1,
+    "error": "",
+    "kernel_id": 148449931
+  },
+  "accepted_utc": "2026-11-30T02:36:16.265009+00:00",
+  "kernel_session_id": 375995027,
+  "identity_source": "Authenticated Chrome current scored notebook Edit link /edit/run/375995027; Active Events version1 GPU T4 x2 and Stop Session verified."
+}

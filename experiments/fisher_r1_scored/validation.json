@@ -1,0 +1,20 @@
+{
+  "cpu_tests": {
+    "command": "python -m pytest tests/test_fisher_r1_scored.py tests/test_fisher_r1_contract_v2.py -q",
+    "passed": 22
+  },
+  "frontend": {
+    "astro_check_errors": 0,
+    "astro_check_warnings": 0,
+    "vitest_passed": 11,
+    "production_pages_built": 28,
+    "rendered_status_and_frozen_contract_link_checked": true
+  },
+  "integrity": {
+    "pre_output_run_freeze_unchanged": true,
+    "bank_and_contract_verify_passed": true,
+    "individual_raw_trace_files_equal_receipt_records": 192,
+    "blinded_csv_question_original_digest_checks": 192
+  },
+  "model_execution_after_completion": false
+}

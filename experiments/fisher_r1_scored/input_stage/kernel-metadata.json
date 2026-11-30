@@ -1,0 +1,14 @@
+{
+  "id": "chingchao/fisher-r1-scored-public-inputs",
+  "title": "Fisher R1 Scored Public Inputs",
+  "code_file": "stage.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": false,
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "model_sources": []
+}
