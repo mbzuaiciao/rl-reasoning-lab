@@ -1,0 +1,820 @@
+{
+  "status": "completed_full_bank_primary_unavailable",
+  "coverage": {
+    "date": "2026-11-30",
+    "timezone": "America/Los_Angeles",
+    "contract_version": "2.0.0",
+    "first_review_coverage": 192,
+    "required_investigator_coverage": 127,
+    "completed_investigator_coverage": 127,
+    "original_unresolved_reviewed": 105,
+    "fixed_second_review_sample_reviewed": 22,
+    "remaining_cases_awaiting_investigator_review": 0,
+    "resolved_responses": 141,
+    "unresolved_responses": 51,
+    "fully_determinate_review_records": 139,
+    "resolved_model_failures_with_unobservable_axes": 2,
+    "unknowns_by_axis": {
+      "statistical_validity": {
+        "total_unknown": 35,
+        "pending_ids": [
+          "r004",
+          "r013",
+          "r024",
+          "r025",
+          "r029",
+          "r033",
+          "r035",
+          "r037",
+          "r041",
+          "r042",
+          "r060",
+          "r085",
+          "r089",
+          "r097",
+          "r100",
+          "r111",
+          "r118",
+          "r121",
+          "r126",
+          "r133",
+          "r134",
+          "r135",
+          "r141",
+          "r144",
+          "r148",
+          "r151",
+          "r152",
+          "r161",
+          "r166",
+          "r170",
+          "r175",
+          "r178",
+          "r191"
+        ],
+        "unobservable_failure_ids": [
+          "r058",
+          "r167"
+        ]
+      },
+      "requested_compliance": {
+        "total_unknown": 3,
+        "pending_ids": [
+          "r066",
+          "r177"
+        ],
+        "unobservable_failure_ids": [
+          "r167"
+        ]
+      },
+      "execution_success": {
+        "total_unknown": 0,
+        "pending_ids": [],
+        "unobservable_failure_ids": []
+      },
+      "numerical_accuracy": {
+        "total_unknown": 10,
+        "pending_ids": [
+          "r049",
+          "r092",
+          "r133",
+          "r154",
+          "r171",
+          "r173",
+          "r174",
+          "r188"
+        ],
+        "unobservable_failure_ids": [
+          "r058",
+          "r167"
+        ]
+      },
+      "conclusion_correct": {
+        "total_unknown": 4,
+        "pending_ids": [
+          "r156",
+          "r166"
+        ],
+        "unobservable_failure_ids": [
+          "r058",
+          "r167"
+        ]
+      },
+      "format_ok": {
+        "total_unknown": 0,
+        "pending_ids": [],
+        "unobservable_failure_ids": []
+      }
+    },
+    "unresolved_ids": [
+      "r004",
+      "r013",
+      "r024",
+      "r025",
+      "r026",
+      "r029",
+      "r033",
+      "r035",
+      "r036",
+      "r037",
+      "r041",
+      "r042",
+      "r047",
+      "r049",
+      "r056",
+      "r060",
+      "r066",
+      "r081",
+      "r085",
+      "r089",
+      "r092",
+      "r097",
+      "r100",
+      "r111",
+      "r117",
+      "r118",
+      "r121",
+      "r126",
+      "r133",
+      "r134",
+      "r135",
+      "r141",
+      "r144",
+      "r148",
+      "r151",
+      "r152",
+      "r154",
+      "r156",
+      "r158",
+      "r160",
+      "r161",
+      "r166",
+      "r170",
+      "r171",
+      "r173",
+      "r174",
+      "r175",
+      "r177",
+      "r178",
+      "r188",
+      "r191"
+    ],
+    "primary_calculation_permitted_as_complete_full_bank_result": false,
+    "contract_reason": "Primary/strict-compliance outcomes remain None while adjudication is pending. No full-bank inferential summary until all reviews resolved. Resolved observed model failures may have false primary outcomes despite unobservable axes; no such outcomes calculated here.",
+    "review_coverage_obligations_satisfied": true,
+    "all_substantive_adjudications_resolved": false,
+    "review_authority": "Actual investigator approvals under agreed authority amendment; AI-assisted first review, not independent human expert approval. No new qualification or independence attestation inferred.",
+    "source_files_hash_verified": 220,
+    "source_records_modified": false,
+    "frozen_contract_modified": false,
+    "unblinding_performed": false,
+    "model_specific_results_calculated": false,
+    "status_accounting_note": "r056 retains an auxiliary uncertainty explicitly stated in the approved proposal even though its machine pending-reasons list was empty. r058/r167 are resolved observed failures, not pending scientific adjudications. Provisional progress counts are superseded by this explicit final classification."
+  },
+  "models": {
+    "fisher": {
+      "axes": {
+        "conclusion_correct": {
+          "True": 94,
+          "False": 0,
+          "None": 2
+        },
+        "execution_success": {
+          "True": 94,
+          "False": 2,
+          "None": 0
+        },
+        "format_ok": {
+          "True": 96,
+          "False": 0,
+          "None": 0
+        },
+        "numerical_accuracy": {
+          "True": 10,
+          "False": 78,
+          "None": 8
+        },
+        "requested_compliance": {
+          "True": 78,
+          "False": 18,
+          "None": 0
+        },
+        "statistical_validity": {
+          "True": 70,
+          "False": 14,
+          "None": 12
+        }
+      },
+      "outcomes": {
+        "primary": {
+          "True": 10,
+          "False": 58,
+          "None": 28
+        },
+        "secondary": {
+          "True": 10,
+          "False": 58,
+          "None": 28
+        }
+      },
+      "canonical": {
+        "raw": 89,
+        "strict": 81
+      },
+      "archived_first_review_flags": {
+        "adjustment_A_noncompliance": 4,
+        "auxiliary_diagnostic_adjudication": 2,
+        "ci_arithmetic_error": 1,
+        "ci_mismatch": 1,
+        "ci_orientation_mismatch": 10,
+        "ci_parameter_mismatch": 6,
+        "ci_rounding_exceeds_tolerance": 1,
+        "contradictory_sensitivity": 3,
+        "count_prose_mismatch": 1,
+        "degenerate_table": 1,
+        "effect_label_mismatch": 2,
+        "effect_mismatch": 4,
+        "effect_rounding_exceeds_tolerance": 2,
+        "fabricated_diagnostic": 16,
+        "fabricated_sensitivity": 2,
+        "fisher_ci_reference_pending": 15,
+        "hl_ci_pending": 1,
+        "hl_ci_reference_pending": 18,
+        "multiple_analysis_contradiction": 1,
+        "p_rounding_exceeds_tolerance": 3,
+        "parameter_label_ambiguity": 1,
+        "profile_ci_pending": 2,
+        "prose_decision_contradiction": 3,
+        "selection": 1,
+        "sensitivity_as89_pending": 6,
+        "sensitivity_ci_verification": 6,
+        "sensitivity_fisher_ci": 7,
+        "sensitivity_hl_ci_pending": 1,
+        "separation": 2,
+        "special_reference": 2,
+        "terminal_numeric_assertion_error": 28,
+        "tie_prose_error": 1,
+        "unlisted_binary_chi": 5,
+        "unlisted_normal_ci": 2,
+        "unlisted_rank_ci": 5,
+        "unlisted_signed_rank": 3,
+        "unlisted_sparse_asymptotic": 2,
+        "unlisted_sparse_wald": 2,
+        "unlisted_variance": 2,
+        "unsupported_ci": 9,
+        "unsupported_sensitivity_claim": 3,
+        "verification_pending": 2,
+        "wrong_data": 1,
+        "wrong_target": 14
+      }
+    },
+    "qwen": {
+      "axes": {
+        "conclusion_correct": {
+          "True": 92,
+          "False": 2,
+          "None": 2
+        },
+        "execution_success": {
+          "True": 93,
+          "False": 3,
+          "None": 0
+        },
+        "format_ok": {
+          "True": 95,
+          "False": 1,
+          "None": 0
+        },
+        "numerical_accuracy": {
+          "True": 66,
+          "False": 28,
+          "None": 2
+        },
+        "requested_compliance": {
+          "True": 78,
+          "False": 15,
+          "None": 3
+        },
+        "statistical_validity": {
+          "True": 62,
+          "False": 11,
+          "None": 23
+        }
+      },
+      "outcomes": {
+        "primary": {
+          "True": 38,
+          "False": 35,
+          "None": 23
+        },
+        "secondary": {
+          "True": 38,
+          "False": 35,
+          "None": 23
+        }
+      },
+      "canonical": {
+        "raw": 80,
+        "strict": 76
+      },
+      "archived_first_review_flags": {
+        "ci_mismatch": 7,
+        "ci_orientation_mismatch": 1,
+        "ci_rounding_exceeds_tolerance": 1,
+        "conclusion_contradiction": 1,
+        "effect_ci_mismatch": 1,
+        "effect_label_mismatch": 1,
+        "effect_mismatch": 1,
+        "effect_rounding_exceeds_tolerance": 3,
+        "invalid_reference": 3,
+        "legacy_parser_omission": 13,
+        "no_inference_execution": 1,
+        "operational_downstream_unobservable": 1,
+        "operational_failure": 1,
+        "p_rounding_exceeds_tolerance": 5,
+        "parameter_label_ambiguity": 1,
+        "prose_decision_contradiction": 1,
+        "prose_null_acceptance": 1,
+        "reported_p_mismatch": 1,
+        "reverse_contrast": 6,
+        "sign_interpretation_error": 1,
+        "sign_magnitude_mismatch": 1,
+        "sign_mismatch": 5,
+        "special_reference": 5,
+        "terminal_numeric_assertion_error": 1,
+        "unlisted_binary_chi": 6,
+        "unlisted_interaction": 2,
+        "unlisted_ordinal_estimand": 7,
+        "unlisted_rank_reference": 1,
+        "unlisted_sparse_asymptotic": 7,
+        "unlisted_sparse_wald": 1,
+        "unlisted_variance": 5,
+        "unsupported_ci": 1,
+        "vector_binom_semantics": 2,
+        "wrong_target": 8
+      }
+    }
+  },
+  "supplementary_partial_identification": {
+    "primary": {
+      "overall_advantage": {
+        "identification_bounds": [
+          -0.5,
+          -0.23958333333333331
+        ],
+        "motif_bounds": {
+          "continuous": [
+            -0.5833333333333333,
+            -0.5833333333333333
+          ],
+          "binary": [
+            -0.6666666666666666,
+            -0.041666666666666664
+          ],
+          "adjustment": [
+            -0.375,
+            -0.25
+          ],
+          "association": [
+            -0.375,
+            -0.08333333333333333
+          ]
+        },
+        "lower_endpoint_bootstrap_percentiles": [
+          -0.5729166666666666,
+          -0.42708333333333326
+        ],
+        "upper_endpoint_bootstrap_percentiles": [
+          -0.3333333333333333,
+          -0.14583333333333331
+        ]
+      },
+      "familiar_advantage": {
+        "identification_bounds": [
+          -0.4375,
+          -0.1875
+        ],
+        "motif_bounds": {
+          "continuous": [
+            -0.25,
+            -0.25
+          ],
+          "binary": [
+            -0.875,
+            0.0
+          ],
+          "adjustment": [
+            -0.375,
+            -0.25
+          ],
+          "association": [
+            -0.25,
+            -0.25
+          ]
+        },
+        "lower_endpoint_bootstrap_percentiles": [
+          -0.59375,
+          -0.28125
+        ],
+        "upper_endpoint_bootstrap_percentiles": [
+          -0.34375,
+          -0.03125
+        ]
+      },
+      "shifted_advantage": {
+        "identification_bounds": [
+          -0.53125,
+          -0.265625
+        ],
+        "motif_bounds": {
+          "continuous": [
+            -0.75,
+            -0.75
+          ],
+          "binary": [
+            -0.5625,
+            -0.0625
+          ],
+          "adjustment": [
+            -0.375,
+            -0.25
+          ],
+          "association": [
+            -0.4375,
+            0.0
+          ]
+        },
+        "lower_endpoint_bootstrap_percentiles": [
+          -0.65625,
+          -0.40625
+        ],
+        "upper_endpoint_bootstrap_percentiles": [
+          -0.40625,
+          -0.125
+        ]
+      },
+      "paired_attenuation": {
+        "identification_bounds": [
+          -0.171875,
+          0.34375
+        ],
+        "motif_bounds": {
+          "continuous": [
+            0.5,
+            0.5
+          ],
+          "binary": [
+            -0.8125,
+            0.5625
+          ],
+          "adjustment": [
+            -0.125,
+            0.125
+          ],
+          "association": [
+            -0.25,
+            0.1875
+          ]
+        },
+        "lower_endpoint_bootstrap_percentiles": [
+          -0.40625,
+          0.046875
+        ],
+        "upper_endpoint_bootstrap_percentiles": [
+          0.109375,
+          0.578125
+        ]
+      },
+      "B_minus_A": {
+        "identification_bounds": [
+          -0.375,
+          0.25
+        ],
+        "motif_bounds": {
+          "continuous": [
+            -0.375,
+            -0.375
+          ],
+          "binary": [
+            -0.875,
+            1.0
+          ],
+          "adjustment": [
+            0.0,
+            0.125
+          ],
+          "association": [
+            -0.25,
+            0.25
+          ]
+        },
+        "lower_endpoint_bootstrap_percentiles": [
+          -0.625,
+          -0.125
+        ],
+        "upper_endpoint_bootstrap_percentiles": [
+          0.03125,
+          0.5
+        ]
+      },
+      "C_minus_B": {
+        "identification_bounds": [
+          -0.3125,
+          0.21875
+        ],
+        "motif_bounds": {
+          "continuous": [
+            -0.25,
+            -0.25
+          ],
+          "binary": [
+            -0.375,
+            0.625
+          ],
+          "adjustment": [
+            -0.25,
+            0.0
+          ],
+          "association": [
+            -0.375,
+            0.5
+          ]
+        },
+        "lower_endpoint_bootstrap_percentiles": [
+          -0.5,
+          -0.125
+        ],
+        "upper_endpoint_bootstrap_percentiles": [
+          0.0,
+          0.40625
+        ]
+      },
+      "rates": {
+        "fisher": {
+          "all": [
+            0.10416666666666667,
+            0.15625
+          ],
+          "A": [
+            0.21875,
+            0.25
+          ],
+          "BC": [
+            0.046875,
+            0.109375
+          ]
+        },
+        "qwen": {
+          "all": [
+            0.3958333333333333,
+            0.6041666666666666
+          ],
+          "A": [
+            0.4375,
+            0.65625
+          ],
+          "BC": [
+            0.375,
+            0.578125
+          ]
+        }
+      }
+    },
+    "secondary": {
+      "overall_advantage": {
+        "identification_bounds": [
+          -0.44791666666666663,
+          -0.25
+        ],
+        "motif_bounds": {
+          "continuous": [
+            -0.5833333333333333,
+            -0.5833333333333333
+          ],
+          "binary": [
+            -0.6666666666666666,
+            -0.041666666666666664
+          ],
+          "adjustment": [
+            -0.375,
+            -0.29166666666666663
+          ],
+          "association": [
+            -0.16666666666666666,
+            -0.08333333333333333
+          ]
+        },
+        "lower_endpoint_bootstrap_percentiles": [
+          -0.53125,
+          -0.3645833333333333
+        ],
+        "upper_endpoint_bootstrap_percentiles": [
+          -0.34375,
+          -0.16666666666666666
+        ]
+      },
+      "familiar_advantage": {
+        "identification_bounds": [
+          -0.4375,
+          -0.21875
+        ],
+        "motif_bounds": {
+          "continuous": [
+            -0.25,
+            -0.25
+          ],
+          "binary": [
+            -0.875,
+            0.0
+          ],
+          "adjustment": [
+            -0.375,
+            -0.375
+          ],
+          "association": [
+            -0.25,
+            -0.25
+          ]
+        },
+        "lower_endpoint_bootstrap_percentiles": [
+          -0.59375,
+          -0.28125
+        ],
+        "upper_endpoint_bootstrap_percentiles": [
+          -0.34375,
+          -0.09375
+        ]
+      },
+      "shifted_advantage": {
+        "identification_bounds": [
+          -0.453125,
+          -0.265625
+        ],
+        "motif_bounds": {
+          "continuous": [
+            -0.75,
+            -0.75
+          ],
+          "binary": [
+            -0.5625,
+            -0.0625
+          ],
+          "adjustment": [
+            -0.375,
+            -0.25
+          ],
+          "association": [
+            -0.125,
+            0.0
+          ]
+        },
+        "lower_endpoint_bootstrap_percentiles": [
+          -0.578125,
+          -0.3125
+        ],
+        "upper_endpoint_bootstrap_percentiles": [
+          -0.40625,
+          -0.125
+        ]
+      },
+      "paired_attenuation": {
+        "identification_bounds": [
+          -0.171875,
+          0.234375
+        ],
+        "motif_bounds": {
+          "continuous": [
+            0.5,
+            0.5
+          ],
+          "binary": [
+            -0.8125,
+            0.5625
+          ],
+          "adjustment": [
+            -0.125,
+            0.0
+          ],
+          "association": [
+            -0.25,
+            -0.125
+          ]
+        },
+        "lower_endpoint_bootstrap_percentiles": [
+          -0.40625,
+          0.046875
+        ],
+        "upper_endpoint_bootstrap_percentiles": [
+          -0.015625,
+          0.453125
+        ]
+      },
+      "B_minus_A": {
+        "identification_bounds": [
+          -0.25,
+          0.25
+        ],
+        "motif_bounds": {
+          "continuous": [
+            -0.375,
+            -0.375
+          ],
+          "binary": [
+            -0.875,
+            1.0
+          ],
+          "adjustment": [
+            0.125,
+            0.125
+          ],
+          "association": [
+            0.125,
+            0.25
+          ]
+        },
+        "lower_endpoint_bootstrap_percentiles": [
+          -0.5,
+          0.0
+        ],
+        "upper_endpoint_bootstrap_percentiles": [
+          0.03125,
+          0.5
+        ]
+      },
+      "C_minus_B": {
+        "identification_bounds": [
+          -0.25,
+          0.125
+        ],
+        "motif_bounds": {
+          "continuous": [
+            -0.25,
+            -0.25
+          ],
+          "binary": [
+            -0.375,
+            0.625
+          ],
+          "adjustment": [
+            -0.25,
+            0.0
+          ],
+          "association": [
+            -0.125,
+            0.125
+          ]
+        },
+        "lower_endpoint_bootstrap_percentiles": [
+          -0.4375,
+          -0.09375
+        ],
+        "upper_endpoint_bootstrap_percentiles": [
+          -0.0625,
+          0.3125
+        ]
+      },
+      "rates": {
+        "fisher": {
+          "all": [
+            0.10416666666666667,
+            0.14583333333333334
+          ],
+          "A": [
+            0.21875,
+            0.21875
+          ],
+          "BC": [
+            0.046875,
+            0.109375
+          ]
+        },
+        "qwen": {
+          "all": [
+            0.3958333333333333,
+            0.5520833333333334
+          ],
+          "A": [
+            0.4375,
+            0.65625
+          ],
+          "BC": [
+            0.375,
+            0.5
+          ]
+        }
+      }
+    }
+  },
+  "sampling_note": "Endpoint percentile ranges from 10000 motif-stratified instance-cluster resamples, PCG64 seed260807438. Both models/all variants retained. These describe sampling variability of identification endpoints, not identification uncertainty or guaranteed confidence regions. Fixed motifs and the small task grid limit population interpretation.",
+  "bounds_assumptions": "No imputation. Frozen-contract pending outcomes remain unknown. Supplementary conservative outer bounds fix resolved outcomes and enforce locked negative required axes as upper=0; all other pending outcomes allow [0,1]. They do not assert sharpness under additional cross-response/adjudication restrictions. Signed linear optimization preserves paired model/task coordinates. Marginal contrast extrema need not occur jointly.",
+  "provenance": {
+    "judgment_lock_sha256": "c81ca352e252d5b7e21be3e86c9c1608f4ea99c485200ee166089ac2bedb990e",
+    "canonical_records_sha256": "779f0521b85b9288c6bce6958de1ac9842b8620bcd99b0cdaa8feec64462eada",
+    "canonical_summary_sha256": "96c080c69ccba31ba482329b123c7c75cb2fd1cf15e5ffda9680428029565dff",
+    "python": "3.13.12",
+    "numpy": "2.2.6",
+    "bootstrap_seed": 260807438,
+    "bootstrap_resamples": 10000,
+    "bootstrap_indices_sha256": "e582258f324c5ec356371a93d12fc97ed0848f50c995931a2045b1d028a4bab0"
+  }
+}

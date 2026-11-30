@@ -1,22 +1,69 @@
 ---
 import result from '../../../experiments/fisher_r1_scored/summary.json';
+import reviewed from '../../../experiments/fisher_r1_scored/adjudicated/analysis.json';
 const { fisher, qwen } = result.models;
 const operations = result.operations;
+const models = [
+  { name: 'Fisher-R1-7B', score: reviewed.models.fisher, bounds: reviewed.supplementary_partial_identification.primary.rates.fisher.all },
+  { name: 'Pinned Qwen backbone', score: reviewed.models.qwen, bounds: reviewed.supplementary_partial_identification.primary.rates.qwen.all }
+];
+const bounds = (values: number[]) => values.map(value => (100 * value).toFixed(3)).join(' to ');
+const counts = (value: { True: number; False: number; None: number }) => `${value.True} / ${value.False} / ${value.None}`;
+const axisRows = [
+  ['Statistical validity', 'statistical_validity'], ['Requested-procedure compliance', 'requested_compliance'],
+  ['Execution success', 'execution_success'], ['Numerical accuracy', 'numerical_accuracy'],
+  ['Conclusion correctness', 'conclusion_correct'], ['Terminal format', 'format_ok']
+] as const;
+const contrasts = reviewed.supplementary_partial_identification.primary;
 ---
 <section class="fisher-status mb-10 p-5 sm:p-7 rounded-2xl" aria-labelledby="fisher-status-heading">
-  <p class="text-xs font-semibold uppercase tracking-wider mb-2">Fisher-R1 · Exploratory pilot · November 29, 2026</p>
+  <p class="text-xs font-semibold uppercase tracking-wider mb-2">Fisher-R1 · Exploratory pilot · November 30, 2026</p>
   <h2 id="fisher-status-heading" class="text-xl sm:text-2xl font-bold tracking-tight mb-4">
-    Inference complete · Statistical adjudication pending
+    Review locked · Full-bank primary unresolved
   </h2>
   <p class="text-sm leading-relaxed mb-5">
-    All {fisher.attempted + qwen.attempted}/192 authorized trajectories finished under the approved FP16 configuration.
-    Primary valid executed inference success and requested-analysis success are pending blinded response review.
-    Human design review was attested by the investigator; response-scoring approval remains pending.
+    All {fisher.attempted + qwen.attempted}/192 authorized trajectories completed. All 192 responses received
+    AI-assisted first review and all 127 required investigator decisions are locked, including the fixed 22-case sample.
+    {reviewed.coverage.unresolved_responses} substantive adjudications remain pending. The frozen contract therefore
+    leaves the completed full-bank primary and requested-analysis results unavailable.
   </p>
   <div class="overflow-x-auto">
     <table class="w-full text-left text-sm">
-      <caption class="text-left font-semibold mb-3">Canonical diagnostics · Agreement does not establish statistical validity</caption>
-      <thead><tr><th scope="col">Model</th><th scope="col">Raw</th><th scope="col">Strict</th><th scope="col">Parseable p + conclusion</th></tr></thead>
+      <caption class="text-left font-semibold mb-3">Frozen-contract primary outcomes · Full denominator retained</caption>
+      <thead><tr><th scope="col">Model</th><th scope="col">Confirmed successes</th><th scope="col">Confirmed failures</th><th scope="col">Unresolved</th></tr></thead>
+      <tbody>
+        {models.map(model => <tr><th scope="row">{model.name}</th><td>{model.score.outcomes.primary.True}/96</td><td>{model.score.outcomes.primary.False}/96</td><td>{model.score.outcomes.primary.None}/96</td></tr>)}
+      </tbody>
+    </table>
+    <p class="mt-2 text-sm">Requested-analysis outcome counts are the same; their supplementary bounds differ because compliance is additionally required.</p>
+    <table class="w-full text-left text-sm mt-5">
+      <caption class="text-left font-semibold mb-3">Supplementary primary outer bounds · Identification ranges, not confidence intervals or finalized primary results</caption>
+      <thead><tr><th scope="col">Quantity</th><th scope="col">Range</th></tr></thead>
+      <tbody>
+        {models.map(model => <tr><th scope="row">{model.name} success rate</th><td>{bounds(model.bounds)}%</td></tr>)}
+        <tr><th scope="row">Fisher minus Qwen, familiar A</th><td>{bounds(contrasts.familiar_advantage.identification_bounds)} percentage points</td></tr>
+        <tr><th scope="row">Fisher minus Qwen, shifted B/C</th><td>{bounds(contrasts.shifted_advantage.identification_bounds)} percentage points</td></tr>
+        <tr><th scope="row">Paired attenuation: A minus mean B/C</th><td>{bounds(contrasts.paired_attenuation.identification_bounds)} percentage points</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="mt-4 text-sm leading-relaxed">
+    Bounds retain known negative judgments and allow other pending outcomes to vary; no unknown is imputed or dropped.
+    Both models and A/B/C remain paired within each instance. The report separates identification uncertainty from
+    motif-stratified cluster-bootstrap variability. Attenuation spans zero, and no positive familiar advantage is identified
+    under these reporting-sensitive criteria. A/B difficulty differs; no general specialization or reasoning-transfer conclusion follows.
+  </p>
+  <details class="mt-5">
+    <summary class="cursor-pointer text-sm font-semibold">Six scoring axes · True / false / unknown, each over 96 responses</summary>
+    <div class="overflow-x-auto mt-3"><table class="w-full text-left text-sm">
+      <thead><tr><th scope="col">Axis</th><th scope="col">Fisher</th><th scope="col">Qwen</th></tr></thead>
+      <tbody>{axisRows.map(([label, key]) => <tr><th scope="row">{label}</th><td>{counts(reviewed.models.fisher.axes[key])}</td><td>{counts(reviewed.models.qwen.axes[key])}</td></tr>)}</tbody>
+    </table></div>
+  </details>
+  <div class="overflow-x-auto mt-5">
+    <table class="w-full text-left text-sm">
+      <caption class="text-left font-semibold mb-3">Unchanged canonical diagnostics · Agreement does not establish statistical validity</caption>
+      <thead><tr><th scope="col">Model</th><th scope="col">Raw</th><th scope="col">Strict</th><th scope="col">Archived parsed p + conclusion</th></tr></thead>
       <tbody>
         <tr><th scope="row">Fisher-R1-7B</th><td>{fisher.canonical_raw}/96</td><td>{fisher.canonical_strict}/96</td><td>{fisher.parse_success}/96</td></tr>
         <tr><th scope="row">Pinned Qwen backbone</th><td>{qwen.canonical_raw}/96</td><td>{qwen.canonical_strict}/96</td><td>{qwen.parse_success}/96</td></tr>
@@ -24,15 +71,15 @@ const operations = result.operations;
     </table>
   </div>
   <p class="mt-4 text-sm leading-relaxed">
-    Canonical attenuation intervals include zero. Primary familiar/shifted advantages and attenuation remain unestimated pending adjudication.
-    A/B difficulty differs; these observations do not establish specialization or transferable statistical reasoning.
+    Canonical diagnostics favor Fisher, whereas supplementary v2 bounds favor Qwen. The metrics answer different questions.
+    Ordinary rounding penalties, software-verification limits, wrong targets and unsupported claims must be distinguished.
     Longer traces do not establish better reasoning.
   </p>
   <p class="mt-3 text-sm leading-relaxed">
     Conservative cumulative use: {operations.total_conservative_device_gpu_hours.toFixed(4)}/12 device-GPU-hours · $0 paid · No active GPU job or further inference.
-    This is AI-assisted evidence preparation, not independent expert scoring approval.
+    This is AI-assisted analysis with investigator adjudication, not independent expert approval.
   </p>
-  <a href="/docs/fisher_r1_scored_report" class="inline-block mt-4 text-sm font-semibold underline">Read evidence, uncertainty and adjudication queue →</a>
+  <a href="/docs/fisher_r1_adjudicated_synthesis" class="inline-block mt-4 text-sm font-semibold underline">Read scientific synthesis, uncertainty and retained exceptions →</a>
 </section>
 <style>
   .fisher-status { background: var(--bg-surface-elevated); color: var(--text-primary); border: 1px solid var(--border-medium); }

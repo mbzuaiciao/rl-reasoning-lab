@@ -107,3 +107,11 @@ For the complete technical paper, methodology, and 19 empirical answers, consult
 ## Fisher-R1 exploratory pilot — November 29, 2026
 
 The [scored Fisher-R1 comparison](fisher_r1_scored_report.md) completed all 192 frozen trajectories under the approved FP16 T4 x2 configuration. Canonical Raw/Strict were 89/96 and 81/96 for Fisher, versus 80/96 and 76/96 for pinned Qwen. These are answer/anchor diagnostics, not established statistical-validity gains. Primary valid executed inference success, requested-analysis success and their paired contrasts remain pending blinded response adjudication. The investigator attested human design review; no human response-scoring approval or independent expert approval is recorded. Conservative cumulative consumption was 7.3451 of 12 device-GPU-hours, paid cost $0. Existing experiments and their conclusions remain unchanged.
+
+## Fisher-R1 locked-review update — November 30, 2026
+
+All 192 responses received an AI-assisted first review; the investigator completed all 127 required case-level review decisions, including the unchanged 22-case second-review sample. Authorized unblinding preserves 51 substantive pending records and every original judgment and exception. The completed full-bank primary result remains unavailable under contract v2.0.0.
+
+Confirmed primary success/failure/unresolved counts are Fisher 10/58/28 and Qwen 38/35/23. Separately labeled supplementary primary outer bounds are Fisher 10.417–15.625% versus Qwen 39.583–60.417%; paired attenuation spans −17.188 to +34.375 percentage points. These reporting-sensitive finite-bank bounds are not finalized primary results or confidence intervals. Canonical Raw/Strict still favor Fisher and are unchanged. Neither the canonical diagnostics nor the partial-identification analysis establishes attenuation of a positive familiar advantage, universal statistical reasoning, or RL-only causation.
+
+See the [scientific synthesis](fisher_r1_adjudicated_synthesis.md) for all six axes, preserved uncertainties, paired motif-stratified endpoint-bootstrap variability, failure mechanisms and evaluation-framework limitations. This is investigator adjudication following AI-assisted review, not independent expert approval. No further inference, training or statistical reference calculations occurred.

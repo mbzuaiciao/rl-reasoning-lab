@@ -1,0 +1,16 @@
+{
+  "date": "2026-11-30",
+  "timezone": "America/Los_Angeles",
+  "actual_investigator_instruction": "I explicitly authorize unblinding of the Fisher-R1 experiment using the finalized and locked investigator adjudication records.",
+  "scope": "Offline analysis, separately labeled partial identification, scientific synthesis, existing Astro update and review PR; no reopened adjudication or new statistical verification/inference/training.",
+  "pre_key_checks": {
+    "adjudication_lock_sha256": "c81ca352e252d5b7e21be3e86c9c1608f4ea99c485200ee166089ac2bedb990e",
+    "manifest_file_hashes_verified": 386,
+    "first_review_coverage": 192,
+    "investigator_review_coverage": 127,
+    "fixed_second_review_sample": 22
+  },
+  "human_review_type": "Actual investigator adjudication under the agreed authority amendment, not independent expert approval.",
+  "completed_primary_available": false,
+  "original_locks_and_unknowns_preserved": true
+}

@@ -100,6 +100,14 @@ export const TUTORIALS_METADATA: TutorialMeta[] = [
 
 export const DOCS_METADATA: DocMeta[] = [
   {
+    slug: 'fisher_r1_adjudicated_synthesis',
+    title: 'Fisher-R1: Locked Review and Partial Identification',
+    subtitle: '192 reviewed responses; frozen primary unresolved; supplementary paired bounds',
+    category: 'audit',
+    readingTimeMinutes: 12,
+    filePath: 'docs/fisher_r1_adjudicated_synthesis.md'
+  },
+  {
     slug: 'fisher_r1_scored_report',
     title: 'Fisher-R1: Scored Inference Complete',
     subtitle: '192 trajectories within budget; primary statistical results await blinded adjudication',

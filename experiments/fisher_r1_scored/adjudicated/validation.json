@@ -1,0 +1,22 @@
+{
+  "python": {
+    "command": "python -m pytest tests/test_fisher_r1_adjudicated.py tests/test_fisher_r1_contract_v2.py tests/test_fisher_r1_scored.py -q",
+    "passed": 27
+  },
+  "frontend": {
+    "tests_passed": 11,
+    "astro_check": {
+      "errors": 0,
+      "warnings": 0,
+      "hints": 0
+    },
+    "production_pages": 29,
+    "generated_synthesis_route_verified": true,
+    "generated_results_content_verified": true
+  },
+  "ruff": "passed for new analysis and tests",
+  "offline_reproduction": "byte-identical after extended source-lock verification",
+  "original_judgment_lock_files_verified": 386,
+  "source_first_review_and_numerical_files_verified": 220,
+  "no_inference_or_statistical_reference_execution": true
+}
