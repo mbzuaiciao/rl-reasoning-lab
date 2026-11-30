@@ -1,0 +1,9 @@
+{
+  "R": "R version 4.6.0 (2026-04-24)",
+  "webr": "0.6.1",
+  "node": "v26.13.1",
+  "development_sha256": "c14447759c7faeaf7429ad7e044fe0aed9e8b36d270f58dd549682f696489aec",
+  "bridge_sha256": "38a934f6d0c374fe8aca6af6a5df78dda1025a5efc0b5a4c7252e187501ce8d5",
+  "wasm_sha256": "8111f2043558ffccd1f5230786c34405b000936e02da4847373d15229449fdb6",
+  "reference_sha256": "8d8eac77c5f2ddd037d6e7078b80bf7cf89e7f4376e38148432afd13abd5ba47"
+}

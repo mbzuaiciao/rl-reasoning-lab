@@ -1,0 +1,374 @@
+{
+  "purpose": "Only these sixteen development prompts; permanently excluded from scientific held-out evaluation",
+  "selection": "Fixed authored parameters, no random draws or rejection search; n=12; independent realized SDs may differ; paired rho=.5; four balanced blocks",
+  "items": [
+    {
+      "id": "d01",
+      "stage": "train",
+      "summary": {
+        "design": "independent_gaussian_equal_variance",
+        "nx": 12,
+        "ny": 12,
+        "mean_x": 11.1,
+        "mean_y": 10.0,
+        "sd_x": 1.0,
+        "sd_y": 1.0,
+        "rho": null
+      },
+      "reference": {
+        "test": "pooled_t",
+        "effect": 1.0999999999999996,
+        "se": 0.408248290463863,
+        "statistic": 2.694438717061495,
+        "p": 0.013242786406485723,
+        "df": 22,
+        "decision": "reject"
+      }
+    },
+    {
+      "id": "d02",
+      "stage": "train",
+      "summary": {
+        "design": "paired_gaussian",
+        "nx": 12,
+        "ny": 12,
+        "mean_x": 19.6,
+        "mean_y": 20.0,
+        "sd_x": 1.0,
+        "sd_y": 1.0,
+        "rho": 0.5
+      },
+      "reference": {
+        "test": "paired_t",
+        "effect": -0.3999999999999986,
+        "se": 0.28867513459481287,
+        "statistic": -1.385640646055097,
+        "p": 0.19330705325122594,
+        "df": 11,
+        "decision": "fail_to_reject"
+      }
+    },
+    {
+      "id": "d03",
+      "stage": "train",
+      "summary": {
+        "design": "independent_gaussian_equal_variance",
+        "nx": 12,
+        "ny": 12,
+        "mean_x": 29.05,
+        "mean_y": 30.0,
+        "sd_x": 2.2,
+        "sd_y": 1.0,
+        "rho": null
+      },
+      "reference": {
+        "test": "pooled_t",
+        "effect": -0.9499999999999993,
+        "se": 0.697614984548545,
+        "statistic": -1.3617826753173643,
+        "p": 0.18704972111886128,
+        "df": 22,
+        "decision": "fail_to_reject"
+      }
+    },
+    {
+      "id": "d04",
+      "stage": "train",
+      "summary": {
+        "design": "paired_gaussian",
+        "nx": 12,
+        "ny": 12,
+        "mean_x": 40.4,
+        "mean_y": 40.0,
+        "sd_x": 0.5,
+        "sd_y": 0.5,
+        "rho": 0.5
+      },
+      "reference": {
+        "test": "paired_t",
+        "effect": 0.3999999999999986,
+        "se": 0.14433756729740643,
+        "statistic": 2.771281292110194,
+        "p": 0.018185272468042663,
+        "df": 11,
+        "decision": "reject"
+      }
+    },
+    {
+      "id": "d05",
+      "stage": "train",
+      "summary": {
+        "design": "paired_gaussian",
+        "nx": 12,
+        "ny": 12,
+        "mean_x": 11.55,
+        "mean_y": 12.0,
+        "sd_x": 0.5,
+        "sd_y": 0.5,
+        "rho": 0.5
+      },
+      "reference": {
+        "test": "paired_t",
+        "effect": -0.4499999999999993,
+        "se": 0.14433756729740643,
+        "statistic": -3.1176914536239746,
+        "p": 0.009790219277894507,
+        "df": 11,
+        "decision": "reject"
+      }
+    },
+    {
+      "id": "d06",
+      "stage": "train",
+      "summary": {
+        "design": "independent_gaussian_equal_variance",
+        "nx": 12,
+        "ny": 12,
+        "mean_x": 22.9,
+        "mean_y": 22.0,
+        "sd_x": 2.0,
+        "sd_y": 1.0,
+        "rho": null
+      },
+      "reference": {
+        "test": "pooled_t",
+        "effect": 0.8999999999999986,
+        "se": 0.6454972243679028,
+        "statistic": 1.394274004634668,
+        "p": 0.17715749424242358,
+        "df": 22,
+        "decision": "fail_to_reject"
+      }
+    },
+    {
+      "id": "d07",
+      "stage": "train",
+      "summary": {
+        "design": "paired_gaussian",
+        "nx": 12,
+        "ny": 12,
+        "mean_x": 32.35,
+        "mean_y": 32.0,
+        "sd_x": 1.1,
+        "sd_y": 1.1,
+        "rho": 0.5
+      },
+      "reference": {
+        "test": "paired_t",
+        "effect": 0.3500000000000014,
+        "se": 0.31754264805429416,
+        "statistic": 1.1022141502711083,
+        "p": 0.2939002173247866,
+        "df": 11,
+        "decision": "fail_to_reject"
+      }
+    },
+    {
+      "id": "d08",
+      "stage": "train",
+      "summary": {
+        "design": "independent_gaussian_equal_variance",
+        "nx": 12,
+        "ny": 12,
+        "mean_x": 40.8,
+        "mean_y": 42.0,
+        "sd_x": 1.1,
+        "sd_y": 1.0,
+        "rho": null
+      },
+      "reference": {
+        "test": "pooled_t",
+        "effect": -1.2000000000000028,
+        "se": 0.42914643965279115,
+        "statistic": -2.796248294570229,
+        "p": 0.010524827682492102,
+        "df": 22,
+        "decision": "reject"
+      }
+    },
+    {
+      "id": "d09",
+      "stage": "diagnostic",
+      "summary": {
+        "design": "independent_gaussian_equal_variance",
+        "nx": 12,
+        "ny": 12,
+        "mean_x": 14.65,
+        "mean_y": 14.0,
+        "sd_x": 1.3,
+        "sd_y": 1.0,
+        "rho": null
+      },
+      "reference": {
+        "test": "pooled_t",
+        "effect": 0.6500000000000004,
+        "se": 0.473462423711393,
+        "statistic": 1.3728650204270885,
+        "p": 0.18362766321931165,
+        "df": 22,
+        "decision": "fail_to_reject"
+      }
+    },
+    {
+      "id": "d10",
+      "stage": "diagnostic",
+      "summary": {
+        "design": "paired_gaussian",
+        "nx": 12,
+        "ny": 12,
+        "mean_x": 24.5,
+        "mean_y": 24.0,
+        "sd_x": 0.6,
+        "sd_y": 0.6,
+        "rho": 0.5
+      },
+      "reference": {
+        "test": "paired_t",
+        "effect": 0.5,
+        "se": 0.17320508075688773,
+        "statistic": 2.8867513459481287,
+        "p": 0.01479155613744071,
+        "df": 11,
+        "decision": "reject"
+      }
+    },
+    {
+      "id": "d11",
+      "stage": "diagnostic",
+      "summary": {
+        "design": "paired_gaussian",
+        "nx": 12,
+        "ny": 12,
+        "mean_x": 33.55,
+        "mean_y": 34.0,
+        "sd_x": 1.15,
+        "sd_y": 1.15,
+        "rho": 0.5
+      },
+      "reference": {
+        "test": "paired_t",
+        "effect": -0.45000000000000284,
+        "se": 0.3319764047840348,
+        "statistic": -1.3555180233147823,
+        "p": 0.20243049753343667,
+        "df": 11,
+        "decision": "fail_to_reject"
+      }
+    },
+    {
+      "id": "d12",
+      "stage": "diagnostic",
+      "summary": {
+        "design": "independent_gaussian_equal_variance",
+        "nx": 12,
+        "ny": 12,
+        "mean_x": 44.8,
+        "mean_y": 44.0,
+        "sd_x": 0.75,
+        "sd_y": 1.0,
+        "rho": null
+      },
+      "reference": {
+        "test": "pooled_t",
+        "effect": 0.7999999999999972,
+        "se": 0.3608439182435161,
+        "statistic": 2.2170250336881554,
+        "p": 0.03726389834470893,
+        "df": 22,
+        "decision": "reject"
+      }
+    },
+    {
+      "id": "d13",
+      "stage": "diagnostic",
+      "summary": {
+        "design": "paired_gaussian",
+        "nx": 12,
+        "ny": 12,
+        "mean_x": 16.4,
+        "mean_y": 16.0,
+        "sd_x": 1.05,
+        "sd_y": 1.05,
+        "rho": 0.5
+      },
+      "reference": {
+        "test": "paired_t",
+        "effect": 0.3999999999999986,
+        "se": 0.30310889132455354,
+        "statistic": 1.3196577581477114,
+        "p": 0.2137551635576195,
+        "df": 11,
+        "decision": "fail_to_reject"
+      }
+    },
+    {
+      "id": "d14",
+      "stage": "diagnostic",
+      "summary": {
+        "design": "independent_gaussian_equal_variance",
+        "nx": 12,
+        "ny": 12,
+        "mean_x": 25.2,
+        "mean_y": 26.0,
+        "sd_x": 0.75,
+        "sd_y": 1.0,
+        "rho": null
+      },
+      "reference": {
+        "test": "pooled_t",
+        "effect": -0.8000000000000007,
+        "se": 0.3608439182435161,
+        "statistic": -2.217025033688165,
+        "p": 0.03726389834470818,
+        "df": 22,
+        "decision": "reject"
+      }
+    },
+    {
+      "id": "d15",
+      "stage": "diagnostic",
+      "summary": {
+        "design": "paired_gaussian",
+        "nx": 12,
+        "ny": 12,
+        "mean_x": 35.55,
+        "mean_y": 36.0,
+        "sd_x": 0.55,
+        "sd_y": 0.55,
+        "rho": 0.5
+      },
+      "reference": {
+        "test": "paired_t",
+        "effect": -0.45000000000000284,
+        "se": 0.15877132402714708,
+        "statistic": -2.834264957839999,
+        "p": 0.016247715300954837,
+        "df": 11,
+        "decision": "reject"
+      }
+    },
+    {
+      "id": "d16",
+      "stage": "diagnostic",
+      "summary": {
+        "design": "independent_gaussian_equal_variance",
+        "nx": 12,
+        "ny": 12,
+        "mean_x": 45.45,
+        "mean_y": 46.0,
+        "sd_x": 1.2,
+        "sd_y": 1.0,
+        "rho": null
+      },
+      "reference": {
+        "test": "pooled_t",
+        "effect": -0.5499999999999972,
+        "se": 0.4509249752822894,
+        "statistic": -1.219715097075039,
+        "p": 0.2354880149575194,
+        "df": 22,
+        "decision": "fail_to_reject"
+      }
+    }
+  ]
+}

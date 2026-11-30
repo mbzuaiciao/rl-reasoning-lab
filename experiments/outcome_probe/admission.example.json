@@ -1,0 +1,18 @@
+{
+  "investigator_approved": false,
+  "approval_record": null,
+  "free_only": true,
+  "current_free_device_gpu_hours": null,
+  "quota_checked_epoch": null,
+  "allocated_device_count": null,
+  "allocation_start_epoch": null,
+  "external_hard_stop_verified": false,
+  "external_controller_record": null,
+  "release_latency_bound_seconds": null,
+  "remaining_forecast_seconds": {"load": null, "diagnostic": null, "train": null, "save_reload": null},
+  "checkpoint_hash_manifest": null,
+  "environment_verified": false,
+  "checkpoint_verified": false,
+  "native_prompt_lengths_verified": false,
+  "notes": "Example is deliberately non-admissible. Do not set approval/enforcement flags until actual evidence and separate investigator authorization exist. Allocation start includes boot, installation and idle allocated devices. Controller must request release at hard deadline minus verified latency bound, and guarantee release by the hard deadline. No self-reported timestamp reset."
+}

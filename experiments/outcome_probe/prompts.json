@@ -1,0 +1,162 @@
+[
+  [
+    {
+      "role": "system",
+      "content": "Return exactly one JSON object, without prose or code fences, with exactly these fields: test, effect, se, statistic, p, decision. test must be pooled_t or paired_t; decision must be reject or fail_to_reject. Report effect, se and statistic to exactly four decimal places and p to exactly six decimal places (equivalent scientific notation allowed). Effect is X minus Y. Use a two-sided test of zero mean difference at alpha=0.05. Treat the supplied sample summaries as exact. Do not use tools."
+    },
+    {
+      "role": "user",
+      "content": "X and Y are independent iid Gaussian samples with a common unknown population variance. Sample sizes are n_X=12 and n_Y=12. Sample mean X=11.1, sample SD X=1.0; sample mean Y=10.0, sample SD Y=1.0. Assess the zero difference in population means, oriented X minus Y."
+    }
+  ],
+  [
+    {
+      "role": "system",
+      "content": "Return exactly one JSON object, without prose or code fences, with exactly these fields: test, effect, se, statistic, p, decision. test must be pooled_t or paired_t; decision must be reject or fail_to_reject. Report effect, se and statistic to exactly four decimal places and p to exactly six decimal places (equivalent scientific notation allowed). Effect is X minus Y. Use a two-sided test of zero mean difference at alpha=0.05. Treat the supplied sample summaries as exact. Do not use tools."
+    },
+    {
+      "role": "user",
+      "content": "The same subjects have measurements X and Y. Subjects are independent; within-subject measurements are jointly Gaussian with nonsingular covariance. There are 12 complete pairs; the sample correlation is 0.5. Sample mean X=19.6, sample SD X=1.0; sample mean Y=20.0, sample SD Y=1.0. Assess the zero difference in population means, oriented X minus Y."
+    }
+  ],
+  [
+    {
+      "role": "system",
+      "content": "Return exactly one JSON object, without prose or code fences, with exactly these fields: test, effect, se, statistic, p, decision. test must be pooled_t or paired_t; decision must be reject or fail_to_reject. Report effect, se and statistic to exactly four decimal places and p to exactly six decimal places (equivalent scientific notation allowed). Effect is X minus Y. Use a two-sided test of zero mean difference at alpha=0.05. Treat the supplied sample summaries as exact. Do not use tools."
+    },
+    {
+      "role": "user",
+      "content": "X and Y are independent iid Gaussian samples with a common unknown population variance. Sample sizes are n_X=12 and n_Y=12. Sample mean X=29.05, sample SD X=2.2; sample mean Y=30.0, sample SD Y=1.0. Assess the zero difference in population means, oriented X minus Y."
+    }
+  ],
+  [
+    {
+      "role": "system",
+      "content": "Return exactly one JSON object, without prose or code fences, with exactly these fields: test, effect, se, statistic, p, decision. test must be pooled_t or paired_t; decision must be reject or fail_to_reject. Report effect, se and statistic to exactly four decimal places and p to exactly six decimal places (equivalent scientific notation allowed). Effect is X minus Y. Use a two-sided test of zero mean difference at alpha=0.05. Treat the supplied sample summaries as exact. Do not use tools."
+    },
+    {
+      "role": "user",
+      "content": "The same subjects have measurements X and Y. Subjects are independent; within-subject measurements are jointly Gaussian with nonsingular covariance. There are 12 complete pairs; the sample correlation is 0.5. Sample mean X=40.4, sample SD X=0.5; sample mean Y=40.0, sample SD Y=0.5. Assess the zero difference in population means, oriented X minus Y."
+    }
+  ],
+  [
+    {
+      "role": "system",
+      "content": "Return exactly one JSON object, without prose or code fences, with exactly these fields: test, effect, se, statistic, p, decision. test must be pooled_t or paired_t; decision must be reject or fail_to_reject. Report effect, se and statistic to exactly four decimal places and p to exactly six decimal places (equivalent scientific notation allowed). Effect is X minus Y. Use a two-sided test of zero mean difference at alpha=0.05. Treat the supplied sample summaries as exact. Do not use tools."
+    },
+    {
+      "role": "user",
+      "content": "The same subjects have measurements X and Y. Subjects are independent; within-subject measurements are jointly Gaussian with nonsingular covariance. There are 12 complete pairs; the sample correlation is 0.5. Sample mean X=11.55, sample SD X=0.5; sample mean Y=12.0, sample SD Y=0.5. Assess the zero difference in population means, oriented X minus Y."
+    }
+  ],
+  [
+    {
+      "role": "system",
+      "content": "Return exactly one JSON object, without prose or code fences, with exactly these fields: test, effect, se, statistic, p, decision. test must be pooled_t or paired_t; decision must be reject or fail_to_reject. Report effect, se and statistic to exactly four decimal places and p to exactly six decimal places (equivalent scientific notation allowed). Effect is X minus Y. Use a two-sided test of zero mean difference at alpha=0.05. Treat the supplied sample summaries as exact. Do not use tools."
+    },
+    {
+      "role": "user",
+      "content": "X and Y are independent iid Gaussian samples with a common unknown population variance. Sample sizes are n_X=12 and n_Y=12. Sample mean X=22.9, sample SD X=2.0; sample mean Y=22.0, sample SD Y=1.0. Assess the zero difference in population means, oriented X minus Y."
+    }
+  ],
+  [
+    {
+      "role": "system",
+      "content": "Return exactly one JSON object, without prose or code fences, with exactly these fields: test, effect, se, statistic, p, decision. test must be pooled_t or paired_t; decision must be reject or fail_to_reject. Report effect, se and statistic to exactly four decimal places and p to exactly six decimal places (equivalent scientific notation allowed). Effect is X minus Y. Use a two-sided test of zero mean difference at alpha=0.05. Treat the supplied sample summaries as exact. Do not use tools."
+    },
+    {
+      "role": "user",
+      "content": "The same subjects have measurements X and Y. Subjects are independent; within-subject measurements are jointly Gaussian with nonsingular covariance. There are 12 complete pairs; the sample correlation is 0.5. Sample mean X=32.35, sample SD X=1.1; sample mean Y=32.0, sample SD Y=1.1. Assess the zero difference in population means, oriented X minus Y."
+    }
+  ],
+  [
+    {
+      "role": "system",
+      "content": "Return exactly one JSON object, without prose or code fences, with exactly these fields: test, effect, se, statistic, p, decision. test must be pooled_t or paired_t; decision must be reject or fail_to_reject. Report effect, se and statistic to exactly four decimal places and p to exactly six decimal places (equivalent scientific notation allowed). Effect is X minus Y. Use a two-sided test of zero mean difference at alpha=0.05. Treat the supplied sample summaries as exact. Do not use tools."
+    },
+    {
+      "role": "user",
+      "content": "X and Y are independent iid Gaussian samples with a common unknown population variance. Sample sizes are n_X=12 and n_Y=12. Sample mean X=40.8, sample SD X=1.1; sample mean Y=42.0, sample SD Y=1.0. Assess the zero difference in population means, oriented X minus Y."
+    }
+  ],
+  [
+    {
+      "role": "system",
+      "content": "Return exactly one JSON object, without prose or code fences, with exactly these fields: test, effect, se, statistic, p, decision. test must be pooled_t or paired_t; decision must be reject or fail_to_reject. Report effect, se and statistic to exactly four decimal places and p to exactly six decimal places (equivalent scientific notation allowed). Effect is X minus Y. Use a two-sided test of zero mean difference at alpha=0.05. Treat the supplied sample summaries as exact. Do not use tools."
+    },
+    {
+      "role": "user",
+      "content": "X and Y are independent iid Gaussian samples with a common unknown population variance. Sample sizes are n_X=12 and n_Y=12. Sample mean X=14.65, sample SD X=1.3; sample mean Y=14.0, sample SD Y=1.0. Assess the zero difference in population means, oriented X minus Y."
+    }
+  ],
+  [
+    {
+      "role": "system",
+      "content": "Return exactly one JSON object, without prose or code fences, with exactly these fields: test, effect, se, statistic, p, decision. test must be pooled_t or paired_t; decision must be reject or fail_to_reject. Report effect, se and statistic to exactly four decimal places and p to exactly six decimal places (equivalent scientific notation allowed). Effect is X minus Y. Use a two-sided test of zero mean difference at alpha=0.05. Treat the supplied sample summaries as exact. Do not use tools."
+    },
+    {
+      "role": "user",
+      "content": "The same subjects have measurements X and Y. Subjects are independent; within-subject measurements are jointly Gaussian with nonsingular covariance. There are 12 complete pairs; the sample correlation is 0.5. Sample mean X=24.5, sample SD X=0.6; sample mean Y=24.0, sample SD Y=0.6. Assess the zero difference in population means, oriented X minus Y."
+    }
+  ],
+  [
+    {
+      "role": "system",
+      "content": "Return exactly one JSON object, without prose or code fences, with exactly these fields: test, effect, se, statistic, p, decision. test must be pooled_t or paired_t; decision must be reject or fail_to_reject. Report effect, se and statistic to exactly four decimal places and p to exactly six decimal places (equivalent scientific notation allowed). Effect is X minus Y. Use a two-sided test of zero mean difference at alpha=0.05. Treat the supplied sample summaries as exact. Do not use tools."
+    },
+    {
+      "role": "user",
+      "content": "The same subjects have measurements X and Y. Subjects are independent; within-subject measurements are jointly Gaussian with nonsingular covariance. There are 12 complete pairs; the sample correlation is 0.5. Sample mean X=33.55, sample SD X=1.15; sample mean Y=34.0, sample SD Y=1.15. Assess the zero difference in population means, oriented X minus Y."
+    }
+  ],
+  [
+    {
+      "role": "system",
+      "content": "Return exactly one JSON object, without prose or code fences, with exactly these fields: test, effect, se, statistic, p, decision. test must be pooled_t or paired_t; decision must be reject or fail_to_reject. Report effect, se and statistic to exactly four decimal places and p to exactly six decimal places (equivalent scientific notation allowed). Effect is X minus Y. Use a two-sided test of zero mean difference at alpha=0.05. Treat the supplied sample summaries as exact. Do not use tools."
+    },
+    {
+      "role": "user",
+      "content": "X and Y are independent iid Gaussian samples with a common unknown population variance. Sample sizes are n_X=12 and n_Y=12. Sample mean X=44.8, sample SD X=0.75; sample mean Y=44.0, sample SD Y=1.0. Assess the zero difference in population means, oriented X minus Y."
+    }
+  ],
+  [
+    {
+      "role": "system",
+      "content": "Return exactly one JSON object, without prose or code fences, with exactly these fields: test, effect, se, statistic, p, decision. test must be pooled_t or paired_t; decision must be reject or fail_to_reject. Report effect, se and statistic to exactly four decimal places and p to exactly six decimal places (equivalent scientific notation allowed). Effect is X minus Y. Use a two-sided test of zero mean difference at alpha=0.05. Treat the supplied sample summaries as exact. Do not use tools."
+    },
+    {
+      "role": "user",
+      "content": "The same subjects have measurements X and Y. Subjects are independent; within-subject measurements are jointly Gaussian with nonsingular covariance. There are 12 complete pairs; the sample correlation is 0.5. Sample mean X=16.4, sample SD X=1.05; sample mean Y=16.0, sample SD Y=1.05. Assess the zero difference in population means, oriented X minus Y."
+    }
+  ],
+  [
+    {
+      "role": "system",
+      "content": "Return exactly one JSON object, without prose or code fences, with exactly these fields: test, effect, se, statistic, p, decision. test must be pooled_t or paired_t; decision must be reject or fail_to_reject. Report effect, se and statistic to exactly four decimal places and p to exactly six decimal places (equivalent scientific notation allowed). Effect is X minus Y. Use a two-sided test of zero mean difference at alpha=0.05. Treat the supplied sample summaries as exact. Do not use tools."
+    },
+    {
+      "role": "user",
+      "content": "X and Y are independent iid Gaussian samples with a common unknown population variance. Sample sizes are n_X=12 and n_Y=12. Sample mean X=25.2, sample SD X=0.75; sample mean Y=26.0, sample SD Y=1.0. Assess the zero difference in population means, oriented X minus Y."
+    }
+  ],
+  [
+    {
+      "role": "system",
+      "content": "Return exactly one JSON object, without prose or code fences, with exactly these fields: test, effect, se, statistic, p, decision. test must be pooled_t or paired_t; decision must be reject or fail_to_reject. Report effect, se and statistic to exactly four decimal places and p to exactly six decimal places (equivalent scientific notation allowed). Effect is X minus Y. Use a two-sided test of zero mean difference at alpha=0.05. Treat the supplied sample summaries as exact. Do not use tools."
+    },
+    {
+      "role": "user",
+      "content": "The same subjects have measurements X and Y. Subjects are independent; within-subject measurements are jointly Gaussian with nonsingular covariance. There are 12 complete pairs; the sample correlation is 0.5. Sample mean X=35.55, sample SD X=0.55; sample mean Y=36.0, sample SD Y=0.55. Assess the zero difference in population means, oriented X minus Y."
+    }
+  ],
+  [
+    {
+      "role": "system",
+      "content": "Return exactly one JSON object, without prose or code fences, with exactly these fields: test, effect, se, statistic, p, decision. test must be pooled_t or paired_t; decision must be reject or fail_to_reject. Report effect, se and statistic to exactly four decimal places and p to exactly six decimal places (equivalent scientific notation allowed). Effect is X minus Y. Use a two-sided test of zero mean difference at alpha=0.05. Treat the supplied sample summaries as exact. Do not use tools."
+    },
+    {
+      "role": "user",
+      "content": "X and Y are independent iid Gaussian samples with a common unknown population variance. Sample sizes are n_X=12 and n_Y=12. Sample mean X=45.45, sample SD X=1.2; sample mean Y=46.0, sample SD Y=1.0. Assess the zero difference in population means, oriented X minus Y."
+    }
+  ]
+]
