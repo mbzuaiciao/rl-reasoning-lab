@@ -1,0 +1,125 @@
+{
+  "recorded_date": "2026-11-29",
+  "date_timezone": "America/Los_Angeles",
+  "base_commit": "bdb2eb652fba4ed494d6efd0db5ebaed2b0d2aa5",
+  "integrity": {
+    "command": "python3 -m experiments.fisher_r1_contract_v2.scoring verify",
+    "exit_code": 0,
+    "scope": "Original 201 bank files, 8 preparation sources and 4 v2 files plus manifest lineage/inventory. Integrity only; no numerical recalculation.",
+    "parent_freeze_sha256": {
+      "experiments/fisher_r1/bank_v1/freeze.json": "9f54bf7e8bf3fa8c0819dab279652df92dc761284092fcfcb8966e01b3d4eb76",
+      "experiments/fisher_r1_contract_v2/freeze.json": "11b9a3a6778167a7d1617fa2862967a26325d3c97ccd537cbc0e402ec9f7676c"
+    }
+  },
+  "metadata": {
+    "evidence": "model_metadata.json",
+    "resolved_pins_match": true,
+    "matching_config_fields": {
+      "architectures": true,
+      "model_type": true,
+      "torch_dtype": true,
+      "vocab_size": true,
+      "num_hidden_layers": true,
+      "num_attention_heads": true,
+      "num_key_value_heads": true,
+      "hidden_size": true,
+      "max_position_embeddings": true
+    },
+    "matching_tokenizer_config_fields": {
+      "tokenizer_class": true,
+      "model_max_length": true,
+      "eos_token": true,
+      "bos_token": true,
+      "pad_token": true,
+      "chat_template": true
+    },
+    "full_tokenizer_vocab_or_rendering_verified": false,
+    "backend_loading_verified": false,
+    "weight_bytes_each_from_index": 15231233024
+  },
+  "kaggle": {
+    "quota_command": "kaggle quota --format json",
+    "quota": [
+      {
+        "resource": "GPU",
+        "used": "0.00h",
+        "remaining": "30.00h",
+        "total": "30.00h",
+        "refreshAt": "2026-12-05T00:00:00+00:00"
+      },
+      {
+        "resource": "TPU",
+        "used": "0.00h",
+        "remaining": "20.00h",
+        "total": "20.00h",
+        "refreshAt": "2026-12-05T00:00:00+00:00"
+      }
+    ],
+    "hardware_observation": {
+      "method": "Authenticated Chrome UI; Settings > Accelerator, viewed only; no accelerator selected or run started.",
+      "page": "https://www.kaggle.com/code/chingchao/exp-020c-kaggle-reward-feasibility/edit/run/375871268",
+      "observed_menu": [
+        "None",
+        "GPU T4 x2",
+        "TPU v5e-8"
+      ],
+      "session_state_before_and_after": "off (run a cell to start)",
+      "scope": "Current account editor choices; not a physical runtime/device measurement or guarantee of future availability. Existing experiment code/settings/results were not changed.",
+      "evidence_excerpt": [
+        "Settings > Accelerator",
+        "None",
+        "GPU T4 x2",
+        "TPU v5e-8",
+        "Draft Session off (run a cell to start)"
+      ],
+      "observation_date_local": "2026-11-29"
+    },
+    "hardware_assessment": {
+      "native_bf16_supported_on_exposed_gpu": false,
+      "runtime_device_allocated": false,
+      "measured_free_gpu_memory_bytes": null,
+      "nominal_memory_gb_per_t4": 16,
+      "nominal_memory_source": "https://www.nvidia.com/en-us/data-center/tesla-t4/",
+      "note": "Nominal vendor specification, not measured available memory. Two cards do not form a single memory pool. No tensor parallel expansion or emulation attempted."
+    }
+  },
+  "first_technical_blocker": {
+    "code": "KAGGLE_GPU_BF16_UNSUPPORTED",
+    "basis": "Only T4 x2 exposed; NVIDIA identifies T4 as Turing. Standard vLLM CUDA dtype check requires compute capability >=8.0 for BF16 and excludes Turing.",
+    "references": [
+      "https://www.nvidia.com/en-us/data-center/tesla-t4/",
+      "https://docs.nvidia.com/cuda/ampere-tuning-guide/index.html",
+      "https://github.com/vllm-project/vllm/blob/main/vllm/platforms/cuda.py"
+    ],
+    "scope": "Evidence-based hardware/backend gate, not a failed model-load test or proof that all software BF16 emulation is impossible."
+  },
+  "deferred_at_blocker": [
+    "full tokenizer vocabulary and rendered prompts",
+    "actual runtime GPU memory/BF16 check",
+    "R runtime/package compatibility",
+    "enforced answer isolation",
+    "live logging/accounting/cancellation",
+    "authors runner adaptations",
+    "separate smoke task preparation"
+  ],
+  "consumption": {
+    "gpu_allocations": 0,
+    "job_submissions": 0,
+    "weight_downloads": 0,
+    "model_loads": 0,
+    "inference_trajectories": 0,
+    "generated_tokens": 0,
+    "allocated_gpu_seconds": 0,
+    "paid_cost_usd": 0,
+    "inference_session_wall_seconds": 0,
+    "inference_session_started": false
+  },
+  "projection": {
+    "full_192_with_25_percent_headroom": null,
+    "reason": "No model loads or trajectories measured; throughput and R/prefill/load/idle overhead unknown.",
+    "gpu_hours_remaining": 12,
+    "inference_session_wall_hours_remaining": 16,
+    "authorized_paid_spend_remaining_usd": 0
+  },
+  "recommendation": "REVISE: no GO for this available Kaggle GPU configuration under unchanged BF16; retain frozen scientific design and pending human review."
+}

@@ -1,37 +1,39 @@
 {
-  "version": "feasibility-authorization-1.0.0",
+  "version": "feasibility-authorization-1.1.0",
   "recorded_date": "2026-11-29",
   "date_timezone": "America/Los_Angeles",
   "source": "Investigator instructions in the current conversation; recorded by an AI assistant, not a signed human review record.",
-  "reviewed_base_commit": "c14c42cff439714c4e94542823bf0996865bf343",
+  "reviewed_base_commit": "bdb2eb652fba4ed494d6efd0db5ebaed2b0d2aa5",
   "parent_freeze_sha256": {
     "experiments/fisher_r1/bank_v1/freeze.json": "9f54bf7e8bf3fa8c0819dab279652df92dc761284092fcfcb8966e01b3d4eb76",
     "experiments/fisher_r1_contract_v2/freeze.json": "11b9a3a6778167a7d1617fa2862967a26325d3c97ccd537cbc0e402ec9f7676c"
   },
   "investigator_decisions": {
-    "frozen_designs_and_contract_v2": "Approved for an exploratory pilot, subject to completing human statistical review.",
+    "frozen_designs_and_contract_v2": "Approved for exploratory work; completed human statistical review is required before scored-bank inference, not technical preflight or separate unscored smoke testing.",
     "review_authority": "Investigator signoff accepted instead of independent expert approval for this exploratory stage, with a documented amendment and adjudication arrangement.",
     "historical_initialization_revision_uncertainty": "Accepted as disclosed; model identity and pinned revision verification still required.",
     "maximum_unscored_trajectories": 8,
     "kaggle_gpu_use": "Approved if technically suitable and free; not a finding of availability or suitability.",
-    "existing_resource_ceilings_and_stopping_conditions": "Accepted; smoke consumption counts; no paid allocation without separate approval."
+    "existing_resource_ceilings_and_stopping_conditions": "Accepted; smoke consumption counts; no paid allocation without separate approval.",
+    "purpose_of_smoke": "Operational feasibility only; separate development problems; no scientific evidence about the frozen benchmark."
   },
   "scoped_amendment": {
     "scope": "This exploratory inference feasibility stage only; no scored-bank execution authorized.",
-    "review_authority_substitution": "The investigator may supply human statistical review and final signoff; a separate independent or credentialed expert is not required for this stage. This does not waive completion of human statistical review.",
+    "review_authority_substitution": "The investigator may supply human statistical review and final signoff instead of a separate independent or credentialed expert for this exploratory pilot. Completed human review remains required before scored-bank inference; it is not required for technical preflight or separate unscored operational smoke testing.",
     "adjudication_arrangement": "Investigator is the human reviewer and final signoff authority; an explicitly identified AI assistant can provide a separate technical assessment, not independent human expert approval. Preserve two-reviewer assessments blinded to model identity, disputed-case and fixed 25% undisputed-case second review, evidence retention and symmetric rulings under v2. Unresolved scientific disagreement or unavailable numerical verification remains pending. No adjudication has been completed under this arrangement.",
     "unchanged": "All scientific criteria, numerical verification recipes, metrics, precision, inference caps, isolation requirements, stopping conditions and frozen bytes remain unchanged.",
-    "historical_flags": "The frozen pending/unauthorized flags record the prior stage. This external record adds conditional smoke authorization; it does not edit those flags or open the gate."
+    "historical_flags": "Frozen pending/unauthorized flags remain historical and unchanged. This external record authorizes technical preflight and up to eight separate unscored trajectories if all technical gates pass. No scored inference is authorized."
   },
   "approval_gate": {
-    "status": "BLOCKED",
-    "first_material_blocker": "Human statistical review completion is not attested.",
+    "status": "OPEN_FOR_TECHNICAL_PREFLIGHT_AND_CONDITIONAL_UNSCORED_SMOKE_ONLY",
     "human_statistical_review_completion": "not_attested",
-    "independent_human_expert_approval": "not_claimed; separate expert requirement waived for this stage",
-    "evidence": "The user retains the condition subject to completing human statistical review. The historical frozen register contains 32 pending design records with blank reviewers. Offline completion cannot be inferred either way.",
-    "minimum_remaining_attestation": "Investigator identifies the human reviewer/role, review date, coverage of all 32 designs and 96 variants plus contract v2, and disposition of material issues; explicitly attests completion and investigator signoff under this scoped amendment. Reference the frozen digests. A separate dated attestation can preserve the original register unchanged.",
-    "technical_preflight_may_proceed": false,
-    "inference_may_proceed": false
+    "human_review_required_before_scored_inference": true,
+    "human_review_required_before_preflight_or_unscored_smoke": false,
+    "independent_human_expert_approval": "not_claimed; separate expert requirement waived for exploratory stage",
+    "technical_preflight_may_proceed": true,
+    "unscored_smoke_authorized_subject_to_technical_gates": true,
+    "scored_inference_authorized": false,
+    "remaining_scored_stage_condition": "Dated investigator attestation of completed human review covering all 32 designs/96 variants and v2, actual reviewer/role and disposition of material issues; future explicit scored-run authorization is also required."
   },
   "resource_limits": {
     "allocated_gpu_hours": 12,
@@ -45,9 +47,10 @@
   },
   "stage_result": {
     "recommendation": "REVISE",
-    "reason": "Approval gate incomplete; no technical feasibility determination.",
-    "preflight": "not_attempted_after_first_material_blocker",
-    "smoke": "not_attempted",
+    "reason": "Only GPU choice exposed in the current account menu is T4 x2; T4 lacks native BF16 and the standard vLLM CUDA path does not support BF16 on Turing. No suitable BF16 environment established.",
+    "preflight": "attempted_stopped_at_precision_hardware_gate",
+    "technical_admission_open": false,
+    "smoke": "not_attempted_due_to_technical_blocker",
     "full_192_trajectory_projection": "not_estimable_without_measured_performance"
   },
   "consumption_this_stage": {
@@ -61,5 +64,11 @@
     "paid_cost_usd": 0,
     "inference_session_wall_seconds": 0,
     "inference_session_started": false
+  },
+  "supersedes": {
+    "version": "feasibility-authorization-1.0.0",
+    "commit": "6212ca4941b5e05b97a85f888a93bc1b313fdb6d",
+    "authorization_sha256": "d177f4a2649ef73c660cf24879f3206cbd710842c9242054055feff92f7c34ee",
+    "reason": "Investigator moved completed human statistical review gate to scored-bank inference; operational preflight and separate unscored smoke no longer require that review."
   }
 }
