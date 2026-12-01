@@ -1,0 +1,40 @@
+{
+  "issue": 73,
+  "scope": "CPU qualification only; development fixtures are not the final bank",
+  "base_commit": "14aea009cbd208fd8a82120e74270f9af47175ee",
+  "seed": 73012026,
+  "replicates_per_scenario": 50000,
+  "stratum_sizes": [32, 16, 16, 32, 16, 16],
+  "stratum_order": ["independent_null", "independent_positive", "independent_negative", "paired_null", "paired_positive", "paired_negative"],
+  "method_candidate": "Newcombe 1998 method 10 within stratum, positive-correlation continuity correction only; independent-stratum MOVER weighted sum; 95% primary, 97.5% each for joint claim",
+  "method_status": "Proposed revision to PR71, unqualified until these checks; no profile optimizer, no shared-effect assumption",
+  "coverage_gate": "For all prespecified coverage scenarios, the Monte Carlo 95% Wilson lower bound must be >=0.94 at nominal 95%, and >=0.965 at nominal 97.5%. This is a limited screening tolerance, not a finite-sample guarantee.",
+  "power_gate": "For a 20-point deficit, Monte Carlo 95% Wilson lower power bound >=0.80 at each q=0.2,0.5,0.65. q=1 is an adverse sensitivity, not an assumed planning value. No sample increase or method tuning after results.",
+  "scenarios": [
+    {"name":"null_q02","delta":0.0,"q":0.2},
+    {"name":"null_q05","delta":0.0,"q":0.5},
+    {"name":"null_q065","delta":0.0,"q":0.65},
+    {"name":"null_q1","delta":0.0,"q":1.0},
+    {"name":"deficit_q02","delta":-0.2,"q":0.2},
+    {"name":"deficit_q05","delta":-0.2,"q":0.5},
+    {"name":"deficit_q065","delta":-0.2,"q":0.65},
+    {"name":"deficit_q1","delta":-0.2,"q":1.0},
+    {"name":"null_near_ceiling","delta":0.0,"q":0.02,"concordant_success_share":0.99},
+    {"name":"null_rare_discordance","delta":0.0,"q":0.001,"concordant_success_share":0.99},
+    {"name":"null_no_discordance","delta":0.0,"q":0.0,"concordant_success_share":0.99},
+    {"name":"boundary_deficit","delta":-1.0,"q":1.0},
+    {"name":"heterogeneous_null","delta":[0.3,-0.3,-0.3,-0.3,0.3,0.3],"q":[0.4,0.6,0.8,0.6,0.4,0.8]},
+    {"name":"heterogeneous_deficit","delta":[-0.4,0.0,0.0,-0.2,-0.2,-0.2],"q":[0.5,0.2,0.2,0.7,0.5,0.5]}
+  ],
+  "joint_scenarios": [
+    {"name":"large_both_independent","R_delta":-0.2,"R_q":0.5,"D_delta":0.2,"D_q":0.5},
+    {"name":"small_decision_independent","R_delta":-0.2,"R_q":0.5,"D_delta":0.09,"D_q":0.2},
+    {"name":"decision_ceiling","R_delta":-0.2,"R_q":0.5,"D_delta":0.0,"D_q":0.02},
+    {"name":"small_decision_shared_uniform","R_delta":-0.2,"R_q":0.5,"D_delta":0.09,"D_q":0.2,"coupling":"shared_uniform"}
+  ],
+  "numerical_fixtures": "Eight tiny deterministic fixtures: pooled positive/reversed; paired positive/reversed; paired p just below/above alpha; paired small p; constant differences rejected. Preserve serialized inputs. No random scored data.",
+  "report_revision": "Propose seven-key evidence JSON (remove decision key), followed by exactly one DECISION: reject|fail_to_reject line in answer wrapper. D extraction ignores unrelated JSON errors; F and N remain separate. Hand-authored strings are parser tests, not model responses.",
+  "independence": "base R/stats through existing WebR 0.6.1, independent Python scalar mean/variance formulas and scipy.special.betainc t tail; SciPy nct versus R noncentral pt for Gaussian power",
+  "missingness": "No deletion or zero imputation for infrastructure/ambiguous cases; retain logical paired completion bounds; withhold inference unless worst-case completion interval can be justified",
+  "stopping": "No final bank, freeze, model, GPU or resource-controller work; stop at review PR regardless of qualification result"
+}
