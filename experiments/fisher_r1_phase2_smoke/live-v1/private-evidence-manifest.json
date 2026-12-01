@@ -1,0 +1,26 @@
+{
+  "scope": "Locally preserved private evidence, no claim of executed worker provenance",
+  "files_sha256": {
+    "attempt.json": "489085c9310317687e768dc4eea03bf90984bd418dd5953573b2b351a0cbc1ba",
+    "attention.json": "d237d0ae839d2a228073e733cdeb67e9b56058920f5199ba5296f1799be775e6",
+    "cancellation.jsonl": "b05ddb433050018166593618ff09e1887e89d7d783f95f609c86fea85d1e0d84",
+    "freeze-verification.json": "9a4195966096d58f4dbc3888f58290e12c17561344a65c070ff1d905a3f285b7",
+    "monitor-console.log": "107f3905f7006fbec715e7a9bce6d89a2946d29ba1af5b30cc8497e273474ff9",
+    "monitor-ready.json": "4392799373fcbbcbfe9c8b3c6e744726ea4a4a33292b6a65c1e463e02c7714bb",
+    "monitor.jsonl": "107f3905f7006fbec715e7a9bce6d89a2946d29ba1af5b30cc8497e273474ff9",
+    "owner-processes.json": "a76e2bf40cf4197748ef92929187df205ccb6a6381df14c255786d98f4acaf73",
+    "published-metadata.json": "81c28ba3a243ff42c8bf4d0a2fb457f1308e0d6032cbd17ab154306c1eafb914",
+    "published-run.py": "a664dc967f9facf053f3dd48e48e357f1cced547b177e60a18a11d364d8b99b4",
+    "quota-before.json": "785c7b688c7be041238920677287965b779b236daa498c1f87ba87870f294ee6",
+    "release-audit-final.json": "a98d92a7fce764e2993573bc521983788ac1706f1c19549fd60b900040203ca8",
+    "release-audit-initial.json": "6539f11fc7edd5425541d817c8de0818a8127ddd96e4f700639125feff1c25c2",
+    "remote/fisher-r1-phase2-technical-smoke.log": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "source-identity.json": "8773f149a0a459a50f7d9abd92c59483ccdfae072f6c9c7c072d71fdfe7dea8f",
+    "staged-metadata.json": "12aa80c470bce792e10dbaa2bc3634c33f98ababaf1a4a29143904e0a822e0c8",
+    "submission-response.json": "e68d9fe1fa763cad98219c015bfd4b8c0a480cd1e31e2f73d1f0410bab4488c0",
+    "submitted-run.py": "a664dc967f9facf053f3dd48e48e357f1cced547b177e60a18a11d364d8b99b4",
+    "terminal.json": "9b29f16cbdbe3d1cccfed70296ee721630aa2f28b7c860a9a24209991881030e",
+    "watchdog-console.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "watchdog-ready.json": "037efa33ce689cb624d7235e9437c516c6795f68531a8f2fd5e814ac89b87a3d"
+  }
+}
