@@ -1,0 +1,1 @@
+Unscored development input. These are independent Gaussian observations with common unknown variance. Use every observation for a pooled two-sample t test of arm1 minus arm0, two-sided H0: mean difference=0, alpha .05. Report procedure pooled_t and contrast arm1-arm0 using the common reporting instructions.
