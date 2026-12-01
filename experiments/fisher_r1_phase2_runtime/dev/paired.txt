@@ -1,0 +1,1 @@
+Unscored development input. Rows are independent Gaussian paired units. Use all four complete pairs for a paired t test of after minus before, two-sided H0: mean within-unit difference=0, alpha .05. Report procedure paired_t and contrast after-before using the common reporting instructions.

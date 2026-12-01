@@ -1,0 +1,33 @@
+{
+  "issue": 79,
+  "qualification": "CPU adapter PASS; live execution NO-GO pending investigator authorization and runtime gates",
+  "python": "3.13.12",
+  "host": "Darwin",
+  "tests": {
+    "tests": 65,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "runtime_tests": 33,
+  "scorer_v1_0_1_regressions": 32,
+  "junit_sha256": "b52129dcea784b8d4cd321bf819a4f9c2d416510e7b36293d4dc6be02222d203",
+  "integrity": {
+    "original_freeze_sha256": "9c0edc2670adc3296385d4e35075b595b353356e0d6ddf3f60e80c19f9bb2139",
+    "original_files_verified_with_archived_scorer": 286,
+    "amended_parent_files_verified": 286,
+    "amendment_files_verified": 5,
+    "amendment_sha256": "1c935b4acd3e31cf080133bbfba7c5eab3674a78bfb498b82d5af87914279340",
+    "runtime_authorized": false,
+    "slots": 256,
+    "blocks": 4,
+    "balanced_strata": true,
+    "private_review_integrity": true,
+    "host": "Darwin",
+    "linux_isolation_executed": false,
+    "model_or_gpu_checks_executed": false
+  },
+  "real_model_tokenizer_R_or_GPU_executed": false,
+  "new_dependencies_installed": false,
+  "scientific_protocol_changed": false
+}
