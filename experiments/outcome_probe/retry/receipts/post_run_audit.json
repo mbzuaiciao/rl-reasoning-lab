@@ -1,0 +1,9 @@
+{
+  "all_48_scores_recomputed_with_unchanged_qualified_verifier": true,
+  "all_12_group_advantages_verified": true,
+  "exact_expected_stage_and_prompt_order": true,
+  "source_payload_matches_merged_science": true,
+  "prior_artifacts_unchanged": true,
+  "budget_arithmetic_verified": true,
+  "documentation_links_exist": true
+}

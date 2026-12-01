@@ -1,0 +1,24 @@
+{
+  "investigator_approved": true,
+  "approval_record": "Investigator authorization in chat, separate investigator retry authorization committed as 1776285 after merged PR #53",
+  "free_only": true,
+  "paid_scaling_disabled": true,
+  "current_free_device_gpu_hours": 26.42375388888889,
+  "quota_checked_epoch": 1796090953.718261,
+  "allocated_device_count": 2,
+  "allocation_start_epoch": 1796090953.718261,
+  "allocation_clock_basis": "conservative submission preparation timestamp, preceding allocation",
+  "active_monitoring": true,
+  "monitoring_record": "Kaggle timeout 3000 s; existing operator status/quota/cancel monitoring every 30 s, cancel by submission+3300 s; no guaranteed release latency",
+  "cancel_after_submission_seconds": 3300,
+  "environment_verified": true,
+  "checkpoint_verified": true,
+  "native_prompt_lengths_verified": true,
+  "remaining_forecast_seconds": {
+    "load": 420,
+    "diagnostic": 768,
+    "train": 1068,
+    "save_reload": 120
+  },
+  "checkpoint_hash_manifest": "/kaggle/working/probe-source/checkpoint-manifest.json"
+}

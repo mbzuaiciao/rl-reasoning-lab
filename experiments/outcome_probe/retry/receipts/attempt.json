@@ -1,0 +1,20 @@
+{
+  "ref": "chingchao/outcome-rl-technical-probe-authorized-retry",
+  "submitted_epoch": 1796090953.718261,
+  "allocated_device_count": 2,
+  "timeout_seconds": 3000,
+  "cancel_after_seconds": 3300,
+  "submission_count": 1,
+  "accepted_epoch": 1796090955.4552882,
+  "response": {
+    "ref": "/code/chingchao/outcome-rl-technical-probe-authorized-retry",
+    "url": "https://www.kaggle.com/code/chingchao/outcome-rl-technical-probe-authorized-retry",
+    "version_number": 1,
+    "error": "",
+    "kernel_id": 148702653,
+    "invalid_kernel_sources": [],
+    "invalid_model_sources": []
+  },
+  "kernel_session_id": 376461542,
+  "identity_source": "Authenticated Kaggle Edit link /edit/run/376461542; logs confirms GPU T4 x2"
+}

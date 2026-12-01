@@ -1,0 +1,9 @@
+{"epoch": 1796090980.1581702, "status": "RUNNING", "failure_message": "", "quota_used_seconds": 12898.557344, "quota_reserved_seconds": 0.0, "paid_scaling_enabled": false}
+{"epoch": 1796091010.68484, "status": "RUNNING", "failure_message": "", "quota_used_seconds": 12929.086009, "quota_reserved_seconds": 0.0, "paid_scaling_enabled": false}
+{"epoch": 1796091041.268055, "status": "RUNNING", "failure_message": "", "quota_used_seconds": 12959.624966, "quota_reserved_seconds": 0.0, "paid_scaling_enabled": false}
+{"epoch": 1796091071.809899, "status": "RUNNING", "failure_message": "", "quota_used_seconds": 12990.209215, "quota_reserved_seconds": 0.0, "paid_scaling_enabled": false}
+{"epoch": 1796091102.294304, "status": "RUNNING", "failure_message": "", "quota_used_seconds": 13020.694043, "quota_reserved_seconds": 0.0, "paid_scaling_enabled": false}
+{"epoch": 1796091132.7443368, "status": "RUNNING", "failure_message": "", "quota_used_seconds": 13051.148169, "quota_reserved_seconds": 0.0, "paid_scaling_enabled": false}
+{"epoch": 1796091163.2526872, "status": "RUNNING", "failure_message": "", "quota_used_seconds": 13081.658864, "quota_reserved_seconds": 0.0, "paid_scaling_enabled": false}
+{"epoch": 1796091193.90535, "status": "RUNNING", "failure_message": "", "quota_used_seconds": 13112.308939, "quota_reserved_seconds": 0.0, "paid_scaling_enabled": false}
+{"epoch": 1796091224.352355, "status": "CANCEL_REQUESTED", "failure_message": "", "quota_used_seconds": 13114.94778, "quota_reserved_seconds": 0.0, "paid_scaling_enabled": false}
