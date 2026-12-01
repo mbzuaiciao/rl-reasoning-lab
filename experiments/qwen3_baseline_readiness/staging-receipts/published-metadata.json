@@ -1,0 +1,23 @@
+{
+  "id": "chingchao/qwen3-baseline-cpu-verification",
+  "id_no": 148764327,
+  "title": "Qwen3 Baseline CPU Verification",
+  "code_file": "qwen3-baseline-cpu-verification.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "keywords": [],
+  "dataset_sources": [],
+  "kernel_sources": [
+    "chingchao/outcome-probe-cpu-environment-staging"
+  ],
+  "competition_sources": [],
+  "model_sources": [
+    "wowfattie/qwen3-4b-instruct-2507/Transformers/default/1"
+  ],
+  "docker_image": "",
+  "machine_shape": "None"
+}

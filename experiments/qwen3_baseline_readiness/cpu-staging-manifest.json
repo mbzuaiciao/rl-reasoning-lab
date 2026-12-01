@@ -1,0 +1,34 @@
+{
+  "cpu_staging_authorized": true,
+  "gpu_execution_authorized": false,
+  "model_inference_executed": false,
+  "base_commit": "a2a85b052c5df9408e5787a1b665118fe73e438b",
+  "preserved_sources_sha256": {
+    "experiments/outcome_probe/prompts.json": "cd57122a6685e9b4b72d96268cc835d28d7e1cf31a8617921aae685768db67a8",
+    "experiments/outcome_probe/development.json": "c14447759c7faeaf7429ad7e044fe0aed9e8b36d270f58dd549682f696489aec",
+    "experiments/outcome_probe/freeze.json": "4e1e92f2cb8b1b0994cf9c0e588b8265e1d075f5ff9e8fb925a281d38f02ccd7",
+    "experiments/outcome_probe/cpu_validation/development_r.tsv": "8d8eac77c5f2ddd037d6e7078b80bf7cf89e7f4376e38148432afd13abd5ba47",
+    "experiments/statistical_verifier/contract.json": "0b98e96079d9996224977fe8d66d2ecae38de481cb252dfbda915d3d648c5a89",
+    "experiments/statistical_verifier/verifier.py": "3e17154a7789562ae1855432cd3e7c137f3139b1300476d1677e24e250cd9781",
+    "experiments/statistical_verifier/qualification/comparison.json": "30b499d754594596a0aeb6a19d0cdfe84ac839e89ec2a318b6956727925823e8",
+    "experiments/qwen3_baseline_readiness/kaggle_metadata.json": "b56bcf3fedb3e6ca6cdf7da6a789e4add3b411706e2188171f0a73635aae61e8",
+    "experiments/qwen3_baseline_readiness/upstream_metadata.json": "f1e7eb218d0ab4d240f4556137b3f2dbe3d92274083937a4a972a880dac807d2"
+  },
+  "sha256": {
+    "docs/qwen3_cpu_staging_report.md": "7f5991d11d8c6368fbc3dca5ffe0751667fdc23062fe99a64e6d3c3ca6f59b28",
+    "tests/test_qwen3_baseline.py": "567d4d32a9af97a111873bbaa7ba6866a2017c145d0c385321d469df5427e87e",
+    "experiments/qwen3_baseline_readiness/kernel-metadata.json": "004e1d2cd75c37c82f3d6f2983b5e7f78f2715a63ba7ff0a08b31dcd13aec9de",
+    "experiments/qwen3_baseline_readiness/stage.py": "1787d7ad90a974c5da82c34eec69a1fcd79330d3802093b5656f24b70fe7a3d5",
+    "experiments/qwen3_baseline_readiness/cpu_check.py": "67f7a3e2c8b1dd02b8170b8c77602c52e707108b26d761860aedd8661f5e0046",
+    "experiments/qwen3_baseline_readiness/run.py": "0cbb75493e44695ecacc948c5c214ea867c35beeab4d214d388b6223a9d912c0",
+    "experiments/qwen3_baseline_readiness/staging-receipts/attempt.json": "04510037bdf2ea68005ac7e7cc7b44f0ee6ff983d934c057f72892338fb7109b",
+    "experiments/qwen3_baseline_readiness/staging-receipts/authorization.json": "c6741256c540bf738c2145c3094bdc738318e7778a443ff51553f9b6682a6780",
+    "experiments/qwen3_baseline_readiness/staging-receipts/checkpoint-manifest.json": "cec07a0987c2cdae3bf694b6386e3b95c433343b9c17c7f2efee480f9551ba6b",
+    "experiments/qwen3_baseline_readiness/staging-receipts/cpu-check.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "experiments/qwen3_baseline_readiness/staging-receipts/cpu-compatibility.json": "c910b42f8e2c66423c1ad8cee70ead530108369c5d0534014b8aba28b34591fc",
+    "experiments/qwen3_baseline_readiness/staging-receipts/published-metadata.json": "e0db5792a45d83a8d5e7b86ca48199c9a0c4b55f73d34e89852bf1fa477158ff",
+    "experiments/qwen3_baseline_readiness/staging-receipts/qwen3-baseline-cpu-verification.log": "324cf66cf76bf5e2956ed5a8fc1795e2d79ab2e49bc445efb653570019fd3ac5",
+    "experiments/qwen3_baseline_readiness/staging-receipts/staging-receipt.json": "cb5b1a8220d587610f8487624d3233cde0a9bca6e46e82485c1a172343ac5175",
+    "experiments/qwen3_baseline_readiness/staging-receipts/terminal-resource-audit.json": "3fb27383084b2bc1c42432fcab230069b0bee59f481d1a99e717fd737a6c9829"
+  }
+}

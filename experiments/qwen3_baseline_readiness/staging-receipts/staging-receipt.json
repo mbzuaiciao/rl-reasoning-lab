@@ -1,0 +1,34 @@
+{
+  "status": "CPU_CHECKPOINT_AND_TOKENIZER_VERIFIED_NO_INFERENCE",
+  "gpu_requested": false,
+  "model_inference": false,
+  "dependency_installations": 0,
+  "weight_downloads": 0,
+  "started_epoch": 1796110819.8920386,
+  "hosted_root": "/kaggle/input/models/wowfattie/qwen3-4b-instruct-2507/transformers/default/1",
+  "weights": {
+    "model-00001-of-00003.safetensors": {
+      "path": "/kaggle/input/models/wowfattie/qwen3-4b-instruct-2507/transformers/default/1/model-00001-of-00003.safetensors",
+      "bytes": 3957900840,
+      "sha256": "75311d91bb08cf0b882913da464a1e722a31fb44db35208663487efb7a3d8ed6",
+      "expected_sha256": "75311d91bb08cf0b882913da464a1e722a31fb44db35208663487efb7a3d8ed6"
+    },
+    "model-00002-of-00003.safetensors": {
+      "path": "/kaggle/input/models/wowfattie/qwen3-4b-instruct-2507/transformers/default/1/model-00002-of-00003.safetensors",
+      "bytes": 3987450520,
+      "sha256": "0b48adbb1f60e901153d91907ba11ce63bd4b8b584482e730f48808d055dfba1",
+      "expected_sha256": "0b48adbb1f60e901153d91907ba11ce63bd4b8b584482e730f48808d055dfba1"
+    },
+    "model-00003-of-00003.safetensors": {
+      "path": "/kaggle/input/models/wowfattie/qwen3-4b-instruct-2507/transformers/default/1/model-00003-of-00003.safetensors",
+      "bytes": 99630640,
+      "sha256": "7dd39ccca5e4de123c74c14af44c9bf2eb75df33b4614382af0134528e060d5d",
+      "expected_sha256": "7dd39ccca5e4de123c74c14af44c9bf2eb75df33b4614382af0134528e060d5d"
+    }
+  },
+  "weight_verification_seconds": 101.95674085617065,
+  "environment_archive_sha256": "d3751604772259d1419065574843f3291d7c4b3bc879621de394789d1eeec8d9",
+  "restore_seconds": 98.88203692436218,
+  "finished_epoch": 1796111188.9139585,
+  "elapsed_seconds": 369.02192282676697
+}
