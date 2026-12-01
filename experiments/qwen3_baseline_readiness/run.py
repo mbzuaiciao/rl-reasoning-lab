@@ -264,6 +264,10 @@ def execute(args):
                 result = model.generate(
                     **encoded,
                     generation_config=gen,
+                    # 4.56.2 replaces global-default config fields with model defaults.
+                    # Explicit kwargs take precedence over that fallback.
+                    temperature=1.0,
+                    top_p=1.0,
                     stopping_criteria=StoppingCriteriaList([stopping]),
                 )
             tokens = result[:, encoded["input_ids"].shape[1] :].tolist()
