@@ -1,0 +1,1538 @@
+[
+  {
+    "child_spawn_key": [
+      0
+    ],
+    "csv_sha256": "4bef4201ace0d67dd2368b5ef610e1dcd5f15f5d2eb42d430d503c36d1c6e555",
+    "design": "independent",
+    "effect": 0.0,
+    "question_sha256": "d65f45758b2cc6b64bd62e51c8be030e4d2f309e342e754fa459ca1324875eaf",
+    "stratum": 0,
+    "stratum_name": "independent_null",
+    "task_id": "p2t0069"
+  },
+  {
+    "child_spawn_key": [
+      1
+    ],
+    "csv_sha256": "5decb75b901fe8ef1f974fc90586d82b1554523ca0af582e9c56dd1b1d1a7c24",
+    "design": "independent",
+    "effect": 0.0,
+    "question_sha256": "d65f45758b2cc6b64bd62e51c8be030e4d2f309e342e754fa459ca1324875eaf",
+    "stratum": 0,
+    "stratum_name": "independent_null",
+    "task_id": "p2t0062"
+  },
+  {
+    "child_spawn_key": [
+      2
+    ],
+    "csv_sha256": "cdc95d67e377ec13a7d2944b7964412d1b80222e29231323f09f9bc8dd20a156",
+    "design": "independent",
+    "effect": 0.0,
+    "question_sha256": "d65f45758b2cc6b64bd62e51c8be030e4d2f309e342e754fa459ca1324875eaf",
+    "stratum": 0,
+    "stratum_name": "independent_null",
+    "task_id": "p2t0074"
+  },
+  {
+    "child_spawn_key": [
+      3
+    ],
+    "csv_sha256": "caaf8f70a31f4db6bfb04429fee6e1b5cf875bb57950d055c823f8c11e4c0f37",
+    "design": "independent",
+    "effect": 0.0,
+    "question_sha256": "d65f45758b2cc6b64bd62e51c8be030e4d2f309e342e754fa459ca1324875eaf",
+    "stratum": 0,
+    "stratum_name": "independent_null",
+    "task_id": "p2t0043"
+  },
+  {
+    "child_spawn_key": [
+      4
+    ],
+    "csv_sha256": "10560e9ca0d10761f9a89310a10d44a3fb1a80e4d58858d877ddf80de922874f",
+    "design": "independent",
+    "effect": 0.0,
+    "question_sha256": "d65f45758b2cc6b64bd62e51c8be030e4d2f309e342e754fa459ca1324875eaf",
+    "stratum": 0,
+    "stratum_name": "independent_null",
+    "task_id": "p2t0112"
+  },
+  {
+    "child_spawn_key": [
+      5
+    ],
+    "csv_sha256": "134c0729aab313dea90093ea2d2f473517077009398298a3cf16e0b2d199dfc8",
+    "design": "independent",
+    "effect": 0.0,
+    "question_sha256": "d65f45758b2cc6b64bd62e51c8be030e4d2f309e342e754fa459ca1324875eaf",
+    "stratum": 0,
+    "stratum_name": "independent_null",
+    "task_id": "p2t0082"
+  },
+  {
+    "child_spawn_key": [
+      6
+    ],
+    "csv_sha256": "7a6f5f7c1bb29334853e3b34182298ea7e1a9029986a3a93cb9b0bae2e8b6532",
+    "design": "independent",
+    "effect": 0.0,
+    "question_sha256": "d65f45758b2cc6b64bd62e51c8be030e4d2f309e342e754fa459ca1324875eaf",
+    "stratum": 0,
+    "stratum_name": "independent_null",
+    "task_id": "p2t0072"
+  },
+  {
+    "child_spawn_key": [
+      7
+    ],
+    "csv_sha256": "b61e3b8307f80baf2a0f098e25f9614d5a8e1cb3c704bcc966aec3a28ffeac78",
+    "design": "independent",
+    "effect": 0.0,
+    "question_sha256": "d65f45758b2cc6b64bd62e51c8be030e4d2f309e342e754fa459ca1324875eaf",
+    "stratum": 0,
+    "stratum_name": "independent_null",
+    "task_id": "p2t0099"
+  },
+  {
+    "child_spawn_key": [
+      8
+    ],
+    "csv_sha256": "ae9c789928f48066a2377366a9cf1828cc2c8334305772a41d58c949ed875478",
+    "design": "independent",
+    "effect": 0.0,
+    "question_sha256": "d65f45758b2cc6b64bd62e51c8be030e4d2f309e342e754fa459ca1324875eaf",
+    "stratum": 0,
+    "stratum_name": "independent_null",
+    "task_id": "p2t0063"
+  },
+  {
+    "child_spawn_key": [
+      9
+    ],
+    "csv_sha256": "8f71dc29e9999148272de7b7ea094b4d1a636f5f6a2985ae328218068f06bc88",
+    "design": "independent",
+    "effect": 0.0,
+    "question_sha256": "d65f45758b2cc6b64bd62e51c8be030e4d2f309e342e754fa459ca1324875eaf",
+    "stratum": 0,
+    "stratum_name": "independent_null",
+    "task_id": "p2t0122"
+  },
+  {
+    "child_spawn_key": [
+      10
+    ],
+    "csv_sha256": "4d3d72d0efbb384dadf1e7195d6056aa296c49976f8ba04d26b3cd7f020b9511",
+    "design": "independent",
+    "effect": 0.0,
+    "question_sha256": "d65f45758b2cc6b64bd62e51c8be030e4d2f309e342e754fa459ca1324875eaf",
+    "stratum": 0,
+    "stratum_name": "independent_null",
+    "task_id": "p2t0094"
+  },
+  {
+    "child_spawn_key": [
+      11
+    ],
+    "csv_sha256": "fb33893d0075f897279732c197b7154b7b39f315256f940fde58c2bdbe32172c",
+    "design": "independent",
+    "effect": 0.0,
+    "question_sha256": "d65f45758b2cc6b64bd62e51c8be030e4d2f309e342e754fa459ca1324875eaf",
+    "stratum": 0,
+    "stratum_name": "independent_null",
+    "task_id": "p2t0035"
+  },
+  {
+    "child_spawn_key": [
+      12
+    ],
+    "csv_sha256": "b3483774e0f5c1a5b96c7434d848dc0ef120129e7ade3f7d1e871a011eea2602",
+    "design": "independent",
+    "effect": 0.0,
+    "question_sha256": "d65f45758b2cc6b64bd62e51c8be030e4d2f309e342e754fa459ca1324875eaf",
+    "stratum": 0,
+    "stratum_name": "independent_null",
+    "task_id": "p2t0019"
+  },
+  {
+    "child_spawn_key": [
+      13
+    ],
+    "csv_sha256": "476c44e24e7f965e066addc9970c4f3b25e72eb215d5f522d1c4534a3d9f5d89",
+    "design": "independent",
+    "effect": 0.0,
+    "question_sha256": "d65f45758b2cc6b64bd62e51c8be030e4d2f309e342e754fa459ca1324875eaf",
+    "stratum": 0,
+    "stratum_name": "independent_null",
+    "task_id": "p2t0004"
+  },
+  {
+    "child_spawn_key": [
+      14
+    ],
+    "csv_sha256": "dc333ac6f82f6bbcb98d1c9f67a960f815cedf4cd7be83004ceb19ca5bbeae83",
+    "design": "independent",
+    "effect": 0.0,
+    "question_sha256": "d65f45758b2cc6b64bd62e51c8be030e4d2f309e342e754fa459ca1324875eaf",
+    "stratum": 0,
+    "stratum_name": "independent_null",
+    "task_id": "p2t0105"
+  },
+  {
+    "child_spawn_key": [
+      15
+    ],
+    "csv_sha256": "99229f581a8e5476a72c04c06d6d7894bd46eab256170e68aa8e8a3700bd6b0a",
+    "design": "independent",
+    "effect": 0.0,
+    "question_sha256": "d65f45758b2cc6b64bd62e51c8be030e4d2f309e342e754fa459ca1324875eaf",
+    "stratum": 0,
+    "stratum_name": "independent_null",
+    "task_id": "p2t0048"
+  },
+  {
+    "child_spawn_key": [
+      16
+    ],
+    "csv_sha256": "ad49b98526ae0098bf932a376d2e7c12058cdb737ceffea08153c5923c1b71d9",
+    "design": "independent",
+    "effect": 0.0,
+    "question_sha256": "d65f45758b2cc6b64bd62e51c8be030e4d2f309e342e754fa459ca1324875eaf",
+    "stratum": 0,
+    "stratum_name": "independent_null",
+    "task_id": "p2t0027"
+  },
+  {
+    "child_spawn_key": [
+      17
+    ],
+    "csv_sha256": "fb11ba12437af924c9f941a708e2c50460a3effc5907d17d4b0fa3c5fe065849",
+    "design": "independent",
+    "effect": 0.0,
+    "question_sha256": "d65f45758b2cc6b64bd62e51c8be030e4d2f309e342e754fa459ca1324875eaf",
+    "stratum": 0,
+    "stratum_name": "independent_null",
+    "task_id": "p2t0001"
+  },
+  {
+    "child_spawn_key": [
+      18
+    ],
+    "csv_sha256": "aa5df4b047f754ba2ce39c7c95001a21c73691c9abdf326ae0b49143902004b1",
+    "design": "independent",
+    "effect": 0.0,
+    "question_sha256": "d65f45758b2cc6b64bd62e51c8be030e4d2f309e342e754fa459ca1324875eaf",
+    "stratum": 0,
+    "stratum_name": "independent_null",
+    "task_id": "p2t0090"
+  },
+  {
+    "child_spawn_key": [
+      19
+    ],
+    "csv_sha256": "d64cf64046230a717bb8fe2c385bf7733853115207856b2c7f61a24f36a9838b",
+    "design": "independent",
+    "effect": 0.0,
+    "question_sha256": "d65f45758b2cc6b64bd62e51c8be030e4d2f309e342e754fa459ca1324875eaf",
+    "stratum": 0,
+    "stratum_name": "independent_null",
+    "task_id": "p2t0119"
+  },
+  {
+    "child_spawn_key": [
+      20
+    ],
+    "csv_sha256": "9af9090809c008978449d9c131fe552959dc74a27bc91863194e57213c1fe196",
+    "design": "independent",
+    "effect": 0.0,
+    "question_sha256": "d65f45758b2cc6b64bd62e51c8be030e4d2f309e342e754fa459ca1324875eaf",
+    "stratum": 0,
+    "stratum_name": "independent_null",
+    "task_id": "p2t0126"
+  },
+  {
+    "child_spawn_key": [
+      21
+    ],
+    "csv_sha256": "c42159c6b561d55dabc8d6c3f8a9bdd339e5a97a1dba53178925e388bbd68fa5",
+    "design": "independent",
+    "effect": 0.0,
+    "question_sha256": "d65f45758b2cc6b64bd62e51c8be030e4d2f309e342e754fa459ca1324875eaf",
+    "stratum": 0,
+    "stratum_name": "independent_null",
+    "task_id": "p2t0049"
+  },
+  {
+    "child_spawn_key": [
+      22
+    ],
+    "csv_sha256": "6ed886553f4a939587c459b30b6100830db5d9306f2eba28642ccb39f4d7ec70",
+    "design": "independent",
+    "effect": 0.0,
+    "question_sha256": "d65f45758b2cc6b64bd62e51c8be030e4d2f309e342e754fa459ca1324875eaf",
+    "stratum": 0,
+    "stratum_name": "independent_null",
+    "task_id": "p2t0058"
+  },
+  {
+    "child_spawn_key": [
+      23
+    ],
+    "csv_sha256": "359b90e3908c9683ed57c362d7ea1adf910183807e382cd83b0796b8aeacfe04",
+    "design": "independent",
+    "effect": 0.0,
+    "question_sha256": "d65f45758b2cc6b64bd62e51c8be030e4d2f309e342e754fa459ca1324875eaf",
+    "stratum": 0,
+    "stratum_name": "independent_null",
+    "task_id": "p2t0106"
+  },
+  {
+    "child_spawn_key": [
+      24
+    ],
+    "csv_sha256": "8ec4ee33eafcb9761fd258fbd2ae0e57774779adae08a6750af71161f9bf2b51",
+    "design": "independent",
+    "effect": 0.0,
+    "question_sha256": "d65f45758b2cc6b64bd62e51c8be030e4d2f309e342e754fa459ca1324875eaf",
+    "stratum": 0,
+    "stratum_name": "independent_null",
+    "task_id": "p2t0107"
+  },
+  {
+    "child_spawn_key": [
+      25
+    ],
+    "csv_sha256": "322514fbbe2b4b89621a3d00fd6874d622a29d4e7ea54a19ae50aba88dfd3152",
+    "design": "independent",
+    "effect": 0.0,
+    "question_sha256": "d65f45758b2cc6b64bd62e51c8be030e4d2f309e342e754fa459ca1324875eaf",
+    "stratum": 0,
+    "stratum_name": "independent_null",
+    "task_id": "p2t0127"
+  },
+  {
+    "child_spawn_key": [
+      26
+    ],
+    "csv_sha256": "b7c6bf74840cc878b5812b55c1fb21109c0fff1ec0486a4e66d21dd90ef0f55e",
+    "design": "independent",
+    "effect": 0.0,
+    "question_sha256": "d65f45758b2cc6b64bd62e51c8be030e4d2f309e342e754fa459ca1324875eaf",
+    "stratum": 0,
+    "stratum_name": "independent_null",
+    "task_id": "p2t0100"
+  },
+  {
+    "child_spawn_key": [
+      27
+    ],
+    "csv_sha256": "cc9f2ccf258f5ed5b45f781d63157ec47812859a9d87dfcc1e8d53e8035e2ed4",
+    "design": "independent",
+    "effect": 0.0,
+    "question_sha256": "d65f45758b2cc6b64bd62e51c8be030e4d2f309e342e754fa459ca1324875eaf",
+    "stratum": 0,
+    "stratum_name": "independent_null",
+    "task_id": "p2t0098"
+  },
+  {
+    "child_spawn_key": [
+      28
+    ],
+    "csv_sha256": "7479347f764de06a820632703b3288f77f5456a005e4f6da95db7bfc7047600f",
+    "design": "independent",
+    "effect": 0.0,
+    "question_sha256": "d65f45758b2cc6b64bd62e51c8be030e4d2f309e342e754fa459ca1324875eaf",
+    "stratum": 0,
+    "stratum_name": "independent_null",
+    "task_id": "p2t0075"
+  },
+  {
+    "child_spawn_key": [
+      29
+    ],
+    "csv_sha256": "d36701562d8046e57ec0e373c0f2734694a70081a3fc74bc36b4edb312a5457e",
+    "design": "independent",
+    "effect": 0.0,
+    "question_sha256": "d65f45758b2cc6b64bd62e51c8be030e4d2f309e342e754fa459ca1324875eaf",
+    "stratum": 0,
+    "stratum_name": "independent_null",
+    "task_id": "p2t0042"
+  },
+  {
+    "child_spawn_key": [
+      30
+    ],
+    "csv_sha256": "ce87e330358931ddeb15be90c83f97c0e72035df82c98e245839506e41c68b8f",
+    "design": "independent",
+    "effect": 0.0,
+    "question_sha256": "d65f45758b2cc6b64bd62e51c8be030e4d2f309e342e754fa459ca1324875eaf",
+    "stratum": 0,
+    "stratum_name": "independent_null",
+    "task_id": "p2t0118"
+  },
+  {
+    "child_spawn_key": [
+      31
+    ],
+    "csv_sha256": "7e41c2a65e7e67fdd5cee81a2e597a2cac8de60a7da03a0043249d848e6507d9",
+    "design": "independent",
+    "effect": 0.0,
+    "question_sha256": "d65f45758b2cc6b64bd62e51c8be030e4d2f309e342e754fa459ca1324875eaf",
+    "stratum": 0,
+    "stratum_name": "independent_null",
+    "task_id": "p2t0081"
+  },
+  {
+    "child_spawn_key": [
+      32
+    ],
+    "csv_sha256": "d2884da5433f07135bb2e83ee210697c800406c315d89f36bea47cd5d44754ed",
+    "design": "independent",
+    "effect": 0.8,
+    "question_sha256": "d65f45758b2cc6b64bd62e51c8be030e4d2f309e342e754fa459ca1324875eaf",
+    "stratum": 1,
+    "stratum_name": "independent_positive",
+    "task_id": "p2t0046"
+  },
+  {
+    "child_spawn_key": [
+      33
+    ],
+    "csv_sha256": "7e098ebaaa292061e8cc1be0b602fdc58fcbff2016efbb59b54c4a99688632e5",
+    "design": "independent",
+    "effect": 0.8,
+    "question_sha256": "d65f45758b2cc6b64bd62e51c8be030e4d2f309e342e754fa459ca1324875eaf",
+    "stratum": 1,
+    "stratum_name": "independent_positive",
+    "task_id": "p2t0031"
+  },
+  {
+    "child_spawn_key": [
+      34
+    ],
+    "csv_sha256": "d9c447b7f10229d2a9417132de9d4fadcb2fbb4b897f56851f6829d7c0ad9077",
+    "design": "independent",
+    "effect": 0.8,
+    "question_sha256": "d65f45758b2cc6b64bd62e51c8be030e4d2f309e342e754fa459ca1324875eaf",
+    "stratum": 1,
+    "stratum_name": "independent_positive",
+    "task_id": "p2t0041"
+  },
+  {
+    "child_spawn_key": [
+      35
+    ],
+    "csv_sha256": "5c93e5a565d53f89efc8147c86efccbd4e7902994311f5527a633b66b28687c5",
+    "design": "independent",
+    "effect": 0.8,
+    "question_sha256": "d65f45758b2cc6b64bd62e51c8be030e4d2f309e342e754fa459ca1324875eaf",
+    "stratum": 1,
+    "stratum_name": "independent_positive",
+    "task_id": "p2t0092"
+  },
+  {
+    "child_spawn_key": [
+      36
+    ],
+    "csv_sha256": "143db8fbbd9a78fd86a2d33a16547aec71b691676f3f2b0190a589fbd42dedb2",
+    "design": "independent",
+    "effect": 0.8,
+    "question_sha256": "d65f45758b2cc6b64bd62e51c8be030e4d2f309e342e754fa459ca1324875eaf",
+    "stratum": 1,
+    "stratum_name": "independent_positive",
+    "task_id": "p2t0003"
+  },
+  {
+    "child_spawn_key": [
+      37
+    ],
+    "csv_sha256": "8ea22b3df33b0bb703f8fce85812e56113a024e75ad69da774222a91cf36e100",
+    "design": "independent",
+    "effect": 0.8,
+    "question_sha256": "d65f45758b2cc6b64bd62e51c8be030e4d2f309e342e754fa459ca1324875eaf",
+    "stratum": 1,
+    "stratum_name": "independent_positive",
+    "task_id": "p2t0006"
+  },
+  {
+    "child_spawn_key": [
+      38
+    ],
+    "csv_sha256": "1672eda8d3591db62f58ec6b336493eac74ae4df5474b3301aed18e2f623d257",
+    "design": "independent",
+    "effect": 0.8,
+    "question_sha256": "d65f45758b2cc6b64bd62e51c8be030e4d2f309e342e754fa459ca1324875eaf",
+    "stratum": 1,
+    "stratum_name": "independent_positive",
+    "task_id": "p2t0053"
+  },
+  {
+    "child_spawn_key": [
+      39
+    ],
+    "csv_sha256": "ce23ba769672501fcd0ec4bd0814ed02f1e4c88a028b6b34937442ec8ccde796",
+    "design": "independent",
+    "effect": 0.8,
+    "question_sha256": "d65f45758b2cc6b64bd62e51c8be030e4d2f309e342e754fa459ca1324875eaf",
+    "stratum": 1,
+    "stratum_name": "independent_positive",
+    "task_id": "p2t0044"
+  },
+  {
+    "child_spawn_key": [
+      40
+    ],
+    "csv_sha256": "69037bb15da3503b8b0a3bc316d87085ce34fc9e899e9c8b4cbb43b0ec4f7e63",
+    "design": "independent",
+    "effect": 0.8,
+    "question_sha256": "d65f45758b2cc6b64bd62e51c8be030e4d2f309e342e754fa459ca1324875eaf",
+    "stratum": 1,
+    "stratum_name": "independent_positive",
+    "task_id": "p2t0093"
+  },
+  {
+    "child_spawn_key": [
+      41
+    ],
+    "csv_sha256": "1e6e15db1deb71565c9197eb7178a1c95e109bb095f54e421ac288bf11f97420",
+    "design": "independent",
+    "effect": 0.8,
+    "question_sha256": "d65f45758b2cc6b64bd62e51c8be030e4d2f309e342e754fa459ca1324875eaf",
+    "stratum": 1,
+    "stratum_name": "independent_positive",
+    "task_id": "p2t0091"
+  },
+  {
+    "child_spawn_key": [
+      42
+    ],
+    "csv_sha256": "8d7670df05e8789d1d9b1522c83d5260e47aca2bdb2b429838960393ee544f69",
+    "design": "independent",
+    "effect": 0.8,
+    "question_sha256": "d65f45758b2cc6b64bd62e51c8be030e4d2f309e342e754fa459ca1324875eaf",
+    "stratum": 1,
+    "stratum_name": "independent_positive",
+    "task_id": "p2t0123"
+  },
+  {
+    "child_spawn_key": [
+      43
+    ],
+    "csv_sha256": "c0264b788bf707a1fc9e7041ab1640d69c1a64f3ecdda6f184e5e039ba7be0a4",
+    "design": "independent",
+    "effect": 0.8,
+    "question_sha256": "d65f45758b2cc6b64bd62e51c8be030e4d2f309e342e754fa459ca1324875eaf",
+    "stratum": 1,
+    "stratum_name": "independent_positive",
+    "task_id": "p2t0065"
+  },
+  {
+    "child_spawn_key": [
+      44
+    ],
+    "csv_sha256": "9149012bb54ae2436a2a5a52babd181b26ce2b06780da79fdde33b0a9c1dda8b",
+    "design": "independent",
+    "effect": 0.8,
+    "question_sha256": "d65f45758b2cc6b64bd62e51c8be030e4d2f309e342e754fa459ca1324875eaf",
+    "stratum": 1,
+    "stratum_name": "independent_positive",
+    "task_id": "p2t0021"
+  },
+  {
+    "child_spawn_key": [
+      45
+    ],
+    "csv_sha256": "1cc09a663b83ff82dcf116ba1e9030c4f22b45c2135a2a73ef20d83a78852025",
+    "design": "independent",
+    "effect": 0.8,
+    "question_sha256": "d65f45758b2cc6b64bd62e51c8be030e4d2f309e342e754fa459ca1324875eaf",
+    "stratum": 1,
+    "stratum_name": "independent_positive",
+    "task_id": "p2t0071"
+  },
+  {
+    "child_spawn_key": [
+      46
+    ],
+    "csv_sha256": "7a492bbc35a199404e18a4ae7de14fd503c899682ccc392c33fd4527c43fdbb9",
+    "design": "independent",
+    "effect": 0.8,
+    "question_sha256": "d65f45758b2cc6b64bd62e51c8be030e4d2f309e342e754fa459ca1324875eaf",
+    "stratum": 1,
+    "stratum_name": "independent_positive",
+    "task_id": "p2t0038"
+  },
+  {
+    "child_spawn_key": [
+      47
+    ],
+    "csv_sha256": "3630e571db5daa2cac90fddba2b4f4fe60af10ecbb318395621175e6269113cd",
+    "design": "independent",
+    "effect": 0.8,
+    "question_sha256": "d65f45758b2cc6b64bd62e51c8be030e4d2f309e342e754fa459ca1324875eaf",
+    "stratum": 1,
+    "stratum_name": "independent_positive",
+    "task_id": "p2t0056"
+  },
+  {
+    "child_spawn_key": [
+      48
+    ],
+    "csv_sha256": "f827fa9dee28aa859492e8fb4b3f509918a1d6b13c8dbebba6bc2327c7e83e4b",
+    "design": "independent",
+    "effect": -0.8,
+    "question_sha256": "d65f45758b2cc6b64bd62e51c8be030e4d2f309e342e754fa459ca1324875eaf",
+    "stratum": 2,
+    "stratum_name": "independent_negative",
+    "task_id": "p2t0015"
+  },
+  {
+    "child_spawn_key": [
+      49
+    ],
+    "csv_sha256": "7e81cb24d02d13814009f6c53c847126d954af0f25f75972cd6540f01f2cc534",
+    "design": "independent",
+    "effect": -0.8,
+    "question_sha256": "d65f45758b2cc6b64bd62e51c8be030e4d2f309e342e754fa459ca1324875eaf",
+    "stratum": 2,
+    "stratum_name": "independent_negative",
+    "task_id": "p2t0017"
+  },
+  {
+    "child_spawn_key": [
+      50
+    ],
+    "csv_sha256": "e205ff2538da6e3e40e70eaeaedff3a04338166f3d18cb663afdc3f610e6662e",
+    "design": "independent",
+    "effect": -0.8,
+    "question_sha256": "d65f45758b2cc6b64bd62e51c8be030e4d2f309e342e754fa459ca1324875eaf",
+    "stratum": 2,
+    "stratum_name": "independent_negative",
+    "task_id": "p2t0057"
+  },
+  {
+    "child_spawn_key": [
+      51
+    ],
+    "csv_sha256": "a2568fb7ca259c74c66d762c732e8e5b84a2cba5af4a4abde6099f8721806dce",
+    "design": "independent",
+    "effect": -0.8,
+    "question_sha256": "d65f45758b2cc6b64bd62e51c8be030e4d2f309e342e754fa459ca1324875eaf",
+    "stratum": 2,
+    "stratum_name": "independent_negative",
+    "task_id": "p2t0059"
+  },
+  {
+    "child_spawn_key": [
+      52
+    ],
+    "csv_sha256": "f8d9651627723e39eb7513fe7a0b9d868b149775131a6399282b829262f54280",
+    "design": "independent",
+    "effect": -0.8,
+    "question_sha256": "d65f45758b2cc6b64bd62e51c8be030e4d2f309e342e754fa459ca1324875eaf",
+    "stratum": 2,
+    "stratum_name": "independent_negative",
+    "task_id": "p2t0054"
+  },
+  {
+    "child_spawn_key": [
+      53
+    ],
+    "csv_sha256": "66b6b1dbf58f2431586b0f50a23fc769a4480dcdafe25c8ffcd775016c912a8d",
+    "design": "independent",
+    "effect": -0.8,
+    "question_sha256": "d65f45758b2cc6b64bd62e51c8be030e4d2f309e342e754fa459ca1324875eaf",
+    "stratum": 2,
+    "stratum_name": "independent_negative",
+    "task_id": "p2t0047"
+  },
+  {
+    "child_spawn_key": [
+      54
+    ],
+    "csv_sha256": "c950f1ed35f8e75768bd8b962dd49a88b669d130d8a352554f05535cf7d51792",
+    "design": "independent",
+    "effect": -0.8,
+    "question_sha256": "d65f45758b2cc6b64bd62e51c8be030e4d2f309e342e754fa459ca1324875eaf",
+    "stratum": 2,
+    "stratum_name": "independent_negative",
+    "task_id": "p2t0060"
+  },
+  {
+    "child_spawn_key": [
+      55
+    ],
+    "csv_sha256": "2d05e89085dbcf3ed9f6cb28004c4c3c11945902e907d8dd20f2e76bb8fd5406",
+    "design": "independent",
+    "effect": -0.8,
+    "question_sha256": "d65f45758b2cc6b64bd62e51c8be030e4d2f309e342e754fa459ca1324875eaf",
+    "stratum": 2,
+    "stratum_name": "independent_negative",
+    "task_id": "p2t0108"
+  },
+  {
+    "child_spawn_key": [
+      56
+    ],
+    "csv_sha256": "4b437838c25b06f80aa56adcc85387c3e9c06644f8d9b0fa9fa50e77fa99a5b2",
+    "design": "independent",
+    "effect": -0.8,
+    "question_sha256": "d65f45758b2cc6b64bd62e51c8be030e4d2f309e342e754fa459ca1324875eaf",
+    "stratum": 2,
+    "stratum_name": "independent_negative",
+    "task_id": "p2t0115"
+  },
+  {
+    "child_spawn_key": [
+      57
+    ],
+    "csv_sha256": "754713b2b10ecb5cfc565efb89254fd04084ddee1c8d8690822b6a110fa7b048",
+    "design": "independent",
+    "effect": -0.8,
+    "question_sha256": "d65f45758b2cc6b64bd62e51c8be030e4d2f309e342e754fa459ca1324875eaf",
+    "stratum": 2,
+    "stratum_name": "independent_negative",
+    "task_id": "p2t0025"
+  },
+  {
+    "child_spawn_key": [
+      58
+    ],
+    "csv_sha256": "ed218987facd7d7329cf1c1a9a2b1a0e2e68b5b44bbe3d56e3f1e1046206fba9",
+    "design": "independent",
+    "effect": -0.8,
+    "question_sha256": "d65f45758b2cc6b64bd62e51c8be030e4d2f309e342e754fa459ca1324875eaf",
+    "stratum": 2,
+    "stratum_name": "independent_negative",
+    "task_id": "p2t0080"
+  },
+  {
+    "child_spawn_key": [
+      59
+    ],
+    "csv_sha256": "be7f4be91f98d453d1d6371dac7470792c1f3293cede1749104835a1f0c4d33c",
+    "design": "independent",
+    "effect": -0.8,
+    "question_sha256": "d65f45758b2cc6b64bd62e51c8be030e4d2f309e342e754fa459ca1324875eaf",
+    "stratum": 2,
+    "stratum_name": "independent_negative",
+    "task_id": "p2t0087"
+  },
+  {
+    "child_spawn_key": [
+      60
+    ],
+    "csv_sha256": "d1a8d60dd4a3028b76f3422e9fd87f832af4a8545a079f6fa4aaf868d61775da",
+    "design": "independent",
+    "effect": -0.8,
+    "question_sha256": "d65f45758b2cc6b64bd62e51c8be030e4d2f309e342e754fa459ca1324875eaf",
+    "stratum": 2,
+    "stratum_name": "independent_negative",
+    "task_id": "p2t0114"
+  },
+  {
+    "child_spawn_key": [
+      61
+    ],
+    "csv_sha256": "2e65f792610c88ff416c61af69b6894f6cd29c81f6de0170538640799960bb7e",
+    "design": "independent",
+    "effect": -0.8,
+    "question_sha256": "d65f45758b2cc6b64bd62e51c8be030e4d2f309e342e754fa459ca1324875eaf",
+    "stratum": 2,
+    "stratum_name": "independent_negative",
+    "task_id": "p2t0014"
+  },
+  {
+    "child_spawn_key": [
+      62
+    ],
+    "csv_sha256": "052d0f88b588bbb1307590aa79ec91dac613037e95038dd9a27d7c9470e9f0cb",
+    "design": "independent",
+    "effect": -0.8,
+    "question_sha256": "d65f45758b2cc6b64bd62e51c8be030e4d2f309e342e754fa459ca1324875eaf",
+    "stratum": 2,
+    "stratum_name": "independent_negative",
+    "task_id": "p2t0032"
+  },
+  {
+    "child_spawn_key": [
+      63
+    ],
+    "csv_sha256": "f0a90ddff9f939bc0b73790e65b9f188a56f82adff38d6198c0e132f310429a2",
+    "design": "independent",
+    "effect": -0.8,
+    "question_sha256": "d65f45758b2cc6b64bd62e51c8be030e4d2f309e342e754fa459ca1324875eaf",
+    "stratum": 2,
+    "stratum_name": "independent_negative",
+    "task_id": "p2t0033"
+  },
+  {
+    "child_spawn_key": [
+      64
+    ],
+    "csv_sha256": "1cc1008ac688f3641731edde593a9b38bf05d95e52254ab96d0c0247beb1010d",
+    "design": "paired",
+    "effect": 0.0,
+    "question_sha256": "bb8e43810b6337096c50781f198a81aca7c4b6817172f26b809acc0999ce89b1",
+    "stratum": 3,
+    "stratum_name": "paired_null",
+    "task_id": "p2t0083"
+  },
+  {
+    "child_spawn_key": [
+      65
+    ],
+    "csv_sha256": "a19e18e40e008f876b1c14113ead3c95d1de1b6dee414d9ff29a6ea990274b22",
+    "design": "paired",
+    "effect": 0.0,
+    "question_sha256": "bb8e43810b6337096c50781f198a81aca7c4b6817172f26b809acc0999ce89b1",
+    "stratum": 3,
+    "stratum_name": "paired_null",
+    "task_id": "p2t0066"
+  },
+  {
+    "child_spawn_key": [
+      66
+    ],
+    "csv_sha256": "fba1b64d2b1bde0a4985ced9d0711f7953d1ffc118fe5743928b00457c9f0baf",
+    "design": "paired",
+    "effect": 0.0,
+    "question_sha256": "bb8e43810b6337096c50781f198a81aca7c4b6817172f26b809acc0999ce89b1",
+    "stratum": 3,
+    "stratum_name": "paired_null",
+    "task_id": "p2t0067"
+  },
+  {
+    "child_spawn_key": [
+      67
+    ],
+    "csv_sha256": "682b934c60948c7f3e84e95aab0d667cf9bc5394bc5c826fa8ddead8e355e3b7",
+    "design": "paired",
+    "effect": 0.0,
+    "question_sha256": "bb8e43810b6337096c50781f198a81aca7c4b6817172f26b809acc0999ce89b1",
+    "stratum": 3,
+    "stratum_name": "paired_null",
+    "task_id": "p2t0102"
+  },
+  {
+    "child_spawn_key": [
+      68
+    ],
+    "csv_sha256": "cecb17d470dcc0fc73ac63664eabd333d470ef94a069dd127c841a0e951046c8",
+    "design": "paired",
+    "effect": 0.0,
+    "question_sha256": "bb8e43810b6337096c50781f198a81aca7c4b6817172f26b809acc0999ce89b1",
+    "stratum": 3,
+    "stratum_name": "paired_null",
+    "task_id": "p2t0040"
+  },
+  {
+    "child_spawn_key": [
+      69
+    ],
+    "csv_sha256": "aab02ff552256eb20a37a00b96d061389388ee99e27f24ce58d9b15d303ecb81",
+    "design": "paired",
+    "effect": 0.0,
+    "question_sha256": "bb8e43810b6337096c50781f198a81aca7c4b6817172f26b809acc0999ce89b1",
+    "stratum": 3,
+    "stratum_name": "paired_null",
+    "task_id": "p2t0061"
+  },
+  {
+    "child_spawn_key": [
+      70
+    ],
+    "csv_sha256": "4530e155674fa727d5b24f4fb6d0830da4252ca674f058fef5a708d7f45c7bb7",
+    "design": "paired",
+    "effect": 0.0,
+    "question_sha256": "bb8e43810b6337096c50781f198a81aca7c4b6817172f26b809acc0999ce89b1",
+    "stratum": 3,
+    "stratum_name": "paired_null",
+    "task_id": "p2t0030"
+  },
+  {
+    "child_spawn_key": [
+      71
+    ],
+    "csv_sha256": "99b24088eb65beeff5296a93584c70dc00e4b2c685f478818fcf3ef91f5bff4a",
+    "design": "paired",
+    "effect": 0.0,
+    "question_sha256": "bb8e43810b6337096c50781f198a81aca7c4b6817172f26b809acc0999ce89b1",
+    "stratum": 3,
+    "stratum_name": "paired_null",
+    "task_id": "p2t0121"
+  },
+  {
+    "child_spawn_key": [
+      72
+    ],
+    "csv_sha256": "a35d7511eb2a7e7e1727b8999992023e492464e039a2fb5088a3cdb438d69e8a",
+    "design": "paired",
+    "effect": 0.0,
+    "question_sha256": "bb8e43810b6337096c50781f198a81aca7c4b6817172f26b809acc0999ce89b1",
+    "stratum": 3,
+    "stratum_name": "paired_null",
+    "task_id": "p2t0013"
+  },
+  {
+    "child_spawn_key": [
+      73
+    ],
+    "csv_sha256": "5066c3d136f76682bfc048dfe51e0bf8f6143c8f89767bee85bc0798882bcd35",
+    "design": "paired",
+    "effect": 0.0,
+    "question_sha256": "bb8e43810b6337096c50781f198a81aca7c4b6817172f26b809acc0999ce89b1",
+    "stratum": 3,
+    "stratum_name": "paired_null",
+    "task_id": "p2t0089"
+  },
+  {
+    "child_spawn_key": [
+      74
+    ],
+    "csv_sha256": "8be2ceeb41f5d5b6e035811b78ff40e454d137a39998cdb602d0a9fd7b79dd6f",
+    "design": "paired",
+    "effect": 0.0,
+    "question_sha256": "bb8e43810b6337096c50781f198a81aca7c4b6817172f26b809acc0999ce89b1",
+    "stratum": 3,
+    "stratum_name": "paired_null",
+    "task_id": "p2t0124"
+  },
+  {
+    "child_spawn_key": [
+      75
+    ],
+    "csv_sha256": "d4118235a7766e366ae7803ba85be4080770f691a0e9895fa5873b0f0156b986",
+    "design": "paired",
+    "effect": 0.0,
+    "question_sha256": "bb8e43810b6337096c50781f198a81aca7c4b6817172f26b809acc0999ce89b1",
+    "stratum": 3,
+    "stratum_name": "paired_null",
+    "task_id": "p2t0012"
+  },
+  {
+    "child_spawn_key": [
+      76
+    ],
+    "csv_sha256": "3c19099efb6b09652340e1e07aeda5bc9a8aaaf8ac8d05b7f55d3f939d2a7b73",
+    "design": "paired",
+    "effect": 0.0,
+    "question_sha256": "bb8e43810b6337096c50781f198a81aca7c4b6817172f26b809acc0999ce89b1",
+    "stratum": 3,
+    "stratum_name": "paired_null",
+    "task_id": "p2t0016"
+  },
+  {
+    "child_spawn_key": [
+      77
+    ],
+    "csv_sha256": "2884e32da46808305057cb7d5b55360b95aa01df38064d4b6324c892b47076c0",
+    "design": "paired",
+    "effect": 0.0,
+    "question_sha256": "bb8e43810b6337096c50781f198a81aca7c4b6817172f26b809acc0999ce89b1",
+    "stratum": 3,
+    "stratum_name": "paired_null",
+    "task_id": "p2t0034"
+  },
+  {
+    "child_spawn_key": [
+      78
+    ],
+    "csv_sha256": "be721f294d2e092c1b6d5fa61874bd280ecc4a7837bb9d1f73dc6c5d45a22ee1",
+    "design": "paired",
+    "effect": 0.0,
+    "question_sha256": "bb8e43810b6337096c50781f198a81aca7c4b6817172f26b809acc0999ce89b1",
+    "stratum": 3,
+    "stratum_name": "paired_null",
+    "task_id": "p2t0096"
+  },
+  {
+    "child_spawn_key": [
+      79
+    ],
+    "csv_sha256": "431585a2dff8af2f3b3d8f37890de9abd6b89727b9c9853ca5c2d712226a6399",
+    "design": "paired",
+    "effect": 0.0,
+    "question_sha256": "bb8e43810b6337096c50781f198a81aca7c4b6817172f26b809acc0999ce89b1",
+    "stratum": 3,
+    "stratum_name": "paired_null",
+    "task_id": "p2t0029"
+  },
+  {
+    "child_spawn_key": [
+      80
+    ],
+    "csv_sha256": "ad3295b10c00b30a6d35fc3bbb2da9b9710dd41c573c24d33220274c25b404f9",
+    "design": "paired",
+    "effect": 0.0,
+    "question_sha256": "bb8e43810b6337096c50781f198a81aca7c4b6817172f26b809acc0999ce89b1",
+    "stratum": 3,
+    "stratum_name": "paired_null",
+    "task_id": "p2t0008"
+  },
+  {
+    "child_spawn_key": [
+      81
+    ],
+    "csv_sha256": "caa746701ff22b874f8a1dc951e0c313f2d9633e9259899a10bd3ff5f642d783",
+    "design": "paired",
+    "effect": 0.0,
+    "question_sha256": "bb8e43810b6337096c50781f198a81aca7c4b6817172f26b809acc0999ce89b1",
+    "stratum": 3,
+    "stratum_name": "paired_null",
+    "task_id": "p2t0064"
+  },
+  {
+    "child_spawn_key": [
+      82
+    ],
+    "csv_sha256": "a3b12cfc708a0f19e4e87f333e758b0139d2712aad4ff1552e4acb2813c02eb8",
+    "design": "paired",
+    "effect": 0.0,
+    "question_sha256": "bb8e43810b6337096c50781f198a81aca7c4b6817172f26b809acc0999ce89b1",
+    "stratum": 3,
+    "stratum_name": "paired_null",
+    "task_id": "p2t0077"
+  },
+  {
+    "child_spawn_key": [
+      83
+    ],
+    "csv_sha256": "c2a178b6c646dd3e392781b2b3994e655e4061a7c8a2b1b082fd268bc8b498cb",
+    "design": "paired",
+    "effect": 0.0,
+    "question_sha256": "bb8e43810b6337096c50781f198a81aca7c4b6817172f26b809acc0999ce89b1",
+    "stratum": 3,
+    "stratum_name": "paired_null",
+    "task_id": "p2t0109"
+  },
+  {
+    "child_spawn_key": [
+      84
+    ],
+    "csv_sha256": "eb887eb52b4ef5e91272d97a7d52fd3aa39913abdd28fb147c01635d31781fd4",
+    "design": "paired",
+    "effect": 0.0,
+    "question_sha256": "bb8e43810b6337096c50781f198a81aca7c4b6817172f26b809acc0999ce89b1",
+    "stratum": 3,
+    "stratum_name": "paired_null",
+    "task_id": "p2t0022"
+  },
+  {
+    "child_spawn_key": [
+      85
+    ],
+    "csv_sha256": "138f75a60fb753dc72c1534426ad19024046d1ee778f140c8c5c2b37140f7c9e",
+    "design": "paired",
+    "effect": 0.0,
+    "question_sha256": "bb8e43810b6337096c50781f198a81aca7c4b6817172f26b809acc0999ce89b1",
+    "stratum": 3,
+    "stratum_name": "paired_null",
+    "task_id": "p2t0036"
+  },
+  {
+    "child_spawn_key": [
+      86
+    ],
+    "csv_sha256": "55c20f6f85ecb68d06db684eaea3de2bd68bae62b0c800390ca71d0a4c189937",
+    "design": "paired",
+    "effect": 0.0,
+    "question_sha256": "bb8e43810b6337096c50781f198a81aca7c4b6817172f26b809acc0999ce89b1",
+    "stratum": 3,
+    "stratum_name": "paired_null",
+    "task_id": "p2t0073"
+  },
+  {
+    "child_spawn_key": [
+      87
+    ],
+    "csv_sha256": "8f23c4cf86aef60cd7120c51fa205b652636873c14a64901c8268f11237b4a73",
+    "design": "paired",
+    "effect": 0.0,
+    "question_sha256": "bb8e43810b6337096c50781f198a81aca7c4b6817172f26b809acc0999ce89b1",
+    "stratum": 3,
+    "stratum_name": "paired_null",
+    "task_id": "p2t0011"
+  },
+  {
+    "child_spawn_key": [
+      88
+    ],
+    "csv_sha256": "72395446e866bc6280fd5343185e3ede419eed39ca114b8644b775c9f0555131",
+    "design": "paired",
+    "effect": 0.0,
+    "question_sha256": "bb8e43810b6337096c50781f198a81aca7c4b6817172f26b809acc0999ce89b1",
+    "stratum": 3,
+    "stratum_name": "paired_null",
+    "task_id": "p2t0103"
+  },
+  {
+    "child_spawn_key": [
+      89
+    ],
+    "csv_sha256": "6e0e8de73c161e4933cfad9e4288b74b65ff213a8b5d2b6ca7dfedfaf32101b3",
+    "design": "paired",
+    "effect": 0.0,
+    "question_sha256": "bb8e43810b6337096c50781f198a81aca7c4b6817172f26b809acc0999ce89b1",
+    "stratum": 3,
+    "stratum_name": "paired_null",
+    "task_id": "p2t0095"
+  },
+  {
+    "child_spawn_key": [
+      90
+    ],
+    "csv_sha256": "498655b1027911db7f108332abad28e5444fd10e5badd4beedb116e92188d7a2",
+    "design": "paired",
+    "effect": 0.0,
+    "question_sha256": "bb8e43810b6337096c50781f198a81aca7c4b6817172f26b809acc0999ce89b1",
+    "stratum": 3,
+    "stratum_name": "paired_null",
+    "task_id": "p2t0101"
+  },
+  {
+    "child_spawn_key": [
+      91
+    ],
+    "csv_sha256": "c609b32dedbceb997eab2b8299936528b701fa7af03ea184a214feb91701fa2d",
+    "design": "paired",
+    "effect": 0.0,
+    "question_sha256": "bb8e43810b6337096c50781f198a81aca7c4b6817172f26b809acc0999ce89b1",
+    "stratum": 3,
+    "stratum_name": "paired_null",
+    "task_id": "p2t0018"
+  },
+  {
+    "child_spawn_key": [
+      92
+    ],
+    "csv_sha256": "251912886fcc318813d6cb7c6400c59daa3b7a0fe8f22b5ce082ad683e3ab26b",
+    "design": "paired",
+    "effect": 0.0,
+    "question_sha256": "bb8e43810b6337096c50781f198a81aca7c4b6817172f26b809acc0999ce89b1",
+    "stratum": 3,
+    "stratum_name": "paired_null",
+    "task_id": "p2t0097"
+  },
+  {
+    "child_spawn_key": [
+      93
+    ],
+    "csv_sha256": "fd0deddfc895b1192af61086a07a76ce26494a7b68c3e57f65546e20ec90143b",
+    "design": "paired",
+    "effect": 0.0,
+    "question_sha256": "bb8e43810b6337096c50781f198a81aca7c4b6817172f26b809acc0999ce89b1",
+    "stratum": 3,
+    "stratum_name": "paired_null",
+    "task_id": "p2t0116"
+  },
+  {
+    "child_spawn_key": [
+      94
+    ],
+    "csv_sha256": "9435ef8cf2f936a243d29c2d3fc3923b2f38b29983caae8c9239d1412317f8a6",
+    "design": "paired",
+    "effect": 0.0,
+    "question_sha256": "bb8e43810b6337096c50781f198a81aca7c4b6817172f26b809acc0999ce89b1",
+    "stratum": 3,
+    "stratum_name": "paired_null",
+    "task_id": "p2t0113"
+  },
+  {
+    "child_spawn_key": [
+      95
+    ],
+    "csv_sha256": "e0a45fd60421460c6554d8949e21b08b2d0d6a92ab2bbab06bcc30593ebdb213",
+    "design": "paired",
+    "effect": 0.0,
+    "question_sha256": "bb8e43810b6337096c50781f198a81aca7c4b6817172f26b809acc0999ce89b1",
+    "stratum": 3,
+    "stratum_name": "paired_null",
+    "task_id": "p2t0002"
+  },
+  {
+    "child_spawn_key": [
+      96
+    ],
+    "csv_sha256": "0f3b94e9cd509c87b0f351a53aab9e381d754d98650a75456a2fb11ed7c8910f",
+    "design": "paired",
+    "effect": 0.55,
+    "question_sha256": "bb8e43810b6337096c50781f198a81aca7c4b6817172f26b809acc0999ce89b1",
+    "stratum": 4,
+    "stratum_name": "paired_positive",
+    "task_id": "p2t0128"
+  },
+  {
+    "child_spawn_key": [
+      97
+    ],
+    "csv_sha256": "77f01ba7b5b72916521d3a04e573d3b8496ff5f9c5ead60b91aaa10263ddae56",
+    "design": "paired",
+    "effect": 0.55,
+    "question_sha256": "bb8e43810b6337096c50781f198a81aca7c4b6817172f26b809acc0999ce89b1",
+    "stratum": 4,
+    "stratum_name": "paired_positive",
+    "task_id": "p2t0005"
+  },
+  {
+    "child_spawn_key": [
+      98
+    ],
+    "csv_sha256": "7a81317d72a8579a486add9b71cc43e58f35697fd5e4d44dcb2c483473f923ac",
+    "design": "paired",
+    "effect": 0.55,
+    "question_sha256": "bb8e43810b6337096c50781f198a81aca7c4b6817172f26b809acc0999ce89b1",
+    "stratum": 4,
+    "stratum_name": "paired_positive",
+    "task_id": "p2t0125"
+  },
+  {
+    "child_spawn_key": [
+      99
+    ],
+    "csv_sha256": "603e90aa9c9d3d1a87f9327565e75b2d03d246c4c9475d39dcbfc45dd5d6678d",
+    "design": "paired",
+    "effect": 0.55,
+    "question_sha256": "bb8e43810b6337096c50781f198a81aca7c4b6817172f26b809acc0999ce89b1",
+    "stratum": 4,
+    "stratum_name": "paired_positive",
+    "task_id": "p2t0050"
+  },
+  {
+    "child_spawn_key": [
+      100
+    ],
+    "csv_sha256": "8b4367b8afdde353858e64405b4eebd1a5096917c07419a64a24ffb9c95fb1e6",
+    "design": "paired",
+    "effect": 0.55,
+    "question_sha256": "bb8e43810b6337096c50781f198a81aca7c4b6817172f26b809acc0999ce89b1",
+    "stratum": 4,
+    "stratum_name": "paired_positive",
+    "task_id": "p2t0028"
+  },
+  {
+    "child_spawn_key": [
+      101
+    ],
+    "csv_sha256": "486228b19b2a36cf24abf92810164c01e9d56e5c3b613efc7ad96b0473e0604f",
+    "design": "paired",
+    "effect": 0.55,
+    "question_sha256": "bb8e43810b6337096c50781f198a81aca7c4b6817172f26b809acc0999ce89b1",
+    "stratum": 4,
+    "stratum_name": "paired_positive",
+    "task_id": "p2t0051"
+  },
+  {
+    "child_spawn_key": [
+      102
+    ],
+    "csv_sha256": "ae4f6ef0eeb61c7f3cdf4c2b2faabc7f85e06bef81224983418a8776d68d8266",
+    "design": "paired",
+    "effect": 0.55,
+    "question_sha256": "bb8e43810b6337096c50781f198a81aca7c4b6817172f26b809acc0999ce89b1",
+    "stratum": 4,
+    "stratum_name": "paired_positive",
+    "task_id": "p2t0086"
+  },
+  {
+    "child_spawn_key": [
+      103
+    ],
+    "csv_sha256": "6a4b11911910a9d480c0668340fb194e08c4a9169acbcf8f16d725f239da1329",
+    "design": "paired",
+    "effect": 0.55,
+    "question_sha256": "bb8e43810b6337096c50781f198a81aca7c4b6817172f26b809acc0999ce89b1",
+    "stratum": 4,
+    "stratum_name": "paired_positive",
+    "task_id": "p2t0120"
+  },
+  {
+    "child_spawn_key": [
+      104
+    ],
+    "csv_sha256": "2f6070679bcd9d4f0c3785c747cfa73c6d5f755af24d2a7aa35f89455e152c53",
+    "design": "paired",
+    "effect": 0.55,
+    "question_sha256": "bb8e43810b6337096c50781f198a81aca7c4b6817172f26b809acc0999ce89b1",
+    "stratum": 4,
+    "stratum_name": "paired_positive",
+    "task_id": "p2t0104"
+  },
+  {
+    "child_spawn_key": [
+      105
+    ],
+    "csv_sha256": "7ce76e19860e1c424c453dffeed9afa4c1416c01c42205aaaeb0d79618de2eed",
+    "design": "paired",
+    "effect": 0.55,
+    "question_sha256": "bb8e43810b6337096c50781f198a81aca7c4b6817172f26b809acc0999ce89b1",
+    "stratum": 4,
+    "stratum_name": "paired_positive",
+    "task_id": "p2t0055"
+  },
+  {
+    "child_spawn_key": [
+      106
+    ],
+    "csv_sha256": "68ae7ec2fc38c28c5a53211d3917c5dc840b9f4a68a44d746143fc22fc65323b",
+    "design": "paired",
+    "effect": 0.55,
+    "question_sha256": "bb8e43810b6337096c50781f198a81aca7c4b6817172f26b809acc0999ce89b1",
+    "stratum": 4,
+    "stratum_name": "paired_positive",
+    "task_id": "p2t0009"
+  },
+  {
+    "child_spawn_key": [
+      107
+    ],
+    "csv_sha256": "e960d7aae117b6eb2c8f76eb24d03289358fd27993c5df9362e887ec0b8fefc5",
+    "design": "paired",
+    "effect": 0.55,
+    "question_sha256": "bb8e43810b6337096c50781f198a81aca7c4b6817172f26b809acc0999ce89b1",
+    "stratum": 4,
+    "stratum_name": "paired_positive",
+    "task_id": "p2t0070"
+  },
+  {
+    "child_spawn_key": [
+      108
+    ],
+    "csv_sha256": "511cf6d60d7e8c0fdf96dc0019568a0435d5a0c8abbe776b244b9199d0760099",
+    "design": "paired",
+    "effect": 0.55,
+    "question_sha256": "bb8e43810b6337096c50781f198a81aca7c4b6817172f26b809acc0999ce89b1",
+    "stratum": 4,
+    "stratum_name": "paired_positive",
+    "task_id": "p2t0052"
+  },
+  {
+    "child_spawn_key": [
+      109
+    ],
+    "csv_sha256": "b6c7990b8148c4cc5405fe59be66a451ccfbb6e5bc007d5e53a7e08d86b96981",
+    "design": "paired",
+    "effect": 0.55,
+    "question_sha256": "bb8e43810b6337096c50781f198a81aca7c4b6817172f26b809acc0999ce89b1",
+    "stratum": 4,
+    "stratum_name": "paired_positive",
+    "task_id": "p2t0084"
+  },
+  {
+    "child_spawn_key": [
+      110
+    ],
+    "csv_sha256": "b223ce6e216ca1d3e99020a5f248f0349b95045f9569c5d673f42862638cbbbe",
+    "design": "paired",
+    "effect": 0.55,
+    "question_sha256": "bb8e43810b6337096c50781f198a81aca7c4b6817172f26b809acc0999ce89b1",
+    "stratum": 4,
+    "stratum_name": "paired_positive",
+    "task_id": "p2t0111"
+  },
+  {
+    "child_spawn_key": [
+      111
+    ],
+    "csv_sha256": "4bb5f73baaab3d3fe30046fc885c382a78d2c9f6586baa083e52385aad09475e",
+    "design": "paired",
+    "effect": 0.55,
+    "question_sha256": "bb8e43810b6337096c50781f198a81aca7c4b6817172f26b809acc0999ce89b1",
+    "stratum": 4,
+    "stratum_name": "paired_positive",
+    "task_id": "p2t0068"
+  },
+  {
+    "child_spawn_key": [
+      112
+    ],
+    "csv_sha256": "d69451395fe4e4014d162d089e8f7e7a3c095619345aa02b52277f3fa3a0b320",
+    "design": "paired",
+    "effect": -0.55,
+    "question_sha256": "bb8e43810b6337096c50781f198a81aca7c4b6817172f26b809acc0999ce89b1",
+    "stratum": 5,
+    "stratum_name": "paired_negative",
+    "task_id": "p2t0024"
+  },
+  {
+    "child_spawn_key": [
+      113
+    ],
+    "csv_sha256": "8159e07ca461fd10a650ab100f500c9775b18f57487b243fe8af72264e31a4db",
+    "design": "paired",
+    "effect": -0.55,
+    "question_sha256": "bb8e43810b6337096c50781f198a81aca7c4b6817172f26b809acc0999ce89b1",
+    "stratum": 5,
+    "stratum_name": "paired_negative",
+    "task_id": "p2t0088"
+  },
+  {
+    "child_spawn_key": [
+      114
+    ],
+    "csv_sha256": "0489962b2e0f9c479390f983a196e5d1543a363d77e21b0cec4e2a64f6c63848",
+    "design": "paired",
+    "effect": -0.55,
+    "question_sha256": "bb8e43810b6337096c50781f198a81aca7c4b6817172f26b809acc0999ce89b1",
+    "stratum": 5,
+    "stratum_name": "paired_negative",
+    "task_id": "p2t0085"
+  },
+  {
+    "child_spawn_key": [
+      115
+    ],
+    "csv_sha256": "bf950cdd3104305cd9519c692770b267b40f1879c31c90181e643e01a2b4d213",
+    "design": "paired",
+    "effect": -0.55,
+    "question_sha256": "bb8e43810b6337096c50781f198a81aca7c4b6817172f26b809acc0999ce89b1",
+    "stratum": 5,
+    "stratum_name": "paired_negative",
+    "task_id": "p2t0110"
+  },
+  {
+    "child_spawn_key": [
+      116
+    ],
+    "csv_sha256": "410893bf1e7558ce06eb0da0fce9bd8f49055bb0fc9508bfc0cc46d0b25edf3d",
+    "design": "paired",
+    "effect": -0.55,
+    "question_sha256": "bb8e43810b6337096c50781f198a81aca7c4b6817172f26b809acc0999ce89b1",
+    "stratum": 5,
+    "stratum_name": "paired_negative",
+    "task_id": "p2t0023"
+  },
+  {
+    "child_spawn_key": [
+      117
+    ],
+    "csv_sha256": "4019488c6df3881b6f87acd55046896dff3437a925cd36fe5d4e986bd01a4163",
+    "design": "paired",
+    "effect": -0.55,
+    "question_sha256": "bb8e43810b6337096c50781f198a81aca7c4b6817172f26b809acc0999ce89b1",
+    "stratum": 5,
+    "stratum_name": "paired_negative",
+    "task_id": "p2t0078"
+  },
+  {
+    "child_spawn_key": [
+      118
+    ],
+    "csv_sha256": "a2038b0aa63015b871c55e946241f510347cad5e9d4d7c8f7e03cc67f34b4d4f",
+    "design": "paired",
+    "effect": -0.55,
+    "question_sha256": "bb8e43810b6337096c50781f198a81aca7c4b6817172f26b809acc0999ce89b1",
+    "stratum": 5,
+    "stratum_name": "paired_negative",
+    "task_id": "p2t0117"
+  },
+  {
+    "child_spawn_key": [
+      119
+    ],
+    "csv_sha256": "a8a13be78d33f40a0aae32f5fc82b9a65284cf2037e1b1c90bca28a49656dfac",
+    "design": "paired",
+    "effect": -0.55,
+    "question_sha256": "bb8e43810b6337096c50781f198a81aca7c4b6817172f26b809acc0999ce89b1",
+    "stratum": 5,
+    "stratum_name": "paired_negative",
+    "task_id": "p2t0037"
+  },
+  {
+    "child_spawn_key": [
+      120
+    ],
+    "csv_sha256": "a8b9fd0782f5224065d63673dac8061b861406d26d8480657498133a8abee9e6",
+    "design": "paired",
+    "effect": -0.55,
+    "question_sha256": "bb8e43810b6337096c50781f198a81aca7c4b6817172f26b809acc0999ce89b1",
+    "stratum": 5,
+    "stratum_name": "paired_negative",
+    "task_id": "p2t0076"
+  },
+  {
+    "child_spawn_key": [
+      121
+    ],
+    "csv_sha256": "9ca9f6107a77c6d2871ca02e82183d34c02b45f9e50a69e3fb126f3be7896494",
+    "design": "paired",
+    "effect": -0.55,
+    "question_sha256": "bb8e43810b6337096c50781f198a81aca7c4b6817172f26b809acc0999ce89b1",
+    "stratum": 5,
+    "stratum_name": "paired_negative",
+    "task_id": "p2t0079"
+  },
+  {
+    "child_spawn_key": [
+      122
+    ],
+    "csv_sha256": "89829556e0d1a7229e25485a06f750c881cc772789f878c715d1710b131b9255",
+    "design": "paired",
+    "effect": -0.55,
+    "question_sha256": "bb8e43810b6337096c50781f198a81aca7c4b6817172f26b809acc0999ce89b1",
+    "stratum": 5,
+    "stratum_name": "paired_negative",
+    "task_id": "p2t0026"
+  },
+  {
+    "child_spawn_key": [
+      123
+    ],
+    "csv_sha256": "8dd528d8d38b0ce42cfb1b9e120c1f826bc1488955f1e3956b08e5652a962ca0",
+    "design": "paired",
+    "effect": -0.55,
+    "question_sha256": "bb8e43810b6337096c50781f198a81aca7c4b6817172f26b809acc0999ce89b1",
+    "stratum": 5,
+    "stratum_name": "paired_negative",
+    "task_id": "p2t0039"
+  },
+  {
+    "child_spawn_key": [
+      124
+    ],
+    "csv_sha256": "26ddd6ff59f0adab63d377963b153beabd74827cfee55c0473e509a19325def5",
+    "design": "paired",
+    "effect": -0.55,
+    "question_sha256": "bb8e43810b6337096c50781f198a81aca7c4b6817172f26b809acc0999ce89b1",
+    "stratum": 5,
+    "stratum_name": "paired_negative",
+    "task_id": "p2t0007"
+  },
+  {
+    "child_spawn_key": [
+      125
+    ],
+    "csv_sha256": "0533d2ed41400de61f53a8e623e52701aa9cc5510e3437c630360336e51c1eed",
+    "design": "paired",
+    "effect": -0.55,
+    "question_sha256": "bb8e43810b6337096c50781f198a81aca7c4b6817172f26b809acc0999ce89b1",
+    "stratum": 5,
+    "stratum_name": "paired_negative",
+    "task_id": "p2t0010"
+  },
+  {
+    "child_spawn_key": [
+      126
+    ],
+    "csv_sha256": "6a65bd26b0eab9dddb4c92e36adc19d43394eedf5acb6e5cd317530d41ee6510",
+    "design": "paired",
+    "effect": -0.55,
+    "question_sha256": "bb8e43810b6337096c50781f198a81aca7c4b6817172f26b809acc0999ce89b1",
+    "stratum": 5,
+    "stratum_name": "paired_negative",
+    "task_id": "p2t0045"
+  },
+  {
+    "child_spawn_key": [
+      127
+    ],
+    "csv_sha256": "658aa7e84cd84b624c783f8d117bd13bec225a1307ff75c8d7f2ba89779d1a99",
+    "design": "paired",
+    "effect": -0.55,
+    "question_sha256": "bb8e43810b6337096c50781f198a81aca7c4b6817172f26b809acc0999ce89b1",
+    "stratum": 5,
+    "stratum_name": "paired_negative",
+    "task_id": "p2t0020"
+  }
+]

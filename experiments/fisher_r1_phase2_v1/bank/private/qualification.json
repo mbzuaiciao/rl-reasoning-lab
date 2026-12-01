@@ -1,0 +1,94 @@
+{
+  "R": "R version 4.6.0 (2026-04-24)",
+  "balance": {
+    "independent": {
+      "fraction": 0.5,
+      "n": 64,
+      "reject": 32
+    },
+    "paired": {
+      "fraction": 0.515625,
+      "n": 64,
+      "reject": 33
+    }
+  },
+  "checks": [
+    "128 serialized datasets: inclusion/roles/df/sign/numerical/decision agreement and unique fresh input hashes",
+    "Six independent tail fixtures: zero, near alpha, small p, signed symmetry and genuine underflow with finite log-p",
+    "Four balanced blocks, distinct sampling seeds, private blinded 256-response mapping and fixed 64-slot audit",
+    "40\u201360% reference-decision balance in each design",
+    "Approved fixed-method qualification/source hashes retained; no new method or simulation sweep"
+  ],
+  "datasets": 128,
+  "maximum_absolute_reference_errors": {
+    "df": 0.0,
+    "estimate": 2.220446049250313e-16,
+    "log_p": 1.6354972931509337e-13,
+    "p_value": 1.5343282200319663e-13,
+    "se": 0.0,
+    "statistic": 1.7763568394002505e-15
+  },
+  "numpy": "2.2.6",
+  "python": "3.13.12",
+  "runtime_authorized": false,
+  "scipy": "1.16.3",
+  "source_commit": "68d8ea0e586a58716e0af0e201002741b0ab4a31",
+  "source_digests": {
+    "docs/fisher_r1_phase2_protocol_v1.md": "73f0c8680d2c0dbcedc91e3acbaedce53cd11c17fb16d056e0a3610f5fa82e74",
+    "experiments/fisher_r1_phase2_final_method/check.py": "1c1634203f1d6a3dda1c1c81413394abf234e106fd5ef3a48c9972d6a469ca18",
+    "experiments/fisher_r1_phase2_final_method/results.json": "5ed4a4461f6e1773b3ffaebc0027765c89f4fb0695c188e3e44c2b2d42ddaabd",
+    "experiments/fisher_r1_phase2_qualification/check.py": "77f5073496091ba81c485e3a07bfea409da26227539f198cf010ba1a1d21b533",
+    "experiments/fisher_r1_phase2_qualification/report_checks.py": "8842b7693f63cbf07b0a8535382c52a6958803e8f945e1bb22f50937a9366cff",
+    "experiments/fisher_r1_phase2_v1/.gitignore": "9016c0f9cddc9730bdf3770aa75a73097a9bf41cb72f2e6c18641ed8cc8aa0c1",
+    "experiments/fisher_r1_phase2_v1/analysis.py": "5d1476c13eb4512cf132368bddb294a5c04aac43f79289803ba19bade1d549e0",
+    "experiments/fisher_r1_phase2_v1/generator.py": "06c71c52f79c05410385345bbd8e40b348930a117b9394386266f178ef753d0a",
+    "experiments/fisher_r1_phase2_v1/protocol.json": "9d1b16e34f8f692fc807c3132958b83cc27edfc948fad9ffd135c677bb06d1ae",
+    "experiments/fisher_r1_phase2_v1/reference.R": "5d93ea78661f66c996027a21444b99d9630d3a95b7b6491978998a6dee8d408c",
+    "experiments/fisher_r1_phase2_v1/reference.py": "c1ee54be4032eec1c41d802b01f749ef2688398a9c50cc9d76b8d4837587cd8a",
+    "experiments/fisher_r1_phase2_v1/review-seed-commitment.json": "6a97cf6636b316b2550e384035741e7c9abfe37f1762b2c2473a44fe3d58cfc8",
+    "experiments/fisher_r1_phase2_v1/run_r.mjs": "a3b8074fedecaf99cd93d3a070dc6acf6328e2f900d5fc3d7f9ac32034d4179d",
+    "experiments/fisher_r1_phase2_v1/scoring.py": "503180b3c4188bebcd0baef5c5e2a3deedf1ee03f925d1dd6ba7475fe7b41a4c",
+    "experiments/fisher_r1_phase2_v1/system-prompt.txt": "6423d7f62dc0e89a55415b9354850c09683af519c6e770b0e2ae6e234801b72f",
+    "experiments/fisher_r1_phase2_v1/workflow.py": "cb73eb9244a423ea4a32b06dfb347f5cc31e3e42cbdbd1515c72d1b8375b36f3",
+    "tests/test_fisher_r1_phase2_v1.py": "afc5ce4d2ce8a15842372ad966b4b714c96688af774c8f6d8b65053a9650a1cb"
+  },
+  "status": "PASS",
+  "tail_fixtures": {
+    "near_above": {
+      "R_log_p": -2.9956974908890617,
+      "R_p_value": 0.05000173916349264,
+      "log_p": -2.9956974908890603,
+      "p_value": 0.05000173916349272
+    },
+    "near_below": {
+      "R_log_p": -2.9957670561930834,
+      "R_p_value": 0.04999826089829083,
+      "log_p": -2.995767056193083,
+      "p_value": 0.04999826089829085
+    },
+    "negative_small": {
+      "R_log_p": -83.48791883520022,
+      "R_p_value": 5.516422793599144e-37,
+      "log_p": -83.48791883520022,
+      "p_value": 5.51642279359908e-37
+    },
+    "small": {
+      "R_log_p": -83.48791883520022,
+      "R_p_value": 5.516422793599144e-37,
+      "log_p": -83.48791883520022,
+      "p_value": 5.51642279359908e-37
+    },
+    "underflow": {
+      "R_log_p": -8910.706392307506,
+      "R_p_value": 0.0,
+      "log_p": -8910.706392307506,
+      "p_value": 0.0
+    },
+    "zero": {
+      "R_log_p": 0.0,
+      "R_p_value": 1.0,
+      "log_p": 0.0,
+      "p_value": 1.0
+    }
+  }
+}

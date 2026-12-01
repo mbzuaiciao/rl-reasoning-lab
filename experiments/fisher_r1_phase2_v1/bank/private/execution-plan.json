@@ -1,0 +1,1450 @@
+{
+  "blocks": [
+    {
+      "block": 0,
+      "model_order": [
+        "qwen",
+        "fisher"
+      ],
+      "tasks": [
+        "p2t0102",
+        "p2t0100",
+        "p2t0071",
+        "p2t0106",
+        "p2t0085",
+        "p2t0020",
+        "p2t0090",
+        "p2t0003",
+        "p2t0077",
+        "p2t0045",
+        "p2t0119",
+        "p2t0013",
+        "p2t0006",
+        "p2t0094",
+        "p2t0064",
+        "p2t0087",
+        "p2t0112",
+        "p2t0109",
+        "p2t0056",
+        "p2t0025",
+        "p2t0036",
+        "p2t0058",
+        "p2t0128",
+        "p2t0073",
+        "p2t0027",
+        "p2t0111",
+        "p2t0083",
+        "p2t0032",
+        "p2t0108",
+        "p2t0117",
+        "p2t0009",
+        "p2t0070"
+      ]
+    },
+    {
+      "block": 1,
+      "model_order": [
+        "fisher",
+        "qwen"
+      ],
+      "tasks": [
+        "p2t0059",
+        "p2t0068",
+        "p2t0069",
+        "p2t0026",
+        "p2t0078",
+        "p2t0121",
+        "p2t0126",
+        "p2t0116",
+        "p2t0107",
+        "p2t0123",
+        "p2t0114",
+        "p2t0065",
+        "p2t0101",
+        "p2t0037",
+        "p2t0028",
+        "p2t0049",
+        "p2t0041",
+        "p2t0052",
+        "p2t0113",
+        "p2t0019",
+        "p2t0033",
+        "p2t0118",
+        "p2t0092",
+        "p2t0089",
+        "p2t0095",
+        "p2t0098",
+        "p2t0066",
+        "p2t0055",
+        "p2t0014",
+        "p2t0081",
+        "p2t0076",
+        "p2t0018"
+      ]
+    },
+    {
+      "block": 2,
+      "model_order": [
+        "qwen",
+        "fisher"
+      ],
+      "tasks": [
+        "p2t0075",
+        "p2t0099",
+        "p2t0031",
+        "p2t0038",
+        "p2t0002",
+        "p2t0110",
+        "p2t0105",
+        "p2t0103",
+        "p2t0005",
+        "p2t0011",
+        "p2t0057",
+        "p2t0074",
+        "p2t0091",
+        "p2t0012",
+        "p2t0054",
+        "p2t0115",
+        "p2t0007",
+        "p2t0127",
+        "p2t0125",
+        "p2t0079",
+        "p2t0039",
+        "p2t0046",
+        "p2t0080",
+        "p2t0063",
+        "p2t0016",
+        "p2t0097",
+        "p2t0035",
+        "p2t0040",
+        "p2t0050",
+        "p2t0034",
+        "p2t0120",
+        "p2t0062"
+      ]
+    },
+    {
+      "block": 3,
+      "model_order": [
+        "fisher",
+        "qwen"
+      ],
+      "tasks": [
+        "p2t0084",
+        "p2t0004",
+        "p2t0017",
+        "p2t0082",
+        "p2t0086",
+        "p2t0096",
+        "p2t0044",
+        "p2t0072",
+        "p2t0048",
+        "p2t0043",
+        "p2t0104",
+        "p2t0067",
+        "p2t0010",
+        "p2t0060",
+        "p2t0023",
+        "p2t0021",
+        "p2t0093",
+        "p2t0042",
+        "p2t0122",
+        "p2t0061",
+        "p2t0024",
+        "p2t0030",
+        "p2t0047",
+        "p2t0022",
+        "p2t0088",
+        "p2t0051",
+        "p2t0029",
+        "p2t0124",
+        "p2t0053",
+        "p2t0015",
+        "p2t0008",
+        "p2t0001"
+      ]
+    }
+  ],
+  "sampling": [
+    {
+      "model": "fisher",
+      "sampling_seed": 2150718688,
+      "task_id": "p2t0069"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 3632457097,
+      "task_id": "p2t0069"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 1388743482,
+      "task_id": "p2t0062"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 1867846265,
+      "task_id": "p2t0062"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 2471375416,
+      "task_id": "p2t0074"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 971280391,
+      "task_id": "p2t0074"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 3981669245,
+      "task_id": "p2t0043"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 393003094,
+      "task_id": "p2t0043"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 2242779555,
+      "task_id": "p2t0112"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 1185315112,
+      "task_id": "p2t0112"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 21575659,
+      "task_id": "p2t0082"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 287828944,
+      "task_id": "p2t0082"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 1279061798,
+      "task_id": "p2t0072"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 3036388682,
+      "task_id": "p2t0072"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 2300411250,
+      "task_id": "p2t0099"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 632919656,
+      "task_id": "p2t0099"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 510140507,
+      "task_id": "p2t0063"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 1554980557,
+      "task_id": "p2t0063"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 1143012604,
+      "task_id": "p2t0122"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 233031419,
+      "task_id": "p2t0122"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 2772639531,
+      "task_id": "p2t0094"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 2721660527,
+      "task_id": "p2t0094"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 4181949759,
+      "task_id": "p2t0035"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 3754978055,
+      "task_id": "p2t0035"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 527702628,
+      "task_id": "p2t0019"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 773150500,
+      "task_id": "p2t0019"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 509477904,
+      "task_id": "p2t0004"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 3652385439,
+      "task_id": "p2t0004"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 4131669275,
+      "task_id": "p2t0105"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 903408269,
+      "task_id": "p2t0105"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 3097565809,
+      "task_id": "p2t0048"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 3396065347,
+      "task_id": "p2t0048"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 41981654,
+      "task_id": "p2t0027"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 1300492115,
+      "task_id": "p2t0027"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 903630917,
+      "task_id": "p2t0001"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 1236266136,
+      "task_id": "p2t0001"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 3140531545,
+      "task_id": "p2t0090"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 3599309368,
+      "task_id": "p2t0090"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 1697639676,
+      "task_id": "p2t0119"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 606169362,
+      "task_id": "p2t0119"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 1752034174,
+      "task_id": "p2t0126"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 3708153582,
+      "task_id": "p2t0126"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 3191989742,
+      "task_id": "p2t0049"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 3797156572,
+      "task_id": "p2t0049"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 1615589522,
+      "task_id": "p2t0058"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 2369182614,
+      "task_id": "p2t0058"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 2237389707,
+      "task_id": "p2t0106"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 3846245001,
+      "task_id": "p2t0106"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 936426738,
+      "task_id": "p2t0107"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 3560667305,
+      "task_id": "p2t0107"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 2151849077,
+      "task_id": "p2t0127"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 464791455,
+      "task_id": "p2t0127"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 1177532554,
+      "task_id": "p2t0100"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 3059381135,
+      "task_id": "p2t0100"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 3927526306,
+      "task_id": "p2t0098"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 922316431,
+      "task_id": "p2t0098"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 3411790975,
+      "task_id": "p2t0075"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 1215380808,
+      "task_id": "p2t0075"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 2583022435,
+      "task_id": "p2t0042"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 664594386,
+      "task_id": "p2t0042"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 2646433568,
+      "task_id": "p2t0118"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 1270317755,
+      "task_id": "p2t0118"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 2229840316,
+      "task_id": "p2t0081"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 1141968218,
+      "task_id": "p2t0081"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 1859306038,
+      "task_id": "p2t0046"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 1601117660,
+      "task_id": "p2t0046"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 2664202272,
+      "task_id": "p2t0031"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 1213817368,
+      "task_id": "p2t0031"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 2430082614,
+      "task_id": "p2t0041"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 1985196409,
+      "task_id": "p2t0041"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 4276271071,
+      "task_id": "p2t0092"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 190306752,
+      "task_id": "p2t0092"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 1065055535,
+      "task_id": "p2t0003"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 2791821596,
+      "task_id": "p2t0003"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 3699922403,
+      "task_id": "p2t0006"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 3530922968,
+      "task_id": "p2t0006"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 388971122,
+      "task_id": "p2t0053"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 583641140,
+      "task_id": "p2t0053"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 3313354841,
+      "task_id": "p2t0044"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 2232687624,
+      "task_id": "p2t0044"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 3140680199,
+      "task_id": "p2t0093"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 946076360,
+      "task_id": "p2t0093"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 2249220559,
+      "task_id": "p2t0091"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 2259648533,
+      "task_id": "p2t0091"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 634895341,
+      "task_id": "p2t0123"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 3972484854,
+      "task_id": "p2t0123"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 1048440615,
+      "task_id": "p2t0065"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 1612071654,
+      "task_id": "p2t0065"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 705268708,
+      "task_id": "p2t0021"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 877253821,
+      "task_id": "p2t0021"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 2289748157,
+      "task_id": "p2t0071"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 3196886617,
+      "task_id": "p2t0071"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 3992593750,
+      "task_id": "p2t0038"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 3134518048,
+      "task_id": "p2t0038"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 2374350615,
+      "task_id": "p2t0056"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 3562380081,
+      "task_id": "p2t0056"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 2993961908,
+      "task_id": "p2t0015"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 1802147268,
+      "task_id": "p2t0015"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 3311971106,
+      "task_id": "p2t0017"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 2838473451,
+      "task_id": "p2t0017"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 3430941197,
+      "task_id": "p2t0057"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 1446826856,
+      "task_id": "p2t0057"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 535410150,
+      "task_id": "p2t0059"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 4041639772,
+      "task_id": "p2t0059"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 2726996962,
+      "task_id": "p2t0054"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 1846633580,
+      "task_id": "p2t0054"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 808005980,
+      "task_id": "p2t0047"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 1040358345,
+      "task_id": "p2t0047"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 2084118983,
+      "task_id": "p2t0060"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 2658320425,
+      "task_id": "p2t0060"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 2538006649,
+      "task_id": "p2t0108"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 1725058695,
+      "task_id": "p2t0108"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 53005404,
+      "task_id": "p2t0115"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 896253009,
+      "task_id": "p2t0115"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 2909036539,
+      "task_id": "p2t0025"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 3275405905,
+      "task_id": "p2t0025"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 3289657317,
+      "task_id": "p2t0080"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 948686520,
+      "task_id": "p2t0080"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 3421862255,
+      "task_id": "p2t0087"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 2184532050,
+      "task_id": "p2t0087"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 456835438,
+      "task_id": "p2t0114"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 3944287088,
+      "task_id": "p2t0114"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 1168991574,
+      "task_id": "p2t0014"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 760831222,
+      "task_id": "p2t0014"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 1216801601,
+      "task_id": "p2t0032"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 3398497722,
+      "task_id": "p2t0032"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 2998650332,
+      "task_id": "p2t0033"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 1928847584,
+      "task_id": "p2t0033"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 784905038,
+      "task_id": "p2t0083"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 4074259883,
+      "task_id": "p2t0083"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 440456661,
+      "task_id": "p2t0066"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 3161017958,
+      "task_id": "p2t0066"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 3758895904,
+      "task_id": "p2t0067"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 2041971477,
+      "task_id": "p2t0067"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 4009835678,
+      "task_id": "p2t0102"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 1324281755,
+      "task_id": "p2t0102"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 4156150970,
+      "task_id": "p2t0040"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 1896773652,
+      "task_id": "p2t0040"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 3987371138,
+      "task_id": "p2t0061"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 251662844,
+      "task_id": "p2t0061"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 4163437489,
+      "task_id": "p2t0030"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 3216256962,
+      "task_id": "p2t0030"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 652669812,
+      "task_id": "p2t0121"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 1037125628,
+      "task_id": "p2t0121"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 3909017463,
+      "task_id": "p2t0013"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 2080171776,
+      "task_id": "p2t0013"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 1806531529,
+      "task_id": "p2t0089"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 2808095516,
+      "task_id": "p2t0089"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 1081410017,
+      "task_id": "p2t0124"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 3151907517,
+      "task_id": "p2t0124"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 929015894,
+      "task_id": "p2t0012"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 859181543,
+      "task_id": "p2t0012"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 3035565113,
+      "task_id": "p2t0016"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 601467751,
+      "task_id": "p2t0016"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 1539092996,
+      "task_id": "p2t0034"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 2826004651,
+      "task_id": "p2t0034"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 2651827241,
+      "task_id": "p2t0096"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 152118324,
+      "task_id": "p2t0096"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 80373489,
+      "task_id": "p2t0029"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 2596563411,
+      "task_id": "p2t0029"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 2005516890,
+      "task_id": "p2t0008"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 4065367548,
+      "task_id": "p2t0008"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 1275910327,
+      "task_id": "p2t0064"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 1773303697,
+      "task_id": "p2t0064"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 131676926,
+      "task_id": "p2t0077"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 3903620956,
+      "task_id": "p2t0077"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 2702844241,
+      "task_id": "p2t0109"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 969621788,
+      "task_id": "p2t0109"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 2378316928,
+      "task_id": "p2t0022"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 931522110,
+      "task_id": "p2t0022"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 1167642196,
+      "task_id": "p2t0036"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 3279689316,
+      "task_id": "p2t0036"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 2249150953,
+      "task_id": "p2t0073"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 2836998409,
+      "task_id": "p2t0073"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 2970035676,
+      "task_id": "p2t0011"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 2814708643,
+      "task_id": "p2t0011"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 2554856430,
+      "task_id": "p2t0103"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 2867248143,
+      "task_id": "p2t0103"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 1832507227,
+      "task_id": "p2t0095"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 1839200985,
+      "task_id": "p2t0095"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 2797808269,
+      "task_id": "p2t0101"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 1911020701,
+      "task_id": "p2t0101"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 304259739,
+      "task_id": "p2t0018"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 2177233729,
+      "task_id": "p2t0018"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 377285445,
+      "task_id": "p2t0097"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 230630320,
+      "task_id": "p2t0097"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 267517463,
+      "task_id": "p2t0116"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 405355598,
+      "task_id": "p2t0116"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 1768282925,
+      "task_id": "p2t0113"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 2864137920,
+      "task_id": "p2t0113"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 3280833160,
+      "task_id": "p2t0002"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 2395136611,
+      "task_id": "p2t0002"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 627659609,
+      "task_id": "p2t0128"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 2117178323,
+      "task_id": "p2t0128"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 3077097875,
+      "task_id": "p2t0005"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 2805430804,
+      "task_id": "p2t0005"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 4240605275,
+      "task_id": "p2t0125"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 58097231,
+      "task_id": "p2t0125"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 1282671776,
+      "task_id": "p2t0050"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 2258885836,
+      "task_id": "p2t0050"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 262610605,
+      "task_id": "p2t0028"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 1550730255,
+      "task_id": "p2t0028"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 1583026847,
+      "task_id": "p2t0051"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 2315213366,
+      "task_id": "p2t0051"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 2893108050,
+      "task_id": "p2t0086"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 3524242771,
+      "task_id": "p2t0086"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 697792998,
+      "task_id": "p2t0120"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 665091687,
+      "task_id": "p2t0120"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 124046639,
+      "task_id": "p2t0104"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 2872384597,
+      "task_id": "p2t0104"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 3122986393,
+      "task_id": "p2t0055"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 1732458681,
+      "task_id": "p2t0055"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 331928097,
+      "task_id": "p2t0009"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 3916534428,
+      "task_id": "p2t0009"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 3088674236,
+      "task_id": "p2t0070"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 2968803762,
+      "task_id": "p2t0070"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 1273438520,
+      "task_id": "p2t0052"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 3314174087,
+      "task_id": "p2t0052"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 268018189,
+      "task_id": "p2t0084"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 3535177470,
+      "task_id": "p2t0084"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 1489480219,
+      "task_id": "p2t0111"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 1551260900,
+      "task_id": "p2t0111"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 2863494052,
+      "task_id": "p2t0068"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 1778586766,
+      "task_id": "p2t0068"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 3592874455,
+      "task_id": "p2t0024"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 3686427058,
+      "task_id": "p2t0024"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 2649533458,
+      "task_id": "p2t0088"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 2315961760,
+      "task_id": "p2t0088"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 3239473300,
+      "task_id": "p2t0085"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 483717386,
+      "task_id": "p2t0085"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 2652334430,
+      "task_id": "p2t0110"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 1745451646,
+      "task_id": "p2t0110"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 496468017,
+      "task_id": "p2t0023"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 1210214572,
+      "task_id": "p2t0023"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 180006920,
+      "task_id": "p2t0078"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 2664376475,
+      "task_id": "p2t0078"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 1107216702,
+      "task_id": "p2t0117"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 3327748314,
+      "task_id": "p2t0117"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 1144004746,
+      "task_id": "p2t0037"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 3304369854,
+      "task_id": "p2t0037"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 150751671,
+      "task_id": "p2t0076"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 2964884076,
+      "task_id": "p2t0076"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 2167836513,
+      "task_id": "p2t0079"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 708889600,
+      "task_id": "p2t0079"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 2160621500,
+      "task_id": "p2t0026"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 1205151428,
+      "task_id": "p2t0026"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 109583541,
+      "task_id": "p2t0039"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 1707004734,
+      "task_id": "p2t0039"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 2157222333,
+      "task_id": "p2t0007"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 3831881909,
+      "task_id": "p2t0007"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 1571476520,
+      "task_id": "p2t0010"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 3365027451,
+      "task_id": "p2t0010"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 2031285840,
+      "task_id": "p2t0045"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 3375334026,
+      "task_id": "p2t0045"
+    },
+    {
+      "model": "fisher",
+      "sampling_seed": 1386116219,
+      "task_id": "p2t0020"
+    },
+    {
+      "model": "qwen",
+      "sampling_seed": 1116770090,
+      "task_id": "p2t0020"
+    }
+  ]
+}
