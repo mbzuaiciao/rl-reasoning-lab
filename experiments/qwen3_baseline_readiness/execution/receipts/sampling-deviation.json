@@ -1,0 +1,18 @@
+{
+  "source_url": "https://raw.githubusercontent.com/huggingface/transformers/v4.56.2/src/transformers/generation/utils.py",
+  "full_source_sha256": "df1d630d771f802e7f0f9dbc8ded9bbfb5197714a5faa8ee307079457bd6860e",
+  "requested": {
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "top_k": 0
+  },
+  "effective_temperature_and_top_p": {
+    "temperature": 0.7,
+    "top_p": 0.8
+  },
+  "basis": "Retained runtime warning explicitly names the changed values. Exact v4.56.2 source overwrites global-default-valued GenerationConfig fields with model defaults, then applies generate kwargs. Submitted call supplied no overriding temperature/top_p kwargs. Top-k=0 differs from global default 50 and is not named in the warning. No additional model execution used for diagnosis.",
+  "protocol_conformant": false,
+  "discovered_after_run_completed": true,
+  "repair_or_retry_performed": false,
+  "relevant_source_lines": "1570\u20131661, _prepare_generation_config"
+}

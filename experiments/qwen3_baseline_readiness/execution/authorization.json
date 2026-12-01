@@ -1,0 +1,16 @@
+{
+  "authorization_source": "Investigator explicitly approves exactly one inference-only baseline screen in this chat, after confirming merged PR #59",
+  "merged_pr": 59,
+  "merged_main": "daad1635c1defc2f08024b2926bce893fc7623d8",
+  "max_submissions": 1,
+  "max_model_runner_invocations": 1,
+  "device_gpu_seconds_target": 7200,
+  "residual_free_quota_overrun_risk_accepted": true,
+  "no_paid_compute": true,
+  "native_timeout_seconds": 3000,
+  "cancel_after_submission_seconds": 3300,
+  "monitor_interval_seconds": 30,
+  "no_retries_or_training": true,
+  "frozen_scientific_settings_changed": false,
+  "reporting_amendment": "Record stop reason and completed/interrupted rows/groups; save in-flight IDs before generation. Cooperative work cutoff 120 s before native timeout; no change to sampling/scoring/gates. Deadline-interrupted text forces F=0 through existing verifier truncation metadata; token-cap counts remain separate."
+}

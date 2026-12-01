@@ -1,0 +1,7 @@
+{"bootstrap_start_epoch": 1796113990.648988, "runner_invocations": 1, "initial_devices": "0, Tesla T4, 0, 15360, 580.178.04\n1, Tesla T4, 0, 15360, 580.178.04\n", "environment_archive_sha256": "d3751604772259d1419065574843f3291d7c4b3bc879621de394789d1eeec8d9", "restore_seconds": 76.27776598930359, "runtime_bytes": 7416139768, "runner_command": ["/kaggle/working/probe-runtime/venv/bin/python", "-u", "-m", "experiments.qwen3_baseline_readiness.run", "--approval", "/kaggle/working/admission.json", "--manifest", "/kaggle/working/probe-source/checkpoint-manifest.json", "--snapshot", "/kaggle/input/notebooks/chingchao/qwen3-baseline-cpu-verification/pinned-metadata", "--weights", "/kaggle/input/models/wowfattie/qwen3-4b-instruct-2507/transformers/default/1", "--output", "/kaggle/working/probe-output", "--telemetry", "/kaggle/working/live-nvml-summary.json"], "runner_start_epoch": 1796114093.1475163, "runner_returncode": 0, "status": "RUNNER_COMPLETE_PENDING_EXTERNAL_RELEASE", "bootstrap_end_epoch": 1796114242.93812, "peak_gib_per_allocated_device": [8.0400390625, 0.0], "samples_per_allocated_device": [146, 146]}
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __script__.ipynb to html
+[NbConvertApp] Writing 372306 bytes to __results__.html

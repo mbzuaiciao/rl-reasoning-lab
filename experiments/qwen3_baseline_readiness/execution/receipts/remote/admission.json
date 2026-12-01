@@ -1,0 +1,18 @@
+{
+  "scope": "qwen3_frozen_baseline_inference_only",
+  "investigator_approved": true,
+  "free_only": true,
+  "paid_scaling_disabled": true,
+  "external_monitor_active": true,
+  "native_timeout_configured": true,
+  "allocated_cards": 2,
+  "allocated_device_count": 2,
+  "native_timeout_seconds": 3000,
+  "cancel_after_submission_seconds": 3300,
+  "submission_epoch": 1796111748.985213,
+  "allocation_start_epoch": 1796111748.985213,
+  "allocation_clock_basis": "conservative submission-preparation timestamp, before allocation",
+  "authorization_record": "execution/authorization.json; investigator approves exactly one screen after merged PR #59; residual free-quota overrun risk accepted",
+  "monitoring": "Existing operator monitor every 30 seconds, cancel by submission+3300, audit terminal status and zero reservation",
+  "checkpoint_hash_manifest": "/kaggle/working/probe-source/checkpoint-manifest.json"
+}

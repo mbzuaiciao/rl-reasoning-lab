@@ -1,0 +1,8 @@
+{
+  "checked_epoch": 1796111965.6457758,
+  "notebook_ref": "chingchao/qwen3-baseline-screen-one-shot",
+  "kernel_session_id": 376576597,
+  "status": "Queued",
+  "accelerator": "GPU T4 x2",
+  "browser_actions": "Opened dedicated target notebook tab; read Edit-link session ID and queued T4 x2 status without following Edit or starting an interactive session"
+}
