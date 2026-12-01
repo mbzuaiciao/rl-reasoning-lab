@@ -1,6 +1,6 @@
 # Google Cloud single-L4 readiness — Issue #80
 
-December 1, 2026 (PST). **BLOCKED for proposing execution of an L4 qualification.** Project access, billing association and quota are verified; current credit coverage and backend portability are not. No provisioning or execution is authorized by this memo. The investigator explicitly superseded the wait for RLVR release for this read-only assessment only, citing a temporary weekly Codex recharge expiring at 14:49 PST. RLVR remains independent; its active attempt is not a completed result or reusable authorization.
+December 1, 2026 (PST). **BLOCKED for proposing execution of an L4 qualification.** Project access, billing association and quota were verified by CLI; the investigator has manually confirmed **$80 available promotional credit**, its expiration schedule and displayed usage scope. Specific SKU eligibility/actual offsets, account-wide charges, budget alerts and backend qualification remain unresolved. No provisioning or execution is authorized by this memo. The investigator explicitly superseded the wait for RLVR release for this read-only assessment only, citing a temporary weekly Codex recharge expiring at 14:49 PST. RLVR remains independent; its active attempt is not a completed result or reusable authorization.
 
 Assessment base: main `bed5ac824e8bab27ed62f222f736ac6a8cc729ca`. An isolated documentation branch preserves the integration checkout's existing untracked evidence and both research worktrees. No repository/ancestor AGENTS.md was found; the host AGENTS.md was empty. The privately supplied October 20 handoff was checked against live CLI responses. Private identifiers, credentials and raw account evidence are excluded from this PR.
 
@@ -18,15 +18,28 @@ Authenticated `gcloud` observations on December 1, approximately **12:00–12:05
 | Advertised machine availability | Machine-type and accelerator-type lists advertise `g2-standard-8` / `nvidia-l4` in **us-central1-a, -b, -c**: 8 vCPUs, 32 GiB host RAM, one L4. These catalog responses and quota do **not** establish live capacity. No reservation/test VM. |
 | Budgets and account usage | Budget list fails with **SERVICE_DISABLED** for the Billing Budget API in the selected project; it was not enabled. Linked-project inventory is denied. Current account-wide consumption, pending charges and budget alerts remain unverified. |
 
-The commands used only configuration/auth inspection, billing describe/list, compute inventory/quota/catalog reads and project IAM-policy read. No cloud create/start/stop/delete, billing/IAM mutation, API enablement, model/artifact transfer or dependency installation occurred. Browser access was unavailable; no billing-console evidence was obtained. Subsequent checks used CLI/APIs and public official documentation only.
+The commands used only configuration/auth inspection, billing describe/list, compute inventory/quota/catalog reads and project IAM-policy read. No cloud create/start/stop/delete, billing/IAM mutation, API enablement, model/artifact transfer or dependency installation occurred. The initial assessment obtained no billing-console evidence directly. The credit update below uses the investigator's manual confirmation; no Chrome access, repeated cloud checks or additional infrastructure was used for this update.
 
-## Credit coverage: required investigator evidence
+## Promotional credits: investigator-confirmed evidence and remaining gaps
 
-The handoff's **$60** (six $10 credits) is an **October 20 historical balance**, not spendable funds verified today. Three historically observed expirations were May 21, June 21 and July 21, 2027; the other three were unspecified. The separate old account balance is not pooled. Neither billing association nor account metadata establishes remaining promotional value, expiry or SKU coverage. No exposed credit-balance result was obtained through the existing CLI/API access; no account switch or extra permission was attempted.
+**Source: investigator's manual Google Cloud Billing Console verification on December 1, 2026**, supplied privately in this chat. Eight **Google Developer Program Premium** promotional credits are available, each with **$10 remaining (100%)**, totaling **$80**. This supersedes the October 20 handoff's historical $60 balance. The separate old account balance is not pooled. These are investigator-confirmed console observations, not an independently retrieved CLI credit balance; no account switch or extra permission was attempted.
+
+| Expiration | Available amount | $10 grants |
+|---|---:|---:|
+| May 21, 2027 | $10 | 1 |
+| June 21, 2027 | $10 | 1 |
+| July 21, 2027 | $20 | 2 |
+| August 21, 2027 | $10 | 1 |
+| September 21, 2027 | $10 | 1 |
+| October 21, 2027 | $10 | 1 |
+| November 21, 2027 | $10 | 1 |
+| **Total** | **$80** | **8** |
+
+Expanded rows display usage scope **“Following services: all of Google Cloud Platform and Google Maps APIs.”** Credit application type is **List pricing**. No service exclusions are displayed in those rows. This confirms the displayed broad scope; it does **not** establish specific G2/L4 or ancillary SKU eligibility or actual billing offsets. No net-cost reduction is assumed in the gross estimates below.
 
 The current [developer-benefits FAQ](https://developers.google.com/profile/help/benefits) describes $10/month for AI Pro, one-year monthly-credit expiry and eligible Cloud products. Its [discount exclusions](https://cloud.google.com/skus/exclusions) explicitly include certain specialized GPU/VM offerings without resolving this account's G2/L4 eligibility. A GenAI-only credit is not evidence of Compute Engine coverage. Public terms cannot certify a particular grant's remaining value or application to a bill.
 
-**Missing manual confirmation**, requested privately from the investigator: in the historical credit-bearing account's **Billing → Credits**, check each available grant's remaining USD amount, expiration, status and applicable restrictions, specifically G2 CPU/RAM/L4, boot disks, IPv4 and network charges. In **Reports/Cost table** and linked-project views, check account-wide accrued/pending usage and competing consumption; in **Budgets & alerts**, record existing amounts, scope, whether credits are counted, and actual/forecast thresholds. Redact identifiers and emails. No response is incorporated in this snapshot. If eligibility details do not resolve L4, obtain provider clarification before a credit-funded proposal. Zero out-of-pocket cost is not established.
+**Still unresolved:** specific eligibility and actual offsets for G2 CPU/RAM/L4, boot disks, IPv4 and network charges; account-wide accrued/pending charges and competing linked-project consumption in **Reports/Cost table**; and existing **Budgets & alerts** amounts, scope, credit treatment and actual/forecast thresholds. The investigator explicitly reports account-wide charges and budget alerts as pending manual verification. Obtain redacted confirmation and, if necessary, provider clarification of SKU coverage before a credit-funded proposal. Backend qualification is a separate blocker below. Zero out-of-pocket cost is not established by the $80 balance or the absence of displayed exclusions.
 
 ## Current price and conservative gross scenario
 
@@ -63,12 +76,14 @@ A later separately authorized **weight-free** phase should first verify archive 
 
 ## Future controls and decision
 
-Before any execution proposal: close the credit/usage/alert evidence gaps, identify authorized artifact access and a compatible OS/driver, review the small operational diff and fresh qualification identity, and recheck shared allowance/quota/conflicts. Preserve sufficient included Codex allowance for RLVR monitoring, cancellation, confirmed release and reporting; the recharge is investigator-reported, not an independently metered reservation. This assessment performs no parallel experiment or paid Codex purchase.
+Before any execution proposal: resolve SKU eligibility/actual credit offsets, account-wide charges and budget alerts; identify authorized artifact access and a compatible OS/driver; review the small operational diff and fresh qualification identity; and recheck shared allowance/quota/conflicts. The available credit amount, expirations and displayed scope are now investigator-confirmed and need not be re-requested for this snapshot. Preserve sufficient included Codex allowance for RLVR monitoring, cancellation, confirmed release and reporting; the recharge is investigator-reported, not an independently metered reservation. This assessment performs no parallel experiment or paid Codex purchase.
 
 For a later explicitly authorized VM only, combine an early cooperative deadline with a provider-enforced [maximum runtime or termination timestamp](https://docs.cloud.google.com/compute/docs/instances/limit-vm-runtime), explicit STOP/DELETE action and an independent attended CLI shutdown fallback. Verify applicability and permissions in the proposal; no scheduler/controller is built here. Stop early enough to preserve evidence before termination. [Budget alerts](https://docs.cloud.google.com/billing/docs/how-to/budgets) are notifications, not hard caps; no Compute Engine spend cap is established here. Neither timeout nor billing telemetry guarantees an exact gross-cost ceiling.
 
 Preserve compact raw outputs, hashes, package/driver metadata, timestamps and cost assumptions privately with a redacted research summary. After a later run, require provider operation completion and confirmed TERMINATED/deleted VM, then inventory/delete only specifically authorized disposable disks/IPs after evidence preservation. Check residual disk/IP/snapshot/storage charges and follow up after billing settles; a cancellation request or stopped VM alone is insufficient cleanup evidence.
 
-**Minimal next step:** investigator supplies redacted billing/credit evidence and reviews this memo. Keep L4 qualification **BLOCKED** pending those findings and a narrowly reviewed portability/qualification proposal. No automatic cloud fallback follows either a Kaggle result or a future GO. No Fisher-R1 work or shared frontend/status files are changed. Stop for investigator review without merging.
+**Minimal next step:** investigator reviews this updated memo and supplies the remaining redacted account-wide charge/budget evidence and SKU-coverage clarification. Keep L4 qualification **BLOCKED** pending those findings and a narrowly reviewed portability/qualification proposal. No automatic cloud fallback follows either a Kaggle result or a future GO. No Fisher-R1 work or shared frontend/status files are changed. Stop for investigator review without merging.
 
 Validation: all six relative links resolve; private handoff identifiers are absent; the retained runner hash and both cost calculations match; whitespace checks pass. This is a one-file documentation change, so no model imports, experiment tests or dependency changes were needed.
+
+Credit-update validation: seven expiration rows sum to eight $10 grants / $80 and match the supplied manual confirmation; redaction and whitespace checks pass. Prior CLI, pricing and backend findings retain their original evidence dates and were not rechecked for this update.
