@@ -1,0 +1,17 @@
+{
+  "scope": "CPU-only verification and staging after merged PR #58",
+  "authorization_source": "Investigator instruction in this chat",
+  "approved": [
+    "Hash existing hosted Qwen3-4B-Instruct-2507 shards against pinned upstream SHA-256",
+    "If weights match, obtain exact pinned config/tokenizer files as necessary",
+    "Reuse validated environment for CPU native-tokenizer and compatibility checks",
+    "Prepare minimal inference-only entry point for the unchanged frozen screen"
+  ],
+  "weight_mismatch_policy": "Stop for investigator review; no full-checkpoint download fallback",
+  "gpu_execution_authorized": false,
+  "model_inference_authorized": false,
+  "training_authorized": false,
+  "paid_compute_authorized": false,
+  "new_dependencies_authorized": false,
+  "stop_after": "Verification results and practical execution recommendation for investigator review"
+}

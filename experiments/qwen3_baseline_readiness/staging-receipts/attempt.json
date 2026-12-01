@@ -1,0 +1,23 @@
+{
+  "ref": "chingchao/qwen3-baseline-cpu-verification",
+  "submitted_epoch": 1796110562.920479,
+  "gpu_requested": false,
+  "tpu_requested": false,
+  "timeout_seconds": 1800,
+  "source_sha256": "d79002eae7ccfcb14c099addfab784fe11f8a33e8cc548cc0302f97f56b64068",
+  "payload_sha256": "80e78fb1b675f42e45b027c63bc128e5c6fd6c22bed563963422d332c32c9ba9",
+  "quota_before": {
+    "used_seconds": 13058.61,
+    "reserved_seconds": 0.0,
+    "paid_scaling_enabled": false
+  },
+  "response": {
+    "ref": "/code/chingchao/qwen3-baseline-cpu-verification",
+    "url": "https://www.kaggle.com/code/chingchao/qwen3-baseline-cpu-verification",
+    "version_number": 1,
+    "error": "",
+    "kernel_id": 148764327,
+    "invalid_kernel_sources": [],
+    "invalid_model_sources": []
+  }
+}
