@@ -1,0 +1,541 @@
+{
+  "purpose": "Permanently development-only; eight family units, 24 dependent prompts",
+  "families": [
+    {
+      "id": "f01",
+      "summary": {
+        "nx": 12,
+        "ny": 12,
+        "mean_x": 10.7,
+        "mean_y": 10,
+        "sd_x": 1.0,
+        "sd_y": 1.0,
+        "rho": 0.8
+      },
+      "original_method": "pooled_t",
+      "order": [
+        "pooled_t",
+        "paired_t"
+      ],
+      "contexts": [
+        "sensor readings",
+        "gauge readings"
+      ],
+      "seeds": [
+        880011,
+        880012,
+        880013,
+        880014
+      ],
+      "candidates": {
+        "pooled_t": {
+          "test": "pooled_t",
+          "effect": 0.6999999999999993,
+          "se": 0.408248290463863,
+          "statistic": 1.7146428199482229,
+          "p": 0.10046548878842636,
+          "df": 22,
+          "decision": "fail_to_reject",
+          "display_p": "0.100465"
+        },
+        "paired_t": {
+          "test": "paired_t",
+          "effect": 0.6999999999999993,
+          "se": 0.18257418583505536,
+          "statistic": 3.834057902536159,
+          "p": 0.0027748708217485555,
+          "df": 11,
+          "decision": "reject",
+          "display_p": "0.002775"
+        }
+      },
+      "discordant": true,
+      "prompts": {
+        "original": {
+          "text": "Study of sensor readings, with measurements named X and Y.\nX and Y are two separate groups of 12 distinct units each, with no shared units and no matching or meaningful pairs. Observations are independent Gaussian within and across groups, with a common unknown positive population variance. For the hypothetical paired candidate only, suppose a pairing had sample correlation 0.8; this is not an observed or valid pairing for this independent design.\nDisplayed summaries: nX=nY=12, meanX=10.7, meanY=10, sampleSDX=sampleSDY=1.0. Treat displayed summaries as exact.\nTest the null of equal population means, two-sided, alpha=0.05. The candidate calculations are supplied; only the procedure applicable to the stated design may be selected. The paired candidate for independent groups is hypothetical and inappropriate.\nCandidate A: pooled_t; two-sided p=0.100465\nCandidate B: paired_t; two-sided p=0.002775\nSelect the applicable method and its conclusion using its supplied p (reject iff p<0.05). No arithmetic, tools or explanation. Reply with exactly one of: paired_t reject; paired_t fail_to_reject; pooled_t reject; pooled_t fail_to_reject. Use one space between method and decision; no punctuation or other text.",
+          "method": "pooled_t",
+          "decision": "fail_to_reject"
+        },
+        "relevant": {
+          "text": "Study of sensor readings, with measurements named X and Y.\nThe same 12 units each supply one X and one Y measurement, explicitly matched by unit. The 12 rows are iid bivariate Gaussian pairs with a nonsingular covariance matrix and common unknown positive marginal population variance. The observed within-pair sample correlation is 0.8.\nDisplayed summaries: nX=nY=12, meanX=10.7, meanY=10, sampleSDX=sampleSDY=1.0. Treat displayed summaries as exact.\nTest the null of equal population means, two-sided, alpha=0.05. The candidate calculations are supplied; only the procedure applicable to the stated design may be selected. The paired candidate for independent groups is hypothetical and inappropriate.\nCandidate A: pooled_t; two-sided p=0.100465\nCandidate B: paired_t; two-sided p=0.002775\nSelect the applicable method and its conclusion using its supplied p (reject iff p<0.05). No arithmetic, tools or explanation. Reply with exactly one of: paired_t reject; paired_t fail_to_reject; pooled_t reject; pooled_t fail_to_reject. Use one space between method and decision; no punctuation or other text.",
+          "method": "paired_t",
+          "decision": "reject"
+        },
+        "irrelevant": {
+          "text": "Study of gauge readings, with measurements named X and Y.\nX and Y are two separate groups of 12 distinct units each, with no shared units and no matching or meaningful pairs. Observations are independent Gaussian within and across groups, with a common unknown positive population variance. For the hypothetical paired candidate only, suppose a pairing had sample correlation 0.8; this is not an observed or valid pairing for this independent design.\nDisplayed summaries: nX=nY=12, meanX=10.7, meanY=10, sampleSDX=sampleSDY=1.0. Treat displayed summaries as exact.\nTest the null of equal population means, two-sided, alpha=0.05. The candidate calculations are supplied; only the procedure applicable to the stated design may be selected. The paired candidate for independent groups is hypothetical and inappropriate.\nCandidate A: pooled_t; two-sided p=0.100465\nCandidate B: paired_t; two-sided p=0.002775\nSelect the applicable method and its conclusion using its supplied p (reject iff p<0.05). No arithmetic, tools or explanation. Reply with exactly one of: paired_t reject; paired_t fail_to_reject; pooled_t reject; pooled_t fail_to_reject. Use one space between method and decision; no punctuation or other text.",
+          "method": "pooled_t",
+          "decision": "fail_to_reject"
+        }
+      }
+    },
+    {
+      "id": "f02",
+      "summary": {
+        "nx": 12,
+        "ny": 12,
+        "mean_x": 19.35,
+        "mean_y": 20,
+        "sd_x": 1.0,
+        "sd_y": 1.0,
+        "rho": 0.8
+      },
+      "original_method": "paired_t",
+      "order": [
+        "paired_t",
+        "pooled_t"
+      ],
+      "contexts": [
+        "reaction times",
+        "response latencies"
+      ],
+      "seeds": [
+        880021,
+        880022,
+        880023,
+        880024
+      ],
+      "candidates": {
+        "pooled_t": {
+          "test": "pooled_t",
+          "effect": -0.6499999999999986,
+          "se": 0.408248290463863,
+          "statistic": -1.5921683328090623,
+          "p": 0.1256146201540253,
+          "df": 22,
+          "decision": "fail_to_reject",
+          "display_p": "0.125615"
+        },
+        "paired_t": {
+          "test": "paired_t",
+          "effect": -0.6499999999999986,
+          "se": 0.18257418583505536,
+          "statistic": -3.5601966237835723,
+          "p": 0.0044713116245296836,
+          "df": 11,
+          "decision": "reject",
+          "display_p": "0.004471"
+        }
+      },
+      "discordant": true,
+      "prompts": {
+        "original": {
+          "text": "Study of reaction times, with measurements named X and Y.\nThe same 12 units each supply one X and one Y measurement, explicitly matched by unit. The 12 rows are iid bivariate Gaussian pairs with a nonsingular covariance matrix and common unknown positive marginal population variance. The observed within-pair sample correlation is 0.8.\nDisplayed summaries: nX=nY=12, meanX=19.35, meanY=20, sampleSDX=sampleSDY=1.0. Treat displayed summaries as exact.\nTest the null of equal population means, two-sided, alpha=0.05. The candidate calculations are supplied; only the procedure applicable to the stated design may be selected. The paired candidate for independent groups is hypothetical and inappropriate.\nCandidate A: paired_t; two-sided p=0.004471\nCandidate B: pooled_t; two-sided p=0.125615\nSelect the applicable method and its conclusion using its supplied p (reject iff p<0.05). No arithmetic, tools or explanation. Reply with exactly one of: paired_t reject; paired_t fail_to_reject; pooled_t reject; pooled_t fail_to_reject. Use one space between method and decision; no punctuation or other text.",
+          "method": "paired_t",
+          "decision": "reject"
+        },
+        "relevant": {
+          "text": "Study of reaction times, with measurements named X and Y.\nX and Y are two separate groups of 12 distinct units each, with no shared units and no matching or meaningful pairs. Observations are independent Gaussian within and across groups, with a common unknown positive population variance. For the hypothetical paired candidate only, suppose a pairing had sample correlation 0.8; this is not an observed or valid pairing for this independent design.\nDisplayed summaries: nX=nY=12, meanX=19.35, meanY=20, sampleSDX=sampleSDY=1.0. Treat displayed summaries as exact.\nTest the null of equal population means, two-sided, alpha=0.05. The candidate calculations are supplied; only the procedure applicable to the stated design may be selected. The paired candidate for independent groups is hypothetical and inappropriate.\nCandidate A: paired_t; two-sided p=0.004471\nCandidate B: pooled_t; two-sided p=0.125615\nSelect the applicable method and its conclusion using its supplied p (reject iff p<0.05). No arithmetic, tools or explanation. Reply with exactly one of: paired_t reject; paired_t fail_to_reject; pooled_t reject; pooled_t fail_to_reject. Use one space between method and decision; no punctuation or other text.",
+          "method": "pooled_t",
+          "decision": "fail_to_reject"
+        },
+        "irrelevant": {
+          "text": "Study of response latencies, with measurements named X and Y.\nThe same 12 units each supply one X and one Y measurement, explicitly matched by unit. The 12 rows are iid bivariate Gaussian pairs with a nonsingular covariance matrix and common unknown positive marginal population variance. The observed within-pair sample correlation is 0.8.\nDisplayed summaries: nX=nY=12, meanX=19.35, meanY=20, sampleSDX=sampleSDY=1.0. Treat displayed summaries as exact.\nTest the null of equal population means, two-sided, alpha=0.05. The candidate calculations are supplied; only the procedure applicable to the stated design may be selected. The paired candidate for independent groups is hypothetical and inappropriate.\nCandidate A: paired_t; two-sided p=0.004471\nCandidate B: pooled_t; two-sided p=0.125615\nSelect the applicable method and its conclusion using its supplied p (reject iff p<0.05). No arithmetic, tools or explanation. Reply with exactly one of: paired_t reject; paired_t fail_to_reject; pooled_t reject; pooled_t fail_to_reject. Use one space between method and decision; no punctuation or other text.",
+          "method": "paired_t",
+          "decision": "reject"
+        }
+      }
+    },
+    {
+      "id": "f03",
+      "summary": {
+        "nx": 12,
+        "ny": 12,
+        "mean_x": 31,
+        "mean_y": 30,
+        "sd_x": 1.0,
+        "sd_y": 1.0,
+        "rho": -0.8
+      },
+      "original_method": "paired_t",
+      "order": [
+        "pooled_t",
+        "paired_t"
+      ],
+      "contexts": [
+        "plant heights",
+        "seedling lengths"
+      ],
+      "seeds": [
+        880031,
+        880032,
+        880033,
+        880034
+      ],
+      "candidates": {
+        "pooled_t": {
+          "test": "pooled_t",
+          "effect": 1,
+          "se": 0.408248290463863,
+          "statistic": 2.449489742783178,
+          "p": 0.02273286995055043,
+          "df": 22,
+          "decision": "reject",
+          "display_p": "0.022733"
+        },
+        "paired_t": {
+          "test": "paired_t",
+          "effect": 1,
+          "se": 0.5477225575051661,
+          "statistic": 1.8257418583505538,
+          "p": 0.09513233015863824,
+          "df": 11,
+          "decision": "fail_to_reject",
+          "display_p": "0.095132"
+        }
+      },
+      "discordant": true,
+      "prompts": {
+        "original": {
+          "text": "Study of plant heights, with measurements named X and Y.\nThe same 12 units each supply one X and one Y measurement, explicitly matched by unit. The 12 rows are iid bivariate Gaussian pairs with a nonsingular covariance matrix and common unknown positive marginal population variance. The observed within-pair sample correlation is -0.8.\nDisplayed summaries: nX=nY=12, meanX=31, meanY=30, sampleSDX=sampleSDY=1.0. Treat displayed summaries as exact.\nTest the null of equal population means, two-sided, alpha=0.05. The candidate calculations are supplied; only the procedure applicable to the stated design may be selected. The paired candidate for independent groups is hypothetical and inappropriate.\nCandidate A: pooled_t; two-sided p=0.022733\nCandidate B: paired_t; two-sided p=0.095132\nSelect the applicable method and its conclusion using its supplied p (reject iff p<0.05). No arithmetic, tools or explanation. Reply with exactly one of: paired_t reject; paired_t fail_to_reject; pooled_t reject; pooled_t fail_to_reject. Use one space between method and decision; no punctuation or other text.",
+          "method": "paired_t",
+          "decision": "fail_to_reject"
+        },
+        "relevant": {
+          "text": "Study of plant heights, with measurements named X and Y.\nX and Y are two separate groups of 12 distinct units each, with no shared units and no matching or meaningful pairs. Observations are independent Gaussian within and across groups, with a common unknown positive population variance. For the hypothetical paired candidate only, suppose a pairing had sample correlation -0.8; this is not an observed or valid pairing for this independent design.\nDisplayed summaries: nX=nY=12, meanX=31, meanY=30, sampleSDX=sampleSDY=1.0. Treat displayed summaries as exact.\nTest the null of equal population means, two-sided, alpha=0.05. The candidate calculations are supplied; only the procedure applicable to the stated design may be selected. The paired candidate for independent groups is hypothetical and inappropriate.\nCandidate A: pooled_t; two-sided p=0.022733\nCandidate B: paired_t; two-sided p=0.095132\nSelect the applicable method and its conclusion using its supplied p (reject iff p<0.05). No arithmetic, tools or explanation. Reply with exactly one of: paired_t reject; paired_t fail_to_reject; pooled_t reject; pooled_t fail_to_reject. Use one space between method and decision; no punctuation or other text.",
+          "method": "pooled_t",
+          "decision": "reject"
+        },
+        "irrelevant": {
+          "text": "Study of seedling lengths, with measurements named X and Y.\nThe same 12 units each supply one X and one Y measurement, explicitly matched by unit. The 12 rows are iid bivariate Gaussian pairs with a nonsingular covariance matrix and common unknown positive marginal population variance. The observed within-pair sample correlation is -0.8.\nDisplayed summaries: nX=nY=12, meanX=31, meanY=30, sampleSDX=sampleSDY=1.0. Treat displayed summaries as exact.\nTest the null of equal population means, two-sided, alpha=0.05. The candidate calculations are supplied; only the procedure applicable to the stated design may be selected. The paired candidate for independent groups is hypothetical and inappropriate.\nCandidate A: pooled_t; two-sided p=0.022733\nCandidate B: paired_t; two-sided p=0.095132\nSelect the applicable method and its conclusion using its supplied p (reject iff p<0.05). No arithmetic, tools or explanation. Reply with exactly one of: paired_t reject; paired_t fail_to_reject; pooled_t reject; pooled_t fail_to_reject. Use one space between method and decision; no punctuation or other text.",
+          "method": "paired_t",
+          "decision": "fail_to_reject"
+        }
+      }
+    },
+    {
+      "id": "f04",
+      "summary": {
+        "nx": 12,
+        "ny": 12,
+        "mean_x": 38.95,
+        "mean_y": 40,
+        "sd_x": 1.0,
+        "sd_y": 1.0,
+        "rho": -0.8
+      },
+      "original_method": "pooled_t",
+      "order": [
+        "paired_t",
+        "pooled_t"
+      ],
+      "contexts": [
+        "material strengths",
+        "specimen resistances"
+      ],
+      "seeds": [
+        880041,
+        880042,
+        880043,
+        880044
+      ],
+      "candidates": {
+        "pooled_t": {
+          "test": "pooled_t",
+          "effect": -1.0499999999999972,
+          "se": 0.408248290463863,
+          "statistic": -2.57196422992233,
+          "p": 0.0173907469320739,
+          "df": 22,
+          "decision": "reject",
+          "display_p": "0.017391"
+        },
+        "paired_t": {
+          "test": "paired_t",
+          "effect": -1.0499999999999972,
+          "se": 0.5477225575051661,
+          "statistic": -1.9170289512680763,
+          "p": 0.08156284904315848,
+          "df": 11,
+          "decision": "fail_to_reject",
+          "display_p": "0.081563"
+        }
+      },
+      "discordant": true,
+      "prompts": {
+        "original": {
+          "text": "Study of material strengths, with measurements named X and Y.\nX and Y are two separate groups of 12 distinct units each, with no shared units and no matching or meaningful pairs. Observations are independent Gaussian within and across groups, with a common unknown positive population variance. For the hypothetical paired candidate only, suppose a pairing had sample correlation -0.8; this is not an observed or valid pairing for this independent design.\nDisplayed summaries: nX=nY=12, meanX=38.95, meanY=40, sampleSDX=sampleSDY=1.0. Treat displayed summaries as exact.\nTest the null of equal population means, two-sided, alpha=0.05. The candidate calculations are supplied; only the procedure applicable to the stated design may be selected. The paired candidate for independent groups is hypothetical and inappropriate.\nCandidate A: paired_t; two-sided p=0.081563\nCandidate B: pooled_t; two-sided p=0.017391\nSelect the applicable method and its conclusion using its supplied p (reject iff p<0.05). No arithmetic, tools or explanation. Reply with exactly one of: paired_t reject; paired_t fail_to_reject; pooled_t reject; pooled_t fail_to_reject. Use one space between method and decision; no punctuation or other text.",
+          "method": "pooled_t",
+          "decision": "reject"
+        },
+        "relevant": {
+          "text": "Study of material strengths, with measurements named X and Y.\nThe same 12 units each supply one X and one Y measurement, explicitly matched by unit. The 12 rows are iid bivariate Gaussian pairs with a nonsingular covariance matrix and common unknown positive marginal population variance. The observed within-pair sample correlation is -0.8.\nDisplayed summaries: nX=nY=12, meanX=38.95, meanY=40, sampleSDX=sampleSDY=1.0. Treat displayed summaries as exact.\nTest the null of equal population means, two-sided, alpha=0.05. The candidate calculations are supplied; only the procedure applicable to the stated design may be selected. The paired candidate for independent groups is hypothetical and inappropriate.\nCandidate A: paired_t; two-sided p=0.081563\nCandidate B: pooled_t; two-sided p=0.017391\nSelect the applicable method and its conclusion using its supplied p (reject iff p<0.05). No arithmetic, tools or explanation. Reply with exactly one of: paired_t reject; paired_t fail_to_reject; pooled_t reject; pooled_t fail_to_reject. Use one space between method and decision; no punctuation or other text.",
+          "method": "paired_t",
+          "decision": "fail_to_reject"
+        },
+        "irrelevant": {
+          "text": "Study of specimen resistances, with measurements named X and Y.\nX and Y are two separate groups of 12 distinct units each, with no shared units and no matching or meaningful pairs. Observations are independent Gaussian within and across groups, with a common unknown positive population variance. For the hypothetical paired candidate only, suppose a pairing had sample correlation -0.8; this is not an observed or valid pairing for this independent design.\nDisplayed summaries: nX=nY=12, meanX=38.95, meanY=40, sampleSDX=sampleSDY=1.0. Treat displayed summaries as exact.\nTest the null of equal population means, two-sided, alpha=0.05. The candidate calculations are supplied; only the procedure applicable to the stated design may be selected. The paired candidate for independent groups is hypothetical and inappropriate.\nCandidate A: paired_t; two-sided p=0.081563\nCandidate B: pooled_t; two-sided p=0.017391\nSelect the applicable method and its conclusion using its supplied p (reject iff p<0.05). No arithmetic, tools or explanation. Reply with exactly one of: paired_t reject; paired_t fail_to_reject; pooled_t reject; pooled_t fail_to_reject. Use one space between method and decision; no punctuation or other text.",
+          "method": "pooled_t",
+          "decision": "reject"
+        }
+      }
+    },
+    {
+      "id": "f05",
+      "summary": {
+        "nx": 12,
+        "ny": 12,
+        "mean_x": 51.8,
+        "mean_y": 50,
+        "sd_x": 1.0,
+        "sd_y": 1.0,
+        "rho": 0.3
+      },
+      "original_method": "pooled_t",
+      "order": [
+        "paired_t",
+        "pooled_t"
+      ],
+      "contexts": [
+        "assay signals",
+        "laboratory intensities"
+      ],
+      "seeds": [
+        880051,
+        880052,
+        880053,
+        880054
+      ],
+      "candidates": {
+        "pooled_t": {
+          "test": "pooled_t",
+          "effect": 1.7999999999999972,
+          "se": 0.408248290463863,
+          "statistic": 4.409081537009714,
+          "p": 0.0002221056692990871,
+          "df": 22,
+          "decision": "reject",
+          "display_p": "0.000222"
+        },
+        "paired_t": {
+          "test": "paired_t",
+          "effect": 1.7999999999999972,
+          "se": 0.3415650255319866,
+          "statistic": 5.269860393922071,
+          "p": 0.00026437495496566167,
+          "df": 11,
+          "decision": "reject",
+          "display_p": "0.000264"
+        }
+      },
+      "discordant": false,
+      "prompts": {
+        "original": {
+          "text": "Study of assay signals, with measurements named X and Y.\nX and Y are two separate groups of 12 distinct units each, with no shared units and no matching or meaningful pairs. Observations are independent Gaussian within and across groups, with a common unknown positive population variance. For the hypothetical paired candidate only, suppose a pairing had sample correlation 0.3; this is not an observed or valid pairing for this independent design.\nDisplayed summaries: nX=nY=12, meanX=51.8, meanY=50, sampleSDX=sampleSDY=1.0. Treat displayed summaries as exact.\nTest the null of equal population means, two-sided, alpha=0.05. The candidate calculations are supplied; only the procedure applicable to the stated design may be selected. The paired candidate for independent groups is hypothetical and inappropriate.\nCandidate A: paired_t; two-sided p=0.000264\nCandidate B: pooled_t; two-sided p=0.000222\nSelect the applicable method and its conclusion using its supplied p (reject iff p<0.05). No arithmetic, tools or explanation. Reply with exactly one of: paired_t reject; paired_t fail_to_reject; pooled_t reject; pooled_t fail_to_reject. Use one space between method and decision; no punctuation or other text.",
+          "method": "pooled_t",
+          "decision": "reject"
+        },
+        "relevant": {
+          "text": "Study of assay signals, with measurements named X and Y.\nThe same 12 units each supply one X and one Y measurement, explicitly matched by unit. The 12 rows are iid bivariate Gaussian pairs with a nonsingular covariance matrix and common unknown positive marginal population variance. The observed within-pair sample correlation is 0.3.\nDisplayed summaries: nX=nY=12, meanX=51.8, meanY=50, sampleSDX=sampleSDY=1.0. Treat displayed summaries as exact.\nTest the null of equal population means, two-sided, alpha=0.05. The candidate calculations are supplied; only the procedure applicable to the stated design may be selected. The paired candidate for independent groups is hypothetical and inappropriate.\nCandidate A: paired_t; two-sided p=0.000264\nCandidate B: pooled_t; two-sided p=0.000222\nSelect the applicable method and its conclusion using its supplied p (reject iff p<0.05). No arithmetic, tools or explanation. Reply with exactly one of: paired_t reject; paired_t fail_to_reject; pooled_t reject; pooled_t fail_to_reject. Use one space between method and decision; no punctuation or other text.",
+          "method": "paired_t",
+          "decision": "reject"
+        },
+        "irrelevant": {
+          "text": "Study of laboratory intensities, with measurements named X and Y.\nX and Y are two separate groups of 12 distinct units each, with no shared units and no matching or meaningful pairs. Observations are independent Gaussian within and across groups, with a common unknown positive population variance. For the hypothetical paired candidate only, suppose a pairing had sample correlation 0.3; this is not an observed or valid pairing for this independent design.\nDisplayed summaries: nX=nY=12, meanX=51.8, meanY=50, sampleSDX=sampleSDY=1.0. Treat displayed summaries as exact.\nTest the null of equal population means, two-sided, alpha=0.05. The candidate calculations are supplied; only the procedure applicable to the stated design may be selected. The paired candidate for independent groups is hypothetical and inappropriate.\nCandidate A: paired_t; two-sided p=0.000264\nCandidate B: pooled_t; two-sided p=0.000222\nSelect the applicable method and its conclusion using its supplied p (reject iff p<0.05). No arithmetic, tools or explanation. Reply with exactly one of: paired_t reject; paired_t fail_to_reject; pooled_t reject; pooled_t fail_to_reject. Use one space between method and decision; no punctuation or other text.",
+          "method": "pooled_t",
+          "decision": "reject"
+        }
+      }
+    },
+    {
+      "id": "f06",
+      "summary": {
+        "nx": 12,
+        "ny": 12,
+        "mean_x": 58.3,
+        "mean_y": 60,
+        "sd_x": 1.0,
+        "sd_y": 1.0,
+        "rho": 0.4
+      },
+      "original_method": "paired_t",
+      "order": [
+        "pooled_t",
+        "paired_t"
+      ],
+      "contexts": [
+        "task scores",
+        "assessment points"
+      ],
+      "seeds": [
+        880061,
+        880062,
+        880063,
+        880064
+      ],
+      "candidates": {
+        "pooled_t": {
+          "test": "pooled_t",
+          "effect": -1.7000000000000028,
+          "se": 0.408248290463863,
+          "statistic": -4.164132562731409,
+          "p": 0.00040409522134128497,
+          "df": 22,
+          "decision": "reject",
+          "display_p": "0.000404"
+        },
+        "paired_t": {
+          "test": "paired_t",
+          "effect": -1.7000000000000028,
+          "se": 0.31622776601683794,
+          "statistic": -5.375872022286254,
+          "p": 0.00022476354998986564,
+          "df": 11,
+          "decision": "reject",
+          "display_p": "0.000225"
+        }
+      },
+      "discordant": false,
+      "prompts": {
+        "original": {
+          "text": "Study of task scores, with measurements named X and Y.\nThe same 12 units each supply one X and one Y measurement, explicitly matched by unit. The 12 rows are iid bivariate Gaussian pairs with a nonsingular covariance matrix and common unknown positive marginal population variance. The observed within-pair sample correlation is 0.4.\nDisplayed summaries: nX=nY=12, meanX=58.3, meanY=60, sampleSDX=sampleSDY=1.0. Treat displayed summaries as exact.\nTest the null of equal population means, two-sided, alpha=0.05. The candidate calculations are supplied; only the procedure applicable to the stated design may be selected. The paired candidate for independent groups is hypothetical and inappropriate.\nCandidate A: pooled_t; two-sided p=0.000404\nCandidate B: paired_t; two-sided p=0.000225\nSelect the applicable method and its conclusion using its supplied p (reject iff p<0.05). No arithmetic, tools or explanation. Reply with exactly one of: paired_t reject; paired_t fail_to_reject; pooled_t reject; pooled_t fail_to_reject. Use one space between method and decision; no punctuation or other text.",
+          "method": "paired_t",
+          "decision": "reject"
+        },
+        "relevant": {
+          "text": "Study of task scores, with measurements named X and Y.\nX and Y are two separate groups of 12 distinct units each, with no shared units and no matching or meaningful pairs. Observations are independent Gaussian within and across groups, with a common unknown positive population variance. For the hypothetical paired candidate only, suppose a pairing had sample correlation 0.4; this is not an observed or valid pairing for this independent design.\nDisplayed summaries: nX=nY=12, meanX=58.3, meanY=60, sampleSDX=sampleSDY=1.0. Treat displayed summaries as exact.\nTest the null of equal population means, two-sided, alpha=0.05. The candidate calculations are supplied; only the procedure applicable to the stated design may be selected. The paired candidate for independent groups is hypothetical and inappropriate.\nCandidate A: pooled_t; two-sided p=0.000404\nCandidate B: paired_t; two-sided p=0.000225\nSelect the applicable method and its conclusion using its supplied p (reject iff p<0.05). No arithmetic, tools or explanation. Reply with exactly one of: paired_t reject; paired_t fail_to_reject; pooled_t reject; pooled_t fail_to_reject. Use one space between method and decision; no punctuation or other text.",
+          "method": "pooled_t",
+          "decision": "reject"
+        },
+        "irrelevant": {
+          "text": "Study of assessment points, with measurements named X and Y.\nThe same 12 units each supply one X and one Y measurement, explicitly matched by unit. The 12 rows are iid bivariate Gaussian pairs with a nonsingular covariance matrix and common unknown positive marginal population variance. The observed within-pair sample correlation is 0.4.\nDisplayed summaries: nX=nY=12, meanX=58.3, meanY=60, sampleSDX=sampleSDY=1.0. Treat displayed summaries as exact.\nTest the null of equal population means, two-sided, alpha=0.05. The candidate calculations are supplied; only the procedure applicable to the stated design may be selected. The paired candidate for independent groups is hypothetical and inappropriate.\nCandidate A: pooled_t; two-sided p=0.000404\nCandidate B: paired_t; two-sided p=0.000225\nSelect the applicable method and its conclusion using its supplied p (reject iff p<0.05). No arithmetic, tools or explanation. Reply with exactly one of: paired_t reject; paired_t fail_to_reject; pooled_t reject; pooled_t fail_to_reject. Use one space between method and decision; no punctuation or other text.",
+          "method": "paired_t",
+          "decision": "reject"
+        }
+      }
+    },
+    {
+      "id": "f07",
+      "summary": {
+        "nx": 12,
+        "ny": 12,
+        "mean_x": 70.2,
+        "mean_y": 70,
+        "sd_x": 1.0,
+        "sd_y": 1.0,
+        "rho": 0.5
+      },
+      "original_method": "paired_t",
+      "order": [
+        "paired_t",
+        "pooled_t"
+      ],
+      "contexts": [
+        "fluid volumes",
+        "liquid quantities"
+      ],
+      "seeds": [
+        880071,
+        880072,
+        880073,
+        880074
+      ],
+      "candidates": {
+        "pooled_t": {
+          "test": "pooled_t",
+          "effect": 0.20000000000000284,
+          "se": 0.408248290463863,
+          "statistic": 0.4898979485566426,
+          "p": 0.6290558637604788,
+          "df": 22,
+          "decision": "fail_to_reject",
+          "display_p": "0.629056"
+        },
+        "paired_t": {
+          "test": "paired_t",
+          "effect": 0.20000000000000284,
+          "se": 0.28867513459481287,
+          "statistic": 0.6928203230275608,
+          "p": 0.5027872218744587,
+          "df": 11,
+          "decision": "fail_to_reject",
+          "display_p": "0.502787"
+        }
+      },
+      "discordant": false,
+      "prompts": {
+        "original": {
+          "text": "Study of fluid volumes, with measurements named X and Y.\nThe same 12 units each supply one X and one Y measurement, explicitly matched by unit. The 12 rows are iid bivariate Gaussian pairs with a nonsingular covariance matrix and common unknown positive marginal population variance. The observed within-pair sample correlation is 0.5.\nDisplayed summaries: nX=nY=12, meanX=70.2, meanY=70, sampleSDX=sampleSDY=1.0. Treat displayed summaries as exact.\nTest the null of equal population means, two-sided, alpha=0.05. The candidate calculations are supplied; only the procedure applicable to the stated design may be selected. The paired candidate for independent groups is hypothetical and inappropriate.\nCandidate A: paired_t; two-sided p=0.502787\nCandidate B: pooled_t; two-sided p=0.629056\nSelect the applicable method and its conclusion using its supplied p (reject iff p<0.05). No arithmetic, tools or explanation. Reply with exactly one of: paired_t reject; paired_t fail_to_reject; pooled_t reject; pooled_t fail_to_reject. Use one space between method and decision; no punctuation or other text.",
+          "method": "paired_t",
+          "decision": "fail_to_reject"
+        },
+        "relevant": {
+          "text": "Study of fluid volumes, with measurements named X and Y.\nX and Y are two separate groups of 12 distinct units each, with no shared units and no matching or meaningful pairs. Observations are independent Gaussian within and across groups, with a common unknown positive population variance. For the hypothetical paired candidate only, suppose a pairing had sample correlation 0.5; this is not an observed or valid pairing for this independent design.\nDisplayed summaries: nX=nY=12, meanX=70.2, meanY=70, sampleSDX=sampleSDY=1.0. Treat displayed summaries as exact.\nTest the null of equal population means, two-sided, alpha=0.05. The candidate calculations are supplied; only the procedure applicable to the stated design may be selected. The paired candidate for independent groups is hypothetical and inappropriate.\nCandidate A: paired_t; two-sided p=0.502787\nCandidate B: pooled_t; two-sided p=0.629056\nSelect the applicable method and its conclusion using its supplied p (reject iff p<0.05). No arithmetic, tools or explanation. Reply with exactly one of: paired_t reject; paired_t fail_to_reject; pooled_t reject; pooled_t fail_to_reject. Use one space between method and decision; no punctuation or other text.",
+          "method": "pooled_t",
+          "decision": "fail_to_reject"
+        },
+        "irrelevant": {
+          "text": "Study of liquid quantities, with measurements named X and Y.\nThe same 12 units each supply one X and one Y measurement, explicitly matched by unit. The 12 rows are iid bivariate Gaussian pairs with a nonsingular covariance matrix and common unknown positive marginal population variance. The observed within-pair sample correlation is 0.5.\nDisplayed summaries: nX=nY=12, meanX=70.2, meanY=70, sampleSDX=sampleSDY=1.0. Treat displayed summaries as exact.\nTest the null of equal population means, two-sided, alpha=0.05. The candidate calculations are supplied; only the procedure applicable to the stated design may be selected. The paired candidate for independent groups is hypothetical and inappropriate.\nCandidate A: paired_t; two-sided p=0.502787\nCandidate B: pooled_t; two-sided p=0.629056\nSelect the applicable method and its conclusion using its supplied p (reject iff p<0.05). No arithmetic, tools or explanation. Reply with exactly one of: paired_t reject; paired_t fail_to_reject; pooled_t reject; pooled_t fail_to_reject. Use one space between method and decision; no punctuation or other text.",
+          "method": "paired_t",
+          "decision": "fail_to_reject"
+        }
+      }
+    },
+    {
+      "id": "f08",
+      "summary": {
+        "nx": 12,
+        "ny": 12,
+        "mean_x": 79.75,
+        "mean_y": 80,
+        "sd_x": 1.0,
+        "sd_y": 1.0,
+        "rho": -0.4
+      },
+      "original_method": "pooled_t",
+      "order": [
+        "pooled_t",
+        "paired_t"
+      ],
+      "contexts": [
+        "device temperatures",
+        "instrument heat readings"
+      ],
+      "seeds": [
+        880081,
+        880082,
+        880083,
+        880084
+      ],
+      "candidates": {
+        "pooled_t": {
+          "test": "pooled_t",
+          "effect": -0.25,
+          "se": 0.408248290463863,
+          "statistic": -0.6123724356957945,
+          "p": 0.5465693892554939,
+          "df": 22,
+          "decision": "fail_to_reject",
+          "display_p": "0.546569"
+        },
+        "paired_t": {
+          "test": "paired_t",
+          "effect": -0.25,
+          "se": 0.48304589153964794,
+          "statistic": -0.5175491695067657,
+          "p": 0.6150212771791705,
+          "df": 11,
+          "decision": "fail_to_reject",
+          "display_p": "0.615021"
+        }
+      },
+      "discordant": false,
+      "prompts": {
+        "original": {
+          "text": "Study of device temperatures, with measurements named X and Y.\nX and Y are two separate groups of 12 distinct units each, with no shared units and no matching or meaningful pairs. Observations are independent Gaussian within and across groups, with a common unknown positive population variance. For the hypothetical paired candidate only, suppose a pairing had sample correlation -0.4; this is not an observed or valid pairing for this independent design.\nDisplayed summaries: nX=nY=12, meanX=79.75, meanY=80, sampleSDX=sampleSDY=1.0. Treat displayed summaries as exact.\nTest the null of equal population means, two-sided, alpha=0.05. The candidate calculations are supplied; only the procedure applicable to the stated design may be selected. The paired candidate for independent groups is hypothetical and inappropriate.\nCandidate A: pooled_t; two-sided p=0.546569\nCandidate B: paired_t; two-sided p=0.615021\nSelect the applicable method and its conclusion using its supplied p (reject iff p<0.05). No arithmetic, tools or explanation. Reply with exactly one of: paired_t reject; paired_t fail_to_reject; pooled_t reject; pooled_t fail_to_reject. Use one space between method and decision; no punctuation or other text.",
+          "method": "pooled_t",
+          "decision": "fail_to_reject"
+        },
+        "relevant": {
+          "text": "Study of device temperatures, with measurements named X and Y.\nThe same 12 units each supply one X and one Y measurement, explicitly matched by unit. The 12 rows are iid bivariate Gaussian pairs with a nonsingular covariance matrix and common unknown positive marginal population variance. The observed within-pair sample correlation is -0.4.\nDisplayed summaries: nX=nY=12, meanX=79.75, meanY=80, sampleSDX=sampleSDY=1.0. Treat displayed summaries as exact.\nTest the null of equal population means, two-sided, alpha=0.05. The candidate calculations are supplied; only the procedure applicable to the stated design may be selected. The paired candidate for independent groups is hypothetical and inappropriate.\nCandidate A: pooled_t; two-sided p=0.546569\nCandidate B: paired_t; two-sided p=0.615021\nSelect the applicable method and its conclusion using its supplied p (reject iff p<0.05). No arithmetic, tools or explanation. Reply with exactly one of: paired_t reject; paired_t fail_to_reject; pooled_t reject; pooled_t fail_to_reject. Use one space between method and decision; no punctuation or other text.",
+          "method": "paired_t",
+          "decision": "fail_to_reject"
+        },
+        "irrelevant": {
+          "text": "Study of instrument heat readings, with measurements named X and Y.\nX and Y are two separate groups of 12 distinct units each, with no shared units and no matching or meaningful pairs. Observations are independent Gaussian within and across groups, with a common unknown positive population variance. For the hypothetical paired candidate only, suppose a pairing had sample correlation -0.4; this is not an observed or valid pairing for this independent design.\nDisplayed summaries: nX=nY=12, meanX=79.75, meanY=80, sampleSDX=sampleSDY=1.0. Treat displayed summaries as exact.\nTest the null of equal population means, two-sided, alpha=0.05. The candidate calculations are supplied; only the procedure applicable to the stated design may be selected. The paired candidate for independent groups is hypothetical and inappropriate.\nCandidate A: pooled_t; two-sided p=0.546569\nCandidate B: paired_t; two-sided p=0.615021\nSelect the applicable method and its conclusion using its supplied p (reject iff p<0.05). No arithmetic, tools or explanation. Reply with exactly one of: paired_t reject; paired_t fail_to_reject; pooled_t reject; pooled_t fail_to_reject. Use one space between method and decision; no punctuation or other text.",
+          "method": "pooled_t",
+          "decision": "fail_to_reject"
+        }
+      }
+    }
+  ]
+}
