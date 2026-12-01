@@ -1,0 +1,7 @@
+{
+  "epoch": 1796091196.4152262,
+  "kernel_session_id": 376461542,
+  "reason": "Runner failure observed in live log; immediate shutdown; no further retry",
+  "request_returned_epoch": 1796091196.751343,
+  "error_message": ""
+}

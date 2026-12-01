@@ -1,0 +1,83 @@
+{
+  "diagnostic": {
+    "observed_completions": 32,
+    "planned_completions": 32,
+    "generated_tokens": 2166,
+    "counts": {
+      "D": 1,
+      "E": 0,
+      "F": 0,
+      "J": 0,
+      "U": 1,
+      "R_B": 1,
+      "truncated": 0,
+      "json_valid": 3
+    },
+    "groups": 8,
+    "mixed_groups": 1,
+    "ids": [
+      "d09",
+      "d10",
+      "d11",
+      "d12",
+      "d13",
+      "d14",
+      "d15",
+      "d16"
+    ]
+  },
+  "train": {
+    "observed_completions": 16,
+    "planned_completions": 32,
+    "generated_tokens": 1063,
+    "counts": {
+      "D": 1,
+      "E": 0,
+      "F": 0,
+      "J": 0,
+      "U": 1,
+      "R_B": 1,
+      "truncated": 0,
+      "json_valid": 1
+    },
+    "groups": 4,
+    "mixed_groups": 1,
+    "ids": [
+      "d01",
+      "d02",
+      "d03",
+      "d04"
+    ]
+  },
+  "all": {
+    "observed_completions": 48,
+    "planned_completions": 64,
+    "generated_tokens": 3229,
+    "counts": {
+      "D": 2,
+      "E": 0,
+      "F": 0,
+      "J": 0,
+      "U": 2,
+      "R_B": 2,
+      "truncated": 0,
+      "json_valid": 4
+    },
+    "groups": 12,
+    "mixed_groups": 2,
+    "ids": [
+      "d09",
+      "d10",
+      "d11",
+      "d12",
+      "d13",
+      "d14",
+      "d15",
+      "d16",
+      "d01",
+      "d02",
+      "d03",
+      "d04"
+    ]
+  }
+}

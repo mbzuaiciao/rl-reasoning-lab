@@ -1,0 +1,36 @@
+{
+  "bootstrap_start_epoch": 1796090966.7805188,
+  "runner_invocations": 1,
+  "initial_devices": "0, Tesla T4, 0, 15360, 580.178.04\n1, Tesla T4, 0, 15360, 580.178.04\n",
+  "environment_archive_sha256": "d3751604772259d1419065574843f3291d7c4b3bc879621de394789d1eeec8d9",
+  "restore_seconds": 71.75725769996643,
+  "runtime_bytes": 7416139768,
+  "runner_command": [
+    "/kaggle/working/probe-runtime/venv/bin/python",
+    "-u",
+    "-m",
+    "experiments.outcome_probe.run",
+    "--admission",
+    "/kaggle/working/admission.json",
+    "--checkpoint",
+    "/kaggle/input/models/qwen-lm/qwen2.5/transformers/1.5b-instruct/1",
+    "--output",
+    "/kaggle/working/probe-output",
+    "--telemetry",
+    "/kaggle/working/live-nvml-summary.json"
+  ],
+  "runner_start_epoch": 1796091060.5255694,
+  "runner_returncode": 1,
+  "status": "STOPPED_NO_RETRY",
+  "error": "RuntimeError: Frozen runner stopped with exit 1; no retry",
+  "traceback": "Traceback (most recent call last):\n  File \"/kaggle/src/script.py\", line 137, in main\n    raise RuntimeError(f\"Frozen runner stopped with exit {child.returncode}; no retry\")\nRuntimeError: Frozen runner stopped with exit 1; no retry\n",
+  "bootstrap_end_epoch": 1796091143.501396,
+  "peak_gib_per_allocated_device": [
+    4.3271484375,
+    0.0
+  ],
+  "samples_per_allocated_device": [
+    83,
+    83
+  ]
+}

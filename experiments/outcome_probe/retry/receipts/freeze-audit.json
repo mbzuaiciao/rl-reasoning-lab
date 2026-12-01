@@ -1,0 +1,19 @@
+{
+  "base_main": "9b470c0",
+  "pre_execution_authorization_commit": "1776285",
+  "same_as_merged_PR53": true,
+  "prior_PR52_artifacts_unchanged": true,
+  "sha256": {
+    "config.json": "efcb36113e7e4908bf22ec7592cb6733087a16098e35cbe6a74db104f0ec5433",
+    "freeze.json": "4e1e92f2cb8b1b0994cf9c0e588b8265e1d075f5ff9e8fb925a281d38f02ccd7",
+    "development.json": "c14447759c7faeaf7429ad7e044fe0aed9e8b36d270f58dd549682f696489aec",
+    "prompts.json": "cd57122a6685e9b4b72d96268cc835d28d7e1cf31a8617921aae685768db67a8",
+    "run.py": "397bf71dd91b3298dc504a5b8587c6e5d81d0e5e70d623fff590985941fb8a71",
+    "probe.py": "23b7fbdb86bf416a52808a36f758f4fc3751eecef927bc4aac74b41cfbdffda7",
+    "operational_amendment.json": "4da73ad2f874aea155bf404632fd0b5e4881d5961b5c9a95d49c3081388bcfe2",
+    "check_development.mjs": "38a934f6d0c374fe8aca6af6a5df78dda1025a5efc0b5a4c7252e187501ce8d5",
+    "cpu_validation/development_r.tsv": "8d8eac77c5f2ddd037d6e7078b80bf7cf89e7f4376e38148432afd13abd5ba47"
+  },
+  "reused_bootstrap_sha256": "6770bde1627215e8d45964e318fb0cbc8ffe192f9ed01c749cab77a2cec099c6",
+  "monitor_identical_to_prior": true
+}
