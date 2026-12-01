@@ -1,0 +1,30 @@
+{
+  "issue": 86,
+  "decision": "NO-GO before submission",
+  "reason": "Sufficient included Codex allowance for safe execution/monitoring without paid fallback not established",
+  "included_allowance_remaining_percent": {
+    "five_hour": 23,
+    "weekly": 27
+  },
+  "prior_monitoring_five_hour_percentage_points_consumed": 41,
+  "quota_observation": {
+    "checked_epoch": 1796158860.468692,
+    "used_seconds": 13522.881,
+    "reserved_seconds": 0.0,
+    "allowed_seconds": 108000.0,
+    "paid_scaling_enabled": false,
+    "scope": "Read-only account-wide observation; no submission or reservation"
+  },
+  "private_quota_receipt_sha256": "cdaf581cf752622e20780f9d0eef84ff9f3d336e7658d8c1858856147bf8df04",
+  "rlvr_chat_observed_idle": true,
+  "smoke_sessions_submitted": 0,
+  "development_trajectories_attempted": 0,
+  "device_gpu_hours_allocated_by_this_task": 0,
+  "provider_paid_expenditure": 0,
+  "background_monitor_or_compute_started": false,
+  "measurement_based_full_experiment_forecast": null,
+  "forecast_status": "Unavailable: smoke not admitted; historical planning assumptions not substituted",
+  "original_freeze_sha256": "9c0edc2670adc3296385d4e35075b595b353356e0d6ddf3f60e80c19f9bb2139",
+  "scorer_amendment_sha256": "1c935b4acd3e31cf080133bbfba7c5eab3674a78bfb498b82d5af87914279340",
+  "frozen_and_historical_artifacts_changed": false
+}
