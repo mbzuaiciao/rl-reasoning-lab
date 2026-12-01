@@ -1,0 +1,15 @@
+{
+  "checked_epoch": 1796134055.4806452,
+  "sha256": {
+    "experiments/outcome_probe/prompts.json": "cd57122a6685e9b4b72d96268cc835d28d7e1cf31a8617921aae685768db67a8",
+    "experiments/outcome_probe/development.json": "c14447759c7faeaf7429ad7e044fe0aed9e8b36d270f58dd549682f696489aec",
+    "experiments/outcome_probe/freeze.json": "4e1e92f2cb8b1b0994cf9c0e588b8265e1d075f5ff9e8fb925a281d38f02ccd7",
+    "experiments/outcome_probe/cpu_validation/development_r.tsv": "8d8eac77c5f2ddd037d6e7078b80bf7cf89e7f4376e38148432afd13abd5ba47",
+    "experiments/statistical_verifier/contract.json": "0b98e96079d9996224977fe8d66d2ecae38de481cb252dfbda915d3d648c5a89",
+    "experiments/statistical_verifier/verifier.py": "3e17154a7789562ae1855432cd3e7c137f3139b1300476d1677e24e250cd9781",
+    "experiments/statistical_verifier/qualification/comparison.json": "30b499d754594596a0aeb6a19d0cdfe84ac839e89ec2a318b6956727925823e8",
+    "experiments/qwen3_baseline_readiness/kaggle_metadata.json": "b56bcf3fedb3e6ca6cdf7da6a789e4add3b411706e2188171f0a73635aae61e8",
+    "experiments/qwen3_baseline_readiness/upstream_metadata.json": "f1e7eb218d0ab4d240f4556137b3f2dbe3d92274083937a4a972a880dac807d2"
+  },
+  "state": "UNCHANGED"
+}

@@ -1,0 +1,15 @@
+{
+  "allocated_card_count_requested": 2,
+  "actual_allocation_observed": false,
+  "submission_to_cancel_request_seconds": 965.0460488796234,
+  "submission_to_first_confirmed_terminal_release_seconds": 996.6519639492035,
+  "conservative_two_card_submission_to_release_device_seconds": 1993.303927898407,
+  "conservative_two_card_submission_to_release_device_gpu_hours": 0.5536955355273353,
+  "target_device_gpu_hours": 2,
+  "target_overrun_observed": false,
+  "provider_quota_delta_seconds_observed": 0.0,
+  "provider_delta_two_card_conversion_seconds": 0.0,
+  "physical_allocation_release_timestamps_exposed": false,
+  "interpretation": "Conservative two-card submission-to-terminal bound includes queue; not actual GPU busy time. No provider quota increment or allocation was observed; independent follow-up confirms unchanged settled usage.",
+  "final_settled_followup_audit": "PASS: terminal acknowledged, zero reservation, stable quota usage and paid scaling disabled"
+}

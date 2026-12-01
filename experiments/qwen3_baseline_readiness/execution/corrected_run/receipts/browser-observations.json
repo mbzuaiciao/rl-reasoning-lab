@@ -1,0 +1,9 @@
+{
+  "epoch": 1796133964.848873,
+  "ref": "chingchao/qwen3-baseline-screen-corrected-one-shot",
+  "session_id": 376718870,
+  "view": "Private; Logs Queued; Accelerator GPU T4 x2; output 0 B",
+  "edit_link": "https://www.kaggle.com/code/chingchao/qwen3-baseline-screen-corrected-one-shot/edit/run/376718870",
+  "editor_opened": false,
+  "environment_label": "Latest Container Image; requested metadata pins exact Docker digest; actual runtime verification pending"
+}

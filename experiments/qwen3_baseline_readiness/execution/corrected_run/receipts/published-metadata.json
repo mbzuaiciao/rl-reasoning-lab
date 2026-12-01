@@ -1,0 +1,19 @@
+{
+  "checked_epoch": 1796134031.070689,
+  "version": 1,
+  "kernel_id": 148845380,
+  "machine_shape": "NvidiaTeslaT4",
+  "private": true,
+  "internet": false,
+  "docker_image": "gcr.io/kaggle-private-byod/python@sha256:fc720c15545eb096a510e1f085b17fc118387a007599424d953a4f327b71cacf",
+  "kernel_sources": [
+    "chingchao/outcome-probe-cpu-environment-staging",
+    "chingchao/qwen3-baseline-cpu-verification"
+  ],
+  "model_sources": [
+    "wowfattie/qwen3-4b-instruct-2507/Transformers/default/1"
+  ],
+  "published_source_sha256": "d63b0d5da8ef051d079d0792af998cc99f21d60ab0f13fa81c8a7ae5f9aeb202",
+  "published_equals_submitted_source": true,
+  "native_timeout_basis": "Actual save request captured before submission and same explicit timeout=3000 argument used; provider metadata does not expose timeout"
+}
