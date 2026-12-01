@@ -1,0 +1,25 @@
+{
+  "ref": "chingchao/qwen3-baseline-screen-corrected-one-shot",
+  "submitted_epoch": 1796133939.922395,
+  "allocated_device_count": 2,
+  "native_timeout_seconds": 3000,
+  "cancel_after_submission_seconds": 3300,
+  "submission_count": 1,
+  "status": "IDENTITY_VERIFIED_MONITOR_ACTIVE",
+  "accepted_epoch": 1796133941.703234,
+  "response": {
+    "ref": "/code/chingchao/qwen3-baseline-screen-corrected-one-shot",
+    "url": "https://www.kaggle.com/code/chingchao/qwen3-baseline-screen-corrected-one-shot",
+    "versionNumber": 1,
+    "error": null,
+    "invalidTags": [],
+    "invalidDatasetSources": [],
+    "invalidCompetitionSources": [],
+    "invalidKernelSources": [],
+    "invalidModelSources": [],
+    "kernelId": 148845380
+  },
+  "kernel_session_id": 376718870,
+  "identity_source": "Authenticated new notebook view Edit link /edit/run/376718870; Logs shows Queued, Accelerator GPU T4 x2",
+  "identity_verified_epoch": 1796133964.845993
+}

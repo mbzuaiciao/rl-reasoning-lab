@@ -1,0 +1,29 @@
+{
+  "classification": "OPERATIONAL_INCONCLUSIVE",
+  "reason": "Early safety cancellation while latest provider state was QUEUED: declining included Codex allowance headroom threatened safe completion of remaining monitoring/release/reporting window",
+  "planned_responses": 64,
+  "planned_groups": 16,
+  "observed_responses": 0,
+  "observed_groups": 0,
+  "unobserved_planned_slots": 64,
+  "unobserved_planned_groups": 16,
+  "raw_worker_results_available": false,
+  "observed_D_E_F": null,
+  "observed_truncations": null,
+  "observed_mixed_groups": null,
+  "per_gate": {
+    "complete_workload": "NOT_MET",
+    "F": "NOT_ESTABLISHED",
+    "truncations": "NOT_ESTABLISHED",
+    "D": "NOT_ESTABLISHED",
+    "E": "NOT_ESTABLISHED",
+    "mixed_groups": "NOT_ESTABLISHED"
+  },
+  "valid_scientific_gate_impossibility_observed": false,
+  "sampling_configuration": "Submitted source/pinned-library merge qualified; no runtime execution or realized sampling settings attested because no worker outputs exist",
+  "training": "No training or optimizer path in submitted inference-only runner; no training authorized or observed",
+  "inference": "No inference or GPU allocation observed; absence of persisted outputs is not an independent worker-lifetime execution audit",
+  "authorization_consumed": true,
+  "automatic_retry": false,
+  "historical_samples_pooled": false
+}

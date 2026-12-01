@@ -1,0 +1,8 @@
+{
+  "epoch": 1796134936.574359,
+  "status": "CANCEL_ACKNOWLEDGED",
+  "failure_message": "",
+  "quota_used_seconds": 13318.563,
+  "quota_reserved_seconds": 0.0,
+  "paid_scaling_enabled": false
+}

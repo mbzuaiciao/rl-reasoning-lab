@@ -1,0 +1,22 @@
+{
+  "source_and_science_hashes": "PASS",
+  "payload_sha256": "21f779c7541d8efa345119e7e8ca900ea88bf7df78381ff455a81ec06b5a416d",
+  "runner_sha256": "fea1d359f709b089258ee1602b9b1dad6a1163c86dc508e8b7fd351192720f5e",
+  "dry_run_request_capture_NO_NETWORK_NO_SUBMISSION": {
+    "native_timeout_seconds": 3000,
+    "machine_shape": "NvidiaTeslaT4",
+    "is_private": true,
+    "internet": false,
+    "model_sources": [
+      "wowfattie/qwen3-4b-instruct-2507/transformers/default/1"
+    ],
+    "kernel_sources": [
+      "chingchao/outcome-probe-cpu-environment-staging",
+      "chingchao/qwen3-baseline-cpu-verification"
+    ],
+    "docker_image": "gcr.io/kaggle-private-byod/python@sha256:fc720c15545eb096a510e1f085b17fc118387a007599424d953a4f327b71cacf"
+  },
+  "unchanged_monitor_sha256": "e8df56dc05972a541d69a579cff4407c61b60cde584f5748168483c3cc4cafce",
+  "only_admission_literals_and_clocks_may_change_before_single_push": true,
+  "focused_cpu_tests_passed": 178
+}
