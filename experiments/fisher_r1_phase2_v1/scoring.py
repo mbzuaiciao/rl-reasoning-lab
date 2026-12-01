@@ -22,6 +22,15 @@ ALLOWED_CALLS = {
 }
 
 
+def _finite_number(value):
+    if type(value) not in (int, float):
+        return False
+    try:
+        return math.isfinite(value)
+    except OverflowError:
+        return False
+
+
 def parse_report(text, design):
     wrappers = re.findall(r"<answer>(.*?)</answer>", text, flags=re.S)
     result = {
@@ -49,7 +58,7 @@ def parse_report(text, design):
     if not isinstance(fields, dict):
         return result
     result["fields"] = fields
-    numeric = all(type(fields.get(k)) in (int, float) and math.isfinite(fields[k]) for k in NUMERIC)
+    numeric = all(_finite_number(fields.get(k)) for k in NUMERIC)
     numeric = numeric and fields["se"] > 0 and fields["df"] > 0 and 0 <= fields["p_value"] <= 1
     result["numeric_fields_valid"] = bool(numeric)
     procedure, contrast = ENUMS[design]
@@ -69,7 +78,7 @@ def parse_report(text, design):
 
 
 def numbers_match(fields, key):
-    if not all(type(fields.get(k)) in (int, float) and math.isfinite(fields[k]) for k in NUMERIC):
+    if not all(_finite_number(fields.get(k)) for k in NUMERIC):
         return False
     if fields["se"] <= 0 or fields["df"] <= 0 or not 0 <= fields["p_value"] <= 1:
         return False
@@ -155,8 +164,7 @@ def evaluate(
         N = None
     valid_p = (
         isinstance(fields, dict)
-        and type(fields.get("p_value")) in (int, float)
-        and math.isfinite(fields["p_value"])
+        and _finite_number(fields.get("p_value"))
         and 0 <= fields["p_value"] <= 1
     )
     if parsed["decision"] is None or not valid_p:
