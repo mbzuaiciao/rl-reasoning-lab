@@ -60,9 +60,10 @@ def good_admission(devices=1):
         "quota_checked_epoch": 1000,
         "allocated_device_count": devices,
         "allocation_start_epoch": 900,
-        "external_hard_stop_verified": True,
-        "external_controller_record": "CPU MOCK ONLY",
-        "release_latency_bound_seconds": 60,
+        "active_monitoring": True,
+        "paid_scaling_disabled": True,
+        "monitoring_record": "CPU MOCK ONLY",
+        "cancel_after_submission_seconds": 3300,
         "checkpoint_hash_manifest": "fixture-only.json",
         "environment_verified": True,
         "checkpoint_verified": True,
@@ -97,7 +98,8 @@ def test_operational_amendment_preserves_original_freeze_and_scientific_configur
     freeze = p.HERE / "freeze.json"
     assert hashlib.sha256(freeze.read_bytes()).hexdigest() == p.OPERATIONS["base_freeze_sha256"]
     assert set(p.OPERATIONS["amended_source_sha256"]) == {"probe.py"}
-    assert not p.OPERATIONS["execution_authorized"]
+    assert p.OPERATIONS["execution_authorized"]
+    assert p.OPERATIONS["native_timeout_seconds"] == 3000
 
 
 def test_two_device_forecast_boundary_still_reserves_shutdown_and_contingency():
@@ -107,8 +109,8 @@ def test_two_device_forecast_boundary_still_reserves_shutdown_and_contingency():
     a["remaining_forecast_seconds"]["train"] += 0.001
     assert any("forecast" in x for x in p.admission_errors(a, 1000))
     a["remaining_forecast_seconds"]["train"] = 120
-    a["external_hard_stop_verified"] = False
-    assert "external_hard_stop_verified" in p.admission_errors(a, 1000)
+    a["active_monitoring"] = False
+    assert "active_monitoring" in p.admission_errors(a, 1000)
 
 
 def test_staging_submissions_are_private_cpu_only_and_separate_from_probe():
@@ -158,7 +160,9 @@ def test_cpu_staging_receipts_close_only_cpu_gates_and_preserve_provenance():
     "key,value",
     [
         ("investigator_approved", False),
-        ("external_hard_stop_verified", False),
+        ("active_monitoring", False),
+        ("paid_scaling_disabled", False),
+        ("monitoring_record", None),
         ("free_only", False),
         ("current_free_device_gpu_hours", 1.99),
         ("allocated_device_count", True),
@@ -166,8 +170,8 @@ def test_cpu_staging_receipts_close_only_cpu_gates_and_preserve_provenance():
         ("quota_checked_epoch", 600),
         ("quota_checked_epoch", 1001),
         ("allocation_start_epoch", 1001),
-        ("release_latency_bound_seconds", 61),
-        ("release_latency_bound_seconds", None),
+        ("cancel_after_submission_seconds", 3301),
+        ("cancel_after_submission_seconds", None),
         ("environment_verified", False),
         ("checkpoint_verified", False),
         ("native_prompt_lengths_verified", False),
@@ -336,3 +340,11 @@ def test_exact_batch_step_and_candidate_source_audit():
     assert c["scale_rewards"] == "none" and c["loss_type"] == "dr_grpo" and c["beta"] == 0.01
     assert not c["mask_truncated_completions"] and not c["use_vllm"]
     assert json.loads((p.HERE / "api_audit.json").read_text())["unsupported_argument_names"] == []
+
+
+def test_monitored_policy_does_not_claim_guaranteed_release():
+    a = good_admission(2)
+    a["external_hard_stop_verified"] = False
+    a["release_latency_bound_seconds"] = None
+    assert p.admission_errors(a, 1000) == []
+    assert "not guaranteed" in p.OPERATIONS["resource_policy"]

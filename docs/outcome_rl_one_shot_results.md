@@ -1,0 +1,13 @@
+# Outcome-RL one-shot technical probe
+
+November 30, 2026 (PST). Based on merged PR #51, main `4310c9d`.
+
+## Pre-execution operational amendment
+
+The investigator explicitly authorized exactly one execution in this chat, accepted residual free-quota overrun risk, and replaced guaranteed resource release with an actively monitored operational budget. This decision is recorded before submission in `operational_amendment.json`; historical preparation/staging documents describe the prior authorization boundary. The original freeze, scientific configuration, checkpoint revision, reward R_B=D, prompts, seeds and feasibility criteria remain unchanged. GPU compatibility, memory, throughput and numerical stability are empirical objectives. There is no retry, tuning, resampling, paid fallback or A/B pilot authorization.
+
+The target remains 7,200 device-seconds: at most 60 minutes for **two allocated T4s**, including the idle card, bootstrap and release. Kaggle native timeout is 3,000 seconds (50 minutes); the operator monitors at 30-second intervals and requests cancellation by 3,300 seconds (55 minutes) from submission, or immediately on failure/resource concerns. A submission timestamp conservatively precedes allocation. Cancellation latency and platform accounting are not guaranteed. The cooperative runner reserve remains 120 seconds. Terminal status, quota reservation and provider runtime will be audited separately.
+
+Planning forecast (not a measured upper bound): load/bootstrap 420 s; diagnostics 768 s; training generation/backward/updates 1,068 s; save/reload 120 s. Total 2,376 s (39.6 min); with 25% contingency and 120 s reserve, **3,090 s / 51.5 min / 1.717 device-hours**. Generation assumes 8 aggregate output tokens/s for the 12,288-token cap, below the unrelated historical 16.7 tokens/s; training adds 300 s for two backward/update steps. Setup allows substantially more than the staged CPU restore/import/hash illustration of 128 s. GPU performance remains unknown; slow work will be stopped, not accommodated by changing settings. A 50-minute native timeout may truncate the contingency tail deliberately to prioritize release.
+
+The execution wrapper only restores the hash-verified existing environment, embeds the frozen small source files, samples both cards with standard `nvidia-smi`, and invokes the existing entry point once. It does not install packages, download weights or implement a trainer, sampler or optimizer. Network access is disabled in the requested notebook. The exact submitted wrapper, metadata, admission, hashes, quota and monitoring receipts will accompany results.
