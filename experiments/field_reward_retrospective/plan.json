@@ -1,0 +1,14 @@
+{
+  "issue": 84,
+  "recorded_before_new_group_computation": true,
+  "scope": "Only PR #83's 16 retained responses in d01-d04; other 48 slots unobserved",
+  "D": "Existing verifier v1.0.0 binary decision credit",
+  "V": "Arithmetic mean of existing binary test, effect, se, statistic, p field credits",
+  "H": "(D+V)/2; illustrative equal weight; evidence credit independent of decision",
+  "E": "Report unchanged all-or-nothing evidence credit alongside D/V/H",
+  "missing_invalid": "Existing verifier behavior; no repair or alternative official scoring",
+  "advantages": "(reward - group mean) / population SD; zero for constant groups; no epsilon",
+  "diagnosis": "Existing fixed rounding-cell tolerance plus 1e-8; separate lexical precision from value disagreement. Value disagreement does not by itself establish a substantive method error: inspect rounding propagation and mark ambiguity.",
+  "decision_rule": "Consider fresh prospective reward qualification only if both V and H vary in at least two of the three D-saturated groups, and in each at least one distinction reflects substantively better verified evidence rather than solely formatting/precision. Otherwise stop and reassess, including indeterminate when substantive distinction cannot be established.",
+  "constraints": "No tuning, new variants, inference, generation, training, GPU/cloud resources, infrastructure or automatic follow-on. Preserve historical scoring, manifests and NO-GO. Stop for investigator review."
+}
