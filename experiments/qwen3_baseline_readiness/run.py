@@ -22,6 +22,15 @@ def split_completion(ids, eos_ids):
     return ids, True
 
 
+def completion_status(ids, eos_ids, deadline_stopped):
+    tokens, no_eos = split_completion(ids, eos_ids)
+    if not no_eos:
+        return tokens, "native_eos"
+    if len(tokens) == 192:
+        return tokens, "token_cap"
+    return tokens, "deadline_interrupted" if deadline_stopped else "unexpected_interruption"
+
+
 def impossible(rows, groups):
     n = len(rows)
     remaining = 64 - n
@@ -97,7 +106,7 @@ def execute(args):
     if approval.get("cancel_after_submission_seconds") != 3300:
         raise RuntimeError("Expected independent cancellation by submission+3300 seconds")
     started = approval["submission_epoch"]  # Conservative clock includes boot/queue/setup.
-    deadline = started + 3600 - 120
+    deadline = min(started + 3600 - 120, started + 3000 - 120)
     if not 0 <= time.time() - started < 3000:
         raise RuntimeError("Invalid/expired execution window")
     if os.environ.get("CUDA_VISIBLE_DEVICES") != "0" or int(os.environ.get("WORLD_SIZE", "1")) != 1:
@@ -151,8 +160,11 @@ def execute(args):
             raise RuntimeError("Allocator memory guard exceeded")
 
     class Deadline(StoppingCriteria):
+        triggered = False
+
         def __call__(self, input_ids, scores, **kwargs):
-            return time.time() >= deadline
+            self.triggered = self.triggered or time.time() >= deadline
+            return self.triggered
 
     args.output.mkdir()  # New path required; never overwrite historical records.
     rows, groups = [], []
@@ -177,6 +189,9 @@ def execute(args):
             status=status,
             observed_responses=len(rows),
             observed_groups=len(groups),
+            completed_responses=sum(row["completed"] for row in rows),
+            completed_groups=sum(group["completed"] for group in groups),
+            interrupted_responses=sum(not row["completed"] for row in rows),
             last_record_epoch=time.time(),
         )
         temporary = args.output / "results.tmp"
@@ -238,20 +253,33 @@ def execute(args):
                 "cuda"
             )
             t = time.monotonic()
+            receipt["inflight"] = {
+                "id": item["id"],
+                "slots": [1, 2, 3, 4],
+                "started_epoch": time.time(),
+            }
+            persist("RUNNING")
+            stopping = Deadline()
             with torch.inference_mode():
                 result = model.generate(
                     **encoded,
                     generation_config=gen,
-                    stopping_criteria=StoppingCriteriaList([Deadline()]),
+                    stopping_criteria=StoppingCriteriaList([stopping]),
                 )
             tokens = result[:, encoded["input_ids"].shape[1] :].tolist()
             if len(tokens) != 4:
                 raise RuntimeError("Expected exactly four returned rows; no refill")
             rewards = []
             for slot, token_ids in enumerate(tokens, 1):
-                ids, truncated = split_completion(token_ids, gen.eos_token_id)
+                ids, stop_reason = completion_status(
+                    token_ids, gen.eos_token_id, stopping.triggered
+                )
+                truncated = stop_reason == "token_cap"
+                completed = stop_reason in ("native_eos", "token_cap")
                 actual = tokenizer.decode(ids, skip_special_tokens=True)
-                score = evaluate(actual, Reference(**item["reference"]), truncated=truncated)
+                score = evaluate(
+                    actual, Reference(**item["reference"]), truncated=(truncated or not completed)
+                )
                 rows.append(
                     {
                         "id": item["id"],
@@ -260,6 +288,8 @@ def execute(args):
                         "text": actual,
                         "raw_text": tokenizer.decode(ids, skip_special_tokens=False),
                         "truncated": truncated,
+                        "stop_reason": stop_reason,
+                        "completed": completed,
                         "score": score,
                     }
                 )
@@ -270,8 +300,13 @@ def execute(args):
                     "rewards": rewards,
                     "generation_seconds": time.monotonic() - t,
                     "generated_tokens": sum(len(row["token_ids"]) for row in rows[-4:]),
+                    "completed": all(row["completed"] for row in rows[-4:]),
                 }
             )
+            receipt["inflight"] = None
+            persist("RUNNING")
+            if not groups[-1]["completed"]:
+                raise RuntimeError("Generation interrupted; no completed group or further sampling")
             receipt["impossible_gates"] = impossible(rows, groups)
             persist("RUNNING")
             guard()

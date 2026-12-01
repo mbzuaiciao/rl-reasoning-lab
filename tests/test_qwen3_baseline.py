@@ -7,7 +7,22 @@ from types import SimpleNamespace
 import pytest
 
 from experiments.qwen3_baseline_readiness import run
-from experiments.qwen3_baseline_readiness.run import execute, impossible, split_completion
+from experiments.qwen3_baseline_readiness.run import (
+    completion_status,
+    execute,
+    impossible,
+    split_completion,
+)
+
+
+def test_deadline_interruptions_are_not_token_caps_or_completed_eos():
+    assert completion_status([42] * 191, [151645, 151643], True)[1] == "deadline_interrupted"
+    assert completion_status([42] * 192, [151645, 151643], True)[1] == "token_cap"
+    assert completion_status([42, 151645, 151643], [151645, 151643], True) == (
+        [42, 151645],
+        "native_eos",
+    )
+    assert completion_status([42], [151645, 151643], False)[1] == "unexpected_interruption"
 
 
 def rows(n, d=0, e=0, f=0, truncated=0):
