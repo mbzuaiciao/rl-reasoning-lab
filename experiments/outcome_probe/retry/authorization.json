@@ -1,0 +1,20 @@
+{
+  "authorization": "Investigator explicitly approved exactly one retry after confirming PR #53 merged, in this chat on 2026-11-30 PST",
+  "recorded_epoch": 1796090927.459122,
+  "merged_pr": 53,
+  "merged_main": "9b470c0",
+  "scope": "Exactly one invocation of original technical workload using approved numerical portability correction; stop regardless of outcome",
+  "prior_attempt_preserved": "execution/receipts/attempt.json; PR #52 session 376450836",
+  "max_submissions": 1,
+  "fresh_device_gpu_seconds_target": 7200,
+  "native_timeout_seconds": 3000,
+  "cancel_after_submission_seconds": 3300,
+  "monitor_interval_seconds": 30,
+  "release_policy": "Previously approved monitored operational budget; cancellation latency is not guaranteed",
+  "scientific_settings_changed": false,
+  "no_paid_compute": true,
+  "no_further_retries_or_pilot": true,
+  "checkpoint_revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "environment_archive_sha256": "d3751604772259d1419065574843f3291d7c4b3bc879621de394789d1eeec8d9",
+  "corrected_probe_sha256": "23b7fbdb86bf416a52808a36f758f4fc3751eecef927bc4aac74b41cfbdffda7"
+}
