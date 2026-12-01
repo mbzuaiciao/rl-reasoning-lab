@@ -1,0 +1,27 @@
+{
+  "allocated_card_count": 2,
+  "settled_provider_quota_delta_seconds": 204.3179999999993,
+  "two_card_converted_device_seconds": 408.6359999999986,
+  "two_card_converted_device_gpu_hours": 0.11350999999999961,
+  "submission_to_first_confirmed_terminal_seconds": 1750.2585980892181,
+  "conservative_two_card_device_seconds": 3500.5171961784363,
+  "conservative_two_card_device_gpu_hours": 0.9723658878273435,
+  "target_device_gpu_hours": 2,
+  "overrun_observed": false,
+  "queue_until_bootstrap_seconds": 1546.0899333953857,
+  "bootstrap_wall_seconds": 196.10997247695923,
+  "restore_seconds": 72.88504576683044,
+  "generated_tokens_including_eos": 1127,
+  "four_group_generation_scoring_seconds": 20.385006679000014,
+  "observed_aggregate_tokens_per_second": 55.285731211508484,
+  "sampled_peak_gib_per_card": [
+    8.0400390625,
+    0.0
+  ],
+  "samples_per_allocated_device": [
+    98,
+    98
+  ],
+  "physical_allocation_release_timestamps_exposed": false,
+  "notes": "Conservative submission-to-terminal accounting includes queue and all allocated cards; not GPU busy time. Settled provider quota delta and two-card conversion retained separately. Sampled memory is not an instantaneous peak certificate. Full workload/training performance unmeasured."
+}

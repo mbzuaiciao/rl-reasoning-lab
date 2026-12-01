@@ -1,0 +1,34 @@
+{
+  "account_shared": true,
+  "snapshots": [
+    {
+      "stage": "initial refresh",
+      "five_hour_remaining_percent": 91,
+      "weekly_remaining_percent": 38
+    },
+    {
+      "stage": "immediately before launch",
+      "five_hour_remaining_percent": 81,
+      "weekly_remaining_percent": 36
+    },
+    {
+      "stage": "about 10 minutes after submission",
+      "five_hour_remaining_percent": 69,
+      "weekly_remaining_percent": 34
+    },
+    {
+      "stage": "24.2 minutes after submission",
+      "five_hour_remaining_percent": 50,
+      "weekly_remaining_percent": 31
+    },
+    {
+      "stage": "after terminal release",
+      "five_hour_remaining_percent": 40,
+      "weekly_remaining_percent": 30
+    }
+  ],
+  "ordinary_usage_allowed_at_snapshots": true,
+  "agent_provider_polling_minimized_after_investigator_request": true,
+  "independent_monitor_frequency_unchanged_seconds": 30,
+  "credit_purchase_reset_or_paid_fallback_requested": false
+}

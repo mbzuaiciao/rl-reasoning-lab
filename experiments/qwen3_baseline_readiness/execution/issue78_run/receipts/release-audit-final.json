@@ -1,0 +1,8 @@
+{
+  "checked_epoch": 1796155851.916265,
+  "status": "COMPLETE",
+  "failure_message": "",
+  "gpu_used_seconds": 13522.881,
+  "gpu_reserved_seconds": 0.0,
+  "paid_scaling_enabled": false
+}

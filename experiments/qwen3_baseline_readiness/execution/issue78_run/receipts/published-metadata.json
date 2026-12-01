@@ -1,0 +1,19 @@
+{
+  "checked_epoch": 1796154027.260195,
+  "version": 2,
+  "kernel_id": 148845380,
+  "machine_shape": "NvidiaTeslaT4",
+  "private": true,
+  "internet": false,
+  "docker_image": "gcr.io/kaggle-private-byod/python@sha256:fc720c15545eb096a510e1f085b17fc118387a007599424d953a4f327b71cacf",
+  "kernel_sources": [
+    "chingchao/outcome-probe-cpu-environment-staging",
+    "chingchao/qwen3-baseline-cpu-verification"
+  ],
+  "model_sources": [
+    "wowfattie/qwen3-4b-instruct-2507/Transformers/default/1"
+  ],
+  "published_source_sha256": "e4f19b68cb9f44b2cfcb6825c52ac564d2482272cb86363713d95ad026bcbe77",
+  "published_equals_submitted_source": true,
+  "native_timeout_basis": "Reused previously verified SDK request construction; actual new save call explicitly timeout=3000 and acc=NvidiaTeslaT4. No redundant dry-run capture; provider metadata does not expose timeout."
+}

@@ -1,0 +1,15 @@
+{
+  "issue": 78,
+  "url": "https://github.com/mbzuaiciao/rl-reasoning-lab/issues/78",
+  "date_local": "2026-12-01 America/Los_Angeles",
+  "max_submissions": 1,
+  "free_only": true,
+  "no_training_or_automatic_retry": true,
+  "residual_release_latency_risk_previously_accepted": true,
+  "native_timeout_seconds": 3000,
+  "cooperative_cutoff_seconds": 2880,
+  "watchdog_seconds": 3300,
+  "device_gpu_seconds_target": 7200,
+  "monitor_interval_seconds": 30,
+  "prior_issue70_authorization_consumed": true
+}

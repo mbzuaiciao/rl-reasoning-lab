@@ -1,0 +1,61 @@
+{
+  "scope": "qwen3_frozen_baseline_inference_only",
+  "proposal_only": false,
+  "investigator_approved": true,
+  "authorization_record": "https://github.com/mbzuaiciao/rl-reasoning-lab/issues/78; investigator authorizes one conditional free-only corrected submission after allowance refresh; prior #70/PR #72 authorization consumed",
+  "free_only": true,
+  "paid_scaling_disabled": true,
+  "external_monitor_active": true,
+  "native_timeout_configured": true,
+  "allocated_cards": 2,
+  "allocated_device_count": 2,
+  "native_timeout_seconds": 3000,
+  "cancel_after_submission_seconds": 3300,
+  "monitor_interval_seconds": 30,
+  "submission_epoch": 1796154006.277951,
+  "allocation_start_epoch": 1796154006.277951,
+  "allocation_clock_basis": "Conservative final submission-preparation timestamp, before actual push/allocation; queue/setup included",
+  "monitoring": "Unchanged monitor staged in execution/issue78_run with independent standby process; activate immediately after authenticating new session identity; status/quota every 30s, watchdog by submission+3300s, operator retains ownership to terminal zero-reservation and settled follow-up audit",
+  "fresh_screen_only": true,
+  "max_submissions": 1,
+  "max_model_runner_invocations": 1,
+  "device_gpu_seconds_target": 7200,
+  "residual_overrun_risk": "Investigator accepted monitored target residual queue/release-latency risk in Issue #78; no paid scaling or retries",
+  "model": "Qwen/Qwen3-4B-Instruct-2507",
+  "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+  "seed": 57001,
+  "planned_responses": 64,
+  "planned_groups": 16,
+  "group_size": 4,
+  "sampling": {
+    "do_sample": true,
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "top_k": 0,
+    "max_new_tokens": 192,
+    "min_p": null,
+    "repetition_penalty": 1.0,
+    "use_cache": true,
+    "bos_token_id": 151643,
+    "eos_token_id": [
+      151645,
+      151643
+    ],
+    "pad_token_id": 151643
+  },
+  "gates": {
+    "F_min": 58,
+    "truncations_max": 3,
+    "D_range": [
+      13,
+      57
+    ],
+    "E_range": [
+      7,
+      57
+    ],
+    "mixed_groups_min": 4
+  },
+  "stop": "Stop on mathematical impossibility or operational failure; no refill, repair, fence removal, resampling, tools or prompt/model sweep; never pool historical nonconforming responses",
+  "conclusion": "Valid failure concludes this configuration; passing only merits a separate training-feasibility proposal"
+}

@@ -1,0 +1,9 @@
+{
+  "issue": 78,
+  "qualified_runner_sha256": "fea1d359f709b089258ee1602b9b1dad6a1163c86dc508e8b7fd351192720f5e",
+  "payload_sha256": "21f779c7541d8efa345119e7e8ca900ea88bf7df78381ff455a81ec06b5a416d",
+  "source_and_scientific_identity": "PASS",
+  "monitor_unchanged": true,
+  "qualification_reused": "Merged PRs #62/#65/#69; no redundant library qualification or preparation",
+  "prior_attempt_preserved": "Issue #70 notebook version 1, session 376718870, cancelled/released; this attempt must receive a new version/session"
+}

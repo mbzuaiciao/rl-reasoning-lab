@@ -1,0 +1,10 @@
+{
+  "checked_epoch": 1796154026.2465012,
+  "version": 2,
+  "session_id": 376837558,
+  "status": "QUEUED",
+  "accelerator_label": "GPU T4 x2",
+  "private": true,
+  "editor_opened": false,
+  "prior_session_reused": false
+}

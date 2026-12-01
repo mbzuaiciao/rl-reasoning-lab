@@ -1,0 +1,12 @@
+{
+  "allocation_start_epoch": 1796154006.277951,
+  "last_sample_epoch": 1796155747.2918355,
+  "peak_gib_per_allocated_device": [
+    8.0400390625,
+    0.0
+  ],
+  "samples_per_allocated_device": [
+    98,
+    98
+  ]
+}
