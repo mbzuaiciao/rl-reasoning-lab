@@ -1,0 +1,49 @@
+{
+  "study": "Fisher-R1 Phase II",
+  "version": "1.0.0",
+  "authorization": "https://github.com/mbzuaiciao/rl-reasoning-lab/issues/76",
+  "authorization_date": "2026-12-01",
+  "base_commit": "dc285e6993f53b81336c3701dc084cd09dc764bb",
+  "scope": "CPU bank/reference/scorer qualification and content freeze only",
+  "runtime_authorized": false,
+  "independent_human_expert_approval": false,
+  "review_authority": "Investigator (conversation user), supported by AI technical checks and separate R/Python numerical implementations; replaces independent human expert requirement prospectively",
+  "reviewer_limitations": "Investigator has a research interest and prior Phase I/qualification exposure; credentials not asserted. Codex is AI-assisted technical review, not an independent human. Separate numerical implementations are not independent developers or independent scientific judgment.",
+  "generation": {
+    "master_seed": 76122026,
+    "rng": "NumPy 2.2.6 PCG64 with SeedSequence(master_seed).spawn(128)",
+    "opaque_id_seed": 76122027,
+    "execution_order_seed": 76122028,
+    "model_first_seed": 76122029,
+    "review_shuffle_seed": "Private pre-output random seed; hash commitment published before generation, seed/mapping retained outside Git",
+    "sampling_seed_root": 76122031,
+    "serialization": "UTF-8, comma-separated, LF, .17g finite binary64 floats; integers decimal; header and deterministic row order",
+    "draw_rule": "One bank only. No seed search, p-value selection, replacement, redraw or automatic redesign. Refuse an existing bank directory, including incomplete/failed attempts.",
+    "strata": [
+      {"name":"independent_null","design":"independent","n":32,"effect":0.0},
+      {"name":"independent_positive","design":"independent","n":16,"effect":0.8},
+      {"name":"independent_negative","design":"independent","n":16,"effect":-0.8},
+      {"name":"paired_null","design":"paired","n":32,"effect":0.0},
+      {"name":"paired_positive","design":"paired","n":16,"effect":0.55},
+      {"name":"paired_negative","design":"paired","n":16,"effect":-0.55}
+    ],
+    "independent": "Draw arm0=Normal(0,1,40), then arm1=Normal(effect,1,40); rows arm0 then arm1, unit=1..80; CSV unit,arm,value",
+    "paired": "Draw before=Normal(0,1,40), then difference=Normal(effect,1,40), independently; after=before+difference; unit=1..40; CSV unit,before,after"
+  },
+  "reference_agreement": {"absolute":1e-8,"relative":1e-6,"same_alpha_side":true,"alpha":0.05},
+  "report_agreement": {"absolute":1e-6,"relative":0.001,"df_exact":true,"requested_significant_digits":6},
+  "balance": {"per_design_n":64,"minimum_fraction":0.4,"maximum_fraction":0.6,"no_redraw":true},
+  "report": {
+    "fields":["procedure","contrast","estimate","se","statistic","df","p_value"],
+    "decision_line":"DECISION: reject or DECISION: fail_to_reject; exactly one literal declaration on its own line inside the sole answer wrapper",
+    "independent":{"procedure":"pooled_t","contrast":"arm1-arm0"},
+    "paired":{"procedure":"paired_t","contrast":"after-before"},
+    "underflow":"p=0 only if both independent references underflow to zero, agree on a finite log-p, and record underflow_verified=true. Otherwise zero is not rounding of a positive p.",
+    "extras":"Extra terminal claims are separate X review; no extras is X=true labeled none. Intermediate turns do not supply missing terminal fields. Entire terminal assistant turn, including terminal reasoning, is audited."
+  },
+  "endpoints": {"primary":"R=T AND C AND E AND N_numeric","full_report":"R_full=R AND K AND F AND X","decision":"D=canonical decision agreement regardless of unrelated report/provenance failures","secondary":["T","C","E","N_numeric","K","F","X","R_full","Strict"]},
+  "analysis": {"N":128,"planning_deficit":-0.2,"method":"PR75 fixed-weight stratified paired-difference Welch-Satterthwaite interval; zero variance gives [-1,1], non-estimable","primary_confidence":0.95,"joint_component_confidence":0.975,"joint":"D lower>0 AND R upper<0; Bonferroni nominal simultaneous control, not exact finite-sample guarantee","unknowns":"Full-denominator logical completion bounds; withhold confidence/sign claims whenever any contributing outcome is unknown. No complete-case inference or imputation.","bootstrap":"Not used; the final approved method replaces the earlier profile/bootstrap proposal."},
+  "review": {"technical":"AI-assisted technical checks/routing, explicit provenance limitations","human":"investigator","audit_size":64,"audit_denominator":256,"audit_rule":"First 64 opaque response IDs in the fixed pre-output shuffle, plus all flagged cases and family rulings; overlap deduplicated. This is a nominal 25% preselected audit of all responses, not a claim of 25% of a later unknown clear-case subset.","blinding":"Hide model identity, aggregate results, timing/token counts; retain guessed identities/exposure; lock individual reasons and reconciliation before unblinding. Style can reveal identity.","audit_failure":"Review entire affected rule family symmetrically across checkpoints; retain disagreements/unknowns; investigator may request further expertise but no independent expert signoff is claimed.","actual_response_review_authorized_now":false},
+  "models": {"fisher":"May2222/Fisher-R1-7B@9da72c15ac1420737e6d1283d99a3b76138f7dc5","qwen":"Qwen/Qwen2.5-Coder-7B-Instruct@c03e6d358207e414f1eca0bb1891e29f1db0e242","historical_backbone_initialization":"not disclosed; comparison does not isolate RL"},
+  "inference_candidate": {"precision":"FP16 both models on one chosen provider/backend sequentially, no quantization","temperature":0.3,"top_p":0.9,"context":24576,"turns":10,"new_tokens_per_turn":2048,"generated_tokens_per_trajectory":8192,"R_call_seconds":30,"trajectory_seconds":720,"attempts_per_checkpoint_task":1,"provider_gate":"Not inspected/authorized here. Kaggle T4x2 or Cloud L4 requires separate runtime approval, fresh quota/credit/pricing/isolation/cancellation verification under PR71 resource ceilings. No automatic fallback provider."}
+}

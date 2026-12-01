@@ -1,0 +1,15 @@
+{
+  "tests_passed": 58,
+  "original_tests": 26,
+  "new_regression_cases": 32,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "test_files": [
+    "tests/test_fisher_r1_phase2_v1.py",
+    "tests/test_fisher_r1_phase2_v1_overflow.py"
+  ],
+  "python": "3.13.12",
+  "pytest": "8.4.2",
+  "junit_sha256": "ae3fc4bfa1e83f4a165e9ccec834ee2fce456f5289b2d350888e50fee274ac79"
+}

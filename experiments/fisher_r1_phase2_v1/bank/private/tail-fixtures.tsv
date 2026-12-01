@@ -1,0 +1,7 @@
+name	t	df
+zero	0	39
+near_below	2.3646478978352992	7
+near_above	2.3646006053502688	7
+small	50	39
+underflow	1e+100	39
+negative_small	-50	39
