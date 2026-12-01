@@ -1,0 +1,46 @@
+{
+  "issue": 61,
+  "date_local": "2026-12-01 America/Los_Angeles",
+  "scope": "CPU-only source and configuration-spy qualification; no model execution",
+  "checkpoint_commits": [
+    "3527c110ff859f822437a5c050f39e226d31cf8d",
+    "01f7df07933e1077a7ed699423a4316c7e37e9a1"
+  ],
+  "common_parent": "aef06a6bbbc45d715f593f7147728eb8653fa6bc",
+  "candidate_sha256": {
+    "experiments/qwen3_baseline_readiness/run.py": "fea1d359f709b089258ee1602b9b1dad6a1163c86dc508e8b7fd351192720f5e",
+    "tests/test_qwen3_sampling.py": "7c6a00d3d9b92f894bc1eefe71195b236325d88454c056d225e7b9d58078b52a"
+  },
+  "local_source_only_archive": {
+    "path": "/private/tmp/issue61-candidate-source.zip",
+    "sha256": "21f779c7541d8efa345119e7e8ca900ea88bf7df78381ff455a81ec06b5a416d",
+    "basis": "Prior verified submitted payload with only run.py replaced byte-for-byte; all other members identical. No bootstrap/admission created or submitted."
+  },
+  "historical_source_verified": true,
+  "historical_results_manifest_verified": true,
+  "scientific_manifest_verified": true,
+  "both_checkpoints_preserved": true,
+  "effective_settings_spy": {
+    "do_sample": true,
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "top_k": 0,
+    "max_new_tokens": 192,
+    "min_p": null,
+    "repetition_penalty": 1.0,
+    "use_cache": true,
+    "bos_token_id": 151643,
+    "eos_token_id": [
+      151645,
+      151643
+    ],
+    "pad_token_id": 151643
+  },
+  "prior_override_negative_control": {
+    "temperature": 0.7,
+    "top_p": 0.8
+  },
+  "library_integration": "NOT_RUN: no local Transformers installation; no downloads or installs authorized",
+  "hosted_candidate_execution": "NOT_RUN_NOT_AUTHORIZED",
+  "readiness": "BLOCKED pending investigator review, pinned-library integration qualification and current shared-resource admission; prior authorization consumed"
+}
