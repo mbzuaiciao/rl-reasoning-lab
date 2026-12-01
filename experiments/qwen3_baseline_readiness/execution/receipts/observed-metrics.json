@@ -1,0 +1,99 @@
+{
+  "status": "GATE_FAILED_STOPPED_NO_RESAMPLING",
+  "planned_responses": 64,
+  "observed_responses": 16,
+  "completed_generation_responses": 16,
+  "interrupted_observed_responses": 0,
+  "unobserved_responses": 48,
+  "planned_groups": 16,
+  "returned_groups": 4,
+  "completed_groups": 4,
+  "ordinary_token_cap_truncations": 0,
+  "deadline_interrupted_observed_responses": 0,
+  "other_interrupted_observed_responses": 0,
+  "inflight_unobserved_slots": null,
+  "scores_observed": {
+    "D": 16,
+    "E": 0,
+    "F": 7,
+    "J": 0,
+    "U": 16,
+    "json_valid": 16
+  },
+  "scores_completed": {
+    "D": 16,
+    "E": 0,
+    "F": 7,
+    "J": 0,
+    "U": 16,
+    "json_valid": 16
+  },
+  "mixed_completed_groups": 0,
+  "group_summary": [
+    {
+      "id": "d01",
+      "rewards": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "generation_seconds": 5.535508197000013,
+      "generated_tokens": 272,
+      "completed": true
+    },
+    {
+      "id": "d02",
+      "rewards": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "generation_seconds": 5.0827367620000246,
+      "generated_tokens": 288,
+      "completed": true
+    },
+    {
+      "id": "d03",
+      "rewards": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "generation_seconds": 5.1436284330000035,
+      "generated_tokens": 290,
+      "completed": true
+    },
+    {
+      "id": "d04",
+      "rewards": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "generation_seconds": 4.7919478580000145,
+      "generated_tokens": 268,
+      "completed": true
+    }
+  ],
+  "impossible_gates": [
+    "F cannot reach 58/64"
+  ],
+  "source_results_sha256": "cc0a8cf5b4f2a3833ebaf111dcc7f0268fa0254cb6a28f41d82526b5a2ff8c26",
+  "gates": {
+    "F": "FAIL",
+    "D": "NOT_ESTABLISHED",
+    "E": "NOT_ESTABLISHED",
+    "truncation": "NOT_ESTABLISHED",
+    "mixed": "NOT_ESTABLISHED"
+  },
+  "complete_workload_gate": "NOT_MET",
+  "all_baseline_gates_pass": false,
+  "sampling_protocol_conformant": false,
+  "overall_qualification": "NOT_QUALIFIED_PROTOCOL_DEVIATION",
+  "gate_status_scope": "Descriptive mechanical gate accounting on observed T=0.7, top_p=0.8 outputs; not qualification under frozen T=1, top_p=1",
+  "first_impossible_completed_group": "d04"
+}

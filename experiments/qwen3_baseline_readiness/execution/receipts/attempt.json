@@ -1,0 +1,20 @@
+{
+  "ref": "chingchao/qwen3-baseline-screen-one-shot",
+  "submitted_epoch": 1796111748.985213,
+  "allocated_device_count": 2,
+  "native_timeout_seconds": 3000,
+  "cancel_after_submission_seconds": 3300,
+  "submission_count": 1,
+  "accepted_epoch": 1796111750.751039,
+  "response": {
+    "ref": "/code/chingchao/qwen3-baseline-screen-one-shot",
+    "url": "https://www.kaggle.com/code/chingchao/qwen3-baseline-screen-one-shot",
+    "version_number": 1,
+    "error": "",
+    "kernel_id": 148768320,
+    "invalid_kernel_sources": [],
+    "invalid_model_sources": []
+  },
+  "kernel_session_id": 376576597,
+  "identity_source": "Authenticated notebook Edit link /edit/run/376576597; Logs UI confirms Queued and GPU T4 x2"
+}

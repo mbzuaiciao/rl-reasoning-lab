@@ -1,0 +1,8 @@
+{
+  "initial_queued_stream_exit_code": 1,
+  "initial_error": "500 Server Error: Internal Server Error for url: https://api.kaggle.com/v1/kernels/logs/stream/chingchao/qwen3-baseline-screen-one-shot",
+  "status_quota_monitoring_continued": true,
+  "read_only_stream_reconnected_after_running": true,
+  "running_stream_and_persisted_logs_retrieved": true,
+  "model_resubmissions_or_retries": 0
+}

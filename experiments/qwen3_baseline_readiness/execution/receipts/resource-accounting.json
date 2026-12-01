@@ -1,0 +1,24 @@
+{
+  "settled_provider_quota_delta_seconds": 259.9529999999995,
+  "allocated_card_count": 2,
+  "provider_delta_two_card_device_seconds": 519.905999999999,
+  "provider_delta_two_card_device_gpu_hours": 0.14441833333333307,
+  "submission_to_first_terminal_seconds": 2521.345489025116,
+  "conservative_two_card_device_seconds": 5042.690978050232,
+  "conservative_two_card_device_gpu_hours": 1.4007474939028421,
+  "target_device_gpu_hours": 2,
+  "bootstrap_wall_seconds": 252.28913187980652,
+  "tokens_generated": 1118,
+  "group_generation_and_scoring_seconds": 20.553821250000055,
+  "sampled_peak_gib_per_card": [
+    8.0400390625,
+    0.0
+  ],
+  "samples_per_card": [
+    146,
+    146
+  ],
+  "exact_allocation_release_timestamps_exposed": false,
+  "observed_group_aggregate_tokens_per_second": 54.393778480485565,
+  "runner_start_to_wrapper_end_seconds": 149.7906036376953
+}
