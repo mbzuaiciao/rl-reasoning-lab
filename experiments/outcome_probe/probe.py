@@ -61,7 +61,15 @@ def load_bank():
     for item in items:
         s = Summary(**item["summary"])
         r = reference(s)
-        if asdict(r) != item["reference"]:
+        computed, frozen = asdict(r), item["reference"]
+        # Use the established R qualification tolerance, not bitwise float identity.
+        # Method, degrees of freedom and the unrounded-p decision remain exact.
+        if computed.keys() != frozen.keys() or any(
+            not math.isclose(value, frozen[key], rel_tol=0.0, abs_tol=1e-8)
+            if key in ("effect", "se", "statistic", "p")
+            else value != frozen[key]
+            for key, value in computed.items()
+        ):
             raise ValueError("Reference drift; stop for review")
         # Conservative interpolation envelope of PR #48's per-method fixtures.
         qualified = json.loads((HERE.parent / "statistical_verifier/fixtures.json").read_text())[

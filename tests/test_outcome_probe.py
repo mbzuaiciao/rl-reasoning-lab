@@ -348,3 +348,85 @@ def test_monitored_policy_does_not_claim_guaranteed_release():
     a["release_latency_bound_seconds"] = None
     assert p.admission_errors(a, 1000) == []
     assert "not guaranteed" in p.OPERATIONS["resource_policy"]
+
+
+def test_staged_environment_reference_roundoff_regression(monkeypatch):
+    """Replay all actual CPU diagnosis values; the former exact check fails d05."""
+    from dataclasses import asdict
+
+    report = json.loads((p.HERE / "diagnosis/receipts/reference-comparison.json").read_text())
+    bank = json.loads((p.HERE / "development.json").read_text())["items"]
+    by_id = {row["id"]: row for row in report["tasks"]}
+    recomputed = {
+        p.Summary(**item["summary"]): p.Reference(
+            test=by_id[item["id"]]["categorical"]["recomputed_test"],
+            decision=by_id[item["id"]]["categorical"]["recomputed_decision"],
+            **{key: value["recomputed"] for key, value in by_id[item["id"]]["fields"].items()},
+        )
+        for item in bank
+    }
+    assert report["original_load_bank_error"] == "Reference drift; stop for review"
+    assert [row["id"] for row in report["mismatches_recomputed_frozen"]] == [
+        "d05",
+        "d06",
+        "d07",
+        "d09",
+        "d13",
+        "d15",
+    ]
+    assert any(
+        asdict(recomputed[p.Summary(**item["summary"])]) != item["reference"] for item in bank
+    )
+    monkeypatch.setattr(p, "reference", recomputed.__getitem__)
+    assert p.load_bank() == bank
+
+
+@pytest.mark.parametrize("field", ["effect", "se", "statistic", "p"])
+@pytest.mark.parametrize("outside", [False, True])
+def test_reference_integrity_absolute_tolerance_boundary(monkeypatch, field, outside):
+    import math
+    from dataclasses import replace
+
+    bank = p.load_bank()
+    target = p.Summary(**bank[0]["summary"])
+    original = p.reference
+    baseline = getattr(original(target), field)
+    direction = math.inf if outside else baseline
+    candidate = math.nextafter(baseline + 1e-8, direction)
+    assert (abs(candidate - baseline) > 1e-8) == outside
+    monkeypatch.setattr(
+        p,
+        "reference",
+        lambda s: replace(original(s), **{field: candidate}) if s == target else original(s),
+    )
+    if outside:
+        with pytest.raises(ValueError, match="Reference drift"):
+            p.load_bank()
+    else:
+        assert p.load_bank() == bank
+
+
+@pytest.mark.parametrize(
+    "field,value",
+    [
+        ("df", 22 + 5e-9),
+        ("test", "paired_t"),
+        ("decision", "fail_to_reject"),
+        ("p", float("nan")),
+        ("p", float("inf")),
+    ],
+)
+def test_reference_integrity_still_rejects_exact_field_or_nonfinite_drift(
+    monkeypatch, field, value
+):
+    from dataclasses import replace
+
+    target = p.Summary(**p.load_bank()[0]["summary"])
+    original = p.reference
+    monkeypatch.setattr(
+        p,
+        "reference",
+        lambda s: replace(original(s), **{field: value}) if s == target else original(s),
+    )
+    with pytest.raises(ValueError, match="Reference drift"):
+        p.load_bank()
