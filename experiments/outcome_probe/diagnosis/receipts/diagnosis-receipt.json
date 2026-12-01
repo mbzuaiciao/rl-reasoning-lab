@@ -1,0 +1,12 @@
+{
+  "started_epoch": 1796090202.2011955,
+  "gpu_requested": false,
+  "model_inference": false,
+  "optimizer_updates": 0,
+  "installations": 0,
+  "model_sources": [],
+  "archive_sha256": "d3751604772259d1419065574843f3291d7c4b3bc879621de394789d1eeec8d9",
+  "comparison_returncode": 0,
+  "status": "CPU_COMPARISON_COMPLETE",
+  "ended_epoch": 1796090308.4216502
+}

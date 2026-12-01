@@ -1,0 +1,16 @@
+{
+  "submitted_epoch": 1796090189.196515,
+  "source_sha256": "33c0bc3abbaaa0d33b0a9980d272dfe1a074105fe77a92215af755cd9e96ae7d",
+  "payload_sha256": "63c6c9d530b9c8da0b5e38da67dde547890149d7dda83a04ac27bcd4b274ea80",
+  "gpu_requested": false,
+  "timeout_seconds": 900,
+  "base_main": "ce6de13",
+  "accepted_epoch": 1796090190.607213,
+  "response": {
+    "ref": "/code/chingchao/outcome-probe-reference-diagnosis-cpu",
+    "url": "https://www.kaggle.com/code/chingchao/outcome-probe-reference-diagnosis-cpu",
+    "version_number": 1,
+    "error": "",
+    "kernel_id": 148700683
+  }
+}

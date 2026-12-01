@@ -1,0 +1,12 @@
+{
+  "sha256": {
+    "comparison.log": "69360111bd4fb644af2a8b51bd0a39dd11f74d928fc2676c33d3b034ff76a88d",
+    "diagnosis-receipt.json": "6a5b7e6f0b9adbefdf503b558bd79b7ab88ea869a56f3e4a8fc7e8df877a8978",
+    "published-metadata.json": "a5158f409c152379f752fc43890b45c00c8ddc0a6135923c97e72355cdf46149",
+    "published-source-sha256.json": "b27b2d9d17517b2d4effc37a2b6c8ed2b4a71edaa0b5412b41c3364e433ad0b2",
+    "quota-before.json": "e7c9a3f455323592392ae48032bdb0449943f2d70a522ad9828ccb2085da2673",
+    "reference-comparison.json": "3d98dc27e785f6e52c2b7995c1d24144077a0add8500df14e911686bca7162ee",
+    "submission.json": "56cf320aca3d6da834753b9c7b393aad765d70c8e2b2b89d6288e5f411b91cc0",
+    "terminal-resource-audit.json": "00a6aeeb67504bf9b65a8e897af87951d95dd4e5e070df3718a1fd427530fa5e"
+  }
+}

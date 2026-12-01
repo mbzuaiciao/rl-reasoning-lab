@@ -1,0 +1,1020 @@
+{
+  "status": "WITHIN_EXISTING_TOLERANCE",
+  "original_load_bank_error": "Reference drift; stop for review",
+  "tolerance_absolute": 1e-08,
+  "task_count": 16,
+  "mismatches_recomputed_frozen": [
+    {
+      "id": "d05",
+      "field": "p",
+      "frozen": 0.009790219277894507,
+      "recomputed": 0.009790219277894504,
+      "R": 0.00979021927789452,
+      "absolute_recomputed_frozen": 3.469446951953614e-18,
+      "absolute_recomputed_R": 1.5612511283791264e-17,
+      "absolute_frozen_R": 1.214306433183765e-17
+    },
+    {
+      "id": "d06",
+      "field": "p",
+      "frozen": 0.17715749424242358,
+      "recomputed": 0.17715749424242372,
+      "R": 0.177157494242424,
+      "absolute_recomputed_frozen": 1.3877787807814457e-16,
+      "absolute_recomputed_R": 2.7755575615628914e-16,
+      "absolute_frozen_R": 4.163336342344337e-16
+    },
+    {
+      "id": "d07",
+      "field": "p",
+      "frozen": 0.2939002173247866,
+      "recomputed": 0.29390021732478666,
+      "R": 0.293900217324784,
+      "absolute_recomputed_frozen": 5.551115123125783e-17,
+      "absolute_recomputed_R": 2.6645352591003757e-15,
+      "absolute_frozen_R": 2.609024107869118e-15
+    },
+    {
+      "id": "d09",
+      "field": "p",
+      "frozen": 0.18362766321931165,
+      "recomputed": 0.18362766321931173,
+      "R": 0.183627663219312,
+      "absolute_recomputed_frozen": 8.326672684688674e-17,
+      "absolute_recomputed_R": 2.7755575615628914e-16,
+      "absolute_frozen_R": 3.608224830031759e-16
+    },
+    {
+      "id": "d13",
+      "field": "p",
+      "frozen": 0.2137551635576195,
+      "recomputed": 0.21375516355761945,
+      "R": 0.213755163557619,
+      "absolute_recomputed_frozen": 5.551115123125783e-17,
+      "absolute_recomputed_R": 4.440892098500626e-16,
+      "absolute_frozen_R": 4.996003610813204e-16
+    },
+    {
+      "id": "d15",
+      "field": "p",
+      "frozen": 0.016247715300954837,
+      "recomputed": 0.016247715300954844,
+      "R": 0.0162477153009551,
+      "absolute_recomputed_frozen": 6.938893903907228e-18,
+      "absolute_recomputed_R": 2.5673907444456745e-16,
+      "absolute_frozen_R": 2.636779683484747e-16
+    }
+  ],
+  "tasks": [
+    {
+      "id": "d01",
+      "fields": {
+        "effect": {
+          "frozen": 1.0999999999999996,
+          "recomputed": 1.0999999999999996,
+          "R": 1.1,
+          "absolute_recomputed_frozen": 0.0,
+          "absolute_recomputed_R": 4.440892098500626e-16,
+          "absolute_frozen_R": 4.440892098500626e-16
+        },
+        "se": {
+          "frozen": 0.408248290463863,
+          "recomputed": 0.408248290463863,
+          "R": 0.408248290463863,
+          "absolute_recomputed_frozen": 0.0,
+          "absolute_recomputed_R": 0.0,
+          "absolute_frozen_R": 0.0
+        },
+        "statistic": {
+          "frozen": 2.694438717061495,
+          "recomputed": 2.694438717061495,
+          "R": 2.69443871706149,
+          "absolute_recomputed_frozen": 0.0,
+          "absolute_recomputed_R": 4.884981308350689e-15,
+          "absolute_frozen_R": 4.884981308350689e-15
+        },
+        "p": {
+          "frozen": 0.013242786406485723,
+          "recomputed": 0.013242786406485723,
+          "R": 0.0132427864064857,
+          "absolute_recomputed_frozen": 0.0,
+          "absolute_recomputed_R": 2.2551405187698492e-17,
+          "absolute_frozen_R": 2.2551405187698492e-17
+        },
+        "df": {
+          "frozen": 22,
+          "recomputed": 22,
+          "R": 22.0,
+          "absolute_recomputed_frozen": 0,
+          "absolute_recomputed_R": 0.0,
+          "absolute_frozen_R": 0.0
+        }
+      },
+      "categorical": {
+        "frozen_test": "pooled_t",
+        "recomputed_test": "pooled_t",
+        "R_test_from_design": "pooled_t",
+        "frozen_decision": "reject",
+        "recomputed_decision": "reject",
+        "R_decision": "reject"
+      },
+      "exact_agreement": {
+        "test": true,
+        "decision": true,
+        "df": true
+      }
+    },
+    {
+      "id": "d02",
+      "fields": {
+        "effect": {
+          "frozen": -0.3999999999999986,
+          "recomputed": -0.3999999999999986,
+          "R": -0.399999999999999,
+          "absolute_recomputed_frozen": 0.0,
+          "absolute_recomputed_R": 4.440892098500626e-16,
+          "absolute_frozen_R": 4.440892098500626e-16
+        },
+        "se": {
+          "frozen": 0.28867513459481287,
+          "recomputed": 0.28867513459481287,
+          "R": 0.288675134594813,
+          "absolute_recomputed_frozen": 0.0,
+          "absolute_recomputed_R": 1.1102230246251565e-16,
+          "absolute_frozen_R": 1.1102230246251565e-16
+        },
+        "statistic": {
+          "frozen": -1.385640646055097,
+          "recomputed": -1.385640646055097,
+          "R": -1.3856406460551,
+          "absolute_recomputed_frozen": 0.0,
+          "absolute_recomputed_R": 3.1086244689504383e-15,
+          "absolute_frozen_R": 3.1086244689504383e-15
+        },
+        "p": {
+          "frozen": 0.19330705325122594,
+          "recomputed": 0.19330705325122594,
+          "R": 0.193307053251226,
+          "absolute_recomputed_frozen": 0.0,
+          "absolute_recomputed_R": 5.551115123125783e-17,
+          "absolute_frozen_R": 5.551115123125783e-17
+        },
+        "df": {
+          "frozen": 11,
+          "recomputed": 11,
+          "R": 11.0,
+          "absolute_recomputed_frozen": 0,
+          "absolute_recomputed_R": 0.0,
+          "absolute_frozen_R": 0.0
+        }
+      },
+      "categorical": {
+        "frozen_test": "paired_t",
+        "recomputed_test": "paired_t",
+        "R_test_from_design": "paired_t",
+        "frozen_decision": "fail_to_reject",
+        "recomputed_decision": "fail_to_reject",
+        "R_decision": "fail_to_reject"
+      },
+      "exact_agreement": {
+        "test": true,
+        "decision": true,
+        "df": true
+      }
+    },
+    {
+      "id": "d03",
+      "fields": {
+        "effect": {
+          "frozen": -0.9499999999999993,
+          "recomputed": -0.9499999999999993,
+          "R": -0.949999999999999,
+          "absolute_recomputed_frozen": 0.0,
+          "absolute_recomputed_R": 3.3306690738754696e-16,
+          "absolute_frozen_R": 3.3306690738754696e-16
+        },
+        "se": {
+          "frozen": 0.697614984548545,
+          "recomputed": 0.697614984548545,
+          "R": 0.697614984548545,
+          "absolute_recomputed_frozen": 0.0,
+          "absolute_recomputed_R": 0.0,
+          "absolute_frozen_R": 0.0
+        },
+        "statistic": {
+          "frozen": -1.3617826753173643,
+          "recomputed": -1.3617826753173643,
+          "R": -1.36178267531736,
+          "absolute_recomputed_frozen": 0.0,
+          "absolute_recomputed_R": 4.218847493575595e-15,
+          "absolute_frozen_R": 4.218847493575595e-15
+        },
+        "p": {
+          "frozen": 0.18704972111886128,
+          "recomputed": 0.18704972111886128,
+          "R": 0.187049721118861,
+          "absolute_recomputed_frozen": 0.0,
+          "absolute_recomputed_R": 2.7755575615628914e-16,
+          "absolute_frozen_R": 2.7755575615628914e-16
+        },
+        "df": {
+          "frozen": 22,
+          "recomputed": 22,
+          "R": 22.0,
+          "absolute_recomputed_frozen": 0,
+          "absolute_recomputed_R": 0.0,
+          "absolute_frozen_R": 0.0
+        }
+      },
+      "categorical": {
+        "frozen_test": "pooled_t",
+        "recomputed_test": "pooled_t",
+        "R_test_from_design": "pooled_t",
+        "frozen_decision": "fail_to_reject",
+        "recomputed_decision": "fail_to_reject",
+        "R_decision": "fail_to_reject"
+      },
+      "exact_agreement": {
+        "test": true,
+        "decision": true,
+        "df": true
+      }
+    },
+    {
+      "id": "d04",
+      "fields": {
+        "effect": {
+          "frozen": 0.3999999999999986,
+          "recomputed": 0.3999999999999986,
+          "R": 0.399999999999999,
+          "absolute_recomputed_frozen": 0.0,
+          "absolute_recomputed_R": 4.440892098500626e-16,
+          "absolute_frozen_R": 4.440892098500626e-16
+        },
+        "se": {
+          "frozen": 0.14433756729740643,
+          "recomputed": 0.14433756729740643,
+          "R": 0.144337567297406,
+          "absolute_recomputed_frozen": 0.0,
+          "absolute_recomputed_R": 4.440892098500626e-16,
+          "absolute_frozen_R": 4.440892098500626e-16
+        },
+        "statistic": {
+          "frozen": 2.771281292110194,
+          "recomputed": 2.771281292110194,
+          "R": 2.7712812921102,
+          "absolute_recomputed_frozen": 0.0,
+          "absolute_recomputed_R": 6.217248937900877e-15,
+          "absolute_frozen_R": 6.217248937900877e-15
+        },
+        "p": {
+          "frozen": 0.018185272468042663,
+          "recomputed": 0.018185272468042663,
+          "R": 0.0181852724680426,
+          "absolute_recomputed_frozen": 0.0,
+          "absolute_recomputed_R": 6.245004513516506e-17,
+          "absolute_frozen_R": 6.245004513516506e-17
+        },
+        "df": {
+          "frozen": 11,
+          "recomputed": 11,
+          "R": 11.0,
+          "absolute_recomputed_frozen": 0,
+          "absolute_recomputed_R": 0.0,
+          "absolute_frozen_R": 0.0
+        }
+      },
+      "categorical": {
+        "frozen_test": "paired_t",
+        "recomputed_test": "paired_t",
+        "R_test_from_design": "paired_t",
+        "frozen_decision": "reject",
+        "recomputed_decision": "reject",
+        "R_decision": "reject"
+      },
+      "exact_agreement": {
+        "test": true,
+        "decision": true,
+        "df": true
+      }
+    },
+    {
+      "id": "d05",
+      "fields": {
+        "effect": {
+          "frozen": -0.4499999999999993,
+          "recomputed": -0.4499999999999993,
+          "R": -0.449999999999999,
+          "absolute_recomputed_frozen": 0.0,
+          "absolute_recomputed_R": 2.7755575615628914e-16,
+          "absolute_frozen_R": 2.7755575615628914e-16
+        },
+        "se": {
+          "frozen": 0.14433756729740643,
+          "recomputed": 0.14433756729740643,
+          "R": 0.144337567297406,
+          "absolute_recomputed_frozen": 0.0,
+          "absolute_recomputed_R": 4.440892098500626e-16,
+          "absolute_frozen_R": 4.440892098500626e-16
+        },
+        "statistic": {
+          "frozen": -3.1176914536239746,
+          "recomputed": -3.1176914536239746,
+          "R": -3.11769145362397,
+          "absolute_recomputed_frozen": 0.0,
+          "absolute_recomputed_R": 4.440892098500626e-15,
+          "absolute_frozen_R": 4.440892098500626e-15
+        },
+        "p": {
+          "frozen": 0.009790219277894507,
+          "recomputed": 0.009790219277894504,
+          "R": 0.00979021927789452,
+          "absolute_recomputed_frozen": 3.469446951953614e-18,
+          "absolute_recomputed_R": 1.5612511283791264e-17,
+          "absolute_frozen_R": 1.214306433183765e-17
+        },
+        "df": {
+          "frozen": 11,
+          "recomputed": 11,
+          "R": 11.0,
+          "absolute_recomputed_frozen": 0,
+          "absolute_recomputed_R": 0.0,
+          "absolute_frozen_R": 0.0
+        }
+      },
+      "categorical": {
+        "frozen_test": "paired_t",
+        "recomputed_test": "paired_t",
+        "R_test_from_design": "paired_t",
+        "frozen_decision": "reject",
+        "recomputed_decision": "reject",
+        "R_decision": "reject"
+      },
+      "exact_agreement": {
+        "test": true,
+        "decision": true,
+        "df": true
+      }
+    },
+    {
+      "id": "d06",
+      "fields": {
+        "effect": {
+          "frozen": 0.8999999999999986,
+          "recomputed": 0.8999999999999986,
+          "R": 0.899999999999999,
+          "absolute_recomputed_frozen": 0.0,
+          "absolute_recomputed_R": 4.440892098500626e-16,
+          "absolute_frozen_R": 4.440892098500626e-16
+        },
+        "se": {
+          "frozen": 0.6454972243679028,
+          "recomputed": 0.6454972243679028,
+          "R": 0.645497224367903,
+          "absolute_recomputed_frozen": 0.0,
+          "absolute_recomputed_R": 2.220446049250313e-16,
+          "absolute_frozen_R": 2.220446049250313e-16
+        },
+        "statistic": {
+          "frozen": 1.394274004634668,
+          "recomputed": 1.394274004634668,
+          "R": 1.39427400463467,
+          "absolute_recomputed_frozen": 0.0,
+          "absolute_recomputed_R": 1.9984014443252818e-15,
+          "absolute_frozen_R": 1.9984014443252818e-15
+        },
+        "p": {
+          "frozen": 0.17715749424242358,
+          "recomputed": 0.17715749424242372,
+          "R": 0.177157494242424,
+          "absolute_recomputed_frozen": 1.3877787807814457e-16,
+          "absolute_recomputed_R": 2.7755575615628914e-16,
+          "absolute_frozen_R": 4.163336342344337e-16
+        },
+        "df": {
+          "frozen": 22,
+          "recomputed": 22,
+          "R": 22.0,
+          "absolute_recomputed_frozen": 0,
+          "absolute_recomputed_R": 0.0,
+          "absolute_frozen_R": 0.0
+        }
+      },
+      "categorical": {
+        "frozen_test": "pooled_t",
+        "recomputed_test": "pooled_t",
+        "R_test_from_design": "pooled_t",
+        "frozen_decision": "fail_to_reject",
+        "recomputed_decision": "fail_to_reject",
+        "R_decision": "fail_to_reject"
+      },
+      "exact_agreement": {
+        "test": true,
+        "decision": true,
+        "df": true
+      }
+    },
+    {
+      "id": "d07",
+      "fields": {
+        "effect": {
+          "frozen": 0.3500000000000014,
+          "recomputed": 0.3500000000000014,
+          "R": 0.350000000000001,
+          "absolute_recomputed_frozen": 0.0,
+          "absolute_recomputed_R": 4.440892098500626e-16,
+          "absolute_frozen_R": 4.440892098500626e-16
+        },
+        "se": {
+          "frozen": 0.31754264805429416,
+          "recomputed": 0.31754264805429416,
+          "R": 0.317542648054294,
+          "absolute_recomputed_frozen": 0.0,
+          "absolute_recomputed_R": 1.6653345369377348e-16,
+          "absolute_frozen_R": 1.6653345369377348e-16
+        },
+        "statistic": {
+          "frozen": 1.1022141502711083,
+          "recomputed": 1.1022141502711083,
+          "R": 1.10221415027112,
+          "absolute_recomputed_frozen": 0.0,
+          "absolute_recomputed_R": 1.176836406102666e-14,
+          "absolute_frozen_R": 1.176836406102666e-14
+        },
+        "p": {
+          "frozen": 0.2939002173247866,
+          "recomputed": 0.29390021732478666,
+          "R": 0.293900217324784,
+          "absolute_recomputed_frozen": 5.551115123125783e-17,
+          "absolute_recomputed_R": 2.6645352591003757e-15,
+          "absolute_frozen_R": 2.609024107869118e-15
+        },
+        "df": {
+          "frozen": 11,
+          "recomputed": 11,
+          "R": 11.0,
+          "absolute_recomputed_frozen": 0,
+          "absolute_recomputed_R": 0.0,
+          "absolute_frozen_R": 0.0
+        }
+      },
+      "categorical": {
+        "frozen_test": "paired_t",
+        "recomputed_test": "paired_t",
+        "R_test_from_design": "paired_t",
+        "frozen_decision": "fail_to_reject",
+        "recomputed_decision": "fail_to_reject",
+        "R_decision": "fail_to_reject"
+      },
+      "exact_agreement": {
+        "test": true,
+        "decision": true,
+        "df": true
+      }
+    },
+    {
+      "id": "d08",
+      "fields": {
+        "effect": {
+          "frozen": -1.2000000000000028,
+          "recomputed": -1.2000000000000028,
+          "R": -1.2,
+          "absolute_recomputed_frozen": 0.0,
+          "absolute_recomputed_R": 2.886579864025407e-15,
+          "absolute_frozen_R": 2.886579864025407e-15
+        },
+        "se": {
+          "frozen": 0.42914643965279115,
+          "recomputed": 0.42914643965279115,
+          "R": 0.429146439652791,
+          "absolute_recomputed_frozen": 0.0,
+          "absolute_recomputed_R": 1.6653345369377348e-16,
+          "absolute_frozen_R": 1.6653345369377348e-16
+        },
+        "statistic": {
+          "frozen": -2.796248294570229,
+          "recomputed": -2.796248294570229,
+          "R": -2.79624829457023,
+          "absolute_recomputed_frozen": 0.0,
+          "absolute_recomputed_R": 8.881784197001252e-16,
+          "absolute_frozen_R": 8.881784197001252e-16
+        },
+        "p": {
+          "frozen": 0.010524827682492102,
+          "recomputed": 0.010524827682492102,
+          "R": 0.0105248276824921,
+          "absolute_recomputed_frozen": 0.0,
+          "absolute_recomputed_R": 1.734723475976807e-18,
+          "absolute_frozen_R": 1.734723475976807e-18
+        },
+        "df": {
+          "frozen": 22,
+          "recomputed": 22,
+          "R": 22.0,
+          "absolute_recomputed_frozen": 0,
+          "absolute_recomputed_R": 0.0,
+          "absolute_frozen_R": 0.0
+        }
+      },
+      "categorical": {
+        "frozen_test": "pooled_t",
+        "recomputed_test": "pooled_t",
+        "R_test_from_design": "pooled_t",
+        "frozen_decision": "reject",
+        "recomputed_decision": "reject",
+        "R_decision": "reject"
+      },
+      "exact_agreement": {
+        "test": true,
+        "decision": true,
+        "df": true
+      }
+    },
+    {
+      "id": "d09",
+      "fields": {
+        "effect": {
+          "frozen": 0.6500000000000004,
+          "recomputed": 0.6500000000000004,
+          "R": 0.65,
+          "absolute_recomputed_frozen": 0.0,
+          "absolute_recomputed_R": 3.3306690738754696e-16,
+          "absolute_frozen_R": 3.3306690738754696e-16
+        },
+        "se": {
+          "frozen": 0.473462423711393,
+          "recomputed": 0.473462423711393,
+          "R": 0.473462423711393,
+          "absolute_recomputed_frozen": 0.0,
+          "absolute_recomputed_R": 0.0,
+          "absolute_frozen_R": 0.0
+        },
+        "statistic": {
+          "frozen": 1.3728650204270885,
+          "recomputed": 1.3728650204270885,
+          "R": 1.37286502042709,
+          "absolute_recomputed_frozen": 0.0,
+          "absolute_recomputed_R": 1.5543122344752192e-15,
+          "absolute_frozen_R": 1.5543122344752192e-15
+        },
+        "p": {
+          "frozen": 0.18362766321931165,
+          "recomputed": 0.18362766321931173,
+          "R": 0.183627663219312,
+          "absolute_recomputed_frozen": 8.326672684688674e-17,
+          "absolute_recomputed_R": 2.7755575615628914e-16,
+          "absolute_frozen_R": 3.608224830031759e-16
+        },
+        "df": {
+          "frozen": 22,
+          "recomputed": 22,
+          "R": 22.0,
+          "absolute_recomputed_frozen": 0,
+          "absolute_recomputed_R": 0.0,
+          "absolute_frozen_R": 0.0
+        }
+      },
+      "categorical": {
+        "frozen_test": "pooled_t",
+        "recomputed_test": "pooled_t",
+        "R_test_from_design": "pooled_t",
+        "frozen_decision": "fail_to_reject",
+        "recomputed_decision": "fail_to_reject",
+        "R_decision": "fail_to_reject"
+      },
+      "exact_agreement": {
+        "test": true,
+        "decision": true,
+        "df": true
+      }
+    },
+    {
+      "id": "d10",
+      "fields": {
+        "effect": {
+          "frozen": 0.5,
+          "recomputed": 0.5,
+          "R": 0.5,
+          "absolute_recomputed_frozen": 0.0,
+          "absolute_recomputed_R": 0.0,
+          "absolute_frozen_R": 0.0
+        },
+        "se": {
+          "frozen": 0.17320508075688773,
+          "recomputed": 0.17320508075688773,
+          "R": 0.173205080756888,
+          "absolute_recomputed_frozen": 0.0,
+          "absolute_recomputed_R": 2.7755575615628914e-16,
+          "absolute_frozen_R": 2.7755575615628914e-16
+        },
+        "statistic": {
+          "frozen": 2.8867513459481287,
+          "recomputed": 2.8867513459481287,
+          "R": 2.88675134594813,
+          "absolute_recomputed_frozen": 0.0,
+          "absolute_recomputed_R": 1.3322676295501878e-15,
+          "absolute_frozen_R": 1.3322676295501878e-15
+        },
+        "p": {
+          "frozen": 0.01479155613744071,
+          "recomputed": 0.01479155613744071,
+          "R": 0.0147915561374408,
+          "absolute_recomputed_frozen": 0.0,
+          "absolute_recomputed_R": 8.847089727481716e-17,
+          "absolute_frozen_R": 8.847089727481716e-17
+        },
+        "df": {
+          "frozen": 11,
+          "recomputed": 11,
+          "R": 11.0,
+          "absolute_recomputed_frozen": 0,
+          "absolute_recomputed_R": 0.0,
+          "absolute_frozen_R": 0.0
+        }
+      },
+      "categorical": {
+        "frozen_test": "paired_t",
+        "recomputed_test": "paired_t",
+        "R_test_from_design": "paired_t",
+        "frozen_decision": "reject",
+        "recomputed_decision": "reject",
+        "R_decision": "reject"
+      },
+      "exact_agreement": {
+        "test": true,
+        "decision": true,
+        "df": true
+      }
+    },
+    {
+      "id": "d11",
+      "fields": {
+        "effect": {
+          "frozen": -0.45000000000000284,
+          "recomputed": -0.45000000000000284,
+          "R": -0.450000000000003,
+          "absolute_recomputed_frozen": 0.0,
+          "absolute_recomputed_R": 1.6653345369377348e-16,
+          "absolute_frozen_R": 1.6653345369377348e-16
+        },
+        "se": {
+          "frozen": 0.3319764047840348,
+          "recomputed": 0.3319764047840348,
+          "R": 0.331976404784035,
+          "absolute_recomputed_frozen": 0.0,
+          "absolute_recomputed_R": 2.220446049250313e-16,
+          "absolute_frozen_R": 2.220446049250313e-16
+        },
+        "statistic": {
+          "frozen": -1.3555180233147823,
+          "recomputed": -1.3555180233147823,
+          "R": -1.35551802331478,
+          "absolute_recomputed_frozen": 0.0,
+          "absolute_recomputed_R": 2.220446049250313e-15,
+          "absolute_frozen_R": 2.220446049250313e-15
+        },
+        "p": {
+          "frozen": 0.20243049753343667,
+          "recomputed": 0.20243049753343667,
+          "R": 0.202430497533437,
+          "absolute_recomputed_frozen": 0.0,
+          "absolute_recomputed_R": 3.3306690738754696e-16,
+          "absolute_frozen_R": 3.3306690738754696e-16
+        },
+        "df": {
+          "frozen": 11,
+          "recomputed": 11,
+          "R": 11.0,
+          "absolute_recomputed_frozen": 0,
+          "absolute_recomputed_R": 0.0,
+          "absolute_frozen_R": 0.0
+        }
+      },
+      "categorical": {
+        "frozen_test": "paired_t",
+        "recomputed_test": "paired_t",
+        "R_test_from_design": "paired_t",
+        "frozen_decision": "fail_to_reject",
+        "recomputed_decision": "fail_to_reject",
+        "R_decision": "fail_to_reject"
+      },
+      "exact_agreement": {
+        "test": true,
+        "decision": true,
+        "df": true
+      }
+    },
+    {
+      "id": "d12",
+      "fields": {
+        "effect": {
+          "frozen": 0.7999999999999972,
+          "recomputed": 0.7999999999999972,
+          "R": 0.799999999999997,
+          "absolute_recomputed_frozen": 0.0,
+          "absolute_recomputed_R": 1.1102230246251565e-16,
+          "absolute_frozen_R": 1.1102230246251565e-16
+        },
+        "se": {
+          "frozen": 0.3608439182435161,
+          "recomputed": 0.3608439182435161,
+          "R": 0.360843918243516,
+          "absolute_recomputed_frozen": 0.0,
+          "absolute_recomputed_R": 5.551115123125783e-17,
+          "absolute_frozen_R": 5.551115123125783e-17
+        },
+        "statistic": {
+          "frozen": 2.2170250336881554,
+          "recomputed": 2.2170250336881554,
+          "R": 2.21702503368816,
+          "absolute_recomputed_frozen": 0.0,
+          "absolute_recomputed_R": 4.440892098500626e-15,
+          "absolute_frozen_R": 4.440892098500626e-15
+        },
+        "p": {
+          "frozen": 0.03726389834470893,
+          "recomputed": 0.03726389834470893,
+          "R": 0.0372638983447089,
+          "absolute_recomputed_frozen": 0.0,
+          "absolute_recomputed_R": 3.469446951953614e-17,
+          "absolute_frozen_R": 3.469446951953614e-17
+        },
+        "df": {
+          "frozen": 22,
+          "recomputed": 22,
+          "R": 22.0,
+          "absolute_recomputed_frozen": 0,
+          "absolute_recomputed_R": 0.0,
+          "absolute_frozen_R": 0.0
+        }
+      },
+      "categorical": {
+        "frozen_test": "pooled_t",
+        "recomputed_test": "pooled_t",
+        "R_test_from_design": "pooled_t",
+        "frozen_decision": "reject",
+        "recomputed_decision": "reject",
+        "R_decision": "reject"
+      },
+      "exact_agreement": {
+        "test": true,
+        "decision": true,
+        "df": true
+      }
+    },
+    {
+      "id": "d13",
+      "fields": {
+        "effect": {
+          "frozen": 0.3999999999999986,
+          "recomputed": 0.3999999999999986,
+          "R": 0.399999999999999,
+          "absolute_recomputed_frozen": 0.0,
+          "absolute_recomputed_R": 4.440892098500626e-16,
+          "absolute_frozen_R": 4.440892098500626e-16
+        },
+        "se": {
+          "frozen": 0.30310889132455354,
+          "recomputed": 0.30310889132455354,
+          "R": 0.303108891324554,
+          "absolute_recomputed_frozen": 0.0,
+          "absolute_recomputed_R": 4.440892098500626e-16,
+          "absolute_frozen_R": 4.440892098500626e-16
+        },
+        "statistic": {
+          "frozen": 1.3196577581477114,
+          "recomputed": 1.3196577581477114,
+          "R": 1.31965775814771,
+          "absolute_recomputed_frozen": 0.0,
+          "absolute_recomputed_R": 1.3322676295501878e-15,
+          "absolute_frozen_R": 1.3322676295501878e-15
+        },
+        "p": {
+          "frozen": 0.2137551635576195,
+          "recomputed": 0.21375516355761945,
+          "R": 0.213755163557619,
+          "absolute_recomputed_frozen": 5.551115123125783e-17,
+          "absolute_recomputed_R": 4.440892098500626e-16,
+          "absolute_frozen_R": 4.996003610813204e-16
+        },
+        "df": {
+          "frozen": 11,
+          "recomputed": 11,
+          "R": 11.0,
+          "absolute_recomputed_frozen": 0,
+          "absolute_recomputed_R": 0.0,
+          "absolute_frozen_R": 0.0
+        }
+      },
+      "categorical": {
+        "frozen_test": "paired_t",
+        "recomputed_test": "paired_t",
+        "R_test_from_design": "paired_t",
+        "frozen_decision": "fail_to_reject",
+        "recomputed_decision": "fail_to_reject",
+        "R_decision": "fail_to_reject"
+      },
+      "exact_agreement": {
+        "test": true,
+        "decision": true,
+        "df": true
+      }
+    },
+    {
+      "id": "d14",
+      "fields": {
+        "effect": {
+          "frozen": -0.8000000000000007,
+          "recomputed": -0.8000000000000007,
+          "R": -0.800000000000001,
+          "absolute_recomputed_frozen": 0.0,
+          "absolute_recomputed_R": 3.3306690738754696e-16,
+          "absolute_frozen_R": 3.3306690738754696e-16
+        },
+        "se": {
+          "frozen": 0.3608439182435161,
+          "recomputed": 0.3608439182435161,
+          "R": 0.360843918243516,
+          "absolute_recomputed_frozen": 0.0,
+          "absolute_recomputed_R": 5.551115123125783e-17,
+          "absolute_frozen_R": 5.551115123125783e-17
+        },
+        "statistic": {
+          "frozen": -2.217025033688165,
+          "recomputed": -2.217025033688165,
+          "R": -2.21702503368816,
+          "absolute_recomputed_frozen": 0.0,
+          "absolute_recomputed_R": 5.329070518200751e-15,
+          "absolute_frozen_R": 5.329070518200751e-15
+        },
+        "p": {
+          "frozen": 0.03726389834470818,
+          "recomputed": 0.03726389834470818,
+          "R": 0.0372638983447082,
+          "absolute_recomputed_frozen": 0.0,
+          "absolute_recomputed_R": 2.0816681711721685e-17,
+          "absolute_frozen_R": 2.0816681711721685e-17
+        },
+        "df": {
+          "frozen": 22,
+          "recomputed": 22,
+          "R": 22.0,
+          "absolute_recomputed_frozen": 0,
+          "absolute_recomputed_R": 0.0,
+          "absolute_frozen_R": 0.0
+        }
+      },
+      "categorical": {
+        "frozen_test": "pooled_t",
+        "recomputed_test": "pooled_t",
+        "R_test_from_design": "pooled_t",
+        "frozen_decision": "reject",
+        "recomputed_decision": "reject",
+        "R_decision": "reject"
+      },
+      "exact_agreement": {
+        "test": true,
+        "decision": true,
+        "df": true
+      }
+    },
+    {
+      "id": "d15",
+      "fields": {
+        "effect": {
+          "frozen": -0.45000000000000284,
+          "recomputed": -0.45000000000000284,
+          "R": -0.450000000000003,
+          "absolute_recomputed_frozen": 0.0,
+          "absolute_recomputed_R": 1.6653345369377348e-16,
+          "absolute_frozen_R": 1.6653345369377348e-16
+        },
+        "se": {
+          "frozen": 0.15877132402714708,
+          "recomputed": 0.15877132402714708,
+          "R": 0.158771324027147,
+          "absolute_recomputed_frozen": 0.0,
+          "absolute_recomputed_R": 8.326672684688674e-17,
+          "absolute_frozen_R": 8.326672684688674e-17
+        },
+        "statistic": {
+          "frozen": -2.834264957839999,
+          "recomputed": -2.834264957839999,
+          "R": -2.83426495783999,
+          "absolute_recomputed_frozen": 0.0,
+          "absolute_recomputed_R": 8.881784197001252e-15,
+          "absolute_frozen_R": 8.881784197001252e-15
+        },
+        "p": {
+          "frozen": 0.016247715300954837,
+          "recomputed": 0.016247715300954844,
+          "R": 0.0162477153009551,
+          "absolute_recomputed_frozen": 6.938893903907228e-18,
+          "absolute_recomputed_R": 2.5673907444456745e-16,
+          "absolute_frozen_R": 2.636779683484747e-16
+        },
+        "df": {
+          "frozen": 11,
+          "recomputed": 11,
+          "R": 11.0,
+          "absolute_recomputed_frozen": 0,
+          "absolute_recomputed_R": 0.0,
+          "absolute_frozen_R": 0.0
+        }
+      },
+      "categorical": {
+        "frozen_test": "paired_t",
+        "recomputed_test": "paired_t",
+        "R_test_from_design": "paired_t",
+        "frozen_decision": "reject",
+        "recomputed_decision": "reject",
+        "R_decision": "reject"
+      },
+      "exact_agreement": {
+        "test": true,
+        "decision": true,
+        "df": true
+      }
+    },
+    {
+      "id": "d16",
+      "fields": {
+        "effect": {
+          "frozen": -0.5499999999999972,
+          "recomputed": -0.5499999999999972,
+          "R": -0.549999999999997,
+          "absolute_recomputed_frozen": 0.0,
+          "absolute_recomputed_R": 1.1102230246251565e-16,
+          "absolute_frozen_R": 1.1102230246251565e-16
+        },
+        "se": {
+          "frozen": 0.4509249752822894,
+          "recomputed": 0.4509249752822894,
+          "R": 0.450924975282289,
+          "absolute_recomputed_frozen": 0.0,
+          "absolute_recomputed_R": 4.440892098500626e-16,
+          "absolute_frozen_R": 4.440892098500626e-16
+        },
+        "statistic": {
+          "frozen": -1.219715097075039,
+          "recomputed": -1.219715097075039,
+          "R": -1.21971509707504,
+          "absolute_recomputed_frozen": 0.0,
+          "absolute_recomputed_R": 8.881784197001252e-16,
+          "absolute_frozen_R": 8.881784197001252e-16
+        },
+        "p": {
+          "frozen": 0.2354880149575194,
+          "recomputed": 0.2354880149575194,
+          "R": 0.23548801495752,
+          "absolute_recomputed_frozen": 0.0,
+          "absolute_recomputed_R": 6.106226635438361e-16,
+          "absolute_frozen_R": 6.106226635438361e-16
+        },
+        "df": {
+          "frozen": 22,
+          "recomputed": 22,
+          "R": 22.0,
+          "absolute_recomputed_frozen": 0,
+          "absolute_recomputed_R": 0.0,
+          "absolute_frozen_R": 0.0
+        }
+      },
+      "categorical": {
+        "frozen_test": "pooled_t",
+        "recomputed_test": "pooled_t",
+        "R_test_from_design": "pooled_t",
+        "frozen_decision": "fail_to_reject",
+        "recomputed_decision": "fail_to_reject",
+        "R_decision": "fail_to_reject"
+      },
+      "exact_agreement": {
+        "test": true,
+        "decision": true,
+        "df": true
+      }
+    }
+  ],
+  "environment": {
+    "python": "3.11.14",
+    "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+    "packages": {
+      "torch": "2.8.0",
+      "transformers": "4.56.2",
+      "peft": "0.17.1",
+      "trl": "0.22.2",
+      "accelerate": "1.10.1",
+      "datasets": "4.1.1",
+      "numpy": "2.2.6",
+      "scipy": "1.16.3"
+    }
+  },
+  "training_modules_imported": [],
+  "source_sha256": {
+    "outcome_probe/probe.py": "932411203c60f4780ffcbca3d4157148f399e1217b2312390367eb63f0a12e22",
+    "outcome_probe/development.json": "c14447759c7faeaf7429ad7e044fe0aed9e8b36d270f58dd549682f696489aec",
+    "outcome_probe/freeze.json": "4e1e92f2cb8b1b0994cf9c0e588b8265e1d075f5ff9e8fb925a281d38f02ccd7",
+    "outcome_probe/cpu_validation/development_r.tsv": "8d8eac77c5f2ddd037d6e7078b80bf7cf89e7f4376e38148432afd13abd5ba47",
+    "statistical_verifier/verifier.py": "3e17154a7789562ae1855432cd3e7c137f3139b1300476d1677e24e250cd9781"
+  }
+}

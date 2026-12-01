@@ -1,0 +1,16 @@
+{
+  "id": "chingchao/outcome-probe-reference-diagnosis-cpu",
+  "title": "Outcome Probe Reference Diagnosis CPU",
+  "code_file": "diagnose.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "docker_image": "gcr.io/kaggle-images/python@sha256:7de5e1496c568335455c8bb1f86f5c36f0591e87e92e9aa9f0eefcd07f227c66",
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": ["chingchao/outcome-probe-cpu-environment-staging"],
+  "model_sources": []
+}
