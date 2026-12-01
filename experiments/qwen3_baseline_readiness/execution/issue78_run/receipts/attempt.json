@@ -1,0 +1,25 @@
+{
+  "ref": "chingchao/qwen3-baseline-screen-corrected-one-shot",
+  "submitted_epoch": 1796154006.277951,
+  "allocated_device_count": 2,
+  "native_timeout_seconds": 3000,
+  "cancel_after_submission_seconds": 3300,
+  "submission_count": 1,
+  "status": "IDENTITY_VERIFIED_MONITOR_ACTIVE",
+  "accepted_epoch": 1796154008.072545,
+  "response": {
+    "ref": "/code/chingchao/qwen3-baseline-screen-corrected-one-shot",
+    "url": "https://www.kaggle.com/code/chingchao/qwen3-baseline-screen-corrected-one-shot",
+    "versionNumber": 2,
+    "error": null,
+    "invalidTags": [],
+    "invalidDatasetSources": [],
+    "invalidCompetitionSources": [],
+    "invalidKernelSources": [],
+    "invalidModelSources": [],
+    "kernelId": 148845380
+  },
+  "kernel_session_id": 376837558,
+  "identity_source": "Authenticated new version 2 Edit link /edit/run/376837558; view shows Private, Queued, GPU T4 x2",
+  "identity_verified_epoch": 1796154026.246207
+}

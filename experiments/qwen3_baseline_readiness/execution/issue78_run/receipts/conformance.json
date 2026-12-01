@@ -1,0 +1,18 @@
+{
+  "issue": 78,
+  "model": "Qwen/Qwen3-4B-Instruct-2507",
+  "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+  "returned_packages": {
+    "torch": "2.8.0",
+    "transformers": "4.56.2",
+    "numpy": "2.2.6",
+    "scipy": "1.16.3"
+  },
+  "executed_runner_sha256": "fea1d359f709b089258ee1602b9b1dad6a1163c86dc508e8b7fd351192720f5e",
+  "native_rendered_prompt_hashes_match_prior_cpu_verification": true,
+  "native_prompt_lengths_match": true,
+  "runtime_archive_verified_by_bootstrap": true,
+  "checkpoint_verification_basis": "Unchanged qualified runner verify_artifacts completed before model construction; retained checkpoint manifest matches recovered source bytes and pinned upstream identity",
+  "sampling_basis": "Recovered executed code has explicit temperature=1/top_p=1 kwargs with qualified 4.56.2 merge. Warning is before kwargs application; no direct resolved-config dump was emitted. do_sample/top_k/cap/EOS remain as qualified.",
+  "optimizer_updates": 0
+}

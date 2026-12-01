@@ -1,0 +1,99 @@
+{
+  "status": "GATE_FAILED_STOPPED_NO_RESAMPLING",
+  "planned_responses": 64,
+  "observed_responses": 16,
+  "completed_generation_responses": 16,
+  "interrupted_observed_responses": 0,
+  "unobserved_responses": 48,
+  "planned_groups": 16,
+  "returned_groups": 4,
+  "completed_groups": 4,
+  "ordinary_token_cap_truncations": 0,
+  "deadline_interrupted_observed_responses": 0,
+  "other_interrupted_observed_responses": 0,
+  "inflight_unobserved_slots": null,
+  "scores_observed": {
+    "D": 15,
+    "E": 0,
+    "F": 9,
+    "J": 0,
+    "U": 15,
+    "json_valid": 16
+  },
+  "scores_completed": {
+    "D": 15,
+    "E": 0,
+    "F": 9,
+    "J": 0,
+    "U": 15,
+    "json_valid": 16
+  },
+  "mixed_completed_groups": 1,
+  "group_summary": [
+    {
+      "id": "d01",
+      "rewards": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "generation_seconds": 5.389600239999993,
+      "generated_tokens": 272,
+      "completed": true
+    },
+    {
+      "id": "d02",
+      "rewards": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "generation_seconds": 5.007031944000005,
+      "generated_tokens": 288,
+      "completed": true
+    },
+    {
+      "id": "d03",
+      "rewards": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "generation_seconds": 4.978351485000019,
+      "generated_tokens": 290,
+      "completed": true
+    },
+    {
+      "id": "d04",
+      "rewards": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "generation_seconds": 5.010023009999998,
+      "generated_tokens": 277,
+      "completed": true
+    }
+  ],
+  "impossible_gates": [
+    "F cannot reach 58/64"
+  ],
+  "source_results_sha256": "b3689c2d6db47743bb82f641521619f2d73fa9db28829597243b2ab1a6f5a46f",
+  "gates": {
+    "F": "FAIL",
+    "D": "NOT_ESTABLISHED",
+    "E": "NOT_ESTABLISHED",
+    "truncation": "NOT_ESTABLISHED",
+    "mixed": "NOT_ESTABLISHED"
+  },
+  "complete_workload_gate": "NOT_MET",
+  "all_baseline_gates_pass": false,
+  "sampling_protocol_conformant": true,
+  "overall_qualification": "VALID_NO_GO_FORMAT_GATE",
+  "gate_status_scope": "Frozen T=1/top_p=1 explicit kwargs qualified under #65, verified executed source and returned Transformers 4.56.2. No pooling of previous responses.",
+  "first_impossible_completed_group": "d04"
+}
