@@ -1,0 +1,7 @@
+{
+  "backend": "base R/stats through CPU WebR WebAssembly, not native R",
+  "R": "R version 4.6.0 (2026-04-24)",
+  "webr": "0.6.1",
+  "node": "v26.14.0",
+  "wasm_sha256": "8111f2043558ffccd1f5230786c34405b000936e02da4847373d15229449fdb6"
+}

@@ -1,0 +1,1220 @@
+{
+  "method": "Fixed stratified paired-difference Welch-Satterthwaite t interval",
+  "pre_calculation_plan_commit": "6e0e39d",
+  "seed": 73012026,
+  "replicates_per_scenario": 50000,
+  "stratum_sizes": [
+    32,
+    16,
+    16,
+    32,
+    16,
+    16
+  ],
+  "primary_planning_deficit": -0.2,
+  "versions": {
+    "python": "3.13.12",
+    "numpy": "2.2.6",
+    "scipy": "1.16.3"
+  },
+  "independent_R_comparisons": [
+    {
+      "fixture": "ordinary",
+      "confidence": 0.95,
+      "estimate": -0.125,
+      "variance": 0.002946488575268817,
+      "df": 121.86895810955957,
+      "low": -0.2324569418567256,
+      "high": -0.01754305814327438,
+      "estimable": true
+    },
+    {
+      "fixture": "ordinary",
+      "confidence": 0.975,
+      "estimate": -0.125,
+      "variance": 0.002946488575268817,
+      "df": 121.86895810955957,
+      "low": -0.24818837549642375,
+      "high": -0.0018116245035762618,
+      "estimable": true
+    },
+    {
+      "fixture": "all_success",
+      "confidence": 0.95,
+      "estimate": 0.0,
+      "variance": 0.0,
+      "df": null,
+      "low": -1.0,
+      "high": 1.0,
+      "estimable": false
+    },
+    {
+      "fixture": "all_success",
+      "confidence": 0.975,
+      "estimate": 0.0,
+      "variance": 0.0,
+      "df": null,
+      "low": -1.0,
+      "high": 1.0,
+      "estimable": false
+    },
+    {
+      "fixture": "all_failure",
+      "confidence": 0.95,
+      "estimate": 0.0,
+      "variance": 0.0,
+      "df": null,
+      "low": -1.0,
+      "high": 1.0,
+      "estimable": false
+    },
+    {
+      "fixture": "all_failure",
+      "confidence": 0.975,
+      "estimate": 0.0,
+      "variance": 0.0,
+      "df": null,
+      "low": -1.0,
+      "high": 1.0,
+      "estimable": false
+    },
+    {
+      "fixture": "all_negative",
+      "confidence": 0.95,
+      "estimate": -1.0,
+      "variance": 0.0,
+      "df": null,
+      "low": -1.0,
+      "high": 1.0,
+      "estimable": false
+    },
+    {
+      "fixture": "all_negative",
+      "confidence": 0.975,
+      "estimate": -1.0,
+      "variance": 0.0,
+      "df": null,
+      "low": -1.0,
+      "high": 1.0,
+      "estimable": false
+    },
+    {
+      "fixture": "all_positive",
+      "confidence": 0.95,
+      "estimate": 1.0,
+      "variance": 0.0,
+      "df": null,
+      "low": -1.0,
+      "high": 1.0,
+      "estimable": false
+    },
+    {
+      "fixture": "all_positive",
+      "confidence": 0.975,
+      "estimate": 1.0,
+      "variance": 0.0,
+      "df": null,
+      "low": -1.0,
+      "high": 1.0,
+      "estimable": false
+    },
+    {
+      "fixture": "perfect_concordance",
+      "confidence": 0.95,
+      "estimate": 0.0,
+      "variance": 0.0,
+      "df": null,
+      "low": -1.0,
+      "high": 1.0,
+      "estimable": false
+    },
+    {
+      "fixture": "perfect_concordance",
+      "confidence": 0.975,
+      "estimate": 0.0,
+      "variance": 0.0,
+      "df": null,
+      "low": -1.0,
+      "high": 1.0,
+      "estimable": false
+    },
+    {
+      "fixture": "one_discordant",
+      "confidence": 0.95,
+      "estimate": -0.046875,
+      "variance": 0.0003662109375,
+      "df": 108.7012987012987,
+      "low": -0.08480436540556163,
+      "high": -0.008945634594438374,
+      "estimable": true
+    },
+    {
+      "fixture": "one_discordant",
+      "confidence": 0.975,
+      "estimate": -0.046875,
+      "variance": 0.0003662109375,
+      "df": 108.7012987012987,
+      "low": -0.0903701681828522,
+      "high": -0.0033798318171477937,
+      "estimable": true
+    },
+    {
+      "fixture": "negative_correlation",
+      "confidence": 0.95,
+      "estimate": -0.25,
+      "variance": 0.007686491935483871,
+      "df": 121.86895810955961,
+      "low": -0.4235586182385329,
+      "high": -0.07644138176146709,
+      "estimable": true
+    },
+    {
+      "fixture": "negative_correlation",
+      "confidence": 0.975,
+      "estimate": -0.25,
+      "variance": 0.007686491935483871,
+      "df": 121.86895810955961,
+      "low": -0.44896717573366035,
+      "high": -0.05103282426633965,
+      "estimable": true
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "null_q02",
+      "true_delta": 0.0,
+      "0.95": {
+        "coverage": {
+          "successes": 47539,
+          "replicates": 50000,
+          "rate": 0.95078,
+          "MC_95_Wilson": [
+            0.9488489708836282,
+            0.9526417683253335
+          ]
+        },
+        "negative_claim": {
+          "successes": 1199,
+          "replicates": 50000,
+          "rate": 0.02398,
+          "MC_95_Wilson": [
+            0.022675158609196947,
+            0.02535798022072006
+          ]
+        },
+        "non_estimable": {
+          "successes": 0,
+          "replicates": 50000,
+          "rate": 0.0,
+          "MC_95_Wilson": [
+            0.0,
+            7.682327414500052e-05
+          ]
+        },
+        "mean_width": 0.15603521814535995
+      },
+      "0.975": {
+        "coverage": {
+          "successes": 48751,
+          "replicates": 50000,
+          "rate": 0.97502,
+          "MC_95_Wilson": [
+            0.973615136353523,
+            0.9763518784631082
+          ]
+        },
+        "negative_claim": {
+          "successes": 614,
+          "replicates": 50000,
+          "rate": 0.01228,
+          "MC_95_Wilson": [
+            0.011351440892979401,
+            0.013283495601552597
+          ]
+        },
+        "non_estimable": {
+          "successes": 0,
+          "replicates": 50000,
+          "rate": 0.0,
+          "MC_95_Wilson": [
+            0.0,
+            7.682327414500052e-05
+          ]
+        },
+        "mean_width": 0.1789515458127522
+      }
+    },
+    {
+      "name": "null_q05",
+      "true_delta": 0.0,
+      "0.95": {
+        "coverage": {
+          "successes": 47473,
+          "replicates": 50000,
+          "rate": 0.94946,
+          "MC_95_Wilson": [
+            0.9475051555468786,
+            0.9513457864755269
+          ]
+        },
+        "negative_claim": {
+          "successes": 1288,
+          "replicates": 50000,
+          "rate": 0.02576,
+          "MC_95_Wilson": [
+            0.02440743422550582,
+            0.02718543111355523
+          ]
+        },
+        "non_estimable": {
+          "successes": 0,
+          "replicates": 50000,
+          "rate": 0.0,
+          "MC_95_Wilson": [
+            0.0,
+            7.682327414500052e-05
+          ]
+        },
+        "mean_width": 0.24722611269798248
+      },
+      "0.975": {
+        "coverage": {
+          "successes": 48757,
+          "replicates": 50000,
+          "rate": 0.97514,
+          "MC_95_Wilson": [
+            0.9737383312809526,
+            0.9764686650980928
+          ]
+        },
+        "negative_claim": {
+          "successes": 630,
+          "replicates": 50000,
+          "rate": 0.0126,
+          "MC_95_Wilson": [
+            0.011659088503774702,
+            0.013615798823861843
+          ]
+        },
+        "non_estimable": {
+          "successes": 0,
+          "replicates": 50000,
+          "rate": 0.0,
+          "MC_95_Wilson": [
+            0.0,
+            7.682327414500052e-05
+          ]
+        },
+        "mean_width": 0.2834499995770095
+      }
+    },
+    {
+      "name": "null_q065",
+      "true_delta": 0.0,
+      "0.95": {
+        "coverage": {
+          "successes": 47498,
+          "replicates": 50000,
+          "rate": 0.94996,
+          "MC_95_Wilson": [
+            0.948014133056843,
+            0.9518367321422885
+          ]
+        },
+        "negative_claim": {
+          "successes": 1236,
+          "replicates": 50000,
+          "rate": 0.02472,
+          "MC_95_Wilson": [
+            0.02339509438572123,
+            0.026117930745750036
+          ]
+        },
+        "non_estimable": {
+          "successes": 0,
+          "replicates": 50000,
+          "rate": 0.0,
+          "MC_95_Wilson": [
+            0.0,
+            7.682327414500052e-05
+          ]
+        },
+        "mean_width": 0.2820039540443562
+      },
+      "0.975": {
+        "coverage": {
+          "successes": 48762,
+          "replicates": 50000,
+          "rate": 0.97524,
+          "MC_95_Wilson": [
+            0.9738410000966516,
+            0.976565980917739
+          ]
+        },
+        "negative_claim": {
+          "successes": 619,
+          "replicates": 50000,
+          "rate": 0.01238,
+          "MC_95_Wilson": [
+            0.011447563067868531,
+            0.01338735806200864
+          ]
+        },
+        "non_estimable": {
+          "successes": 0,
+          "replicates": 50000,
+          "rate": 0.0,
+          "MC_95_Wilson": [
+            0.0,
+            7.682327414500052e-05
+          ]
+        },
+        "mean_width": 0.3233088181977992
+      }
+    },
+    {
+      "name": "null_q1",
+      "true_delta": 0.0,
+      "0.95": {
+        "coverage": {
+          "successes": 47674,
+          "replicates": 50000,
+          "rate": 0.95348,
+          "MC_95_Wilson": [
+            0.9515988744629267,
+            0.9552914499003546
+          ]
+        },
+        "negative_claim": {
+          "successes": 1203,
+          "replicates": 50000,
+          "rate": 0.02406,
+          "MC_95_Wilson": [
+            0.022752973631195588,
+            0.025440152906997558
+          ]
+        },
+        "non_estimable": {
+          "successes": 0,
+          "replicates": 50000,
+          "rate": 0.0,
+          "MC_95_Wilson": [
+            0.0,
+            7.682327414500052e-05
+          ]
+        },
+        "mean_width": 0.3499119551117967
+      },
+      "0.975": {
+        "coverage": {
+          "successes": 48703,
+          "replicates": 50000,
+          "rate": 0.97406,
+          "MC_95_Wilson": [
+            0.972629870664311,
+            0.9754172916530067
+          ]
+        },
+        "negative_claim": {
+          "successes": 668,
+          "replicates": 50000,
+          "rate": 0.01336,
+          "MC_95_Wilson": [
+            0.01239038753924208,
+            0.014404383017017765
+          ]
+        },
+        "non_estimable": {
+          "successes": 0,
+          "replicates": 50000,
+          "rate": 0.0,
+          "MC_95_Wilson": [
+            0.0,
+            7.682327414500052e-05
+          ]
+        },
+        "mean_width": 0.4011420139632535
+      }
+    },
+    {
+      "name": "deficit_q02",
+      "true_delta": -0.2,
+      "0.95": {
+        "coverage": {
+          "successes": 47499,
+          "replicates": 50000,
+          "rate": 0.94998,
+          "MC_95_Wilson": [
+            0.9480344932510584,
+            0.9518563688751421
+          ]
+        },
+        "negative_claim": {
+          "successes": 50000,
+          "replicates": 50000,
+          "rate": 1.0,
+          "MC_95_Wilson": [
+            0.9999231767258548,
+            0.9999999999999999
+          ]
+        },
+        "non_estimable": {
+          "successes": 0,
+          "replicates": 50000,
+          "rate": 0.0,
+          "MC_95_Wilson": [
+            0.0,
+            7.682327414500052e-05
+          ]
+        },
+        "mean_width": 0.1397946513409459
+      },
+      "0.975": {
+        "coverage": {
+          "successes": 48756,
+          "replicates": 50000,
+          "rate": 0.97512,
+          "MC_95_Wilson": [
+            0.9737177982147568,
+            0.9764492012372196
+          ]
+        },
+        "negative_claim": {
+          "successes": 50000,
+          "replicates": 50000,
+          "rate": 1.0,
+          "MC_95_Wilson": [
+            0.9999231767258548,
+            0.9999999999999999
+          ]
+        },
+        "non_estimable": {
+          "successes": 0,
+          "replicates": 50000,
+          "rate": 0.0,
+          "MC_95_Wilson": [
+            0.0,
+            7.682327414500052e-05
+          ]
+        },
+        "mean_width": 0.16029966029606332
+      }
+    },
+    {
+      "name": "deficit_q05",
+      "true_delta": -0.19999999999999998,
+      "0.95": {
+        "coverage": {
+          "successes": 47584,
+          "replicates": 50000,
+          "rate": 0.95168,
+          "MC_95_Wilson": [
+            0.9497654238816271,
+            0.9535251770454412
+          ]
+        },
+        "negative_claim": {
+          "successes": 45418,
+          "replicates": 50000,
+          "rate": 0.90836,
+          "MC_95_Wilson": [
+            0.9057996136906054,
+            0.9108576432049348
+          ]
+        },
+        "non_estimable": {
+          "successes": 0,
+          "replicates": 50000,
+          "rate": 0.0,
+          "MC_95_Wilson": [
+            0.0,
+            7.682327414500052e-05
+          ]
+        },
+        "mean_width": 0.23725809540748277
+      },
+      "0.975": {
+        "coverage": {
+          "successes": 48811,
+          "replicates": 50000,
+          "rate": 0.97622,
+          "MC_95_Wilson": [
+            0.9748474686515118,
+            0.9775193617892615
+          ]
+        },
+        "negative_claim": {
+          "successes": 42493,
+          "replicates": 50000,
+          "rate": 0.84986,
+          "MC_95_Wilson": [
+            0.8467021136628579,
+            0.8529641315557572
+          ]
+        },
+        "non_estimable": {
+          "successes": 0,
+          "replicates": 50000,
+          "rate": 0.0,
+          "MC_95_Wilson": [
+            0.0,
+            7.682327414500052e-05
+          ]
+        },
+        "mean_width": 0.2720251638984376
+      }
+    },
+    {
+      "name": "deficit_q065",
+      "true_delta": -0.20000000000000004,
+      "0.95": {
+        "coverage": {
+          "successes": 47466,
+          "replicates": 50000,
+          "rate": 0.94932,
+          "MC_95_Wilson": [
+            0.9473626512094363,
+            0.9512083123234861
+          ]
+        },
+        "negative_claim": {
+          "successes": 40625,
+          "replicates": 50000,
+          "rate": 0.8125,
+          "MC_95_Wilson": [
+            0.8090548639628553,
+            0.8158971214908041
+          ]
+        },
+        "non_estimable": {
+          "successes": 0,
+          "replicates": 50000,
+          "rate": 0.0,
+          "MC_95_Wilson": [
+            0.0,
+            7.682327414500052e-05
+          ]
+        },
+        "mean_width": 0.27319245060638886
+      },
+      "0.975": {
+        "coverage": {
+          "successes": 48716,
+          "replicates": 50000,
+          "rate": 0.97432,
+          "MC_95_Wilson": [
+            0.9728966627000141,
+            0.9756704596692009
+          ]
+        },
+        "negative_claim": {
+          "successes": 36445,
+          "replicates": 50000,
+          "rate": 0.7289,
+          "MC_95_Wilson": [
+            0.7249861404982925,
+            0.7327786898068038
+          ]
+        },
+        "non_estimable": {
+          "successes": 0,
+          "replicates": 50000,
+          "rate": 0.0,
+          "MC_95_Wilson": [
+            0.0,
+            7.682327414500052e-05
+          ]
+        },
+        "mean_width": 0.3132124328948233
+      }
+    },
+    {
+      "name": "deficit_q1",
+      "true_delta": -0.19999999999999996,
+      "0.95": {
+        "coverage": {
+          "successes": 47673,
+          "replicates": 50000,
+          "rate": 0.95346,
+          "MC_95_Wilson": [
+            0.951578498692925,
+            0.9552718287432873
+          ]
+        },
+        "negative_claim": {
+          "successes": 30565,
+          "replicates": 50000,
+          "rate": 0.6113,
+          "MC_95_Wilson": [
+            0.607018952788873,
+            0.6155639463503022
+          ]
+        },
+        "non_estimable": {
+          "successes": 0,
+          "replicates": 50000,
+          "rate": 0.0,
+          "MC_95_Wilson": [
+            0.0,
+            7.682327414500052e-05
+          ]
+        },
+        "mean_width": 0.3428256809480853
+      },
+      "0.975": {
+        "coverage": {
+          "successes": 48731,
+          "replicates": 50000,
+          "rate": 0.97462,
+          "MC_95_Wilson": [
+            0.9732045461567285,
+            0.9759625301185222
+          ]
+        },
+        "negative_claim": {
+          "successes": 26180,
+          "replicates": 50000,
+          "rate": 0.5236,
+          "MC_95_Wilson": [
+            0.5192206266533207,
+            0.5279757472881396
+          ]
+        },
+        "non_estimable": {
+          "successes": 0,
+          "replicates": 50000,
+          "rate": 0.0,
+          "MC_95_Wilson": [
+            0.0,
+            7.682327414500052e-05
+          ]
+        },
+        "mean_width": 0.39302510344423325
+      }
+    },
+    {
+      "name": "null_near_ceiling",
+      "true_delta": 0.0,
+      "0.95": {
+        "coverage": {
+          "successes": 48804,
+          "replicates": 50000,
+          "rate": 0.97608,
+          "MC_95_Wilson": [
+            0.9747036518601306,
+            0.9773832000911593
+          ]
+        },
+        "negative_claim": {
+          "successes": 597,
+          "replicates": 50000,
+          "rate": 0.01194,
+          "MC_95_Wilson": [
+            0.011024749113538145,
+            0.012930239620820273
+          ]
+        },
+        "non_estimable": {
+          "successes": 3650,
+          "replicates": 50000,
+          "rate": 0.073,
+          "MC_95_Wilson": [
+            0.07075250008089119,
+            0.07531310699522863
+          ]
+        },
+        "mean_width": 0.19305450656171216
+      },
+      "0.975": {
+        "coverage": {
+          "successes": 49915,
+          "replicates": 50000,
+          "rate": 0.9983,
+          "MC_95_Wilson": [
+            0.9978986170696084,
+            0.9986248208553786
+          ]
+        },
+        "negative_claim": {
+          "successes": 36,
+          "replicates": 50000,
+          "rate": 0.00072,
+          "MC_95_Wilson": [
+            0.0005201460394530849,
+            0.0009965666091771468
+          ]
+        },
+        "non_estimable": {
+          "successes": 3650,
+          "replicates": 50000,
+          "rate": 0.073,
+          "MC_95_Wilson": [
+            0.07075250008089119,
+            0.07531310699522863
+          ]
+        },
+        "mean_width": 0.20023518577523616
+      }
+    },
+    {
+      "name": "null_rare_discordance",
+      "true_delta": 0.0,
+      "0.95": {
+        "coverage": {
+          "successes": 50000,
+          "replicates": 50000,
+          "rate": 1.0,
+          "MC_95_Wilson": [
+            0.9999231767258548,
+            0.9999999999999999
+          ]
+        },
+        "negative_claim": {
+          "successes": 0,
+          "replicates": 50000,
+          "rate": 0.0,
+          "MC_95_Wilson": [
+            0.0,
+            7.682327414500052e-05
+          ]
+        },
+        "non_estimable": {
+          "successes": 43964,
+          "replicates": 50000,
+          "rate": 0.87928,
+          "MC_95_Wilson": [
+            0.8763950990652387,
+            0.8821066258719257
+          ]
+        },
+        "mean_width": 1.7625852465012126
+      },
+      "0.975": {
+        "coverage": {
+          "successes": 50000,
+          "replicates": 50000,
+          "rate": 1.0,
+          "MC_95_Wilson": [
+            0.9999231767258548,
+            0.9999999999999999
+          ]
+        },
+        "negative_claim": {
+          "successes": 0,
+          "replicates": 50000,
+          "rate": 0.0,
+          "MC_95_Wilson": [
+            0.0,
+            7.682327414500052e-05
+          ]
+        },
+        "non_estimable": {
+          "successes": 43964,
+          "replicates": 50000,
+          "rate": 0.87928,
+          "MC_95_Wilson": [
+            0.8763950990652387,
+            0.8821066258719257
+          ]
+        },
+        "mean_width": 1.763233627589205
+      }
+    },
+    {
+      "name": "null_no_discordance",
+      "true_delta": 0.0,
+      "0.95": {
+        "coverage": {
+          "successes": 50000,
+          "replicates": 50000,
+          "rate": 1.0,
+          "MC_95_Wilson": [
+            0.9999231767258548,
+            0.9999999999999999
+          ]
+        },
+        "negative_claim": {
+          "successes": 0,
+          "replicates": 50000,
+          "rate": 0.0,
+          "MC_95_Wilson": [
+            0.0,
+            7.682327414500052e-05
+          ]
+        },
+        "non_estimable": {
+          "successes": 50000,
+          "replicates": 50000,
+          "rate": 1.0,
+          "MC_95_Wilson": [
+            0.9999231767258548,
+            0.9999999999999999
+          ]
+        },
+        "mean_width": 2.0
+      },
+      "0.975": {
+        "coverage": {
+          "successes": 50000,
+          "replicates": 50000,
+          "rate": 1.0,
+          "MC_95_Wilson": [
+            0.9999231767258548,
+            0.9999999999999999
+          ]
+        },
+        "negative_claim": {
+          "successes": 0,
+          "replicates": 50000,
+          "rate": 0.0,
+          "MC_95_Wilson": [
+            0.0,
+            7.682327414500052e-05
+          ]
+        },
+        "non_estimable": {
+          "successes": 50000,
+          "replicates": 50000,
+          "rate": 1.0,
+          "MC_95_Wilson": [
+            0.9999231767258548,
+            0.9999999999999999
+          ]
+        },
+        "mean_width": 2.0
+      }
+    },
+    {
+      "name": "boundary_deficit",
+      "true_delta": -1.0,
+      "0.95": {
+        "coverage": {
+          "successes": 50000,
+          "replicates": 50000,
+          "rate": 1.0,
+          "MC_95_Wilson": [
+            0.9999231767258548,
+            0.9999999999999999
+          ]
+        },
+        "negative_claim": {
+          "successes": 0,
+          "replicates": 50000,
+          "rate": 0.0,
+          "MC_95_Wilson": [
+            0.0,
+            7.682327414500052e-05
+          ]
+        },
+        "non_estimable": {
+          "successes": 50000,
+          "replicates": 50000,
+          "rate": 1.0,
+          "MC_95_Wilson": [
+            0.9999231767258548,
+            0.9999999999999999
+          ]
+        },
+        "mean_width": 2.0
+      },
+      "0.975": {
+        "coverage": {
+          "successes": 50000,
+          "replicates": 50000,
+          "rate": 1.0,
+          "MC_95_Wilson": [
+            0.9999231767258548,
+            0.9999999999999999
+          ]
+        },
+        "negative_claim": {
+          "successes": 0,
+          "replicates": 50000,
+          "rate": 0.0,
+          "MC_95_Wilson": [
+            0.0,
+            7.682327414500052e-05
+          ]
+        },
+        "non_estimable": {
+          "successes": 50000,
+          "replicates": 50000,
+          "rate": 1.0,
+          "MC_95_Wilson": [
+            0.9999231767258548,
+            0.9999999999999999
+          ]
+        },
+        "mean_width": 2.0
+      }
+    },
+    {
+      "name": "heterogeneous_null",
+      "true_delta": 0.0,
+      "0.95": {
+        "coverage": {
+          "successes": 47454,
+          "replicates": 50000,
+          "rate": 0.94908,
+          "MC_95_Wilson": [
+            0.9471183675138616,
+            0.9509726328942324
+          ]
+        },
+        "negative_claim": {
+          "successes": 1346,
+          "replicates": 50000,
+          "rate": 0.02692,
+          "MC_95_Wilson": [
+            0.02553728379118105,
+            0.02837540331788398
+          ]
+        },
+        "non_estimable": {
+          "successes": 0,
+          "replicates": 50000,
+          "rate": 0.0,
+          "MC_95_Wilson": [
+            0.0,
+            7.682327414500052e-05
+          ]
+        },
+        "mean_width": 0.2438131133066626
+      },
+      "0.975": {
+        "coverage": {
+          "successes": 48712,
+          "replicates": 50000,
+          "rate": 0.97424,
+          "MC_95_Wilson": [
+            0.9728145688864447,
+            0.9755925657744942
+          ]
+        },
+        "negative_claim": {
+          "successes": 709,
+          "replicates": 50000,
+          "rate": 0.01418,
+          "MC_95_Wilson": [
+            0.013180355581516279,
+            0.01525428898457397
+          ]
+        },
+        "non_estimable": {
+          "successes": 0,
+          "replicates": 50000,
+          "rate": 0.0,
+          "MC_95_Wilson": [
+            0.0,
+            7.682327414500052e-05
+          ]
+        },
+        "mean_width": 0.27961506334503133
+      }
+    },
+    {
+      "name": "heterogeneous_deficit",
+      "true_delta": -0.2,
+      "0.95": {
+        "coverage": {
+          "successes": 47338,
+          "replicates": 50000,
+          "rate": 0.94676,
+          "MC_95_Wilson": [
+            0.9447575591035192,
+            0.9486937977645667
+          ]
+        },
+        "negative_claim": {
+          "successes": 46485,
+          "replicates": 50000,
+          "rate": 0.9297,
+          "MC_95_Wilson": [
+            0.9274259851656061,
+            0.9319079929125935
+          ]
+        },
+        "non_estimable": {
+          "successes": 0,
+          "replicates": 50000,
+          "rate": 0.0,
+          "MC_95_Wilson": [
+            0.0,
+            7.682327414500052e-05
+          ]
+        },
+        "mean_width": 0.22563759376381134
+      },
+      "0.975": {
+        "coverage": {
+          "successes": 48652,
+          "replicates": 50000,
+          "rate": 0.97304,
+          "MC_95_Wilson": [
+            0.9715835758060577,
+            0.9744237432307391
+          ]
+        },
+        "negative_claim": {
+          "successes": 44105,
+          "replicates": 50000,
+          "rate": 0.8821,
+          "MC_95_Wilson": [
+            0.8792439073033123,
+            0.8848973843505861
+          ]
+        },
+        "non_estimable": {
+          "successes": 0,
+          "replicates": 50000,
+          "rate": 0.0,
+          "MC_95_Wilson": [
+            0.0,
+            7.682327414500052e-05
+          ]
+        },
+        "mean_width": 0.25880402767734967
+      }
+    }
+  ],
+  "joint_diagnostics": [
+    {
+      "name": "large_both_independent",
+      "evidence_sign": {
+        "successes": 42413,
+        "replicates": 50000,
+        "rate": 0.84826,
+        "MC_95_Wilson": [
+          0.845088564077957,
+          0.8513779269751355
+        ]
+      },
+      "decision_sign": {
+        "successes": 42393,
+        "replicates": 50000,
+        "rate": 0.84786,
+        "MC_95_Wilson": [
+          0.8446851957205468,
+          0.8509813567911648
+        ]
+      },
+      "tradeoff": {
+        "successes": 35951,
+        "replicates": 50000,
+        "rate": 0.71902,
+        "MC_95_Wilson": [
+          0.7150635158575765,
+          0.7229428324754169
+        ]
+      }
+    },
+    {
+      "name": "small_decision_independent",
+      "evidence_sign": {
+        "successes": 42417,
+        "replicates": 50000,
+        "rate": 0.84834,
+        "MC_95_Wilson": [
+          0.8451692386595367,
+          0.8514572401018318
+        ]
+      },
+      "decision_sign": {
+        "successes": 26227,
+        "replicates": 50000,
+        "rate": 0.52454,
+        "MC_95_Wilson": [
+          0.5201609514946984,
+          0.5289152780190066
+        ]
+      },
+      "tradeoff": {
+        "successes": 22310,
+        "replicates": 50000,
+        "rate": 0.4462,
+        "MC_95_Wilson": [
+          0.4418471300784841,
+          0.45056113610581383
+        ]
+      }
+    },
+    {
+      "name": "decision_ceiling",
+      "evidence_sign": {
+        "successes": 42436,
+        "replicates": 50000,
+        "rate": 0.84872,
+        "MC_95_Wilson": [
+          0.845552447074534,
+          0.8518339733011463
+        ]
+      },
+      "decision_sign": {
+        "successes": 24,
+        "replicates": 50000,
+        "rate": 0.00048,
+        "MC_95_Wilson": [
+          0.000322594032874306,
+          0.0007141554909275154
+        ]
+      },
+      "tradeoff": {
+        "successes": 21,
+        "replicates": 50000,
+        "rate": 0.00042,
+        "MC_95_Wilson": [
+          0.00027473515097850034,
+          0.0006420235916162183
+        ]
+      }
+    },
+    {
+      "name": "small_decision_shared_uniform",
+      "evidence_sign": {
+        "successes": 42349,
+        "replicates": 50000,
+        "rate": 0.84698,
+        "MC_95_Wilson": [
+          0.8437978119327815,
+          0.8501088757878926
+        ]
+      },
+      "decision_sign": {
+        "successes": 26243,
+        "replicates": 50000,
+        "rate": 0.52486,
+        "MC_95_Wilson": [
+          0.5204810656253208,
+          0.5292351147214888
+        ]
+      },
+      "tradeoff": {
+        "successes": 22762,
+        "replicates": 50000,
+        "rate": 0.45524,
+        "MC_95_Wilson": [
+          0.4508785883044315,
+          0.4596082889150698
+        ]
+      }
+    }
+  ],
+  "gates": {
+    "coverage": true,
+    "power": true,
+    "overall": "GO",
+    "failures": []
+  },
+  "scope": "Final bounded CPU method qualification; no final-bank, model or resource work",
+  "sources_sha256": {
+    "rl-reasoning-lab-fisher-r1/experiments/fisher_r1_phase2_final_method/plan.md": "91178e763fc092ada1dbd2f30b9be3b87d58cc1956f48e635e4ec8f3fbc98bb3",
+    "rl-reasoning-lab-fisher-r1/experiments/fisher_r1_phase2_final_method/check.py": "1c1634203f1d6a3dda1c1c81413394abf234e106fd5ef3a48c9972d6a469ca18",
+    "rl-reasoning-lab-fisher-r1/experiments/fisher_r1_phase2_final_method/reference.R": "3778837ebdedec18f8e3fcadef0ae71220a84e10335a8b18e70217c52b7a5bc3",
+    "rl-reasoning-lab-fisher-r1/experiments/fisher_r1_phase2_final_method/run_r.mjs": "1c64a2b7677e38bfe5e4375379f04308e3ddbc4fbb3e609a16c477608741efc4",
+    "rl-reasoning-lab-fisher-r1/experiments/fisher_r1_phase2_final_method/r-intervals.tsv": "54754d43a0d798a29aec2180f1552c5b9f4d4ae8706067588c2244e0ea528ef1",
+    "rl-reasoning-lab-fisher-r1/experiments/fisher_r1_phase2_final_method/r-runtime.json": "5c57d52d632945dfc865686ae7e1906eac27eadf3e7d4795848fbbe0953dc669",
+    "rl-reasoning-lab-fisher-r1/experiments/fisher_r1_phase2_qualification/plan.json": "b33473dd3828c2fb3d531b7ae00e955484e2f6de470303dd8137132668c55d19",
+    "rl-reasoning-lab-fisher-r1/experiments/fisher_r1_phase2_qualification/paired-tables.csv": "4108ec9136c314ff3c358e365fd36735087960c0c7685c24ccbad5aa1448a4f4",
+    "rl-reasoning-lab-fisher-r1/experiments/fisher_r1_phase2_qualification/check.py": "77f5073496091ba81c485e3a07bfea409da26227539f198cf010ba1a1d21b533"
+  }
+}
