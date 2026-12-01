@@ -1,0 +1,125 @@
+{
+  "checked_at_utc": "2026-12-01T02:41:43.151057+00:00",
+  "source": "Installed Kaggle API: model_get(qwen-lm/qwen-3), quota_view; metadata only",
+  "quota": {
+    "used_seconds": 13058.61,
+    "reserved_seconds": 0.0,
+    "allowed_seconds": 108000.0,
+    "remaining_seconds": 94941.39,
+    "paid_scaling_enabled": false
+  },
+  "official_model_instances": [
+    {
+      "slug": "4b",
+      "framework": "ModelFramework.MODEL_FRAMEWORK_TRANSFORMERS",
+      "version": 1,
+      "bytes": 8060913540,
+      "url": "https://www.kaggle.com/models/qwen-lm/qwen-3/Transformers/4b"
+    },
+    {
+      "slug": "4b-awq",
+      "framework": "ModelFramework.MODEL_FRAMEWORK_TRANSFORMERS",
+      "version": 1,
+      "bytes": 2681939732,
+      "url": "https://www.kaggle.com/models/qwen-lm/qwen-3/Transformers/4b-awq"
+    },
+    {
+      "slug": "4b-base",
+      "framework": "ModelFramework.MODEL_FRAMEWORK_TRANSFORMERS",
+      "version": 1,
+      "bytes": 8056508540,
+      "url": "https://www.kaggle.com/models/qwen-lm/qwen-3/Transformers/4b-base"
+    },
+    {
+      "slug": "4b-fp8",
+      "framework": "ModelFramework.MODEL_FRAMEWORK_TRANSFORMERS",
+      "version": 1,
+      "bytes": 5206009615,
+      "url": "https://www.kaggle.com/models/qwen-lm/qwen-3/Transformers/4b-fp8"
+    },
+    {
+      "slug": "4b",
+      "framework": "ModelFramework.MODEL_FRAMEWORK_GGUF",
+      "version": 1,
+      "bytes": 15797190925,
+      "url": "https://www.kaggle.com/models/qwen-lm/qwen-3/Gguf/4b"
+    }
+  ],
+  "official_instances_checked": 45,
+  "candidate_mirror": {
+    "ref": "wowfattie/qwen3-4b-instruct-2507",
+    "instances": [
+      {
+        "slug": "default",
+        "framework": "ModelFramework.MODEL_FRAMEWORK_TRANSFORMERS",
+        "version": 1,
+        "bytes": 8060897934,
+        "url": "https://www.kaggle.com/models/wowfattie/qwen3-4b-instruct-2507/Transformers/default"
+      }
+    ],
+    "upstream_byte_identity_verified": false,
+    "version_ref": "wowfattie/qwen3-4b-instruct-2507/transformers/default/1",
+    "files": {
+      "files": [
+        {
+          "name": "config.json",
+          "size": 727,
+          "creationDate": "2025-08-16T23:43:31.759Z"
+        },
+        {
+          "name": "generation_config.json",
+          "size": 238,
+          "creationDate": "2025-08-16T23:43:31.759Z"
+        },
+        {
+          "name": "merges.txt",
+          "size": 1671839,
+          "creationDate": "2025-08-16T23:43:31.759Z"
+        },
+        {
+          "name": "model-00001-of-00003.safetensors",
+          "size": 3957900840,
+          "creationDate": "2025-08-16T23:43:31.759Z"
+        },
+        {
+          "name": "model-00002-of-00003.safetensors",
+          "size": 3987450520,
+          "creationDate": "2025-08-16T23:43:31.759Z"
+        },
+        {
+          "name": "model-00003-of-00003.safetensors",
+          "size": 99630640,
+          "creationDate": "2025-08-16T23:43:31.759Z"
+        },
+        {
+          "name": "model.safetensors.index.json",
+          "size": 32819,
+          "creationDate": "2025-08-16T23:43:31.759Z"
+        },
+        {
+          "name": "tokenizer.json",
+          "size": 11422654,
+          "creationDate": "2025-08-16T23:43:31.759Z"
+        },
+        {
+          "name": "tokenizer_config.json",
+          "size": 10824,
+          "creationDate": "2025-08-16T23:43:31.759Z"
+        },
+        {
+          "name": "vocab.json",
+          "size": 2776833,
+          "creationDate": "2025-08-16T23:43:31.759Z"
+        }
+      ]
+    },
+    "checked_at_utc": "2026-12-01T02:43:21.567637+00:00"
+  },
+  "runtime_output_listing": {
+    "ref": "chingchao/outcome-probe-cpu-environment-staging/1",
+    "archive_listed": true,
+    "expected_archive_sha256": "d3751604772259d1419065574843f3291d7c4b3bc879621de394789d1eeec8d9",
+    "current_content_hash_rechecked": false,
+    "cli_listing_sizes_not_used": "CLI output sizes appear to describe links; original receipt supplies actual archive size."
+  }
+}
