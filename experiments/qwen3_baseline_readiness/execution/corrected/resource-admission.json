@@ -1,0 +1,231 @@
+{
+  "issue": 67,
+  "decision": "BLOCKED for unconditional fresh execution admission: live T4 capacity and exhaustive current session inventory not established; conditional proposal ready for investigator review",
+  "checked_at_utc": "2026-12-01T13:42:30.841980+00:00",
+  "source": "Installed Kaggle SDK read-only quota_view, kernels_list, kernels_status, get_kernel metadata",
+  "quota": {
+    "used_seconds": 13318.563,
+    "reserved_seconds": 0.0,
+    "allowed_seconds": 108000.0,
+    "remaining_seconds": 94681.437,
+    "paid_scaling_enabled": false,
+    "refresh_at": "2026-12-05T00:00:00"
+  },
+  "latest_notebook_status_inventory": {
+    "listed": 64,
+    "pages": 1,
+    "counts": {
+      "COMPLETE": 36,
+      "ERROR": 3,
+      "HTTPError": 25
+    },
+    "scope_limit": "Latest committed notebook status only; interactive sessions/queued reservations not comprehensively enumerated by this API",
+    "active_statuses_observed": []
+  },
+  "relevant_latest_notebooks": [
+    {
+      "ref": "chingchao/fisher-r1-scored-public-inputs",
+      "status": "COMPLETE",
+      "failure_message": ""
+    },
+    {
+      "ref": "chingchao/fisher-r1-fp16-development-inputs",
+      "status": "COMPLETE",
+      "failure_message": ""
+    },
+    {
+      "ref": "chingchao/fisher-r1-fp16-stage-qwen",
+      "status": "COMPLETE",
+      "failure_message": ""
+    },
+    {
+      "ref": "chingchao/fisher-r1-fp16-stage-fisher",
+      "status": "COMPLETE",
+      "failure_message": ""
+    },
+    {
+      "ref": "chingchao/fisher-r1-fp16-backend-preflight",
+      "status": "COMPLETE",
+      "failure_message": ""
+    },
+    {
+      "ref": "chingchao/fisher-r1-fp16-runtime-preflight",
+      "status": "COMPLETE",
+      "failure_message": ""
+    },
+    {
+      "ref": "chingchao/qwen3-baseline-screen-one-shot",
+      "status": "COMPLETE",
+      "failure_message": ""
+    },
+    {
+      "ref": "chingchao/qwen3-baseline-cpu-verification",
+      "status": "COMPLETE",
+      "failure_message": ""
+    },
+    {
+      "ref": "chingchao/outcome-probe-cpu-environment-staging",
+      "status": "COMPLETE",
+      "failure_message": ""
+    },
+    {
+      "ref": "chingchao/fisher-r1-scored-comparison",
+      "status": "COMPLETE",
+      "failure_message": ""
+    },
+    {
+      "ref": "chingchao/fisher-r1-fp16-unscored-smoke",
+      "status": "COMPLETE",
+      "failure_message": ""
+    }
+  ],
+  "browser_observations": {
+    "date_local": "2026-12-01 America/Los_Angeles",
+    "surface": "Signed-in Google Chrome Kaggle account menu and Your Work Active Events; read-only",
+    "quota_text": "GPU 26h 18m available of 30h",
+    "activity_text": "No Active Events; 0 Active Events",
+    "limitations": "UI activity summary is not proof of guaranteed physical GPU capacity or every interactive session; no notebook editor/session opened or modified"
+  },
+  "fisher_coordination": {
+    "thread_title": "Assess Issue 63 adjudication feasibility",
+    "thread_id": "01a231ca-c72c-7730-8e0b-334dccc1e4ce",
+    "status_reply": "No Fisher-R1 Kaggle GPU session or reservation was started or planned in this chat. Issue #63 is complete as PR #66 and stopped for investigator review; no further computation is authorized. No conflict is known with the proposed future Qwen3 screen. Account-wide live Kaggle usage has not been checked, so this is not a resource-availability guarantee.",
+    "scope": "Read-only coordination request; no jobs started/stopped/reserved or research files changed"
+  },
+  "current_staging_metadata": [
+    {
+      "ref": "chingchao/outcome-probe-cpu-environment-staging",
+      "id": 148666321,
+      "version": 1,
+      "last_run_time": "2026-11-28 13:42:52.774000",
+      "gpu_enabled": false,
+      "model_sources": [
+        "qwen-lm/qwen2.5/Transformers/1.5b-instruct/1"
+      ],
+      "kernel_sources": [
+        "chingchao/outcome-probe-cpu-checkpoint-verification"
+      ]
+    },
+    {
+      "ref": "chingchao/qwen3-baseline-cpu-verification",
+      "id": 148764327,
+      "version": 1,
+      "last_run_time": "2026-11-28 13:42:53.278000",
+      "gpu_enabled": false,
+      "model_sources": [
+        "wowfattie/qwen3-4b-instruct-2507/Transformers/default/1"
+      ],
+      "kernel_sources": [
+        "chingchao/outcome-probe-cpu-environment-staging"
+      ]
+    }
+  ],
+  "current_runtime_file_names": [
+    "archive.log",
+    "compatibility.json",
+    "compatibility.log",
+    "compatibility_check.py",
+    "direct-pins.txt",
+    "download.log",
+    "environment-receipt.json",
+    "install.log",
+    "pip-check.log",
+    "probe-runtime.tar.gz",
+    "requirements-lock.txt",
+    "restore.log",
+    "restored-compatibility.json",
+    "restored-imports.log",
+    "config.json",
+    "prompts.json",
+    "venv.log",
+    "wheel-manifest.json"
+  ],
+  "current_checkpoint_required_names_present": true,
+  "current_model_files": [
+    {
+      "name": "config.json",
+      "size": 727,
+      "creationDate": "2025-08-16T23:43:31.759000"
+    },
+    {
+      "name": "generation_config.json",
+      "size": 238,
+      "creationDate": "2025-08-16T23:43:31.759000"
+    },
+    {
+      "name": "merges.txt",
+      "size": 1671839,
+      "creationDate": "2025-08-16T23:43:31.759000"
+    },
+    {
+      "name": "model-00001-of-00003.safetensors",
+      "size": 3957900840,
+      "creationDate": "2025-08-16T23:43:31.759000"
+    },
+    {
+      "name": "model-00002-of-00003.safetensors",
+      "size": 3987450520,
+      "creationDate": "2025-08-16T23:43:31.759000"
+    },
+    {
+      "name": "model-00003-of-00003.safetensors",
+      "size": 99630640,
+      "creationDate": "2025-08-16T23:43:31.759000"
+    },
+    {
+      "name": "model.safetensors.index.json",
+      "size": 32819,
+      "creationDate": "2025-08-16T23:43:31.759000"
+    },
+    {
+      "name": "tokenizer.json",
+      "size": 11422654,
+      "creationDate": "2025-08-16T23:43:31.759000"
+    },
+    {
+      "name": "tokenizer_config.json",
+      "size": 10824,
+      "creationDate": "2025-08-16T23:43:31.759000"
+    },
+    {
+      "name": "vocab.json",
+      "size": 2776833,
+      "creationDate": "2025-08-16T23:43:31.759000"
+    }
+  ],
+  "artifact_identity_limit": "Current provider metadata lists stage versions 1, required outputs and weight names/sizes matching retained pins. No fresh artifact-body digest, mount, restore or dependency check; no downloads/hosted work. The unchanged wrapper/runner enforce runtime archive and checkpoint hashes at any later authorized run. Kernel file-list reported sizes (~895 bytes for archive) are not treated as verified artifact sizes.",
+  "accelerator_capacity": "NOT_VERIFIED: installed public SDK exposes quota and per-notebook status, not a live T4 capacity/slot reservation endpoint",
+  "forecast": {
+    "basis": "Prior nonconforming 16-response attempt only; corrected full-workload timing unmeasured. Use slowest observed group scaled to full 4x192 cap, 16 groups, prior non-generation bootstrap overhead, 25% headroom and 120 s release allowance. Queue separate; count both cards.",
+    "observed_bootstrap_seconds": 252.28913187980652,
+    "observed_generation_scoring_seconds": 20.553821250000055,
+    "observed_tokens": 1118,
+    "observed_responses": 16,
+    "planned_max_tokens": 12288,
+    "overhead_seconds": 231.73531062980646,
+    "slowest_full_cap_group_projection_seconds": 15.629670203294154,
+    "full_work_headroom_seconds": 602.2625423531412,
+    "release_allowance_seconds": 120,
+    "no_queue_total_seconds": 722.2625423531412,
+    "no_queue_device_gpu_hours": 0.4012569679739673,
+    "prior_observed_queue_seconds": 2241.6637749671936,
+    "prior_queue_plus_forecast_seconds": 2963.926317320335,
+    "prior_queue_plus_forecast_device_gpu_hours": 1.6466257318446305,
+    "prior_queue_cooperative_deadline_slack_seconds": 36.07368267966524,
+    "sensitivity_4x_full_cap_generation_no_queue_seconds": 1660.0427545507905,
+    "uncertainty": "Linear scaling from four short groups at wrong sampling is not a performance guarantee; changed output lengths, queue, loading, slowdowns and release latency can stop an incomplete screen. Native timeout/cancellation remain binding; no budget reset on allocation."
+  },
+  "resource_plan": {
+    "cards": 2,
+    "visible_model_cards": 1,
+    "device_gpu_hours_target": 2,
+    "native_timeout_seconds": 3000,
+    "cooperative_cutoff_seconds_from_submission": 2880,
+    "watchdog_cancel_seconds_from_submission": 3300,
+    "monitor_interval_seconds": 30,
+    "telemetry_max_age_seconds": 5,
+    "sampled_or_reserved_memory_limit_gib": 12.5,
+    "release": "Confirm terminal status, zero reservation, settled follow-up quota audit; count all cards including idle card. Residual release latency risk needs renewed investigator acceptance."
+  },
+  "refresh_required": "Immediately before any separately authorized submission, refresh live quota, paid scaling, active sessions, exact two-T4 availability and Fisher-R1 coordination. No session reservation created here."
+}
