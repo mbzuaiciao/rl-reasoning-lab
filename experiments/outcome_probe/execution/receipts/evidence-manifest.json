@@ -1,0 +1,24 @@
+{
+  "sha256": {
+    "admission.json": "7dc664d8a41af981f60f9e57d2f2aa191bdc81b94c9a861960a8b7f22b40240e",
+    "attempt.json": "dfa2cf3d5656446b233c0951abb1c10b983fc15ef765085bc09542769c3d9e3e",
+    "browser-observations.json": "b80c523a4266c35368c64c8c9eff5d8611f6858f4f4e351655f85a94c5043a14",
+    "failure-cancellation.json": "8b9e76478e3a2996c6c3c3edb39ff386b8c9279cd3ef7c94f418653592e16cd6",
+    "freeze-audit.json": "c4be15419ee87029c2c2fd67bb8189095d21684026072df45bca881f8e88b83c",
+    "monitor.jsonl": "a61a7014d27de9581002eae9282d89587729536b61acd5c223db4ea2e2860ca7",
+    "published-metadata.json": "bcc48c9accfa785b7444ff962e40caba5542b0e3c236b4849e884b42199f7a55",
+    "quota-before.json": "ad6902e3b7d827f4426eb80c271785a602f152027ac48db8c0172b742cde22ee",
+    "quota-final.json": "9444d22778d0078b4a82cc23f229ef6e1a969bb67ab12dd493a0872735d8fa03",
+    "release-audit-latest.json": "79ddf35888dc3df1919e8b8c5b4b6ecea672ecb2b76e26395fd111912b47f5a4",
+    "remote/admission.json": "caca91521c647e9811650393e480a6239fc740d07cb2216d612671117ba66b13",
+    "remote/execution-receipt.json": "cc2fdecbb3c3f8fcc3833d2358e70e1412f67014af8c2c12d76c67938857ebd8",
+    "remote/live-nvml-summary.json": "c14b1bddf5fa0b79704a765892acc3db9bf3d5349f2eec81659f24808c0ddaea",
+    "remote/nvml.jsonl": "f77780b933c53b73118f33571b7056a7d93cb50417dd45ac90b3645e0739eebd",
+    "remote/provider.log": "df460b5af8f0321637151c0dd20bd1996469397cd68f4b2f61deafa33d9e062c",
+    "remote/runner.log": "d30092ea5b64eff549d98c355c791a5a93e32f446c46af118abcc30c20a4f4ef",
+    "results.json": "2488972448ec016a1d14859960de9cf070554951abf5a2c382dfc942683fae62",
+    "submitted-execute.py": "8a816af66278ea0e93df535e254202b3b906909a759efabf21296e62687a0f5a",
+    "submitted-source-sha256.json": "3baa414234ed17c261fb95d643a6cece10e61d4b1cd7eb3802b7c6f3c4124c69",
+    "terminal.json": "53c176339683857426b5e17557841098fd4abfff858928c43541f0dd32b3b370"
+  }
+}

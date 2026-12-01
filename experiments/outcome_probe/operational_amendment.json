@@ -1,13 +1,17 @@
 {
-  "version": "1.1.0-operational",
-  "approval": "2026-11-30 investigator approved 2 device-GPU-hours and bounded CPU staging/verification in this chat; GPU execution, inference and training remain unauthorized.",
+  "version": "1.2.0-operational",
+  "approval": "2026-11-30 investigator authorizes exactly one outcome-only technical probe using PR #51 artifacts; accepts residual free-quota overrun risk and replaces guaranteed release with active monitored budget. No retry or pilot.",
   "base_freeze_sha256": "4e1e92f2cb8b1b0994cf9c0e588b8265e1d075f5ff9e8fb925a281d38f02ccd7",
   "device_gpu_seconds": 7200,
   "minimum_free_device_gpu_hours": 2.0,
   "shutdown_reserve_wall_seconds": 120,
   "scientific_settings_changed": false,
-  "execution_authorized": false,
+  "execution_authorized": true,
   "amended_source_sha256": {
-    "probe.py": "40a7e637926fd3d237cf48c64a807aca409af262ef2f2ee02f157a0a50270210"
-  }
+    "probe.py": "932411203c60f4780ffcbca3d4157148f399e1217b2312390367eb63f0a12e22"
+  },
+  "resource_policy": "monitored operational budget; release latency is not guaranteed",
+  "native_timeout_seconds": 3000,
+  "cancel_after_submission_seconds": 3300,
+  "monitor_interval_seconds": 30
 }

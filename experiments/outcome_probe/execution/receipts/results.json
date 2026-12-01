@@ -1,0 +1,31 @@
+{
+  "status": "STOPPED_NOT_ESTABLISHED_NO_RETRY",
+  "attempts": 1,
+  "runner_invocations": 1,
+  "kernel_session_id": 376450836,
+  "published_source_matches_submission": true,
+  "published_source_sha256": "8a816af66278ea0e93df535e254202b3b906909a759efabf21296e62687a0f5a",
+  "completions": 0,
+  "generated_tokens": 0,
+  "optimizer_updates": 0,
+  "model_loaded": false,
+  "failure": "ValueError: Reference drift; stop for review",
+  "failure_location": "load_bank exact Reference dataclass/dictionary equality, before heavy imports/model loading",
+  "reference_discrepancy_magnitude": "UNMEASURED; runner did not persist case/value/delta",
+  "gate_outcome": "NOT_ESTABLISHED; all training/behavioral gates unobserved; complete workload fails",
+  "device_count": 2,
+  "quota_delta_seconds": 106.40300000000025,
+  "quota_delta_times_two_device_hours": 0.05911277777777792,
+  "exact_provider_allocation_release_timestamps_available": false,
+  "first_terminal_error_epoch": 1796088853.448917,
+  "conservative_submission_to_first_terminal_seconds": 329.64416003227234,
+  "conservative_device_hour_upper_bound": 0.18313564446237351,
+  "device_gpu_hour_budget": 2,
+  "overrun_observed": false,
+  "release_evidence": [
+    "API ERROR at first_terminal_error_epoch; zero reserved time",
+    "Stable final quota snapshot ERROR, zero reserved time, paid scaling false",
+    "Authenticated browser Active Events: Failed; GPU T4 x2; 0 Active Events"
+  ],
+  "no_retry_or_pilot": true
+}

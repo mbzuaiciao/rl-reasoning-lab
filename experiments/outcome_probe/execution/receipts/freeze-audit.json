@@ -1,0 +1,13 @@
+{
+  "base_main": "4310c9d",
+  "pre_execution_operational_commit": "8c58a0e",
+  "unchanged_scientific_files": {
+    "config.json": "efcb36113e7e4908bf22ec7592cb6733087a16098e35cbe6a74db104f0ec5433",
+    "freeze.json": "4e1e92f2cb8b1b0994cf9c0e588b8265e1d075f5ff9e8fb925a281d38f02ccd7",
+    "run.py": "397bf71dd91b3298dc504a5b8587c6e5d81d0e5e70d623fff590985941fb8a71",
+    "development.json": "c14447759c7faeaf7429ad7e044fe0aed9e8b36d270f58dd549682f696489aec",
+    "prompts.json": "cd57122a6685e9b4b72d96268cc835d28d7e1cf31a8617921aae685768db67a8"
+  },
+  "qualified_verifier_sha256": "3e17154a7789562ae1855432cd3e7c137f3139b1300476d1677e24e250cd9781",
+  "scientific_freeze_files_match": true
+}

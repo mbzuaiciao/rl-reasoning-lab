@@ -84,26 +84,27 @@ def load_bank():
 
 
 def admission_errors(admission, now):
-    """Fail closed: caller supplies real allocation/controller evidence after approval."""
+    """Fail closed: caller supplies real allocation/monitoring evidence after approval."""
     errors = []
     for key in (
         "investigator_approved",
         "free_only",
-        "external_hard_stop_verified",
+        "active_monitoring",
+        "paid_scaling_disabled",
         "environment_verified",
         "checkpoint_verified",
         "native_prompt_lengths_verified",
     ):
         if admission.get(key) is not True:
             errors.append(key)
-    for key in ("approval_record", "external_controller_record", "checkpoint_hash_manifest"):
+    for key in ("approval_record", "monitoring_record", "checkpoint_hash_manifest"):
         if not admission.get(key):
             errors.append(key)
     devices = admission.get("allocated_device_count")
     start = admission.get("allocation_start_epoch")
     quota = admission.get("current_free_device_gpu_hours")
     checked = admission.get("quota_checked_epoch")
-    latency = admission.get("release_latency_bound_seconds")
+    cancellation = admission.get("cancel_after_submission_seconds")
 
     def numeric(x):
         return type(x) in (int, float) and math.isfinite(x)
@@ -116,8 +117,13 @@ def admission_errors(admission, now):
         errors.append("fresh quota check")
     if not numeric(start) or not 0 <= now - start:
         errors.append("allocation start")
-    if not numeric(latency) or not 0 < latency <= 60:
-        errors.append("verified release latency <=60 seconds")
+    if (
+        not numeric(cancellation)
+        or not 0 < cancellation <= OPERATIONS["cancel_after_submission_seconds"]
+    ):
+        errors.append("early monitored cancellation deadline")
+    if OPERATIONS.get("execution_authorized") is not True:
+        errors.append("operational execution authorization")
     forecast = admission.get("remaining_forecast_seconds", {})
     phases = [forecast.get(k) for k in ("load", "diagnostic", "train", "save_reload")]
     if any(not numeric(v) or v <= 0 for v in phases):

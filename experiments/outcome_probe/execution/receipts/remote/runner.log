@@ -1,0 +1,15 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/kaggle/working/probe-source/experiments/outcome_probe/run.py", line 324, in <module>
+    main()
+  File "/kaggle/working/probe-source/experiments/outcome_probe/run.py", line 320, in main
+    execute(json.loads(args.admission.read_text()), args.checkpoint, args.output, args.telemetry)
+  File "/kaggle/working/probe-source/experiments/outcome_probe/run.py", line 58, in execute
+    validate_cpu()
+  File "/kaggle/working/probe-source/experiments/outcome_probe/probe.py", line 156, in validate_cpu
+    items = load_bank()
+            ^^^^^^^^^^^
+  File "/kaggle/working/probe-source/experiments/outcome_probe/probe.py", line 65, in load_bank
+    raise ValueError("Reference drift; stop for review")
+ValueError: Reference drift; stop for review
