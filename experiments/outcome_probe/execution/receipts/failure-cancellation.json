@@ -1,0 +1,6 @@
+{
+  "epoch": 1796088658.5885298,
+  "kernel_session_id": 376450836,
+  "reason": "Observed runner exit 1; stop immediately with no retry",
+  "request_returned_epoch": 1796088658.961629
+}
