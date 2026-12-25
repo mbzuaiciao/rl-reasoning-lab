@@ -67,7 +67,7 @@ In our controlled experiment ([`experiments/phase3_clipping_behavior.py`](../exp
 
 To allow multiple optimization epochs while preventing destructively large policy changes, PPO introduces the **clipped surrogate objective**:
 
-$$L^{\text{CLIP}}(\theta) = \hat{\mathbb{E}}_t \left[ \min \left( r_t(\theta) \hat{A}_t, \, \operatorname{clip}(r_t(\theta), 1-\epsilon, 1+\epsilon) \hat{A}_t \right) \right]$$
+$$L^{\text{CLIP}}(\theta) = \hat{\mathbb{E}}_t \left[ \min \left( r_t(\theta) \hat{A}_t, \, \mathop{\mathrm{clip}}\nolimits(r_t(\theta), 1-\epsilon, 1+\epsilon) \hat{A}_t \right) \right]$$
 where $\epsilon$ is a hyperparameter (typically $\epsilon = 0.2$).
 
 ### The Asymmetric `min`: All Four Cases Analyzed
