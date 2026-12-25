@@ -76,7 +76,7 @@ For every stage in this lifecycle, researchers and engineers must rigorously spe
 * **Invariants**:
   - $B > 0, T \le \text{max\_seq\_len}$.
   - If $\beta_{\text{kl}} > 0$, `reference_model` must be instantiated and all parameters frozen (`p.requires_grad = False`).
-  - Evaluation seeds must not overlap with training rollout seeds ($\mathcal{S}_{\text{train}} \cap \mathcal{S}_{\text{eval}} = \emptyset$).
+  - Evaluation seeds must not overlap with training rollout seeds ( $\mathcal{S}_{\text{train}} \cap \mathcal{S}_{\text{eval}} = \emptyset$).
 * **Likely Failure Modes**:
   - Reference policy accidentally un-frozen, silently drifting and neutralizing KL regularization.
   - Vocabulary size mismatch between loaded model and active tokenizer.

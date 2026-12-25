@@ -136,8 +136,15 @@ In mission-critical reasoning systems, an agent should abstain when uncertainty 
 ### Coverage and Selective Risk
 Let $g(x) \in \{0, 1\}$ be the decision to answer ($1$ if confidence $c(x) \ge \tau$, else $0$).
 $$\text{Coverage}(\tau) = \mathbb{E}[g(x)] = P(c(x) \ge \tau)$$
-$$\text{Selective Risk}(\tau) = P(\hat{y} \neq y \mid g(x) = 1) = \frac{\mathbb{E}[(1 - y) \cdot g(x)]}{\mathbb{E}[g(x)]}$$
-$$\text{Selective Accuracy}(\tau) = 1 - \text{Selective Risk}(\tau)$$
+
+$$
+\text{Selective Risk}(\tau) = P(\hat{y} \neq y \mid g(x) = 1) = \frac{\mathbb{E}[(1 - y) \cdot g(x)]}{\mathbb{E}[g(x)]}
+$$
+
+
+$$
+\text{Selective Accuracy}(\tau) = 1 - \text{Selective Risk}(\tau)
+$$
 
 ### Area Under Risk-Coverage (AURC)
 $$\text{AURC} = \int_0^1 \text{Risk}(\text{Cov}) \, d\text{Cov}$$
@@ -175,7 +182,7 @@ Calibration is the property that a model's predicted confidence score $c \in [0,
 
 ### Question 2: What is the difference between confidence and uncertainty?
 **Answer**:
-Confidence is the scalar probability assigned to the selected outcome ($\max_a \pi(a \mid s)$). Uncertainty is the broader dispersion, entropy, or epistemic variance of the distribution ($H(\pi)$ or $\mathop{\mathrm{Var}}\nolimits(\theta)$). A model can be overconfident while in a high-uncertainty state if softmax normalization artificially concentrates probability mass on one invalid token.
+Confidence is the scalar probability assigned to the selected outcome ( $\max_a \pi(a \mid s)$). Uncertainty is the broader dispersion, entropy, or epistemic variance of the distribution ($H(\pi)$ or $\mathop{\mathrm{Var}}\nolimits(\theta)$). A model can be overconfident while in a high-uncertainty state if softmax normalization artificially concentrates probability mass on one invalid token.
 
 ### Question 3: Why can low entropy occur on OOD inputs?
 **Answer**:
@@ -183,7 +190,7 @@ Standard neural networks produce logits via unconstrained linear projections $\m
 
 ### Question 4: What is selective prediction?
 **Answer**:
-Selective prediction allows a policy to abstain from answering when its confidence falls below a threshold $\tau$. The system trades **coverage** ($P(\text{answers})$) for reduced **risk** ($P(\text{error} \mid \text{answers})$).
+Selective prediction allows a policy to abstain from answering when its confidence falls below a threshold $\tau$. The system trades **coverage** ( $P(\text{answers})$) for reduced **risk** ( $P(\text{error} \mid \text{answers})$).
 
 ### Question 5: Why is risk-coverage more informative than accuracy alone for abstaining systems?
 **Answer**:

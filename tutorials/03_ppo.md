@@ -51,7 +51,7 @@ Using the probability ratio, we can write the **unclipped surrogate objective**:
 $$L^{PG}(\theta) = \hat{\mathbb{E}}_t \left[ r_t(\theta) \hat{A}_t \right]$$
 Taking the derivative of $L^{PG}(\theta)$ at $\theta = \theta_{\text{old}}$:
 $$\left. \nabla_\theta L^{PG}(\theta) \right|_{\theta = \theta_{\text{old}}} = \left. \hat{\mathbb{E}}_t \left[ \frac{\nabla_\theta \pi_\theta(a_t \mid s_t)}{\pi_{\theta_{\text{old}}}(a_t \mid s_t)} \hat{A}_t \right] \right|_{\theta = \theta_{\text{old}}} = \hat{\mathbb{E}}_t \left[ \nabla_\theta \log \pi_\theta(a_t \mid s_t) \hat{A}_t \right]$$
-At the very first step ($\theta = \theta_{\text{old}}$), the gradient of $L^{PG}$ is mathematically identical to the standard policy gradient!
+At the very first step ( $\theta = \theta_{\text{old}}$), the gradient of $L^{PG}$ is mathematically identical to the standard policy gradient!
 
 ### The Catastrophic Failure Mode:
 If we maximize $L^{PG}(\theta)$ for multiple epochs over the same batch, the optimizer exploits actions with large positive advantages by making $\pi_\theta(a_t \mid s_t) \gg \pi_{\theta_{\text{old}}}(a_t \mid s_t)$, driving $r_t(\theta) \to \infty$. Conversely, actions with negative advantages are driven to $r_t(\theta) \to 0$.

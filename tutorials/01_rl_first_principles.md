@@ -61,7 +61,10 @@ $$(\mathcal{T}^* V)(s) = \max_{a} \sum_{s', r} p(s', r \mid s, a) [r + \gamma V(
 is a **$\gamma$-contraction** in the supremum norm:
 $$\lVert \mathcal{T}^* U - \mathcal{T}^* V \rVert_\infty \le \gamma \lVert U - V \rVert_\infty$$
 By Banach's Fixed Point Theorem, applying $\mathcal{T}^*$ repeatedly from any arbitrary initial vector $V_0$ converges exponentially to the unique fixed point $V^*$:
-$$\lVert V_k - V^* \rVert_\infty \le \frac{\gamma^k}{1 - \gamma} \lVert V_1 - V_0 \rVert_\infty$$
+
+$$
+\lVert V_k - V^* \rVert_\infty \le \frac{\gamma^k}{1 - \gamma} \lVert V_1 - V_0 \rVert_\infty
+$$
 
 ---
 
