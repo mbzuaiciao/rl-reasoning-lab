@@ -216,7 +216,7 @@ Because algorithms often optimize different trade-offs. One algorithm may be hig
 
 ### Question 11: What is checkpoint-selection bias?
 **Answer**:
-Checkpoint-selection bias occurs when an experimenter saves checkpoints at every training epoch and reports the highest score observed on the test set ( $\max_t \text{Score}_{\text{test}}(t)$). Because test evaluation has variance, selecting the maximum across 50 checkpoints cherry-picks the extreme upper tail of test noise, manufacturing an artificial $+4-8\%$ performance gain that disappears on fresh data.
+Checkpoint-selection bias occurs when an experimenter saves checkpoints at every training epoch and reports the highest score observed on the test set ($\max_t \text{Score}_{\text{test}}(t)$). Because test evaluation has variance, selecting the maximum across 50 checkpoints cherry-picks the extreme upper tail of test noise, manufacturing an artificial $+4-8\%$ performance gain that disappears on fresh data.
 
 ---
 

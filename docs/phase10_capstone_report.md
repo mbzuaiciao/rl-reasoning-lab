@@ -66,7 +66,7 @@ All evaluation metrics are computed by an isolated `OracleVerifier` with direct 
 We evaluate eight budget-matched treatments across $n=10$ paired random seeds:
 1. **Trace SFT Baseline**: Supervised fine-tuning on 200 ground-truth reasoning demonstrations.
 2. **Outcome PPO**: RL initialized from SFT, rewarded solely on final answer correctness ($R \in \{0, 1\}$).
-3. **Process PPO**: RL rewarded on each valid step transition ( $R = \frac{1}{d} \sum_{i=1}^d \mathbb{I}(\text{step}_i \text{ valid})$).
+3. **Process PPO**: RL rewarded on each valid step transition ($R = \frac{1}{d} \sum_{i=1}^d \mathbb{I}(\text{step}_i \text{ valid})$).
 4. **Hybrid PPO**: Composite reward $R = 0.5 R_{\text{outcome}} + 0.5 R_{\text{process}}$.
 5. **Rejection Sampling**: SFT fine-tuning on oracle-filtered multi-sample rollouts.
 6. **Process PPO + Reference KL**: Process PPO with $\beta_{\text{kl}} = 0.05$ penalty against the frozen SFT policy.
