@@ -116,11 +116,11 @@ $$\text{NLL} = -\frac{1}{N}\sum_{i=1}^N \left[ y_i \log(\hat{p}_i) + (1 - y_i) \
 ## 6. Post-Hoc Calibration: Temperature Scaling
 
 Temperature scaling is a simple yet effective post-hoc calibration technique for classification logits $\mathbf{z}$:
-$$P_T(y \mid x) = \operatorname{softmax}\left(\frac{\mathbf{z}}{T}\right)$$
+$$P_T(y \mid x) = \mathop{\mathrm{softmax}}\nolimits\left(\frac{\mathbf{z}}{T}\right)$$
 
 ### Optimization Formulation
 The scalar temperature $T > 0$ is learned by minimizing NLL on a held-out **calibration set** (disjoint from both training and final test sets):
-$$T^* = \arg\min_{T > 0} -\sum_{i=1}^{N_{\text{cal}}} \log \left[ \operatorname{softmax}\left(\frac{\mathbf{z}_i}{T}\right)_{y_i} \right]$$
+$$T^* = \arg\min_{T > 0} -\sum_{i=1}^{N_{\text{cal}}} \log \left[ \mathop{\mathrm{softmax}}\nolimits\left(\frac{\mathbf{z}_i}{T}\right)_{y_i} \right]$$
 
 ### Invariant Property
 Since $T > 0$ is a strictly monotonic transformation:
@@ -175,7 +175,7 @@ Calibration is the property that a model's predicted confidence score $c \in [0,
 
 ### Question 2: What is the difference between confidence and uncertainty?
 **Answer**:
-Confidence is the scalar probability assigned to the selected outcome ($\max_a \pi(a \mid s)$). Uncertainty is the broader dispersion, entropy, or epistemic variance of the distribution ($H(\pi)$ or $\operatorname{Var}(\theta)$). A model can be overconfident while in a high-uncertainty state if softmax normalization artificially concentrates probability mass on one invalid token.
+Confidence is the scalar probability assigned to the selected outcome ($\max_a \pi(a \mid s)$). Uncertainty is the broader dispersion, entropy, or epistemic variance of the distribution ($H(\pi)$ or $\mathop{\mathrm{Var}}\nolimits(\theta)$). A model can be overconfident while in a high-uncertainty state if softmax normalization artificially concentrates probability mass on one invalid token.
 
 ### Question 3: Why can low entropy occur on OOD inputs?
 **Answer**:
