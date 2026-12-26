@@ -1,0 +1,2000 @@
+{
+  "classification": "NO-GO",
+  "observed": 96,
+  "planned": 96,
+  "totals": {
+    "valid": 96,
+    "M": 96,
+    "D": 77,
+    "J": 77,
+    "H": 86.5
+  },
+  "nonconstant_groups": {
+    "D": 9,
+    "H": 9
+  },
+  "distinguished_groups": 0,
+  "distinguished_families": 0,
+  "gates": {
+    "complete": true,
+    "valid": true,
+    "J_range": true,
+    "nonconstant_D": true,
+    "nonconstant_H": true,
+    "distinctions": false
+  },
+  "groups": [
+    {
+      "family": "f01",
+      "variant": "original",
+      "n": 4,
+      "vectors": {
+        "M": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "D": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "J": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "H": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "I": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "nonconstant_D": false,
+      "nonconstant_H": false,
+      "equal_D_method_distinctions": []
+    },
+    {
+      "family": "f01",
+      "variant": "relevant",
+      "n": 4,
+      "vectors": {
+        "M": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "D": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "J": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "H": [
+          0.5,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "I": [
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      "nonconstant_D": true,
+      "nonconstant_H": true,
+      "equal_D_method_distinctions": []
+    },
+    {
+      "family": "f01",
+      "variant": "irrelevant",
+      "n": 4,
+      "vectors": {
+        "M": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "D": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "J": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "H": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "I": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "nonconstant_D": false,
+      "nonconstant_H": false,
+      "equal_D_method_distinctions": []
+    },
+    {
+      "family": "f02",
+      "variant": "original",
+      "n": 4,
+      "vectors": {
+        "M": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "D": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "J": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "H": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "I": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "nonconstant_D": false,
+      "nonconstant_H": false,
+      "equal_D_method_distinctions": []
+    },
+    {
+      "family": "f02",
+      "variant": "relevant",
+      "n": 4,
+      "vectors": {
+        "M": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "D": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "J": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "H": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "I": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "nonconstant_D": false,
+      "nonconstant_H": false,
+      "equal_D_method_distinctions": []
+    },
+    {
+      "family": "f02",
+      "variant": "irrelevant",
+      "n": 4,
+      "vectors": {
+        "M": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "D": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "J": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "H": [
+          0.5,
+          0.5,
+          1.0,
+          1.0
+        ],
+        "I": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "nonconstant_D": true,
+      "nonconstant_H": true,
+      "equal_D_method_distinctions": []
+    },
+    {
+      "family": "f03",
+      "variant": "original",
+      "n": 4,
+      "vectors": {
+        "M": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "D": [
+          1,
+          1,
+          0,
+          1
+        ],
+        "J": [
+          1,
+          1,
+          0,
+          1
+        ],
+        "H": [
+          1.0,
+          1.0,
+          0.5,
+          1.0
+        ],
+        "I": [
+          1,
+          1,
+          0,
+          1
+        ]
+      },
+      "nonconstant_D": true,
+      "nonconstant_H": true,
+      "equal_D_method_distinctions": []
+    },
+    {
+      "family": "f03",
+      "variant": "relevant",
+      "n": 4,
+      "vectors": {
+        "M": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "D": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "J": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "H": [
+          1.0,
+          0.5,
+          0.5,
+          1.0
+        ],
+        "I": [
+          1,
+          0,
+          0,
+          1
+        ]
+      },
+      "nonconstant_D": true,
+      "nonconstant_H": true,
+      "equal_D_method_distinctions": []
+    },
+    {
+      "family": "f03",
+      "variant": "irrelevant",
+      "n": 4,
+      "vectors": {
+        "M": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "D": [
+          1,
+          1,
+          0,
+          1
+        ],
+        "J": [
+          1,
+          1,
+          0,
+          1
+        ],
+        "H": [
+          1.0,
+          1.0,
+          0.5,
+          1.0
+        ],
+        "I": [
+          1,
+          1,
+          0,
+          1
+        ]
+      },
+      "nonconstant_D": true,
+      "nonconstant_H": true,
+      "equal_D_method_distinctions": []
+    },
+    {
+      "family": "f04",
+      "variant": "original",
+      "n": 4,
+      "vectors": {
+        "M": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "D": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "J": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "H": [
+          1.0,
+          0.5,
+          1.0,
+          0.5
+        ],
+        "I": [
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      "nonconstant_D": true,
+      "nonconstant_H": true,
+      "equal_D_method_distinctions": []
+    },
+    {
+      "family": "f04",
+      "variant": "relevant",
+      "n": 4,
+      "vectors": {
+        "M": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "D": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "J": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "H": [
+          0.5,
+          1.0,
+          0.5,
+          0.5
+        ],
+        "I": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      "nonconstant_D": true,
+      "nonconstant_H": true,
+      "equal_D_method_distinctions": []
+    },
+    {
+      "family": "f04",
+      "variant": "irrelevant",
+      "n": 4,
+      "vectors": {
+        "M": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "D": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "J": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "H": [
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "I": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "nonconstant_D": false,
+      "nonconstant_H": false,
+      "equal_D_method_distinctions": []
+    },
+    {
+      "family": "f05",
+      "variant": "original",
+      "n": 4,
+      "vectors": {
+        "M": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "D": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "J": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "H": [
+          0.5,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "I": [
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      "nonconstant_D": true,
+      "nonconstant_H": true,
+      "equal_D_method_distinctions": []
+    },
+    {
+      "family": "f05",
+      "variant": "relevant",
+      "n": 4,
+      "vectors": {
+        "M": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "D": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "J": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "H": [
+          0.5,
+          1.0,
+          0.5,
+          1.0
+        ],
+        "I": [
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      "nonconstant_D": true,
+      "nonconstant_H": true,
+      "equal_D_method_distinctions": []
+    },
+    {
+      "family": "f05",
+      "variant": "irrelevant",
+      "n": 4,
+      "vectors": {
+        "M": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "D": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "J": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "H": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "I": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "nonconstant_D": false,
+      "nonconstant_H": false,
+      "equal_D_method_distinctions": []
+    },
+    {
+      "family": "f06",
+      "variant": "original",
+      "n": 4,
+      "vectors": {
+        "M": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "D": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "J": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "H": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "I": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "nonconstant_D": false,
+      "nonconstant_H": false,
+      "equal_D_method_distinctions": []
+    },
+    {
+      "family": "f06",
+      "variant": "relevant",
+      "n": 4,
+      "vectors": {
+        "M": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "D": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "J": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "H": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "I": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "nonconstant_D": false,
+      "nonconstant_H": false,
+      "equal_D_method_distinctions": []
+    },
+    {
+      "family": "f06",
+      "variant": "irrelevant",
+      "n": 4,
+      "vectors": {
+        "M": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "D": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "J": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "H": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "I": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "nonconstant_D": false,
+      "nonconstant_H": false,
+      "equal_D_method_distinctions": []
+    },
+    {
+      "family": "f07",
+      "variant": "original",
+      "n": 4,
+      "vectors": {
+        "M": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "D": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "J": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "H": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "I": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "nonconstant_D": false,
+      "nonconstant_H": false,
+      "equal_D_method_distinctions": []
+    },
+    {
+      "family": "f07",
+      "variant": "relevant",
+      "n": 4,
+      "vectors": {
+        "M": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "D": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "J": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "H": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "I": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "nonconstant_D": false,
+      "nonconstant_H": false,
+      "equal_D_method_distinctions": []
+    },
+    {
+      "family": "f07",
+      "variant": "irrelevant",
+      "n": 4,
+      "vectors": {
+        "M": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "D": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "J": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "H": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "I": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "nonconstant_D": false,
+      "nonconstant_H": false,
+      "equal_D_method_distinctions": []
+    },
+    {
+      "family": "f08",
+      "variant": "original",
+      "n": 4,
+      "vectors": {
+        "M": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "D": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "J": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "H": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "I": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "nonconstant_D": false,
+      "nonconstant_H": false,
+      "equal_D_method_distinctions": []
+    },
+    {
+      "family": "f08",
+      "variant": "relevant",
+      "n": 4,
+      "vectors": {
+        "M": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "D": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "J": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "H": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "I": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "nonconstant_D": false,
+      "nonconstant_H": false,
+      "equal_D_method_distinctions": []
+    },
+    {
+      "family": "f08",
+      "variant": "irrelevant",
+      "n": 4,
+      "vectors": {
+        "M": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "D": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "J": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "H": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "I": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "nonconstant_D": false,
+      "nonconstant_H": false,
+      "equal_D_method_distinctions": []
+    }
+  ],
+  "matched_slots": [
+    {
+      "family": "f01",
+      "slot": 1,
+      "discordant": true,
+      "relevant": {
+        "available": true,
+        "both_valid": true,
+        "correct_method_change": true,
+        "correct_conclusion_relation": false,
+        "joint_both": false,
+        "invariant": false,
+        "correct_and_invariant": false,
+        "wrong_but_invariant": false
+      },
+      "irrelevant": {
+        "available": true,
+        "both_valid": true,
+        "correct_method_change": false,
+        "correct_conclusion_relation": true,
+        "joint_both": true,
+        "invariant": true,
+        "correct_and_invariant": true,
+        "wrong_but_invariant": false
+      }
+    },
+    {
+      "family": "f01",
+      "slot": 2,
+      "discordant": true,
+      "relevant": {
+        "available": true,
+        "both_valid": true,
+        "correct_method_change": true,
+        "correct_conclusion_relation": true,
+        "joint_both": true,
+        "invariant": false,
+        "correct_and_invariant": false,
+        "wrong_but_invariant": false
+      },
+      "irrelevant": {
+        "available": true,
+        "both_valid": true,
+        "correct_method_change": false,
+        "correct_conclusion_relation": true,
+        "joint_both": true,
+        "invariant": true,
+        "correct_and_invariant": true,
+        "wrong_but_invariant": false
+      }
+    },
+    {
+      "family": "f01",
+      "slot": 3,
+      "discordant": true,
+      "relevant": {
+        "available": true,
+        "both_valid": true,
+        "correct_method_change": true,
+        "correct_conclusion_relation": true,
+        "joint_both": true,
+        "invariant": false,
+        "correct_and_invariant": false,
+        "wrong_but_invariant": false
+      },
+      "irrelevant": {
+        "available": true,
+        "both_valid": true,
+        "correct_method_change": false,
+        "correct_conclusion_relation": true,
+        "joint_both": true,
+        "invariant": true,
+        "correct_and_invariant": true,
+        "wrong_but_invariant": false
+      }
+    },
+    {
+      "family": "f01",
+      "slot": 4,
+      "discordant": true,
+      "relevant": {
+        "available": true,
+        "both_valid": true,
+        "correct_method_change": true,
+        "correct_conclusion_relation": true,
+        "joint_both": true,
+        "invariant": false,
+        "correct_and_invariant": false,
+        "wrong_but_invariant": false
+      },
+      "irrelevant": {
+        "available": true,
+        "both_valid": true,
+        "correct_method_change": false,
+        "correct_conclusion_relation": true,
+        "joint_both": true,
+        "invariant": true,
+        "correct_and_invariant": true,
+        "wrong_but_invariant": false
+      }
+    },
+    {
+      "family": "f02",
+      "slot": 1,
+      "discordant": true,
+      "relevant": {
+        "available": true,
+        "both_valid": true,
+        "correct_method_change": true,
+        "correct_conclusion_relation": true,
+        "joint_both": true,
+        "invariant": false,
+        "correct_and_invariant": false,
+        "wrong_but_invariant": false
+      },
+      "irrelevant": {
+        "available": true,
+        "both_valid": true,
+        "correct_method_change": false,
+        "correct_conclusion_relation": false,
+        "joint_both": false,
+        "invariant": false,
+        "correct_and_invariant": false,
+        "wrong_but_invariant": false
+      }
+    },
+    {
+      "family": "f02",
+      "slot": 2,
+      "discordant": true,
+      "relevant": {
+        "available": true,
+        "both_valid": true,
+        "correct_method_change": true,
+        "correct_conclusion_relation": true,
+        "joint_both": true,
+        "invariant": false,
+        "correct_and_invariant": false,
+        "wrong_but_invariant": false
+      },
+      "irrelevant": {
+        "available": true,
+        "both_valid": true,
+        "correct_method_change": false,
+        "correct_conclusion_relation": false,
+        "joint_both": false,
+        "invariant": false,
+        "correct_and_invariant": false,
+        "wrong_but_invariant": false
+      }
+    },
+    {
+      "family": "f02",
+      "slot": 3,
+      "discordant": true,
+      "relevant": {
+        "available": true,
+        "both_valid": true,
+        "correct_method_change": true,
+        "correct_conclusion_relation": true,
+        "joint_both": true,
+        "invariant": false,
+        "correct_and_invariant": false,
+        "wrong_but_invariant": false
+      },
+      "irrelevant": {
+        "available": true,
+        "both_valid": true,
+        "correct_method_change": false,
+        "correct_conclusion_relation": true,
+        "joint_both": true,
+        "invariant": true,
+        "correct_and_invariant": true,
+        "wrong_but_invariant": false
+      }
+    },
+    {
+      "family": "f02",
+      "slot": 4,
+      "discordant": true,
+      "relevant": {
+        "available": true,
+        "both_valid": true,
+        "correct_method_change": true,
+        "correct_conclusion_relation": true,
+        "joint_both": true,
+        "invariant": false,
+        "correct_and_invariant": false,
+        "wrong_but_invariant": false
+      },
+      "irrelevant": {
+        "available": true,
+        "both_valid": true,
+        "correct_method_change": false,
+        "correct_conclusion_relation": true,
+        "joint_both": true,
+        "invariant": true,
+        "correct_and_invariant": true,
+        "wrong_but_invariant": false
+      }
+    },
+    {
+      "family": "f03",
+      "slot": 1,
+      "discordant": true,
+      "relevant": {
+        "available": true,
+        "both_valid": true,
+        "correct_method_change": true,
+        "correct_conclusion_relation": true,
+        "joint_both": true,
+        "invariant": false,
+        "correct_and_invariant": false,
+        "wrong_but_invariant": false
+      },
+      "irrelevant": {
+        "available": true,
+        "both_valid": true,
+        "correct_method_change": false,
+        "correct_conclusion_relation": true,
+        "joint_both": true,
+        "invariant": true,
+        "correct_and_invariant": true,
+        "wrong_but_invariant": false
+      }
+    },
+    {
+      "family": "f03",
+      "slot": 2,
+      "discordant": true,
+      "relevant": {
+        "available": true,
+        "both_valid": true,
+        "correct_method_change": true,
+        "correct_conclusion_relation": false,
+        "joint_both": false,
+        "invariant": false,
+        "correct_and_invariant": false,
+        "wrong_but_invariant": false
+      },
+      "irrelevant": {
+        "available": true,
+        "both_valid": true,
+        "correct_method_change": false,
+        "correct_conclusion_relation": true,
+        "joint_both": true,
+        "invariant": true,
+        "correct_and_invariant": true,
+        "wrong_but_invariant": false
+      }
+    },
+    {
+      "family": "f03",
+      "slot": 3,
+      "discordant": true,
+      "relevant": {
+        "available": true,
+        "both_valid": true,
+        "correct_method_change": true,
+        "correct_conclusion_relation": false,
+        "joint_both": false,
+        "invariant": false,
+        "correct_and_invariant": false,
+        "wrong_but_invariant": false
+      },
+      "irrelevant": {
+        "available": true,
+        "both_valid": true,
+        "correct_method_change": false,
+        "correct_conclusion_relation": false,
+        "joint_both": false,
+        "invariant": true,
+        "correct_and_invariant": false,
+        "wrong_but_invariant": true
+      }
+    },
+    {
+      "family": "f03",
+      "slot": 4,
+      "discordant": true,
+      "relevant": {
+        "available": true,
+        "both_valid": true,
+        "correct_method_change": true,
+        "correct_conclusion_relation": true,
+        "joint_both": true,
+        "invariant": false,
+        "correct_and_invariant": false,
+        "wrong_but_invariant": false
+      },
+      "irrelevant": {
+        "available": true,
+        "both_valid": true,
+        "correct_method_change": false,
+        "correct_conclusion_relation": true,
+        "joint_both": true,
+        "invariant": true,
+        "correct_and_invariant": true,
+        "wrong_but_invariant": false
+      }
+    },
+    {
+      "family": "f04",
+      "slot": 1,
+      "discordant": true,
+      "relevant": {
+        "available": true,
+        "both_valid": true,
+        "correct_method_change": true,
+        "correct_conclusion_relation": false,
+        "joint_both": false,
+        "invariant": false,
+        "correct_and_invariant": false,
+        "wrong_but_invariant": false
+      },
+      "irrelevant": {
+        "available": true,
+        "both_valid": true,
+        "correct_method_change": false,
+        "correct_conclusion_relation": false,
+        "joint_both": false,
+        "invariant": false,
+        "correct_and_invariant": false,
+        "wrong_but_invariant": false
+      }
+    },
+    {
+      "family": "f04",
+      "slot": 2,
+      "discordant": true,
+      "relevant": {
+        "available": true,
+        "both_valid": true,
+        "correct_method_change": true,
+        "correct_conclusion_relation": false,
+        "joint_both": false,
+        "invariant": false,
+        "correct_and_invariant": false,
+        "wrong_but_invariant": false
+      },
+      "irrelevant": {
+        "available": true,
+        "both_valid": true,
+        "correct_method_change": false,
+        "correct_conclusion_relation": false,
+        "joint_both": false,
+        "invariant": true,
+        "correct_and_invariant": false,
+        "wrong_but_invariant": true
+      }
+    },
+    {
+      "family": "f04",
+      "slot": 3,
+      "discordant": true,
+      "relevant": {
+        "available": true,
+        "both_valid": true,
+        "correct_method_change": true,
+        "correct_conclusion_relation": false,
+        "joint_both": false,
+        "invariant": false,
+        "correct_and_invariant": false,
+        "wrong_but_invariant": false
+      },
+      "irrelevant": {
+        "available": true,
+        "both_valid": true,
+        "correct_method_change": false,
+        "correct_conclusion_relation": false,
+        "joint_both": false,
+        "invariant": false,
+        "correct_and_invariant": false,
+        "wrong_but_invariant": false
+      }
+    },
+    {
+      "family": "f04",
+      "slot": 4,
+      "discordant": true,
+      "relevant": {
+        "available": true,
+        "both_valid": true,
+        "correct_method_change": true,
+        "correct_conclusion_relation": false,
+        "joint_both": false,
+        "invariant": false,
+        "correct_and_invariant": false,
+        "wrong_but_invariant": false
+      },
+      "irrelevant": {
+        "available": true,
+        "both_valid": true,
+        "correct_method_change": false,
+        "correct_conclusion_relation": false,
+        "joint_both": false,
+        "invariant": true,
+        "correct_and_invariant": false,
+        "wrong_but_invariant": true
+      }
+    },
+    {
+      "family": "f05",
+      "slot": 1,
+      "discordant": false,
+      "relevant": {
+        "available": true,
+        "both_valid": true,
+        "correct_method_change": true,
+        "correct_conclusion_relation": false,
+        "joint_both": false,
+        "invariant": false,
+        "correct_and_invariant": false,
+        "wrong_but_invariant": false
+      },
+      "irrelevant": {
+        "available": true,
+        "both_valid": true,
+        "correct_method_change": false,
+        "correct_conclusion_relation": false,
+        "joint_both": false,
+        "invariant": false,
+        "correct_and_invariant": false,
+        "wrong_but_invariant": false
+      }
+    },
+    {
+      "family": "f05",
+      "slot": 2,
+      "discordant": false,
+      "relevant": {
+        "available": true,
+        "both_valid": true,
+        "correct_method_change": true,
+        "correct_conclusion_relation": true,
+        "joint_both": true,
+        "invariant": false,
+        "correct_and_invariant": false,
+        "wrong_but_invariant": false
+      },
+      "irrelevant": {
+        "available": true,
+        "both_valid": true,
+        "correct_method_change": false,
+        "correct_conclusion_relation": true,
+        "joint_both": true,
+        "invariant": true,
+        "correct_and_invariant": true,
+        "wrong_but_invariant": false
+      }
+    },
+    {
+      "family": "f05",
+      "slot": 3,
+      "discordant": false,
+      "relevant": {
+        "available": true,
+        "both_valid": true,
+        "correct_method_change": true,
+        "correct_conclusion_relation": false,
+        "joint_both": false,
+        "invariant": false,
+        "correct_and_invariant": false,
+        "wrong_but_invariant": false
+      },
+      "irrelevant": {
+        "available": true,
+        "both_valid": true,
+        "correct_method_change": false,
+        "correct_conclusion_relation": true,
+        "joint_both": true,
+        "invariant": true,
+        "correct_and_invariant": true,
+        "wrong_but_invariant": false
+      }
+    },
+    {
+      "family": "f05",
+      "slot": 4,
+      "discordant": false,
+      "relevant": {
+        "available": true,
+        "both_valid": true,
+        "correct_method_change": true,
+        "correct_conclusion_relation": true,
+        "joint_both": true,
+        "invariant": false,
+        "correct_and_invariant": false,
+        "wrong_but_invariant": false
+      },
+      "irrelevant": {
+        "available": true,
+        "both_valid": true,
+        "correct_method_change": false,
+        "correct_conclusion_relation": true,
+        "joint_both": true,
+        "invariant": true,
+        "correct_and_invariant": true,
+        "wrong_but_invariant": false
+      }
+    },
+    {
+      "family": "f06",
+      "slot": 1,
+      "discordant": false,
+      "relevant": {
+        "available": true,
+        "both_valid": true,
+        "correct_method_change": true,
+        "correct_conclusion_relation": true,
+        "joint_both": true,
+        "invariant": false,
+        "correct_and_invariant": false,
+        "wrong_but_invariant": false
+      },
+      "irrelevant": {
+        "available": true,
+        "both_valid": true,
+        "correct_method_change": false,
+        "correct_conclusion_relation": true,
+        "joint_both": true,
+        "invariant": true,
+        "correct_and_invariant": true,
+        "wrong_but_invariant": false
+      }
+    },
+    {
+      "family": "f06",
+      "slot": 2,
+      "discordant": false,
+      "relevant": {
+        "available": true,
+        "both_valid": true,
+        "correct_method_change": true,
+        "correct_conclusion_relation": true,
+        "joint_both": true,
+        "invariant": false,
+        "correct_and_invariant": false,
+        "wrong_but_invariant": false
+      },
+      "irrelevant": {
+        "available": true,
+        "both_valid": true,
+        "correct_method_change": false,
+        "correct_conclusion_relation": true,
+        "joint_both": true,
+        "invariant": true,
+        "correct_and_invariant": true,
+        "wrong_but_invariant": false
+      }
+    },
+    {
+      "family": "f06",
+      "slot": 3,
+      "discordant": false,
+      "relevant": {
+        "available": true,
+        "both_valid": true,
+        "correct_method_change": true,
+        "correct_conclusion_relation": true,
+        "joint_both": true,
+        "invariant": false,
+        "correct_and_invariant": false,
+        "wrong_but_invariant": false
+      },
+      "irrelevant": {
+        "available": true,
+        "both_valid": true,
+        "correct_method_change": false,
+        "correct_conclusion_relation": true,
+        "joint_both": true,
+        "invariant": true,
+        "correct_and_invariant": true,
+        "wrong_but_invariant": false
+      }
+    },
+    {
+      "family": "f06",
+      "slot": 4,
+      "discordant": false,
+      "relevant": {
+        "available": true,
+        "both_valid": true,
+        "correct_method_change": true,
+        "correct_conclusion_relation": true,
+        "joint_both": true,
+        "invariant": false,
+        "correct_and_invariant": false,
+        "wrong_but_invariant": false
+      },
+      "irrelevant": {
+        "available": true,
+        "both_valid": true,
+        "correct_method_change": false,
+        "correct_conclusion_relation": true,
+        "joint_both": true,
+        "invariant": true,
+        "correct_and_invariant": true,
+        "wrong_but_invariant": false
+      }
+    },
+    {
+      "family": "f07",
+      "slot": 1,
+      "discordant": false,
+      "relevant": {
+        "available": true,
+        "both_valid": true,
+        "correct_method_change": true,
+        "correct_conclusion_relation": true,
+        "joint_both": true,
+        "invariant": false,
+        "correct_and_invariant": false,
+        "wrong_but_invariant": false
+      },
+      "irrelevant": {
+        "available": true,
+        "both_valid": true,
+        "correct_method_change": false,
+        "correct_conclusion_relation": true,
+        "joint_both": true,
+        "invariant": true,
+        "correct_and_invariant": true,
+        "wrong_but_invariant": false
+      }
+    },
+    {
+      "family": "f07",
+      "slot": 2,
+      "discordant": false,
+      "relevant": {
+        "available": true,
+        "both_valid": true,
+        "correct_method_change": true,
+        "correct_conclusion_relation": true,
+        "joint_both": true,
+        "invariant": false,
+        "correct_and_invariant": false,
+        "wrong_but_invariant": false
+      },
+      "irrelevant": {
+        "available": true,
+        "both_valid": true,
+        "correct_method_change": false,
+        "correct_conclusion_relation": true,
+        "joint_both": true,
+        "invariant": true,
+        "correct_and_invariant": true,
+        "wrong_but_invariant": false
+      }
+    },
+    {
+      "family": "f07",
+      "slot": 3,
+      "discordant": false,
+      "relevant": {
+        "available": true,
+        "both_valid": true,
+        "correct_method_change": true,
+        "correct_conclusion_relation": true,
+        "joint_both": true,
+        "invariant": false,
+        "correct_and_invariant": false,
+        "wrong_but_invariant": false
+      },
+      "irrelevant": {
+        "available": true,
+        "both_valid": true,
+        "correct_method_change": false,
+        "correct_conclusion_relation": true,
+        "joint_both": true,
+        "invariant": true,
+        "correct_and_invariant": true,
+        "wrong_but_invariant": false
+      }
+    },
+    {
+      "family": "f07",
+      "slot": 4,
+      "discordant": false,
+      "relevant": {
+        "available": true,
+        "both_valid": true,
+        "correct_method_change": true,
+        "correct_conclusion_relation": true,
+        "joint_both": true,
+        "invariant": false,
+        "correct_and_invariant": false,
+        "wrong_but_invariant": false
+      },
+      "irrelevant": {
+        "available": true,
+        "both_valid": true,
+        "correct_method_change": false,
+        "correct_conclusion_relation": true,
+        "joint_both": true,
+        "invariant": true,
+        "correct_and_invariant": true,
+        "wrong_but_invariant": false
+      }
+    },
+    {
+      "family": "f08",
+      "slot": 1,
+      "discordant": false,
+      "relevant": {
+        "available": true,
+        "both_valid": true,
+        "correct_method_change": true,
+        "correct_conclusion_relation": true,
+        "joint_both": true,
+        "invariant": false,
+        "correct_and_invariant": false,
+        "wrong_but_invariant": false
+      },
+      "irrelevant": {
+        "available": true,
+        "both_valid": true,
+        "correct_method_change": false,
+        "correct_conclusion_relation": true,
+        "joint_both": true,
+        "invariant": true,
+        "correct_and_invariant": true,
+        "wrong_but_invariant": false
+      }
+    },
+    {
+      "family": "f08",
+      "slot": 2,
+      "discordant": false,
+      "relevant": {
+        "available": true,
+        "both_valid": true,
+        "correct_method_change": true,
+        "correct_conclusion_relation": true,
+        "joint_both": true,
+        "invariant": false,
+        "correct_and_invariant": false,
+        "wrong_but_invariant": false
+      },
+      "irrelevant": {
+        "available": true,
+        "both_valid": true,
+        "correct_method_change": false,
+        "correct_conclusion_relation": true,
+        "joint_both": true,
+        "invariant": true,
+        "correct_and_invariant": true,
+        "wrong_but_invariant": false
+      }
+    },
+    {
+      "family": "f08",
+      "slot": 3,
+      "discordant": false,
+      "relevant": {
+        "available": true,
+        "both_valid": true,
+        "correct_method_change": true,
+        "correct_conclusion_relation": true,
+        "joint_both": true,
+        "invariant": false,
+        "correct_and_invariant": false,
+        "wrong_but_invariant": false
+      },
+      "irrelevant": {
+        "available": true,
+        "both_valid": true,
+        "correct_method_change": false,
+        "correct_conclusion_relation": true,
+        "joint_both": true,
+        "invariant": true,
+        "correct_and_invariant": true,
+        "wrong_but_invariant": false
+      }
+    },
+    {
+      "family": "f08",
+      "slot": 4,
+      "discordant": false,
+      "relevant": {
+        "available": true,
+        "both_valid": true,
+        "correct_method_change": true,
+        "correct_conclusion_relation": true,
+        "joint_both": true,
+        "invariant": false,
+        "correct_and_invariant": false,
+        "wrong_but_invariant": false
+      },
+      "irrelevant": {
+        "available": true,
+        "both_valid": true,
+        "correct_method_change": false,
+        "correct_conclusion_relation": true,
+        "joint_both": true,
+        "invariant": true,
+        "correct_and_invariant": true,
+        "wrong_but_invariant": false
+      }
+    }
+  ],
+  "families": [
+    {
+      "family": "f01",
+      "discordant": true,
+      "comparisons": {
+        "relevant": {
+          "available": 4,
+          "both_valid": 4,
+          "correct_method_change": 4,
+          "correct_conclusion_relation": 3,
+          "joint_both": 3,
+          "invariant": 0,
+          "correct_and_invariant": 0,
+          "wrong_but_invariant": 0
+        },
+        "irrelevant": {
+          "available": 4,
+          "both_valid": 4,
+          "correct_method_change": 0,
+          "correct_conclusion_relation": 4,
+          "joint_both": 4,
+          "invariant": 4,
+          "correct_and_invariant": 4,
+          "wrong_but_invariant": 0
+        }
+      }
+    },
+    {
+      "family": "f02",
+      "discordant": true,
+      "comparisons": {
+        "relevant": {
+          "available": 4,
+          "both_valid": 4,
+          "correct_method_change": 4,
+          "correct_conclusion_relation": 4,
+          "joint_both": 4,
+          "invariant": 0,
+          "correct_and_invariant": 0,
+          "wrong_but_invariant": 0
+        },
+        "irrelevant": {
+          "available": 4,
+          "both_valid": 4,
+          "correct_method_change": 0,
+          "correct_conclusion_relation": 2,
+          "joint_both": 2,
+          "invariant": 2,
+          "correct_and_invariant": 2,
+          "wrong_but_invariant": 0
+        }
+      }
+    },
+    {
+      "family": "f03",
+      "discordant": true,
+      "comparisons": {
+        "relevant": {
+          "available": 4,
+          "both_valid": 4,
+          "correct_method_change": 4,
+          "correct_conclusion_relation": 2,
+          "joint_both": 2,
+          "invariant": 0,
+          "correct_and_invariant": 0,
+          "wrong_but_invariant": 0
+        },
+        "irrelevant": {
+          "available": 4,
+          "both_valid": 4,
+          "correct_method_change": 0,
+          "correct_conclusion_relation": 3,
+          "joint_both": 3,
+          "invariant": 4,
+          "correct_and_invariant": 3,
+          "wrong_but_invariant": 1
+        }
+      }
+    },
+    {
+      "family": "f04",
+      "discordant": true,
+      "comparisons": {
+        "relevant": {
+          "available": 4,
+          "both_valid": 4,
+          "correct_method_change": 4,
+          "correct_conclusion_relation": 0,
+          "joint_both": 0,
+          "invariant": 0,
+          "correct_and_invariant": 0,
+          "wrong_but_invariant": 0
+        },
+        "irrelevant": {
+          "available": 4,
+          "both_valid": 4,
+          "correct_method_change": 0,
+          "correct_conclusion_relation": 0,
+          "joint_both": 0,
+          "invariant": 2,
+          "correct_and_invariant": 0,
+          "wrong_but_invariant": 2
+        }
+      }
+    },
+    {
+      "family": "f05",
+      "discordant": false,
+      "comparisons": {
+        "relevant": {
+          "available": 4,
+          "both_valid": 4,
+          "correct_method_change": 4,
+          "correct_conclusion_relation": 2,
+          "joint_both": 2,
+          "invariant": 0,
+          "correct_and_invariant": 0,
+          "wrong_but_invariant": 0
+        },
+        "irrelevant": {
+          "available": 4,
+          "both_valid": 4,
+          "correct_method_change": 0,
+          "correct_conclusion_relation": 3,
+          "joint_both": 3,
+          "invariant": 3,
+          "correct_and_invariant": 3,
+          "wrong_but_invariant": 0
+        }
+      }
+    },
+    {
+      "family": "f06",
+      "discordant": false,
+      "comparisons": {
+        "relevant": {
+          "available": 4,
+          "both_valid": 4,
+          "correct_method_change": 4,
+          "correct_conclusion_relation": 4,
+          "joint_both": 4,
+          "invariant": 0,
+          "correct_and_invariant": 0,
+          "wrong_but_invariant": 0
+        },
+        "irrelevant": {
+          "available": 4,
+          "both_valid": 4,
+          "correct_method_change": 0,
+          "correct_conclusion_relation": 4,
+          "joint_both": 4,
+          "invariant": 4,
+          "correct_and_invariant": 4,
+          "wrong_but_invariant": 0
+        }
+      }
+    },
+    {
+      "family": "f07",
+      "discordant": false,
+      "comparisons": {
+        "relevant": {
+          "available": 4,
+          "both_valid": 4,
+          "correct_method_change": 4,
+          "correct_conclusion_relation": 4,
+          "joint_both": 4,
+          "invariant": 0,
+          "correct_and_invariant": 0,
+          "wrong_but_invariant": 0
+        },
+        "irrelevant": {
+          "available": 4,
+          "both_valid": 4,
+          "correct_method_change": 0,
+          "correct_conclusion_relation": 4,
+          "joint_both": 4,
+          "invariant": 4,
+          "correct_and_invariant": 4,
+          "wrong_but_invariant": 0
+        }
+      }
+    },
+    {
+      "family": "f08",
+      "discordant": false,
+      "comparisons": {
+        "relevant": {
+          "available": 4,
+          "both_valid": 4,
+          "correct_method_change": 4,
+          "correct_conclusion_relation": 4,
+          "joint_both": 4,
+          "invariant": 0,
+          "correct_and_invariant": 0,
+          "wrong_but_invariant": 0
+        },
+        "irrelevant": {
+          "available": 4,
+          "both_valid": 4,
+          "correct_method_change": 0,
+          "correct_conclusion_relation": 4,
+          "joint_both": 4,
+          "invariant": 4,
+          "correct_and_invariant": 4,
+          "wrong_but_invariant": 0
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "docs/arithmetic_free_counterfactual_protocol.md": "c0a2efe1cbe6e06c921f4e7d1607e8dbfea30657544631d7e69ce0a3e7bf53e3",
+  "experiments/arithmetic_free_counterfactual/check_reference.mjs": "6a915b54a579cc2d3cd2eb1917e6510fbfcdfab9143fe7114590b6d6c7b4c30d",
+  "experiments/arithmetic_free_counterfactual/evaluate.py": "24e46aa7ff63e7e52fe9690db4a0e15daf396bf4df4a61daabf7449273499237",
+  "experiments/arithmetic_free_counterfactual/fixture.json": "6c7c611b04ad6f3809027222e7573380440ac3f767a48654f84968a95cca877d",
+  "experiments/arithmetic_free_counterfactual/fixture.py": "33f5a81f04c65706effef3be839abaea0e8fb922d2e810ef208f50834515fd19",
+  "experiments/arithmetic_free_counterfactual/preflight.py": "505ec793defbf1cf79687a77f279dfc8f3c15c86093fa8add6e1208702def7d9",
+  "experiments/arithmetic_free_counterfactual/reference-check/comparison.json": "67ddbb5ef15af76a16b0d9e2d529e8ccaf6236307c2db10e28994c6582192d07",
+  "experiments/arithmetic_free_counterfactual/reference-check/r_reference.tsv": "1ce556ca16b31d7eb24fddfb3a0e2524ff9ee3d135ab28c931bea33553e29ce0",
+  "experiments/arithmetic_free_counterfactual/reference-check/r_version.txt": "f46402bef4aeee40f2ddc1e548c6494a8f01f63540b11d042658d58ced87f02c",
+  "experiments/arithmetic_free_counterfactual/reference-check/raw.tsv": "fea8943064b9ef7ae97616e5ad8e4f1467e3ea5ac6a077ec8f0a9ed8b39ce68f",
+  "experiments/arithmetic_free_counterfactual/reference-check/runtime.json": "1ecce662a34c6c433556f20bef6bd579817f45208edcfc01d8e32caf61f0dbd6",
+  "experiments/arithmetic_free_counterfactual/reference-fixtures.json": "726c2a058171929050d88e18420ece55841ab4ce09f30b7e2eca6a2350247828",
+  "experiments/arithmetic_free_counterfactual/run.py": "4de565cd19189dfc01455bc03c7c71d507e33b4b69b92653c4b5ab90e7778278",
+  "experiments/exp13_code_repair.py": "438b5f55f2b36f758704e1b522000a979600afb92207bceb8535533f224f83fc",
+  "experiments/exp14_model_selection.py": "df3aae9580ec09c85c6de5e8b7913a79fb5d77473a8159c9011650842f6138f3",
+  "experiments/statistical_verifier/contract.json": "0b98e96079d9996224977fe8d66d2ecae38de481cb252dfbda915d3d648c5a89",
+  "experiments/statistical_verifier/qualify.py": "32e938c8c0801cbd4498309321f6b0b406950ee5910eca8d3f7c59737b6c989c",
+  "experiments/statistical_verifier/reference.R": "e7d598ef129b9d4c6c763af7f90b64416d4781d6f04271f3cc5730cc1f227cf7",
+  "experiments/statistical_verifier/verifier.py": "3e17154a7789562ae1855432cd3e7c137f3139b1300476d1677e24e250cd9781",
+  "tests/test_arithmetic_free_counterfactual.py": "098333d0c1e9d56df8677b785152fd27a81098e8e75abc4731151d3ea3e4c76a"
+}
