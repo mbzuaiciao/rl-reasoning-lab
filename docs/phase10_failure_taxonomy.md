@@ -1,8 +1,10 @@
 # Phase 10 Reasoning Failure Taxonomy
 
+> **Phase 10 evidence scope:** This taxonomy provides **illustrative failure modes and proposed diagnostics**. Its Phase 10 numerical contrasts and RL-impact descriptions reflect assumed simulation profiles, not observed policy failures or measured causal effects. See the [audit](phase10_claims_audit.md).
+
 > *"To diagnose whether an RL model has learned to reason, we must catalog not only how it succeeds, but the precise structural taxonomy of how it fails."*
 
-This document provides a formal 10-category taxonomy of reasoning failures observed in multi-step language-model policies within `rl-reasoning-lab`.
+This document provides a formal 10-category taxonomy of possible reasoning failures in multi-step language-model policies, illustrated for `rl-reasoning-lab`.
 
 ---
 

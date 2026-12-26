@@ -1,5 +1,7 @@
 # Phase 10 Research Plan: When Does RL Produce Genuine Reasoning Improvement?
 
+> **Phase 10 evidence scope:** This is a design document. The implemented capstone uses synthetic metric profiles and fixed tables; it does not empirically test these hypotheses, train policies under this protocol, or establish the stated preregistration chronology. See the [audit](phase10_claims_audit.md).
+
 > *"When reinforcement learning improves reasoning-task performance, what evidence distinguishes genuine improvement in the learned reasoning procedure from reward exploitation, shortcut learning, increased test-time search, or confidence collapse?"*
 
 ---

@@ -46,7 +46,7 @@ import { TUTORIALS_METADATA } from '../lib/data';
             href="/results"
             class="px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold bg-apple-gray-100 dark:bg-apple-gray-800 text-apple-gray-800 dark:text-apple-gray-200 hover:bg-apple-gray-200 dark:hover:bg-apple-gray-700 border border-black/[0.06] dark:border-white/[0.08] active:scale-[0.98] transition-all"
           >
-            Explore Empirical Results
+            Explore Simulated Results
           </a>
           <a
             href="/demos"
@@ -67,7 +67,7 @@ import { TUTORIALS_METADATA } from '../lib/data';
           The Central Scientific Distinction
         </h2>
         <p class="text-sm text-apple-gray-500 dark:text-apple-gray-400 leading-relaxed">
-          Benchmark accuracy is an aggregate terminal metric. In multi-step reasoning, optimizing final answers alone actively degrades the procedural validity of intermediate deductions.
+          Benchmark accuracy is an aggregate terminal metric. The Phase 10 scenarios illustrate how answer accuracy and procedural validity can diverge; they do not measure a training effect.
         </p>
       </div>
 
@@ -86,7 +86,7 @@ import { TUTORIALS_METADATA } from '../lib/data';
               Outcome-Only PPO
             </h3>
             <p class="text-xs text-apple-gray-500 dark:text-apple-gray-400 leading-relaxed mb-6">
-              Rewarded purely on final answer correctness (terminal R ∈ &#123;0, 1&#125;). The optimizer discovers hallucinated transitions and dataset shortcuts that maximize immediate answer accuracy while bypassing causal reasoning.
+              Rewarded purely on final answer correctness (terminal R ∈ &#123;0, 1&#125;). The simulated profile assumes high answer accuracy with lower path validity. No optimizer discoveries or policy outputs are observed.
             </p>
 
             <div class="space-y-3 mb-6">
@@ -113,7 +113,7 @@ import { TUTORIALS_METADATA } from '../lib/data';
             </div>
           </div>
           <div class="pt-4 border-t border-black/[0.06] dark:border-white/[0.08] text-[11px] text-apple-red dark:text-apple-red-dark font-medium">
-            Produces high benchmark accuracy via hallucinated shortcuts.
+            Illustrative high-accuracy / low-validity scenario.
           </div>
         </div>
 
@@ -130,7 +130,7 @@ import { TUTORIALS_METADATA } from '../lib/data';
               Process-Supervised PPO
             </h3>
             <p class="text-xs text-apple-gray-500 dark:text-apple-gray-400 leading-relaxed mb-6">
-              Rewarded on the validity of each intermediate deduction step (mean step validity R). Aligns answer correctness tightly with procedural chain validity, enabling strong OOD generalization.
+              Rewarded on the validity of each intermediate deduction step (mean step validity R). The simulated profile assumes aligned answer/path metrics and higher OOD values; no transfer is measured.
             </p>
 
             <div class="space-y-3 mb-6">
@@ -157,7 +157,7 @@ import { TUTORIALS_METADATA } from '../lib/data';
             </div>
           </div>
           <div class="pt-4 border-t border-black/[0.06] dark:border-white/[0.08] text-[11px] text-apple-green dark:text-apple-green-dark font-medium">
-            Improves the actual multi-step reasoning procedure.
+            Illustrative aligned-accuracy / path-validity scenario.
           </div>
         </div>
       </div>
@@ -169,13 +169,13 @@ import { TUTORIALS_METADATA } from '../lib/data';
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="mb-12">
         <span class="text-xs font-semibold uppercase tracking-wider text-apple-blue dark:text-apple-blue-dark block mb-2">
-          Audited Empirical Evidence
+          Phase 10 Simulation Illustrations
         </span>
         <h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-apple-gray-900 dark:text-white mb-2">
-          Headline Research Findings
+          Historical Illustrative Figures
         </h2>
         <p class="text-sm text-apple-gray-500 dark:text-apple-gray-400 max-w-2xl leading-relaxed">
-          All findings are evaluated across <span class="font-serif italic">n</span> = 10 paired training seeds and audited using non-parametric bootstrap confidence intervals and Cohen's <span class="font-serif italic">d</span> effect sizes traceable to committed JSON artifacts.
+          Phase 10 samples synthetic metrics across 10 paired simulation seeds. These cards preserve the historical narrative figures and statistics, some of which differ from or are absent in the committed JSON. They are not measurements of learned behavior.
         </p>
       </div>
 
@@ -185,7 +185,7 @@ import { TUTORIALS_METADATA } from '../lib/data';
         <MetricCard
           value="45.8%"
           label="Process Validity Gap"
-          sublabel="Outcome PPO answer accuracy (87.8%) surges while path validity collapses (42.0%)."
+          sublabel="Historical Outcome PPO scenario: 87.8% answer accuracy and 42.0% path validity."
           badge="Core Finding"
           ci="[+42.7%, +49.5%]"
           cohensD="10.92"
@@ -209,7 +209,7 @@ import { TUTORIALS_METADATA } from '../lib/data';
         <MetricCard
           value="+68.8%"
           label="Goodhart Divergence Gap"
-          sublabel="Optimizing flawed proxy verifiers drives proxy reward to 94.5% while true utility falls to 25.7%."
+          sublabel="Historical weak-proxy scenario: 94.5% proxy reward and 25.7% utility."
           badge="Goodhart Law"
           ci="Exploit rate: 64.9%"
           cohensD="-22.40"
@@ -221,7 +221,7 @@ import { TUTORIALS_METADATA } from '../lib/data';
         <MetricCard
           value="1.3%"
           label="Exploit Suppression via Gating"
-          sublabel="Topological invariant gates suppress learned exploits from 64.9% down to 1.3% under flawed verifiers."
+          sublabel="Historical gating scenario assigns 64.9% versus 1.3% exploits; no learned exploits are measured."
           badge="Safeguard"
           ci="Δ = -63.6%"
           cohensD="+18.20"
