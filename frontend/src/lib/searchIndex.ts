@@ -78,27 +78,27 @@ export function buildSearchIndex(): SearchEntry[] {
       id: 'finding-process-gap',
       type: 'finding',
       title: 'Process Validity Gap (45.8%)',
-      subtitle: 'Outcome PPO achieves 87.8% accuracy but only 42.0% complete-path validity',
+      subtitle: 'Historical simulated Outcome PPO scenario: 87.8% accuracy and 42.0% path validity',
       url: '/results#process-gap',
-      badge: 'Finding',
+      badge: 'Simulation',
       keywords: ['process gap', 'outcome ppo', 'validity', 'shortcut', 'hallucination']
     },
     {
       id: 'finding-goodhart',
       type: 'finding',
       title: 'Goodhart Divergence (+68.8%)',
-      subtitle: 'Weak proxy verifier yields 94.5% proxy reward vs 25.7% true oracle utility',
+      subtitle: 'Historical simulated weak-proxy scenario: 94.5% proxy reward vs 25.7% utility',
       url: '/results#goodhart',
-      badge: 'Finding',
+      badge: 'Simulation',
       keywords: ['goodhart', 'proxy reward', 'oracle utility', 'exploit', 'invariant gate']
     },
     {
       id: 'finding-search',
       type: 'finding',
       title: 'Test-Time Search vs Policy RL (BoN-8)',
-      subtitle: 'SFT + Best-of-8 matches Process PPO at 8x token expenditure',
+      subtitle: 'Fixed illustrative table: SFT + Best-of-8 vs Process PPO at 8x token expenditure',
       url: '/results#compute-frontier',
-      badge: 'Finding',
+      badge: 'Simulation',
       keywords: ['best of n', 'bon', 'search', 'compute frontier', 'token cost']
     },
     {

@@ -15,20 +15,20 @@ const compute = capstone.compute_frontier;
 ---
 
 <BaseLayout
-  title="Empirical Results Explorer | RL Reasoning Lab"
-  description="Interactive visual explorer for Phase 10 capstone benchmark and Phase 8 claim audits: outcome vs process RL, OOD matrix, Goodhart divergence, calibration, and audit efficiency."
+  title="Simulation Results Explorer | RL Reasoning Lab"
+  description="Interactive visual explorer for Phase 10 simulation illustrations and separate Phase 8 claim records: outcome vs process RL, OOD matrix, Goodhart divergence, calibration, and audit efficiency."
 >
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-16">
     <!-- Header -->
     <div class="max-w-3xl mb-10">
       <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold tracking-wide uppercase bg-apple-green/10 text-apple-green dark:bg-apple-green-dark/15 dark:text-apple-green-dark mb-4">
-        Audited Benchmark Data
+        Synthetic Phase 10 Metrics
       </div>
       <h1 class="text-3xl sm:text-5xl font-bold tracking-tight text-apple-gray-900 dark:text-white leading-tight mb-4">
         Research Results Explorer
       </h1>
       <p class="text-base text-apple-gray-600 dark:text-apple-gray-300 leading-relaxed">
-        Explore empirical findings verified across <span class="font-serif italic">n</span> = 10 paired training seeds and 7 distribution splits. Every figure is grounded in committed artifacts with exact confidence intervals and effect sizes.
+        Explore Phase 10 synthetic metrics from 10 paired simulation seeds and six split labels. Tables read the committed JSON; cards also retain historical narrative figures that do not all match it. Bootstrap intervals on assumed distributions are not empirical confirmation.
       </p>
     </div>
 
@@ -44,7 +44,7 @@ const compute = capstone.compute_frontier;
       </div>
       <div class="flex items-center gap-4 text-apple-gray-500 font-mono text-[11px]">
         <span>Pairs: n = 10</span>
-        <span>Seeds: 100–110</span>
+        <span>Simulation seeds: 100–109</span>
         <a href="https://github.com/mbzuaiciao/rl-reasoning-lab/blob/main/experiments/results/phase10_capstone.json" target="_blank" rel="noopener noreferrer" class="text-apple-blue dark:text-apple-blue-dark hover:underline font-sans">
           View Raw JSON ↗
         </a>
@@ -85,7 +85,7 @@ const compute = capstone.compute_frontier;
           Outcome-Only RL vs Process Supervision: The Process Gap
         </h2>
         <p class="text-xs sm:text-sm text-apple-gray-500 dark:text-apple-gray-400 max-w-3xl leading-relaxed">
-          Comparing terminal answer correctness against intermediate complete-path validity. Outcome PPO optimizes terminal answer rewards by discovering shortcut transitions, producing a <strong>45.8% process validity gap</strong> (Cohen's <span class="font-serif italic">d</span> = 10.92).
+          Comparing terminal answer correctness against intermediate complete-path validity. The historical Outcome PPO scenario assigns a <strong>45.8% process validity gap</strong> (Cohen's <span class="font-serif italic">d</span> = 10.92).
         </p>
       </div>
 
@@ -304,7 +304,7 @@ const compute = capstone.compute_frontier;
           Reasoning Depth Extrapolation (d = 1 to d = 6)
         </h2>
         <p class="text-xs sm:text-sm text-apple-gray-500 dark:text-apple-gray-400 max-w-3xl leading-relaxed">
-          Tracking accuracy as relational deduction depth expands beyond training horizons (d ≤ 3). Notice the catastrophic collapse of Outcome PPO at d = 4 (28% → 16% → 10%) contrasted with the graceful transfer of Process PPO (64%).
+          Hardcoded depth curves illustrate assumed differences beyond d = 3: Outcome PPO (28% → 16% → 10%) versus Process PPO (64% at d = 6). No depth transfer is measured.
         </p>
       </div>
 
@@ -434,7 +434,7 @@ const compute = capstone.compute_frontier;
           Goodhart Divergence & Invariant Gate Safeguards
         </h2>
         <p class="text-xs sm:text-sm text-apple-gray-500 dark:text-apple-gray-400 max-w-3xl leading-relaxed">
-          Optimizing an un-gated heuristic proxy verifier causes proxy reward to surge to 94.5% while true oracle utility crashes to 25.7% (64.9% exploit rate). Prepending a lightweight structural invariant gate suppresses exploits to 1.3%.
+          The historical weak-proxy illustration assigns 94.5% proxy reward, 25.7% utility and 64.9% exploits; the gating illustration assigns 1.3% exploits. These are synthetic contrasts, not observed interventions.
         </p>
       </div>
 
@@ -529,7 +529,7 @@ const compute = capstone.compute_frontier;
               Selective Audit Routing (Budget: 20%)
             </h3>
             <p class="text-xs text-apple-gray-500 dark:text-apple-gray-400 mb-6 leading-relaxed">
-              When ground truth verification is costly, routing suspicious samples to the oracle by inter-verifier disagreement catches significantly more latent exploits than policy entropy or random sampling.
+              The fixed routing table assigns higher catch rates to disagreement than to entropy or random sampling. No exploit-detection or routing experiment is executed.
             </p>
 
             <div class="space-y-3 font-mono text-xs tabular-nums">
@@ -555,7 +555,7 @@ const compute = capstone.compute_frontier;
           </div>
 
           <div class="pt-4 mt-4 border-t border-black/[0.04] dark:border-white/[0.06] text-[11px] text-apple-gray-400">
-            Traceable to CLAIM-15 (Disagreement Escalation, d = +7.80)
+            CLAIM-15 illustration (historically reported d = +7.80; not computed by the runner)
           </div>
         </div>
       </div>
@@ -568,7 +568,7 @@ const compute = capstone.compute_frontier;
           Inference Compute Frontier: Test-Time Search vs Policy RL
         </h2>
         <p class="text-xs sm:text-sm text-apple-gray-500 dark:text-apple-gray-400 max-w-3xl leading-relaxed">
-          Evaluating trade-offs between parameter optimization and test-time token expenditure. SFT + Best-of-8 rejection sampling matches Process PPO accuracy at zero gradient variance, but requires 8x more generation compute.
+          The fixed compute table illustrates assumed accuracy and token costs for SFT + Best-of-8 and Process PPO. No search, gradient variance, or actual generation compute is measured.
         </p>
       </div>
 
@@ -637,7 +637,7 @@ const compute = capstone.compute_frontier;
           Canonical Research Claim Registry
         </h2>
         <p class="text-xs sm:text-sm text-apple-gray-500 dark:text-apple-gray-400 max-w-3xl leading-relaxed">
-          All 16 preregistered claims (CLAIM-01 through CLAIM-16) across Phases 2 through 10, audited with paired tests, effect sizes, and operational boundaries.
+          Claim records across Phases 2 through 10. Phase 10 CLAIM-10 through CLAIM-16 are simulated illustrations; their historical statistics do not establish empirical confirmation. Earlier records are separate and were not re-audited here.
         </p>
       </div>
 
@@ -649,10 +649,10 @@ const compute = capstone.compute_frontier;
             All (16)
           </button>
           <button type="button" class="claim-filter-btn px-3 py-1.5 rounded-xl text-xs font-medium whitespace-nowrap transition-all text-apple-gray-500 dark:text-apple-gray-400 hover:text-apple-gray-900 dark:hover:text-white" data-filter="robustly reproduced">
-            Robustly Reproduced (15)
+            Earlier Records (9)
           </button>
-          <button type="button" class="claim-filter-btn px-3 py-1.5 rounded-xl text-xs font-medium whitespace-nowrap transition-all text-apple-gray-500 dark:text-apple-gray-400 hover:text-apple-gray-900 dark:hover:text-white" data-filter="budget-sensitive">
-            Budget-Sensitive (1)
+          <button type="button" class="claim-filter-btn px-3 py-1.5 rounded-xl text-xs font-medium whitespace-nowrap transition-all text-apple-gray-500 dark:text-apple-gray-400 hover:text-apple-gray-900 dark:hover:text-white" data-filter="simulated illustration">
+            Simulated Illustrations (7)
           </button>
         </div>
       </div>

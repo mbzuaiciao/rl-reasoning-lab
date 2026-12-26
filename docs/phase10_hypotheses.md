@@ -1,5 +1,7 @@
 # Phase 10 Preregistered Hypotheses
 
+> **Phase 10 evidence scope:** This is a design document. The implemented capstone uses synthetic metric profiles and fixed tables; it does not empirically test these hypotheses, train policies under this protocol, or establish the stated preregistration chronology. See the [audit](phase10_claims_audit.md).
+
 > *"A hypothesis must be stated before the data is collected. A finding that only emerges post hoc is an exploratory observation, not a confirmed prediction."*
 
 Date Preregistered: 2026-09-07T13:50:00Z  
