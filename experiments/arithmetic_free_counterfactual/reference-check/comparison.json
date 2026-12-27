@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "candidate_checks": 16,
+  "max_absolute_error": 1.4210854715202004e-14,
+  "qualified_fixture_count": 13,
+  "qualified_max_error": 3.552713678800501e-13
+}

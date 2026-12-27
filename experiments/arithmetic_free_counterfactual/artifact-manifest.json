@@ -1,0 +1,32 @@
+{
+  "issue": 88,
+  "classification": "NO-GO",
+  "freeze_commit": "13a7491790781260d6d3700c0e7c4c8c877b1de9",
+  "observed_responses": 96,
+  "planned_responses": 96,
+  "total_seconds": 547.6671660831198,
+  "focused_tests_passed": 104,
+  "sha256": {
+    "docs/arithmetic_free_counterfactual_protocol.md": "c0a2efe1cbe6e06c921f4e7d1607e8dbfea30657544631d7e69ce0a3e7bf53e3",
+    "docs/arithmetic_free_counterfactual_report.md": "70540647cf9304d8b2871c468b7f7bcbe9191ce05cf012199f52cd2b6e95c09a",
+    "experiments/arithmetic_free_counterfactual/CHECKPOINT.md": "3b7d191925b1d8ff42731e6573d40e84141c3b58b298e74a1d9eed94b97eb6cd",
+    "experiments/arithmetic_free_counterfactual/check_reference.mjs": "6a915b54a579cc2d3cd2eb1917e6510fbfcdfab9143fe7114590b6d6c7b4c30d",
+    "experiments/arithmetic_free_counterfactual/evaluate.py": "24e46aa7ff63e7e52fe9690db4a0e15daf396bf4df4a61daabf7449273499237",
+    "experiments/arithmetic_free_counterfactual/fixture.json": "6c7c611b04ad6f3809027222e7573380440ac3f767a48654f84968a95cca877d",
+    "experiments/arithmetic_free_counterfactual/fixture.py": "33f5a81f04c65706effef3be839abaea0e8fb922d2e810ef208f50834515fd19",
+    "experiments/arithmetic_free_counterfactual/freeze.json": "68baadd2283bc99c5dab2712bce2b542d4ecec0ddb6552cfc42191603003617f",
+    "experiments/arithmetic_free_counterfactual/observed/evaluation.json": "b4fecf27ba2019d89c52a39e6f7ff2f4211e8cd4dc8ea287bbf7027cfcdd0643",
+    "experiments/arithmetic_free_counterfactual/observed/receipt.json": "da8febbce417fae662c3830626c220d824fc4324c2eadf31ce5f03c038f98849",
+    "experiments/arithmetic_free_counterfactual/observed/responses.jsonl": "4ff26f320bdf125f8766945b26ff7a6c923fb68db28124c061fe733d7c8f2ef6",
+    "experiments/arithmetic_free_counterfactual/observed/server.log": "0195cb506363359dc9bed99e28c796cfc3957c922f5552ab30737df97a50e1b8",
+    "experiments/arithmetic_free_counterfactual/preflight.py": "505ec793defbf1cf79687a77f279dfc8f3c15c86093fa8add6e1208702def7d9",
+    "experiments/arithmetic_free_counterfactual/reference-check/comparison.json": "67ddbb5ef15af76a16b0d9e2d529e8ccaf6236307c2db10e28994c6582192d07",
+    "experiments/arithmetic_free_counterfactual/reference-check/r_reference.tsv": "1ce556ca16b31d7eb24fddfb3a0e2524ff9ee3d135ab28c931bea33553e29ce0",
+    "experiments/arithmetic_free_counterfactual/reference-check/r_version.txt": "f46402bef4aeee40f2ddc1e548c6494a8f01f63540b11d042658d58ced87f02c",
+    "experiments/arithmetic_free_counterfactual/reference-check/raw.tsv": "fea8943064b9ef7ae97616e5ad8e4f1467e3ea5ac6a077ec8f0a9ed8b39ce68f",
+    "experiments/arithmetic_free_counterfactual/reference-check/runtime.json": "1ecce662a34c6c433556f20bef6bd579817f45208edcfc01d8e32caf61f0dbd6",
+    "experiments/arithmetic_free_counterfactual/reference-fixtures.json": "726c2a058171929050d88e18420ece55841ab4ce09f30b7e2eca6a2350247828",
+    "experiments/arithmetic_free_counterfactual/run.py": "4de565cd19189dfc01455bc03c7c71d507e33b4b69b92653c4b5ab90e7778278",
+    "tests/test_arithmetic_free_counterfactual.py": "098333d0c1e9d56df8677b785152fd27a81098e8e75abc4731151d3ea3e4c76a"
+  }
+}
