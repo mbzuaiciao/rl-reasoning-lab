@@ -2,7 +2,7 @@
 
 An Apple-inspired, responsive educational and research-reading frontend for `rl-reasoning-lab`.
 
-The frontend presents the repository's first-principles reinforcement learning curriculum and audited Phase 10 empirical findings through an interactive static interface with zero backend services, model APIs, or databases.
+The frontend presents the repository's first-principles reinforcement learning curriculum and Phase 10 simulation illustrations through an interactive static interface with zero backend services, model APIs, or databases.
 
 ---
 
@@ -21,8 +21,8 @@ The frontend presents the repository's first-principles reinforcement learning c
 
 1. **Research Home (`/`)**:
    - Central scientific question: genuine multi-step reasoning improvement versus reward exploitation.
-   - Core distinction: terminal answer accuracy ($87.8\%$) versus complete-path validity ($42.0\%$).
-   - Headline findings with confidence intervals ($n=10$) and Cohen's $d$.
+   - Historical illustrative distinction: terminal answer accuracy ($87.8\%$) versus complete-path validity ($42.0\%$).
+   - Historical illustrative figures with reported confidence intervals and Cohen's $d$; these are not trained-policy measurements and do not all match the committed JSON. See the [audit](../docs/phase10_claims_audit.md).
    - Methodological boundaries prominently displayed (2-layer transformer, $|V|=8$ DAGs, observable trace assumption, step verifier availability).
 
 2. **Interactive Curriculum (`/tutorials` and `/tutorials/[slug]`)**:
@@ -34,7 +34,7 @@ The frontend presents the repository's first-principles reinforcement learning c
    - Access to all Phase 10 research papers, executive summary, hypotheses (H1–H7), failure taxonomy, and case studies.
 
 4. **Results Explorer (`/results`)**:
-   - Visual inspection grounded strictly in committed artifacts (`experiments/results/phase10_capstone.json` and `phase8_research_claim_audit.json`).
+   - Phase 10 tables read synthetic metrics from `experiments/results/phase10_capstone.json`; static cards and claim records also preserve historical narrative figures. Earlier Phase 8 records are separate. Phase 10 claim statuses are simulated illustrations.
    - 7 interactive explorer views:
      - Process Gap ($45.8\%$, $d = 10.92$) & Core RL
      - Distribution Shifts Matrix ($8 \times 6$ treatments across shifts)

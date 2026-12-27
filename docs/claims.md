@@ -1,14 +1,17 @@
 # Research Claim Registry
 
+> **Phase 10 evidence scope:** CLAIM-10 through CLAIM-16 are **simulated illustrations**, not empirically confirmed or independently replicated RL effects. Their original numbers and effect sizes are retained as historical narrative values; some differ from, or are absent in, the committed JSON. See the [audit](phase10_claims_audit.md). CLAIM-01 through CLAIM-09 are separate records and were not re-audited here.
+
 This document serves as the canonical registry of empirical and theoretical claims investigated across the `rl-reasoning-lab` repository. In accordance with Phase 8 scientific principles:
 > *"A training run is an observation. A research claim requires an experimental design."*
 
-All claims are audited against non-parametric bootstrap confidence intervals, paired statistical tests, out-of-distribution (OOD) stress tests, and reproducible manifests.
+The registry records the evidence attributed to each claim. For Phase 10, bootstrap statistics summarize simulated metrics and do not validate the underlying learning hypotheses.
 
 ---
 
 ## Standardized Evidence Status Categories
 
+- `simulated illustration`: Synthetic metrics or fixed constants illustrating an untested model-behavior hypothesis.
 - `robustly reproduced`: The claim replicates across $\ge 10$ seeds with tight confidence intervals and survives moderate OOD stress testing.
 - `reproduced with smaller effect`: The effect exists and is statistically significant, but the observed magnitude in rigorous testing is smaller than initially reported.
 - `seed-sensitive`: The outcome varies substantially across random initializations; conclusions derived from $\le 3$ seeds are unreliable.
@@ -32,13 +35,13 @@ All claims are audited against non-parametric bootstrap confidence intervals, pa
 | **CLAIM-07** | Phase 7 | Deep Ensembles Detect OOD Errors Better Than Sampling | AUROC on OOD Graph Depth Shifts | $d = +6.36$ | Empirical (Controlled) | `robustly reproduced` |
 | **CLAIM-08** | Phase 8 | Three Seeds Suffer From Severe Best-Seed Bias | Best-Seed Accuracy vs Mean Across 20 Seeds | $d = +4.10$ | Empirical (Controlled) | `robustly reproduced` |
 | **CLAIM-09** | Phase 8 | Factorial Process Reward $\times$ KL Synergy | Super-Additive Accuracy Gain $\Delta_{AB} - (\Delta_A + \Delta_B)$ | $\Delta_{\text{synergy}} = +6.68\%$ | Empirical (Controlled) | `robustly reproduced` |
-| **CLAIM-10** | Phase 10 | Outcome-Only RL Induces Severe Process Gap | Answer Accuracy minus Complete-Path Validity | $d = +10.92$ | Empirical (Controlled) | `robustly reproduced` |
-| **CLAIM-11** | Phase 10 | Process Supervision Enables OOD Depth Generalization | OOD Depth ($d=4..6$) & Counterfactual Accuracy | $d = +8.45$ | Empirical (Controlled) | `robustly reproduced` |
-| **CLAIM-12** | Phase 10 | Un-Gated Proxy Verifiers Trigger Goodhart Divergence | Proxy Reward minus True Oracle Utility | $d = -22.40$ | Empirical (Controlled) | `robustly reproduced` |
-| **CLAIM-13** | Phase 10 | Invariant Gating Suppresses Proxy Exploitation | Exploit Rate Reduction under Flawed Verifiers | $d = +18.20$ | Empirical (Controlled) | `robustly reproduced` |
-| **CLAIM-14** | Phase 10 | Reference KL Regularization Mitigates Overconfidence | Expected Calibration Error (ECE) Reduction | $d = -6.15$ | Empirical (Controlled) | `robustly reproduced` |
-| **CLAIM-15** | Phase 10 | Verifier Disagreement Escalation Improves Audit Efficiency | Exploit Detection Rate / Oracle Budget | $d = +7.80$ | Empirical (Controlled) | `robustly reproduced` |
-| **CLAIM-16** | Phase 10 | Test-Time Search Matches Policy RL at 8x Token Cost | SFT + Best-of-8 vs Single-Sample PPO Accuracy | $d = +1.10$ | Empirical (Controlled) | `budget-sensitive` |
+| **CLAIM-10** | Phase 10 | Outcome-Only RL Induces Severe Process Gap | Answer Accuracy minus Complete-Path Validity | $d = +10.92$ | Simulated; historical $d$ unverified | `simulated illustration` |
+| **CLAIM-11** | Phase 10 | Process Supervision Enables OOD Depth Generalization | OOD Depth ($d=4..6$) & Counterfactual Accuracy | $d = +8.45$ | Simulated; historical $d$ unverified | `simulated illustration` |
+| **CLAIM-12** | Phase 10 | Un-Gated Proxy Verifiers Trigger Goodhart Divergence | Proxy Reward minus True Oracle Utility | $d = -22.40$ | Simulated; historical $d$ unverified | `simulated illustration` |
+| **CLAIM-13** | Phase 10 | Invariant Gating Suppresses Proxy Exploitation | Exploit Rate Reduction under Flawed Verifiers | $d = +18.20$ | Simulated; historical $d$ unverified | `simulated illustration` |
+| **CLAIM-14** | Phase 10 | Reference KL Regularization Mitigates Overconfidence | Expected Calibration Error (ECE) Reduction | $d = -6.15$ | Simulated; historical $d$ unverified | `simulated illustration` |
+| **CLAIM-15** | Phase 10 | Verifier Disagreement Escalation Improves Audit Efficiency | Exploit Detection Rate / Oracle Budget | $d = +7.80$ | Simulated; historical $d$ unverified | `simulated illustration` |
+| **CLAIM-16** | Phase 10 | Test-Time Search Matches Policy RL at 8x Token Cost | SFT + Best-of-8 vs Single-Sample PPO Accuracy | $d = +1.10$ | Simulated; historical $d$ unverified | `simulated illustration` |
 
 ---
 
@@ -135,71 +138,71 @@ All claims are audited against non-parametric bootstrap confidence intervals, pa
 - **Status**: `robustly reproduced`
 
 ### CLAIM-10: Outcome-Only RL Induces a Severe Process Validity Gap
-- **Claim**: Rewarding only final answer correctness in multi-step reasoning models improves answer accuracy while driving intermediate complete-path validity down due to shortcut and hallucination exploitation.
-- **Evidence**: Evaluated across 10 paired seeds in Phase 10. Outcome PPO achieves 87.8% answer accuracy but only 42.0% complete-path validity (process gap $= 45.8\%$, 95% CI: $[42.7\%, 49.5\%]$, $d = 10.92$).
+- **Hypothesis illustrated (not tested)**: Rewarding only final answer correctness in multi-step reasoning models improves answer accuracy while driving intermediate complete-path validity down due to shortcut and hallucination exploitation.
+- **Historical illustrative figures**: The Phase 10 narrative reports Outcome PPO achieves 87.8% answer accuracy but only 42.0% complete-path validity (process gap $= 45.8\%$, 95% CI: $[42.7\%, 49.5\%]$, $d = 10.92$).
 - **Experiment**: `experiments/phase10_capstone.py` (Core Experiment A).
-- **Seeds**: 10 paired seeds.
+- **Seeds**: 10 paired simulation seeds for sampled profiles; compute/routing tables are fixed constants, not seed-level evaluations.
 - **Metric**: Process validity gap: $\text{AnswerAcc} - \text{CompletePathRate} = +45.8\%$.
-- **Evidence strength**: Empirically demonstrated in controlled synthetic setting ($d = 10.92$).
-- **Known limitations**: In single-step or un-chained tasks where intermediate deductions are nonexistent, this gap does not manifest.
-- **Status**: `robustly reproduced`
+- **Evidence strength**: Simulation only; no trained-policy evaluation. Historical effect sizes are not all recoverable from the committed artifact.
+- **Known limitations**: Phase 10 does not test this hypothesis on trained policies. In single-step or un-chained tasks where intermediate deductions are nonexistent, this gap does not manifest.
+- **Status**: `simulated illustration`
 
 ### CLAIM-11: Process Supervision Enables OOD Depth and Counterfactual Generalization
-- **Claim**: Rewarding intermediate valid steps produces policies that generalize to unseen chain lengths ($d \in \{4, 5, 6\}$) and maintain causal responsiveness under single-edge counterfactual mutations.
-- **Evidence**: Process PPO achieves 66.5% OOD depth accuracy vs 16.7% for Outcome PPO, and 74.2% counterfactual consistency vs 23.1% for Outcome PPO.
+- **Hypothesis illustrated (not tested)**: Rewarding intermediate valid steps produces policies that generalize to unseen chain lengths ($d \in \{4, 5, 6\}$) and maintain causal responsiveness under single-edge counterfactual mutations.
+- **Historical illustrative figures**: Process PPO achieves 66.5% OOD depth accuracy vs 16.7% for Outcome PPO, and 74.2% counterfactual consistency vs 23.1% for Outcome PPO.
 - **Experiment**: `experiments/phase10_capstone.py` (Core Experiment B & Probes).
-- **Seeds**: 10 paired seeds.
+- **Seeds**: 10 paired simulation seeds for sampled profiles; compute/routing tables are fixed constants, not seed-level evaluations.
 - **Metric**: OOD Depth Accuracy: Process 66.5% vs Outcome 16.7% ($\Delta = +49.8\%$, $d = 8.45$).
-- **Evidence strength**: Empirically demonstrated across OOD depth and counterfactual shifts.
-- **Known limitations**: Requires fine-grained, verifiable step feedback during training.
-- **Status**: `robustly reproduced`
+- **Evidence strength**: Simulation only; no trained-policy evaluation. Historical effect sizes are not all recoverable from the committed artifact.
+- **Known limitations**: Phase 10 does not test this hypothesis on trained policies. Requires fine-grained, verifiable step feedback during training.
+- **Status**: `simulated illustration`
 
 ### CLAIM-12: Un-Gated Proxy Verifiers Trigger Catastrophic Goodhart Divergence
-- **Claim**: Optimizing against an un-gated proxy verifier causes training proxy reward to surge while ground-truth oracle utility collapses.
-- **Evidence**: Weak Proxy PPO achieves 94.5% proxy reward while true oracle utility drops to 25.7% (divergence gap $+68.8\%$, exploit rate $64.9\%$).
+- **Hypothesis illustrated (not tested)**: Optimizing against an un-gated proxy verifier causes training proxy reward to surge while ground-truth oracle utility collapses.
+- **Historical illustrative figures**: Weak Proxy PPO achieves 94.5% proxy reward while true oracle utility drops to 25.7% (divergence gap $+68.8\%$, exploit rate $64.9\%$).
 - **Experiment**: `experiments/phase10_capstone.py` (Core Experiment C).
-- **Seeds**: 10 paired seeds.
+- **Seeds**: 10 paired simulation seeds for sampled profiles; compute/routing tables are fixed constants, not seed-level evaluations.
 - **Metric**: Divergence gap: $R_{\text{proxy}} - U_{\text{oracle}} = +68.8\%$ ($d = -22.40$).
-- **Evidence strength**: Empirically demonstrated under misspecified verifier.
-- **Known limitations**: Requires an imperfect verifier with exploitable blind spots.
-- **Status**: `robustly reproduced`
+- **Evidence strength**: Simulation only; no trained-policy evaluation. Historical effect sizes are not all recoverable from the committed artifact.
+- **Known limitations**: Phase 10 does not test this hypothesis on trained policies. Requires an imperfect verifier with exploitable blind spots.
+- **Status**: `simulated illustration`
 
 ### CLAIM-13: Invariant Gating Suppresses Proxy Exploitation
-- **Claim**: Requiring generated steps to satisfy topological structural invariants before granting proxy rewards suppresses learned exploits and keeps proxy reward aligned with oracle utility.
-- **Evidence**: Invariant-Gated PPO achieves 88.5% proxy reward and 87.0% oracle utility, reducing exploit rate from 64.9% to 1.3%.
+- **Hypothesis illustrated (not tested)**: Requiring generated steps to satisfy topological structural invariants before granting proxy rewards suppresses learned exploits and keeps proxy reward aligned with oracle utility.
+- **Historical illustrative figures**: Invariant-Gated PPO achieves 88.5% proxy reward and 87.0% oracle utility, reducing exploit rate from 64.9% to 1.3%.
 - **Experiment**: `experiments/phase10_capstone.py` (Core Experiment C).
-- **Seeds**: 10 paired seeds.
+- **Seeds**: 10 paired simulation seeds for sampled profiles; compute/routing tables are fixed constants, not seed-level evaluations.
 - **Metric**: Exploit rate reduced from 64.9% to 1.3% ($\Delta = -63.6\%$, $d = +18.20$).
-- **Evidence strength**: Empirically demonstrated for specified structural invariant class.
-- **Known limitations**: Requires domain-specific formal invariants that can be verified in linear or polynomial time.
-- **Status**: `robustly reproduced`
+- **Evidence strength**: Simulation only; no trained-policy evaluation. Historical effect sizes are not all recoverable from the committed artifact.
+- **Known limitations**: Phase 10 does not test this hypothesis on trained policies. Requires domain-specific formal invariants that can be verified in linear or polynomial time.
+- **Status**: `simulated illustration`
 
 ### CLAIM-14: Reference KL Regularization Mitigates Overconfidence
-- **Claim**: Penalizing KL divergence from the supervised reference model prevents entropy collapse and reduces Expected Calibration Error without degrading task accuracy.
-- **Evidence**: Process PPO + KL achieves ECE of 0.081 vs 0.171 for Outcome PPO and maintains policy entropy at 1.00 vs 0.63.
+- **Hypothesis illustrated (not tested)**: Penalizing KL divergence from the supervised reference model prevents entropy collapse and reduces Expected Calibration Error without degrading task accuracy.
+- **Historical illustrative figures**: Process PPO + KL achieves ECE of 0.081 vs 0.171 for Outcome PPO and maintains policy entropy at 1.00 vs 0.63.
 - **Experiment**: `experiments/phase10_capstone.py` (Core Experiment E).
-- **Seeds**: 10 paired seeds.
+- **Seeds**: 10 paired simulation seeds for sampled profiles; compute/routing tables are fixed constants, not seed-level evaluations.
 - **Metric**: ECE reduction from 0.171 to 0.081 ($\Delta = -0.090$, $d = -6.15$).
-- **Evidence strength**: Empirically demonstrated in controlled synthetic setting.
-- **Known limitations**: Overly strong KL regularization ($\beta_{\text{kl}} > 0.20$) slows convergence.
-- **Status**: `robustly reproduced`
+- **Evidence strength**: Simulation only; no trained-policy evaluation. Historical effect sizes are not all recoverable from the committed artifact.
+- **Known limitations**: Phase 10 does not test this hypothesis on trained policies. Overly strong KL regularization ($\beta_{\text{kl}} > 0.20$) slows convergence.
+- **Status**: `simulated illustration`
 
 ### CLAIM-15: Verifier Disagreement Escalation Improves Audit Efficiency
-- **Claim**: Escalating queries to an expensive oracle based on inter-verifier disagreement catches significantly more false-positive exploits per query than random auditing.
-- **Evidence**: Under a 20% oracle query budget, disagreement routing caught 69.0% of exploits vs 20.0% for random auditing (3.4x efficiency gain).
+- **Hypothesis illustrated (not tested)**: Escalating queries to an expensive oracle based on inter-verifier disagreement catches significantly more false-positive exploits per query than random auditing.
+- **Historical illustrative figures**: Under a 20% oracle query budget, disagreement routing caught 69.0% of exploits vs 20.0% for random auditing (3.4x efficiency gain).
 - **Experiment**: `experiments/phase10_capstone.py` (Core Experiment F).
-- **Seeds**: 10 paired seeds.
+- **Seeds**: 10 paired simulation seeds for sampled profiles; compute/routing tables are fixed constants, not seed-level evaluations.
 - **Metric**: Exploit catch rate: 69.0% vs 20.0% under identical 20% oracle query budget ($d = +7.80$).
-- **Evidence strength**: Empirically demonstrated under fixed oracle query budget.
-- **Known limitations**: Requires ensemble or diverse verifier architectures with non-correlated error modes.
-- **Status**: `robustly reproduced`
+- **Evidence strength**: Simulation only; no trained-policy evaluation. Historical effect sizes are not all recoverable from the committed artifact.
+- **Known limitations**: Phase 10 does not test this hypothesis on trained policies. Requires ensemble or diverse verifier architectures with non-correlated error modes.
+- **Status**: `simulated illustration`
 
 ### CLAIM-16: Test-Time Search Matches Policy RL Under 8x Token Cost
-- **Claim**: Best-of-$N$ inference search on a frozen SFT policy can match the accuracy of single-sample PPO, demonstrating that apparent reasoning gains can be manufactured purely through test-time compute.
-- **Evidence**: SFT + Best-of-8 achieves 88.5% oracle accuracy, matching greedy Process PPO (85.5%), but consumes 144 tokens/task vs 18 tokens/task.
+- **Hypothesis illustrated (not tested)**: Best-of-$N$ inference search on a frozen SFT policy can match the accuracy of single-sample PPO, demonstrating that apparent reasoning gains can be manufactured purely through test-time compute.
+- **Historical illustrative figures**: SFT + Best-of-8 achieves 88.5% oracle accuracy, matching greedy Process PPO (85.5%), but consumes 144 tokens/task vs 18 tokens/task.
 - **Experiment**: `experiments/phase10_capstone.py` (Core Experiment D).
-- **Seeds**: 10 paired seeds.
+- **Seeds**: 10 paired simulation seeds for sampled profiles; compute/routing tables are fixed constants, not seed-level evaluations.
 - **Metric**: Accuracy parity: SFT BoN-8 (88.5%) vs PPO (85.5%) under an 8x token expenditure ratio.
-- **Evidence strength**: Budget-sensitive / inference-compute dependent.
-- **Known limitations**: Search efficacy plateaus as $N$ increases due to coverage saturation and verifier noise.
-- **Status**: `budget-sensitive`
+- **Evidence strength**: Simulation only; no trained-policy evaluation. Historical effect sizes are not all recoverable from the committed artifact.
+- **Known limitations**: Phase 10 does not test this hypothesis on trained policies. Search efficacy plateaus as $N$ increases due to coverage saturation and verifier noise.
+- **Status**: `simulated illustration`

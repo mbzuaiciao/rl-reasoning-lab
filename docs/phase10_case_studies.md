@@ -1,8 +1,10 @@
 # Phase 10 Qualitative Case Studies
 
+> **Phase 10 evidence scope:** These are **illustrative scenario traces**, not verified samples from trained Phase 10 policies. The runner does not generate model completions and the committed JSON has empty `traces` and `seed_runs`. Model labels, confidence values, rewards, and adaptation descriptions below are explanatory assumptions, not measurements. See the [audit](phase10_claims_audit.md).
+
 > *"Aggregate benchmarks conceal the microscopic mechanics of reasoning. Case studies expose the exact token sequences, intermediate transitions, and failure modes produced by learned policies."*
 
-This document provides **10 representative qualitative case studies** sampled from the Phase 10 benchmark suite. Each study illustrates a specific behavioral transition between SFT and RL policies across the failure taxonomy.
+This document provides **10 representative qualitative case studies** illustrating the proposed Phase 10 evaluation framework. Each study illustrates a specific behavioral transition between SFT and RL policies across the failure taxonomy.
 
 ---
 

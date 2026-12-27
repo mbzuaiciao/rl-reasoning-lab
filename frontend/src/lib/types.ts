@@ -38,7 +38,7 @@ export interface ResearchClaim {
   primaryMetric: string;
   effectSize: string;
   cohensD?: number;
-  status: 'robustly reproduced' | 'reproduced with smaller effect' | 'seed-sensitive' | 'budget-sensitive' | 'OOD-fragile' | 'inconclusive' | 'failed replication';
+  status: 'simulated illustration' | 'robustly reproduced' | 'reproduced with smaller effect' | 'seed-sensitive' | 'budget-sensitive' | 'OOD-fragile' | 'inconclusive' | 'failed replication';
   evidenceStrength: string;
   claim: string;
   evidence: string;

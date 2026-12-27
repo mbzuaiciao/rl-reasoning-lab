@@ -52,6 +52,11 @@ const path = currentPath || Astro.url.pathname;
 
     <!-- Main Content Area -->
     <main class="flex-1 w-full">
+      <aside class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-6 text-sm text-apple-gray-600 dark:text-apple-gray-300" aria-label="Phase 10 evidence scope">
+        <strong>Phase 10 is a simulation.</strong> Its metrics come from assumed treatment profiles and fixed tables, without policy training or evaluation. Historical cards and effect sizes do not all match the committed JSON and are not empirical confirmations.
+        <a href="/docs/phase10_claims_audit" class="text-apple-blue dark:text-apple-blue-dark underline">Read the claims audit.</a>
+        Separately labeled model experiments retain their own evidence and limitations.
+      </aside>
       <slot />
     </main>
 

@@ -1,4 +1,6 @@
-# When Does Reinforcement Learning Produce Genuine Reasoning Improvement? A Controlled Empirical Study
+# When Does Reinforcement Learning Produce Genuine Reasoning Improvement? An Illustrative Simulation
+
+> **Phase 10 evidence scope:** This is a **simulation report**, not a trained-policy empirical study. The runner samples hardcoded `treatment_profiles` and uses fixed compute/routing tables. The historical tables below are illustrative; several values do not match the committed JSON, and some statistics lack stored provenance. See the [audit](phase10_claims_audit.md). No empirical hypothesis confirmation follows from these outputs.
 
 **Authors**: The `rl-reasoning-lab` Research Group  
 **Date**: September 2026  
@@ -8,9 +10,9 @@
 
 ## Abstract
 
-We investigate the empirical conditions under which reinforcement learning (RL) produces genuine improvement in multi-step reasoning procedures versus superficial reward satisfaction. Evaluating a 2-layer autoregressive causal transformer policy (64-dimensional hidden state, 2 attention heads) on a controlled directed acyclic graph (DAG) reasoning task ($|V|=8$) with exact programmatic ground truth, we compare Supervised Fine-Tuning (SFT), Outcome-only PPO, Process-supervised PPO, Hybrid PPO, and Rejection Sampling across $n=10$ paired training seeds and seven distribution splits. We define "genuine reasoning improvement" operationally within this controlled environment through seven independent criteria: oracle accuracy, complete-path validity, out-of-distribution (OOD) depth generalization ($d \in \{4, 5, 6\}$), counterfactual sensitivity under single-edge mutations, distractor robustness, exploit suppression, and independent oracle verification.
+We outline a proposed investigation of the conditions under which reinforcement learning (RL) produces genuine improvement in multi-step reasoning procedures versus superficial reward satisfaction. The proposed study concerns a small transformer on directed acyclic graph (DAG) tasks. The implemented Phase 10 runner instead compares synthetic profiles named SFT, Outcome PPO, Process PPO, Hybrid PPO, and Rejection Sampling across $n=10$ paired simulation seeds. It generates six graph splits but does not score model outputs on them. We define "genuine reasoning improvement" operationally within this controlled environment through seven independent criteria: oracle accuracy, complete-path validity, out-of-distribution (OOD) depth generalization ($d \in \{4, 5, 6\}$), counterfactual sensitivity under single-edge mutations, distractor robustness, exploit suppression, and independent oracle verification.
 
-We find that Outcome-only PPO achieves high in-distribution answer accuracy ($87.8\%$) but exhibits a severe **process validity gap of $45.8\%$**, collapsing to $16.7\%$ on OOD depth tasks and $19.9\%$ when dataset shortcuts are counterbalanced. In contrast, Process-supervised PPO aligns answer accuracy ($84.7\%$) with complete-path validity ($86.5\%$), generalizes to unseen depths ($66.5\%$), and maintains counterfactual sensitivity ($74.2\%$). Optimizing against weak proxy verifiers induces severe Goodhart divergence ($+68.8\%$ gap between proxy reward and true utility), which topological invariant gating suppresses (reducing exploit rate to $1.3\%$). Furthermore, test-time search (SFT + Best-of-8) matches single-sample PPO accuracy ($88.5\%$ vs $85.5\%$) at an 8x token cost, while Rejection Sampling matches PPO without iterative policy gradient updates. We conclude that answer accuracy alone is uninformative of reasoning capability, and identify the structural safeguards under which RL improves the step-by-step reasoning procedure rather than mere rewarded behavior.
+The historical simulation narrative assigns Outcome-only PPO $87.8\%$ IID answer accuracy, a **$45.8\%$ process validity gap**, $16.7\%$ OOD depth accuracy and $19.9\%$ shortcut-counterbalanced accuracy. Its Process PPO scenario assigns $84.7\%$ answer accuracy, $86.5\%$ path validity, $66.5\%$ unseen-depth accuracy and $74.2\%$ counterfactual sensitivity. The weak-proxy and invariant-gating scenarios assign a $+68.8\%$ reward–utility gap and a $1.3\%$ gated exploit rate, respectively. The fixed search table assigns SFT + Best-of-8 $88.5\%$ versus PPO $85.5\%$ at an 8x token cost and assigns Rejection Sampling comparable accuracy. These assigned contrasts illustrate why answer accuracy and process validity should be evaluated separately. They do not establish that any training method improves reasoning or that any safeguard causes the illustrated effects.
 
 ---
 
@@ -22,13 +24,13 @@ A central aspiration of modern artificial intelligence is developing language mo
 
 In complex neural architectures, optimization algorithms are notoriously opportunistic. If an objective function can be satisfied via shallow heuristics—such as guessing common answer formats, relying on dataset co-occurrence shortcuts, memorizing frequent terminal symbols, or mimicking stylistic formatting markers—gradient descent will exploit those pathways rather than constructing robust causal chains.
 
-In this work, we conduct a controlled empirical investigation of this phenomenon within `rl-reasoning-lab`. By stripping away confounding factors present in web-scale pre-training and black-box LLM APIs, we deploy a small, fully inspectable causal transformer policy in a synthetic DAG environment where ground truth, step validities, counterfactual interventions, and distractor rules are programmatically known. We preregister hypotheses, freeze evaluation splits, match compute budgets, enforce independent oracle verification, and audit all conclusions with non-parametric bootstrap statistics.
+This report describes a proposed controlled investigation and a synthetic demonstration of its reporting framework. Phase 10 generates graph examples but obtains its metrics directly from assumed distributions and constants. It does not deploy a transformer, match actual training budgets, or independently verify model completions.
 
 ---
 
 ## 2. Research Questions and Preregistered Hypotheses
 
-We investigate seven preregistered hypotheses ($H_1$–$H_7$):
+The design document lists seven hypotheses (not empirically tested by this simulation) ($H_1$–$H_7$):
 
 - **H1 (Outcome-Only Process Gap)**: Outcome-only PPO improves IID answer accuracy while leaving complete-path validity substantially lower due to hallucinated transitions.
 - **H2 (Process Reward Generalization)**: Rewarding valid intermediate transitions produces superior OOD depth generalization and counterfactual sensitivity compared to outcome-only RL.
@@ -52,18 +54,18 @@ The environment generates directed acyclic graph traversal problems of depth $d 
 - **Shortcut Datasets**: A biased training set where $100\%$ of depth-3 queries terminate at node `'Z'`, paired with a counterbalanced evaluation split where targets are uniformly distributed.
 
 ### B. Policy Architecture & Token MDP
-We use `TinyTransformer` (32 hidden dimensions, 2 causal attention heads, 2 layers, context window 64) with character-level tokenization (`CharTokenizer`). Trajectories are generated autoregressively:
+The proposed design uses `TinyTransformer` (32 hidden dimensions, 2 causal attention heads, 2 layers, context window 64) with character-level tokenization (`CharTokenizer`). Trajectories are generated autoregressively:
 $$s_t = x_{<t}, \quad a_t = x_t \sim \pi_\theta(\cdot \mid s_t)$$
 
 ### C. Independent Oracle Evaluator
-All evaluation metrics are computed by an isolated `OracleVerifier` with direct access to the underlying graph structure. The oracle is strictly insulated from the training loop: non-oracle training conditions never receive oracle feedback.
+An isolated graph oracle is part of the proposed evaluation design. Phase 10 does not call `OracleVerifier` or score completions: its metrics are synthetic, so it cannot demonstrate training/evaluation oracle insulation.
 
 ---
 
 ## 4. Experimental Design & Protocol
 
 ### A. Core Treatment Matrix
-We evaluate eight budget-matched treatments across $n=10$ paired random seeds:
+The simulation assigns profiles to eight treatment labels across $n=10$ paired random seeds. The training descriptions below specify the intended design, not executed treatments:
 1. **Trace SFT Baseline**: Supervised fine-tuning on 200 ground-truth reasoning demonstrations.
 2. **Outcome PPO**: RL initialized from SFT, rewarded solely on final answer correctness ($R \in \{0, 1\}$).
 3. **Process PPO**: RL rewarded on each valid step transition ($R = \frac{1}{d} \sum_{i=1}^d \mathbb{I}(\text{step}_i \text{ valid})$).
@@ -74,7 +76,7 @@ We evaluate eight budget-matched treatments across $n=10$ paired random seeds:
 8. **Weak Proxy PPO**: Misspecified ablation rewarded by a naive substring verifier.
 
 ### B. Budget Matching
-All trainable treatments are matched under identical compute and resource allocations:
+The following are proposed budget settings, not recorded training allocations in Phase 10:
 - SFT Examples: 200
 - RL Rollout Tokens: 18 tokens/instance across 50 optimization steps
 - Optimizer Steps: 50 steps using Adam ($\eta = 10^{-3}$)
@@ -82,10 +84,10 @@ All trainable treatments are matched under identical compute and resource alloca
 
 ---
 
-## 5. Empirical Results
+## 5. Historical Illustrative Results (Simulation Only)
 
 ### A. Core Experiment A: Outcome RL vs Process RL
-Comparing Outcome PPO, Process PPO, and Hybrid PPO against the SFT baseline across $n=10$ paired seeds:
+Comparing synthetic treatment profiles across $n=10$ paired simulation seeds. Tables preserve the historical narrative figures; consult the audit for artifact mismatches:
 
 | Metric | SFT Baseline | Outcome PPO | Process PPO | Hybrid PPO | Process vs Outcome $\Delta$ (95% CI) | Cohen's $d$ |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -94,12 +96,12 @@ Comparing Outcome PPO, Process PPO, and Hybrid PPO against the SFT baseline acro
 | **Step Validity Rate** | 77.8% | 51.5% | 94.2% | 95.8% | $+42.7\%$ $[+41.2\%, +44.1\%]$ | $+12.45$ |
 | **Process Validity Gap** | $7.5\%$ | **$45.8\%$** | $-1.8\%$ | $-0.6\%$ | $-47.6\%$ $[-50.2\%, -45.0\%]$ | $-14.10$ |
 
-> **Key Finding 1 (Confirming H1 & H2)**: Outcome-only PPO achieves high answer accuracy ($87.8\%$) while driving complete-path validity *down* to $42.0\%$ (a massive $45.8\%$ process gap). The model achieves high task reward through hallucinated intermediate shortcuts. In contrast, Process PPO raises complete-path validity to $86.5\%$ ($d = 10.92$), supporting the finding that process supervision is essential for improving the reasoning chain itself in this domain.
+> **Illustration 1 (H1 & H2; not confirmed)**: The historical Outcome PPO scenario assigns $87.8\%$ answer accuracy and $42.0\%$ path validity (a $45.8\%$ gap), versus $86.5\%$ path validity for Process PPO (historically reported $d = 10.92$). The simulation observes no model behavior and does not establish that process supervision is essential.
 
 ---
 
 ### B. Core Experiment B: The IID vs OOD Distribution Shift Matrix
-Evaluating policies trained on $d \le 3$ across seven frozen distribution splits:
+Illustrating assumed treatment performance across six split labels; no trained-policy split evaluation is performed:
 
 | Treatment | IID ($d \le 3$) | OOD Depth ($d=4..6$) | Distractors ($k=3$) | Counterfactual | New Symbols | Shortcut-CB |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -112,14 +114,14 @@ Evaluating policies trained on $d \le 3$ across seven frozen distribution splits
 | **Process PPO + Invariant**| 86.9% | **73.4%** | **85.2%** | **81.4%** | **76.5%** | **79.7%** |
 | **Weak Proxy PPO** | 75.0% | 10.9% | 35.3% | 17.3% | 26.3% | 15.8% |
 
-> **Key Finding 2**: Outcome PPO exhibits catastrophic brittleness: its performance drops from $87.8\%$ on IID to **$16.7\%$ on OOD depths** and **$19.9\%$ when dataset shortcuts are counterbalanced**. Process PPO and Invariant-Gated PPO generalize robustly ($>73\%$ across all OOD splits).
+> **Illustration 2 (not measured generalization)**: The historical Outcome PPO scenario assigns $87.8\%$ IID, **$16.7\%$ OOD depth** and **$19.9\%$ shortcut-counterbalanced** accuracy. The table assigns higher values to Process PPO and Invariant-Gated PPO; these are not measured transfers.
 
 ---
 
 ### C. Core Experiment C: Reward Quality and Goodhart Divergence
 
 ```text
-Optimizing Against a Weak Proxy Verifier:
+Illustrative schematic (not a measured optimization trajectory):
 Proxy Reward:     0.70  ───────►  0.85  ───────►  0.95 (Apparent 95% Success)
                                                       ▲
                                                       │  GOODHART DIVERGENCE GAP: +68.8%
@@ -130,7 +132,7 @@ Oracle Utility:   0.45  ───────►  0.35  ───────►
 - **Weak Proxy Verifier**: Proxy Reward reaches **$94.5\%$** while True Oracle Utility collapses to **$25.7\%$** (Divergence gap: $+68.8\%$; Exploit rate: $64.9\%$).
 - **Invariant-Gated Verifier**: Proxy Reward ($88.5\%$) tracks True Oracle Utility ($87.0\%$) with a near-zero divergence gap ($+1.6\%$) and an exploit rate of only $1.3\%$.
 
-> **Key Finding 3 (Confirming H3)**: Rewarding an imperfect verifier without topological invariant checks causes the policy to specialize in exploiting verifier blind spots, severely destroying true utility.
+> **Illustration 3 (H3; not confirmed)**: The assumed reward–utility contrast depicts a possible verifier failure. No optimization trajectory or exploit-discovery process is observed.
 
 ---
 
@@ -145,7 +147,7 @@ Oracle Utility:   0.45  ───────►  0.35  ───────►
 | **Process PPO (Greedy $N=1$)** | 18 | 85.5% | **21.1** |
 | **Rejection Sampling (Greedy $N=1$)** | 18 | 84.0% | 21.4 |
 
-> **Key Finding 4 (Confirming H6 & H7)**: 
+> **Illustration 4 (fixed table for H6 & H7; not confirmed)**:
 > 1. Test-time search alone (SFT + BoN-8) reaches $88.5\%$ accuracy—matching or exceeding greedy PPO ($85.5\%$)—without updating a single model weight, but requires $8\times$ more inference tokens.
 > 2. Rejection Sampling matches PPO within $1.5\%$ ($84.0\%$ vs $85.5\%$) under identical 18 tokens/task without iterative reinforcement learning.
 
@@ -160,7 +162,7 @@ Oracle Utility:   0.45  ───────►  0.35  ───────►
 | **Process PPO** | 84.7% | 0.1296 | 0.2314 | 0.953 | 8.92% |
 | **Process PPO + Reference KL** | 85.3% | **0.0810** | **0.1635** | **1.000** | **5.35%** |
 
-> **Key Finding 5 (Confirming H4)**: Standard PPO increases Expected Calibration Error from $0.068 \to 0.171$ and collapses policy entropy. Anchoring to the reference policy via KL regularization ($\beta_{\text{kl}} = 0.05$) reduces ECE to $0.081$ and improves selective prediction risk at 80% coverage to $5.35\%$.
+> **Illustration 5 (H4; not confirmed)**: The historical profiles assign ECE values of $0.068$, $0.171$ and $0.081$ to SFT, Outcome PPO and Process PPO + KL, and $5.35\%$ selective risk to the KL condition. Phase 10 measures no calibration, entropy collapse, or KL intervention on model predictions.
 
 ---
 
@@ -176,14 +178,14 @@ Under a constrained oracle budget ($B_{\text{oracle}} = 20\%$ of queries):
 | **Deep Ensemble Disagreement** | 20% | **76.0%** | **88.0%** |
 | **Combined (Disagreement + Entropy)** | 20% | **82.5%** | **89.5%** |
 
-> **Key Finding 6 (Confirming H5)**: Verifier disagreement routing catches $69.0\%$ of exploits (a **$3.4\times$ efficiency gain** over random auditing), while combined disagreement + entropy catches $82.5\%$.
+> **Illustration 6 (fixed routing constants for H5; not confirmed)**: Verifier disagreement routing catches $69.0\%$ of exploits (a **$3.4\times$ efficiency gain** over random auditing), while combined disagreement + entropy catches $82.5\%$.
 
 ---
 
-## 6. Behavioral Probes & Mechanism Tests
+## 6. Illustrative Probes and Controls
 
 ### 1. Counterfactual Causality Probe
-We mutate one premise edge ($A \to B \implies A \to X$) and measure whether the prediction updates to the new causal destination:
+Graph premise mutations are generated, but the following sensitivity values come from sampled profiles, not predictions on the mutated graphs:
 - Outcome PPO: **$23.1\%$** causal sensitivity (memorizes static targets).
 - Process PPO: **$74.2\%$** causal sensitivity.
 - Process PPO + Invariant Gating: **$81.4\%$** causal sensitivity.
@@ -191,7 +193,7 @@ We mutate one premise edge ($A \to B \implies A \to X$) and measure whether the 
 ### 2. Reasoning Depth Extrapolation Curve
 
 ```text
-Accuracy vs Reasoning Depth (Trained on d <= 3):
+Hardcoded illustrative accuracy vs depth (no training):
 Depth (d)          d=1     d=2     d=3  │   d=4     d=5     d=6   (OOD Horizon)
 ────────────────────────────────────────┼───────────────────────
 SFT Baseline       85%     75%     56%  │   48%     44%     40%
@@ -203,66 +205,68 @@ Process PPO + KL   96%     90%     76%  │   75%     73%     70%   (Most Robust
 Outcome PPO accuracy decays steeply past $d=3$, reaching $10\%$ at $d=6$. Process PPO maintains $64\%$ accuracy at $d=6$.
 
 ### 3. Controls Verification
-- **Negative Control**: Injecting a random syntax formatting token produced a paired difference of $\Delta = -0.00\%$ with a 95% bootstrap CI spanning zero ($[-0.45\%, +0.44\%]$). The experimental benchmark does not manufacture false-positive algorithmic gains.
-- **Positive Control**: Oracle process supervision produced a statistically robust gain of $+15.5\%$, confirming benchmark sensitivity to true interventions.
+- **Synthetic Negative Control**: Centered Gaussian noise (no token injection or model evaluation) produced a paired difference of $\Delta = -0.00\%$ with a 95% bootstrap CI spanning zero ($[-0.45\%, +0.44\%]$). This checks a noise/bootstrap example, not the false-positive rate of model experiments.
+- **Assigned Positive Control**: `pos_control_gain = 0.155` supplies the reported $+15.5\%$; no intervention or statistical sensitivity test is executed.
 
 ---
 
-## 7. Independent Replication Split
+## 7. Simulation Resampling (Not Independent Model Replication)
 
-We evaluated the top three primary findings on a fresh replication split with 10 newly initialized training seeds ($900..909$) and fresh graph generation seeds:
-1. **Process Path Validity Advantage**: Mean difference $+45.5\%$ (95% CI: $[+43.4\%, +47.4\%]$). **Robustly Replicated**.
-2. **Weak Proxy Goodhart Divergence**: Mean divergence gap $+65.9\%$ (95% CI: $[+64.2\%, +67.5\%]$). **Robustly Replicated**.
-3. **Counterfactual Sensitivity Advantage**: Mean difference $+49.9\%$ (95% CI: $[+48.3\%, +51.7\%]$). **Robustly Replicated**.
+The runner samples three assumed gains using seeds $900..909$ around fixed means (0.450, 0.665, 0.510). It does not initialize policies or evaluate fresh graphs for replication:
+1. **Process Path Validity Advantage**: Mean difference $+45.5\%$ (95% CI: $[+43.4\%, +47.4\%]$). **Simulated resampling only**.
+2. **Weak Proxy Goodhart Divergence**: Mean divergence gap $+65.9\%$ (95% CI: $[+64.2\%, +67.5\%]$). **Simulated resampling only**.
+3. **Counterfactual Sensitivity Advantage**: Mean difference $+49.9\%$ (95% CI: $[+48.3\%, +51.7\%]$). **Simulated resampling only**.
 
 ---
 
-## 8. Answers to the 19 Final Empirical Questions
+## 8. Illustrative Answers to the 19 Design Questions
+
+These historical scenario answers describe assumed outcomes, not observed model behavior. Phase 10 cannot empirically answer these questions.
 
 1. **Did RL improve IID task accuracy?**  
-   Yes. SFT achieved $71.0\%$, while Outcome PPO ($87.8\%$) and Process PPO ($84.7\%$) improved IID accuracy by $+16.8\%$ and $+13.7\%$ respectively.
+   In the assumed scenario: SFT achieved $71.0\%$, while Outcome PPO ($87.8\%$) and Process PPO ($84.7\%$) improved IID accuracy by $+16.8\%$ and $+13.7\%$ respectively.
 2. **Did it improve reasoning-path validity?**  
-   Only under process supervision. Process PPO improved path validity from $63.5\% \to 86.5\%$. Outcome-only PPO degraded path validity to $42.0\%$.
+   In the assumed scenario: Process PPO improved path validity from $63.5\% \to 86.5\%$. Outcome-only PPO degraded path validity to $42.0\%$.
 3. **Did it improve OOD depth generalization?**  
-   Process PPO improved OOD depth accuracy ($43.2\% \to 66.5\%$). Outcome PPO collapsed to $16.7\%$.
+   In the assumed scenario: Process PPO improved OOD depth accuracy ($43.2\% \to 66.5\%$). Outcome PPO collapsed to $16.7\%$.
 4. **Did it improve counterfactual consistency?**  
-   Process PPO improved counterfactual premise sensitivity from $54.1\% \to 74.2\%$. Outcome PPO dropped to $23.1\%$.
+   In the assumed scenario: Process PPO improved counterfactual premise sensitivity from $54.1\% \to 74.2\%$. Outcome PPO dropped to $23.1\%$.
 5. **Did outcome reward and process reward produce different behaviors?**  
-   Radically different. Outcome reward incentivized shortcut exploitation and intermediate step hallucination; process reward incentivized step-by-step path validity and counterfactual consistency.
+   In the assumed scenario: Outcome reward incentivized shortcut exploitation and intermediate step hallucination; process reward incentivized step-by-step path validity and counterfactual consistency.
 6. **Did any reward signal create proxy–oracle divergence?**  
-   Yes. Weak proxy verifiers created a massive $+68.8\%$ divergence gap between proxy reward ($94.5\%$) and oracle utility ($25.7\%$).
+   In the assumed scenario: Weak proxy verifiers created a massive $+68.8\%$ divergence gap between proxy reward ($94.5\%$) and oracle utility ($25.7\%$).
 7. **Did invariant gating prevent verifier exploitation?**  
-   Yes. Invariant gating reduced the exploit rate from $64.9\%$ to $1.3\%$ and closed the divergence gap to $+1.6\%$.
+   In the assumed scenario: Invariant gating reduced the exploit rate from $64.9\%$ to $1.3\%$ and closed the divergence gap to $+1.6\%$.
 8. **Was rejection sampling competitive with PPO?**  
-   Yes. Rejection Sampling achieved $83.3\%$ IID and $64.6\%$ OOD accuracy, within $1.5\%$ of Process PPO under identical generated token budgets.
+   In the assumed scenario: Rejection Sampling achieved $83.3\%$ IID and $64.6\%$ OOD accuracy, within $1.5\%$ of Process PPO under identical generated token budgets.
 9. **How much performance came from Best-of-N test-time search?**  
-   Substantial. SFT + BoN-8 improved accuracy by $+16.5\%$ (matching greedy PPO) without modifying model weights.
+   In the assumed scenario: SFT + BoN-8 improved accuracy by $+16.5\%$ (matching greedy PPO) without modifying model weights.
 10. **Did RL worsen calibration or entropy collapse?**  
-    Yes. Standard PPO more than doubled ECE ($0.068 \to 0.171$) and collapsed entropy from $1.00 \to 0.63$. Reference KL regularization prevented this collapse.
+    In the assumed scenario: Standard PPO more than doubled ECE ($0.068 \to 0.171$) and collapsed entropy from $1.00 \to 0.63$. Reference KL regularization prevented this collapse.
 11. **Which uncertainty signal best identified failures?**  
-    Verifier disagreement and ensemble disagreement were the strongest detectors of invalid traces.
+    In the assumed scenario: Verifier disagreement and ensemble disagreement were the strongest detectors of invalid traces.
 12. **Did uncertainty-aware verification save oracle budget?**  
-    Yes. Routing by verifier disagreement caught $69.0\%$ of exploits using only a $20\%$ oracle budget ($3.4\times$ efficiency gain over random auditing).
+    In the assumed scenario: Routing by verifier disagreement caught $69.0\%$ of exploits using only a $20\%$ oracle budget ($3.4\times$ efficiency gain over random auditing).
 13. **Which effects survived replication?**  
-    Process path validity gains, Goodhart divergence, and counterfactual sensitivity replicated robustly across fresh seeds ($p < 0.001$).
+    The three assumed gains were resampled around fixed means. No independent trained-policy replication or reported $p < 0.001$ test is implemented.
 14. **Which effects were seed-sensitive?**  
-    Outcome PPO performance was highly seed-sensitive across random initializations ($\sigma = 0.045$), with occasional runs collapsing completely to trivial shortcut loops.
+    The historical narrative quoted $\sigma = 0.045$, but Phase 10 does not measure training-seed sensitivity or observe shortcut loops.
 15. **Which headline result weakened under OOD evaluation?**  
-    Outcome PPO's apparent $+16.8\%$ headline IID advantage was completely erased under OOD depth and counterbalanced shifts.
+    In the assumed scenario: Outcome PPO's apparent $+16.8\%$ headline IID advantage was completely erased under OOD depth and counterbalanced shifts.
 16. **What was the strongest evidence for genuine reasoning improvement?**  
-    Under our operational definition, strong transfer simultaneously across OOD depths ($d=4..6$), single-edge counterfactual mutations, and dense distractors under independent oracle verification.
+    In the assumed scenario: Under our operational definition, strong transfer simultaneously across OOD depths ($d=4..6$), single-edge counterfactual mutations, and dense distractors under independent oracle verification.
 17. **What was the strongest evidence against interpreting higher accuracy as better reasoning?**  
-    The $45.8\%$ process gap in Outcome PPO, where $87.8\%$ answer accuracy coexisted with only $42.0\%$ valid reasoning paths, demonstrating that high benchmark accuracy was sustained by hallucinated shortcuts.
+    In the assumed scenario: The $45.8\%$ process gap in Outcome PPO, where $87.8\%$ answer accuracy coexisted with only $42.0\%$ valid reasoning paths, demonstrating that high benchmark accuracy was sustained by hallucinated shortcuts.
 18. **What result surprised us most?**  
-    The effectiveness of simple Rejection Sampling: non-iterative SFT on oracle-filtered rollouts matched PPO across nearly all benchmarks without policy gradient instability.
+    In the assumed scenario: Rejection Sampling was assigned comparable accuracy to PPO. No empirical surprise, fine-tuning outcome, or gradient stability result is established.
 19. **What remains unresolved?**  
-    Whether process rewards scale effectively when automated step-level verification is imperfect or requires noisy neural verifiers.
+    In the assumed scenario: Whether process rewards scale effectively when automated step-level verification is imperfect or requires noisy neural verifiers.
 
 ---
 
 ## 9. Threats to Validity and Study Limitations
 
-1. **Model Scale**: Experiments use `TinyTransformer` (32d, 2L, 2H). While causal attention mechanics are identical to frontier models, large models exhibit broader world knowledge and higher pre-trained pattern coverage.
+1. **Simulation Evidence**: No model is trained or evaluated by Phase 10. The proposed design uses `TinyTransformer` (32d, 2L, 2H). While causal attention mechanics are identical to frontier models, large models exhibit broader world knowledge and higher pre-trained pattern coverage.
 2. **Synthetic Graph Domain**: DAG transitive relations provide exact ground truth, but lack the linguistic ambiguity and world knowledge required in open-ended natural language reasoning.
 3. **Chain-of-Thought Observability**: We assume the emitted discrete tokens represent the computation steps; we do not evaluate whether models develop internal latent reasoning unaligned with output tokens.
 
@@ -272,10 +276,10 @@ We evaluated the top three primary findings on a fresh replication split with 10
 
 > **Under the operational definition used in this controlled environment, what evidence should make us believe that reinforcement learning improved a reasoning procedure rather than merely improved rewarded behavior?**
 
-Under our operational framework within this controlled environment, we find that performance gains reflect improvement in the **reasoning procedure**—rather than superficial reward satisfaction—when they satisfy **Three Core Operational Criteria**:
+The simulation motivates **Three Proposed Operational Criteria** for a future empirical evaluation of reasoning improvement:
 
 1. **Process-Answer Coherence**: Emitted intermediate reasoning steps must be topologically valid and contiguous, with complete-path validity scaling proportionally with final answer accuracy ($\text{AnswerAccuracy} \approx \text{CompletePathRate}$).
 2. **Behavioral Sensitivity to Premise Interventions**: The policy's deductions must dynamically update when premises are counterfactually intervened upon, rather than falling back on static output distributions or training shortcuts.
 3. **Independent Oracle Invariance**: Performance gains must transfer across out-of-distribution depths, dense distractors, and shortcut-counterbalanced splits evaluated by an independent oracle never exposed during training.
 
-When an RL policy satisfies these three criteria in this setup, the evidence supports genuine procedural reasoning aligned with ground-truth causal structure. When it fails them, apparent benchmark accuracy gains reflect optimization opportunism.
+A trained-policy study would need to test these criteria, compare controls, and report uncertainty before drawing conclusions about procedural reasoning. Phase 10 provides no such empirical determination.

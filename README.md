@@ -1,5 +1,7 @@
 # `rl-reasoning-lab`
 
+> **Phase 10 evidence scope:** The Phase 10 capstone is a **simulation** using hardcoded treatment profiles and sampled metric distributions. It does not train or evaluate policies. The headline figures below are historical illustrations, not measured model behavior. See the [claims audit](docs/phase10_claims_audit.md) for implementation evidence and discrepancies with the committed JSON. Separate model experiments are linked below.
+
 > **An inspectable, first-principles research laboratory investigating when reinforcement learning produces genuine multi-step reasoning improvement versus reward exploitation.**
 
 [![Python 3.11+](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org/downloads/)
@@ -24,13 +26,13 @@ Modern foundation models show dramatic accuracy gains on benchmark suites when f
 | Document | Description | Reading Time |
 | :--- | :--- | :---: |
 | [`frontend/`](frontend/README.md) | **Interactive Research Frontend**: Apple-inspired reader for all 9 tutorials, results explorer, and interactive teaching demos. | Live Web |
-| [`docs/research_summary.md`](docs/research_summary.md) | **Executive Research Brief**: Non-obvious dynamics, core findings, null results, and boundaries. | ~5 min |
-| [`docs/phase10_capstone_report.md`](docs/phase10_capstone_report.md) | **Full Research Paper**: Complete experimental setup, treatment matrices, distributions, and answers to 19 empirical questions. | ~20 min |
-| [`docs/claims.md`](docs/claims.md) | **Canonical Claim Registry**: 16 preregistered claims (CLAIM-01 to CLAIM-16) with bootstrap CIs, effect sizes ($d$), evidence strength, and status. | ~10 min |
+| [`docs/research_summary.md`](docs/research_summary.md) | **Executive Research Brief**: Phase 10 simulation illustrations, evidence boundaries, and separate Fisher-R1 updates. | ~5 min |
+| [`docs/phase10_capstone_report.md`](docs/phase10_capstone_report.md) | **Simulation Report**: Illustrative treatment matrices, proposed experimental design, and 19 scenario questions. | ~20 min |
+| [`docs/claims.md`](docs/claims.md) | **Canonical Claim Registry**: CLAIM-01 to CLAIM-16; Phase 10 entries (10–16) are simulated illustrations, not empirical confirmations. | ~10 min |
 | [`docs/phase10_research_plan.md`](docs/phase10_research_plan.md) | **Research Design & Preregistration**: Operational definitions of reasoning improvement, 7 criteria, and metric specifications. | ~10 min |
 | [`docs/phase10_hypotheses.md`](docs/phase10_hypotheses.md) | **Preregistered Hypotheses (H1–H7)**: Directional predictions, explicit nulls ($H_0$), and falsification thresholds. | ~8 min |
-| [`docs/phase10_failure_taxonomy.md`](docs/phase10_failure_taxonomy.md) | **Empirical Failure Taxonomy**: 10 distinct error modes with token-level examples and diagnostic probes. | ~10 min |
-| [`docs/phase10_case_studies.md`](docs/phase10_case_studies.md) | **Qualitative Case Studies**: 10 representative trajectory inspections across training regimes. | ~10 min |
+| [`docs/phase10_failure_taxonomy.md`](docs/phase10_failure_taxonomy.md) | **Illustrative Failure Taxonomy**: 10 error modes with token-level examples and proposed diagnostic probes. | ~10 min |
+| [`docs/phase10_case_studies.md`](docs/phase10_case_studies.md) | **Illustrative Case Studies**: 10 scenario traces; no recorded Phase 10 policy trajectories. | ~10 min |
 | [`docs/follow_on_research.md`](docs/follow_on_research.md) | **Follow-On Research Agenda**: Evaluation of candidate directions and concrete protocol for the Compute Frontier of reasoning. | ~8 min |
 | [`docs/fisher_r1_scored_report.md`](docs/fisher_r1_scored_report.md) | **Fisher-R1 Scored Experiment**: All 192 trajectories complete within budget; canonical diagnostics available, blinded response adjudication and primary validity results pending. | ~10 min |
 | [`docs/fisher_r1_research_audit.md`](docs/fisher_r1_research_audit.md) | **Fisher-R1 Research Audit**: Public artifacts, method overlap, generalization evidence, novelty, and a proposed inference-only pilot; no execution. | ~15 min |
@@ -51,21 +53,21 @@ Modern foundation models show dramatic accuracy gains on benchmark suites when f
 
 ---
 
-## 3. Headline Findings
+## 3. Phase 10 Simulated Illustrations
 
-All findings are evaluated across $n=10$ paired training seeds and audited using non-parametric bootstrap confidence intervals and Cohen's $d$ effect sizes traceable to [`experiments/results/phase10_capstone.json`](experiments/results/phase10_capstone.json):
+The following figures are retained from the original Phase 10 narrative as **historical illustrative values**. The runner uses $n=10$ paired simulation seeds, not training seeds. Bootstrap intervals describe sampled synthetic metrics; they do not establish learned behavior. Some narrative values and effect sizes do not match or are absent from the [committed JSON](experiments/results/phase10_capstone.json); the [audit](docs/phase10_claims_audit.md) records those differences.
 
-1. **Outcome RL Induces a Severe Process Validity Gap ($45.8\%$)**: While Outcome-only PPO achieves $87.8\%$ in-distribution answer accuracy, complete-path validity plummets to $42.0\%$ ($d = 10.92$, 95% CI: $[+42.7\%, +49.5\%]$). Under out-of-distribution (OOD) depth shifts ($d=4..6$), accuracy collapses to $16.7\%$, and drops to $19.9\%$ when dataset shortcuts are counterbalanced ([CLAIM-10](docs/claims.md#claim-10-outcome-only-rl-induces-a-severe-process-gap)).
-2. **Process Supervision Enables Robust OOD Generalization**: Rewarding valid intermediate transitions aligns answer accuracy ($84.7\%$) with complete-path validity ($86.5\%$), producing a $+44.8\%$ complete-path advantage over outcome RL ($d = 10.92$). This procedural grounding transfers to unseen depths ($66.5\%$) and single-edge counterfactual mutations ($74.2\%$; [CLAIM-11](docs/claims.md#claim-11-process-supervision-enables-ood-depth-and-counterfactual-generalization)).
-3. **Flawed Proxy Verifiers Trigger Goodhart Divergence ($+68.8\%$) Eliminated by Invariant Gating**: Optimizing against an un-gated proxy verifier drives proxy reward to $94.5\%$ while true oracle utility collapses to $25.7\%$ ($64.9\%$ exploit rate; [CLAIM-12](docs/claims.md#claim-12-un-gated-proxy-verifiers-trigger-catastrophic-goodhart-divergence)). Enforcing lightweight topological invariant gates suppresses learned exploits to $1.3\%$ ($d = +18.20$; [CLAIM-13](docs/claims.md#claim-13-invariant-gating-suppresses-proxy-exploitation)).
-4. **Offline Rejection Sampling Matches PPO at Zero Gradient Instability**: Generating multi-sample rollouts and supervised fine-tuning on oracle-passing traces achieves $83.3\%$ IID and $64.6\%$ OOD accuracy—matching Process PPO within $1.5\%$ without policy gradient variance, value function baselines, or clipping heuristics ([CLAIM-16](docs/claims.md#claim-16-test-time-search-matches-policy-rl-under-8x-token-cost)).
-5. **Verifier Disagreement Dominates Policy Entropy for Selective Auditing**: Under a fixed $20\%$ oracle query budget, routing ambiguous rollouts via inter-verifier disagreement catches $69.0\%$ of latent exploits ($3.4\times$ the efficiency of uniform auditing, $d = +7.80$), whereas policy entropy catches only $48.0\%$ due to post-RL confidence collapse ([CLAIM-15](docs/claims.md#claim-15-verifier-disagreement-escalation-improves-audit-efficiency), [CLAIM-06](docs/claims.md#claim-06-rl-policy-optimization-degrades-confidence-calibration)).
+1. **Simulated Outcome PPO Process Gap ($45.8\%$)**: The historical narrative pairs $87.8\%$ IID answer accuracy with $42.0\%$ complete-path validity (95% CI: $[+42.7\%, +49.5\%]$), $16.7\%$ OOD depth accuracy, and $19.9\%$ shortcut-counterbalanced accuracy. These illustrate a possible accuracy–validity gap ([CLAIM-10](docs/claims.md#claim-10-outcome-only-rl-induces-a-severe-process-gap)).
+2. **Simulated Process PPO Generalization**: The narrative assigns $84.7\%$ answer accuracy, $86.5\%$ path validity, a $+44.8\%$ path advantage ($d = 10.92$ as historically reported), $66.5\%$ OOD depth accuracy, and $74.2\%$ counterfactual accuracy. The treatment profiles encode these differences; no policy transfer is measured ([CLAIM-11](docs/claims.md#claim-11-process-supervision-enables-ood-depth-and-counterfactual-generalization)).
+3. **Illustrative Goodhart Divergence and Invariant Gating**: Historical figures of $94.5\%$ proxy reward, $25.7\%$ oracle utility, a $+68.8\%$ gap, and exploit rates of $64.9\%$ versus $1.3\%$ ($d = +18.20$ as historically reported) illustrate the intended contrast. They do not measure discovered exploits or the causal effect of gating ([CLAIM-12](docs/claims.md#claim-12-un-gated-proxy-verifiers-trigger-catastrophic-goodhart-divergence), [CLAIM-13](docs/claims.md#claim-13-invariant-gating-suppresses-proxy-exploitation)).
+4. **Simulated Rejection Sampling Comparison**: The narrative reports $83.3\%$ IID and $64.6\%$ OOD accuracy, within $1.5\%$ of Process PPO. Phase 10 performs no rollout filtering, fine-tuning, or gradient-instability comparison. Separately, its fixed compute table assigns Best-of-8 $88.5\%$ versus PPO $85.5\%$ at 144 versus 18 tokens/task ([CLAIM-16](docs/claims.md#claim-16-test-time-search-matches-policy-rl-under-8x-token-cost)).
+5. **Illustrative Selective Auditing**: The hardcoded routing table assigns verifier disagreement a $69.0\%$ exploit catch rate versus $48.0\%$ for entropy and $20.0\%$ for random auditing under a $20\%$ oracle budget ($3.4\times$ rounded efficiency; $d = +7.80$ was reported in the narrative but is not computed by the runner). No routing performance or post-RL confidence collapse is measured ([CLAIM-15](docs/claims.md#claim-15-verifier-disagreement-escalation-improves-audit-efficiency)).
 
 ---
 
 ## 4. Threats to Validity and Study Limitations
 
-1. **Model Architecture Scale**: Experiments utilize a 2-layer autoregressive causal transformer (`TinyTransformer`, 64-dim hidden state, 2 attention heads). While causal attention, softmax parameterizations, and policy gradient dynamics match frontier foundation models, this architecture does not capture massive pre-trained world knowledge.
+1. **Evidence Source**: Phase 10 generates synthetic metrics without a model, optimizer, rollouts, or oracle-scored completions. The repository separately implements a 2-layer autoregressive causal transformer (`TinyTransformer`, 64-dim hidden state, 2 attention heads). While causal attention, softmax parameterizations, and policy gradient dynamics match frontier foundation models, this architecture does not capture massive pre-trained world knowledge.
 2. **Synthetic Graph Traversal Domain**: Reasoning tasks are defined over directed acyclic graphs ($|V|=8$). This provides exact, mathematically un-corrupted ground truth for every step, but lacks the semantic nuance and polysemy of natural language text.
 3. **Chain-of-Thought Observability**: We assume the emitted discrete token trace represents the computational deduction. In heavily overparameterized models, internal latent reasoning representations may decouple from generated tokens.
 4. **Verifier Availability**: Step-level process supervision requires verifiable domain transition rules. In open-ended domains lacking formal semantics, step verifiers must themselves be learned, introducing second-order Goodhart vulnerabilities.
@@ -87,13 +89,13 @@ The research capstone in Phase 10 rests on a cumulative 10-phase experimental cu
 | **Phase 7** | **Uncertainty & Calibration** | Optimization-induced overconfidence, ECE, selective prediction risk, epistemic ensembles. | [`tutorials/07_uncertainty_and_calibration.md`](tutorials/07_uncertainty_and_calibration.md) |
 | **Phase 8** | **Experimental Science** | Seed sensitivity, best-seed bias, bootstrap CIs, paired tests, multiple testing correction. | [`tutorials/08_experimental_science.md`](tutorials/08_experimental_science.md) |
 | **Phase 9** | **Research Engineering** | Atomic checkpoints, PRNG state isolation, fail-fast boundary validation, gradient forensics. | [`tutorials/09_research_engineering.md`](tutorials/09_research_engineering.md) |
-| **Phase 10** | **Integrated Research Capstone** | Preregistered benchmark on genuine reasoning improvement vs reward exploitation. | [`docs/phase10_capstone_report.md`](docs/phase10_capstone_report.md) |
+| **Phase 10** | **Integrated Research Capstone** | Simulation of proposed reasoning metrics and reward-exploitation contrasts. | [`docs/phase10_capstone_report.md`](docs/phase10_capstone_report.md) |
 
 ---
 
 ## 6. Reproducibility & Quickstart
 
-All benchmarks and unit tests run deterministically and execute locally in seconds.
+The Phase 10 runner generates synthetic metrics in seconds. It uses Python's process-dependent `hash(metric_name)` in its random seeds, so fixed numeric seeds alone do not ensure identical outputs across processes. It does not reproduce trained-model results.
 
 ### Environment Setup
 ```bash
@@ -107,9 +109,9 @@ source .venv/bin/activate
 uv pip install -e ".[dev]"
 ```
 
-### Reproduce the Phase 10 Capstone Benchmark
+### Run the Phase 10 Simulation
 ```bash
-# Execute the preregistered research benchmark (generates experiments/results/phase10_capstone.json)
+# Generate synthetic demonstration metrics (overwrites experiments/results/phase10_capstone.json)
 python experiments/phase10_capstone.py
 ```
 

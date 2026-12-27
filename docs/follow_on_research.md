@@ -1,5 +1,7 @@
 # Standalone Follow-On Research Agenda: Next Frontiers for `rl-reasoning-lab`
 
+> **Phase 10 evidence scope:** The Phase 10 baseline figures cited here are **historical simulation illustrations**, not empirical performance targets, power estimates, or measured compute costs. The follow-on protocol remains a proposal. See the [audit](phase10_claims_audit.md).
+
 **Repository**: `mbzuaiciao/rl-reasoning-lab`  
 **Date**: September 2026  
 **Status**: Preregistration & Design Document  
@@ -10,12 +12,12 @@
 
 ## 1. Executive Summary
 
-Phase 10 answered our primary capstone inquiry:
+Phase 10 illustrated a reporting framework for our primary capstone inquiry:
 > *"When reinforcement learning improves benchmark accuracy, what evidence distinguishes genuine reasoning improvement from reward exploitation?"*
 
-We demonstrated that **outcome-only RL induces a severe process validity gap** ($45.8\%$), collapsing under depth shifts and counterfactual mutations, whereas **process-supervised RL aligns answer accuracy with valid deduction chains** ($86.5\%$) and generalizes robustly across out-of-distribution (OOD) tasks ([CLAIM-10](claims.md#claim-10-outcome-only-rl-induces-a-severe-process-gap), [CLAIM-11](claims.md#claim-11-process-supervision-enables-ood-depth-and-counterfactual-generalization)).
+The historical narrative illustrates an **outcome-only process validity gap** ($45.8\%$) and assigns the **process-supervised profile higher path validity** ($86.5\%$) and OOD values ([CLAIM-10](claims.md#claim-10-outcome-only-rl-induces-a-severe-process-gap), [CLAIM-11](claims.md#claim-11-process-supervision-enables-ood-depth-and-counterfactual-generalization)).
 
-However, Phase 10 also revealed two major unresolved scientific tensions:
+Two scientific questions remain unresolved by this simulation:
 1. **Direction A**: Does process supervision produce true generalizable deductive procedures, or does the policy merely learn syntactic conformity to the specific step-verifier used during training?
 2. **Direction B**: Under strictly matched training and inference compute budgets, under what conditions does online policy gradient optimization (PPO) outperform offline Rejection Sampling combined with test-time search (Best-of-$N$)?
 
@@ -28,7 +30,7 @@ This document conducts a rigorous comparative analysis of both directions across
 | Evaluation Dimension | Direction A: Generalization vs. Verifier Conformity | Direction B: Policy RL vs. Inference-Time Search Frontier |
 | :--- | :--- | :--- |
 | **1. Why It Matters** | Modern reasoning models rely heavily on Process Reward Models (PRMs). If models merely memorize PRM stylistic quirks or syntactic templates, step supervision produces brittle models that fail under domain shift. | High-compute RL (e.g., PPO) involves immense engineering complexity and instability. If offline rejection sampling + inference-time search achieves an identical Pareto frontier, complex online RL is computationally unmotivated. |
-| **2. Phase 10 Baseline** | Process PPO achieved $86.5\%$ complete-path validity and $66.5\%$ OOD depth accuracy under an oracle step verifier ([CLAIM-11](claims.md#claim-11-process-supervision-enables-ood-depth-and-counterfactual-generalization)). Weak proxy verifiers collapsed to $25.7\%$ utility ([CLAIM-12](claims.md#claim-12-un-gated-proxy-verifiers-trigger-catastrophic-goodhart-divergence)). | Rejection Sampling reached $83.3\%$ IID / $64.6\%$ OOD (within $1.5\%$ of PPO) with zero policy gradient updates. SFT + BoN-8 matched single-sample PPO ($88.5\%$ vs $85.5\%$) at an 8x token expenditure ([CLAIM-16](claims.md#claim-16-test-time-search-matches-policy-rl-under-8x-token-cost)). |
+| **2. Illustrative Phase 10 Scenario** | The Process PPO scenario assigns $86.5\%$ complete-path validity and $66.5\%$ OOD depth accuracy under an oracle step verifier ([CLAIM-11](claims.md#claim-11-process-supervision-enables-ood-depth-and-counterfactual-generalization)). The weak-proxy scenario assigns $25.7\%$ utility ([CLAIM-12](claims.md#claim-12-un-gated-proxy-verifiers-trigger-catastrophic-goodhart-divergence)). | The Rejection Sampling scenario assigns $83.3\%$ IID / $64.6\%$ OOD (within $1.5\%$ of PPO) with zero policy gradient updates. The fixed SFT + BoN-8 scenario assigns accuracy comparable to single-sample PPO ($88.5\%$ vs $85.5\%$) at an 8x token expenditure ([CLAIM-16](claims.md#claim-16-test-time-search-matches-policy-rl-under-8x-token-cost)). |
 | **3. Unresolved Scientific Gaps** | We do not know whether process-trained policies generalize when evaluated by an *alien* verifier with a different grammatical formalism or reasoning style, or whether process rewards overfit to deterministic step templates. | We do not know the crossover point in problem difficulty (depth $d$, branching factor $b$, solution sparsity $\rho$) where online gradient updates surpass multi-sample search under total FLOP parity (training FLOPs + inference FLOPs). |
 | **4. Minimal Next Experiment** | Train policy on DAG Linear Steps (`A->B; B->C`). Test on: (a) Reversed Premise Order, (b) Tree-structured deductions with conjunctions, (c) Rephrased naturalistic relations, (d) Cross-evaluation by an alternative formal grammar verifier. | Construct a 3D parameter grid: Depth $d \in \{2, 4, 6, 8\}$, Branching $b \in \{1, 2, 4\}$, Solution Sparsity $\rho \in \{1.0, 0.1, 0.01\}$. Sweep PPO vs Rejection Sampling vs Best-of-$N$ across a strictly unified FLOP budget curve. |
 | **5. Key Confounders** | Verifier syntax divergence vs underlying semantic logic; tokenizer sensitivity to premise reordering; step-level credit assignment noise. | Asymmetric FLOP accounting (forward pass vs backward pass vs rollout caching); sampling temperature tuning for Best-of-$N$; value network capacity bottlenecks in PPO. |
@@ -48,7 +50,7 @@ While Direction A is an important investigation into reward modeling, **Directio
 
 > *Is iterative policy gradient optimization (PPO) genuinely necessary to produce superior reasoning policies, or does it merely approximate test-time rejection sampling and search at significantly higher engineering complexity?*
 
-In Phase 10, Rejection Sampling matched Process PPO within $1.5\%$ accuracy across both IID and OOD splits without requiring value function baselines, GAE hyperparameter tuning, ratio clipping, or multiple PPO epochs per rollout. Furthermore, SFT + Best-of-8 matched PPO's top accuracy without modifying policy weights. 
+In the Phase 10 simulation narrative, Rejection Sampling was assigned accuracy within $1.5\%$ of Process PPO across both IID and OOD splits without requiring value function baselines, GAE hyperparameter tuning, ratio clipping, or multiple PPO epochs per rollout. The fixed SFT + Best-of-8 table likewise assigns accuracy comparable to PPO. No model weights are trained or evaluated to establish either comparison.
 
 Direction B will formally delineate the phase boundary where online policy improvement becomes indispensable.
 
@@ -82,4 +84,4 @@ $$\text{Total FLOPs} = 2 \times |\theta| \times \left( N_{\text{fwd}} + 2 \cdot 
 
 ## 5. Summary
 
-This proposed follow-on investigation leverages 100% of the research engineering, statistical audit, and verification infrastructure established in Phases 1–10. It converts the observational insights of the Phase 10 capstone into a decisive, publication-grade contribution on the foundational economics of reasoning systems.
+This proposed follow-on investigation leverages 100% of the research engineering, statistical audit, and verification infrastructure established in Phases 1–10. It proposes measuring the contrasts illustrated by Phase 10 through actual policy training, inference, and compute accounting.
