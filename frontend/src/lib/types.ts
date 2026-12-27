@@ -9,6 +9,18 @@ export interface TutorialMeta {
   filePath: string;
 }
 
+export interface LearningGuideMeta {
+  slug: string;
+  phase: number;
+  number: string;
+  title: string;
+  subtitle: string;
+  description: string;
+  readingTimeMinutes: number;
+  filePath: string;
+  companionToSlug: string;
+}
+
 export interface DocMeta {
   slug: string;
   title: string;

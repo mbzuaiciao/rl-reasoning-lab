@@ -1,9 +1,11 @@
 import { describe, it, expect } from 'vitest';
 import {
   TUTORIALS_METADATA,
+  LEARNING_GUIDES_METADATA,
   DOCS_METADATA,
   RESEARCH_CLAIMS,
   getTutorialMarkdown,
+  getLearningGuideMarkdown,
   getDocMarkdown,
   loadCapstoneResults,
   loadClaimAuditResults
@@ -38,6 +40,30 @@ describe('Tutorials Curriculum Verification', () => {
     expect(result.html).toContain('katex');
     expect(result.toc.length).toBeGreaterThan(3);
     expect(result.title).toContain('Tutorial 01: Reinforcement Learning from First Principles');
+  });
+});
+
+describe('Companion Learning Guides Verification', () => {
+  it('should define all 4 companion guides covering Phases 3 through 6', () => {
+    expect(LEARNING_GUIDES_METADATA).toHaveLength(4);
+    expect(LEARNING_GUIDES_METADATA.map(g => g.phase)).toEqual([3, 4, 5, 6]);
+    for (const guide of LEARNING_GUIDES_METADATA) {
+      expect(guide.slug).toBeTruthy();
+      expect(guide.title).toBeTruthy();
+      expect(guide.companionToSlug).toBeTruthy();
+    }
+  });
+
+  it('should load, render with KaTeX, and avoid unsupported operatorname macros for all 4 guides', async () => {
+    for (const guide of LEARNING_GUIDES_METADATA) {
+      const raw = getLearningGuideMarkdown(guide.slug);
+      expect(raw.length).toBeGreaterThan(1000);
+      expect(raw).not.toContain('\\operatorname');
+      const result = await processMarkdown(raw);
+      expect(result.html).toBeTruthy();
+      expect(result.html).toContain('katex');
+      expect(result.toc.length).toBeGreaterThan(3);
+    }
   });
 });
 
@@ -141,6 +167,7 @@ describe('Search Index Verification', () => {
     expect(index.length).toBeGreaterThan(35);
 
     const types = new Set(index.map(i => i.type));
+    expect(types.has('guide')).toBe(true);
     expect(types.has('tutorial')).toBe(true);
     expect(types.has('doc')).toBe(true);
     expect(types.has('claim')).toBe(true);

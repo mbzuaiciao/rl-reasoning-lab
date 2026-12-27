@@ -2,7 +2,7 @@
 // tutorials/[slug].astro
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import TableOfContents from '../../components/TableOfContents.astro';
-import { TUTORIALS_METADATA, getTutorialMarkdown } from '../../lib/data';
+import { TUTORIALS_METADATA, LEARNING_GUIDES_METADATA, getTutorialMarkdown } from '../../lib/data';
 import { processMarkdown } from '../../lib/markdown';
 
 export async function getStaticPaths() {
@@ -31,6 +31,7 @@ export async function getStaticPaths() {
 }
 
 const { tut, processed, prev, next } = Astro.props;
+const companionGuide = LEARNING_GUIDES_METADATA.find(g => g.companionToSlug === tut.slug);
 ---
 
 <BaseLayout
@@ -120,6 +121,14 @@ const { tut, processed, prev, next } = Astro.props;
             <p class="text-[11px] text-apple-gray-500 dark:text-apple-gray-400 leading-relaxed">
               {tut.subtitle}
             </p>
+            {companionGuide && (
+              <a
+                href={`/guides/${companionGuide.slug}`}
+                class="inline-flex items-center gap-1 pt-1 text-[11px] font-semibold text-apple-green dark:text-apple-green-dark hover:underline"
+              >
+                Read Learner-Friendly Guide →
+              </a>
+            )}
           </div>
 
           <!-- Table of Contents -->
