@@ -1,8 +1,8 @@
-import { TUTORIALS_METADATA, DOCS_METADATA, RESEARCH_CLAIMS } from './data';
+import { TUTORIALS_METADATA, LEARNING_GUIDES_METADATA, DOCS_METADATA, RESEARCH_CLAIMS } from './data';
 
 export interface SearchEntry {
   id: string;
-  type: 'tutorial' | 'doc' | 'claim' | 'finding';
+  type: 'tutorial' | 'guide' | 'doc' | 'claim' | 'finding';
   title: string;
   subtitle: string;
   url: string;
@@ -12,6 +12,27 @@ export interface SearchEntry {
 
 export function buildSearchIndex(): SearchEntry[] {
   const entries: SearchEntry[] = [];
+
+  // Index companion learning guides
+  for (const g of LEARNING_GUIDES_METADATA) {
+    entries.push({
+      id: `guide-${g.slug}`,
+      type: 'guide',
+      title: `Guide ${g.number}: ${g.title}`,
+      subtitle: g.subtitle,
+      url: `/guides/${g.slug}`,
+      badge: `Guide • P${g.phase}`,
+      keywords: [
+        'guide',
+        'learning',
+        'companion',
+        `phase ${g.phase}`,
+        g.title.toLowerCase(),
+        g.subtitle.toLowerCase(),
+        ...g.description.toLowerCase().split(/\s+/)
+      ]
+    });
+  }
 
   // Index tutorials
   for (const t of TUTORIALS_METADATA) {

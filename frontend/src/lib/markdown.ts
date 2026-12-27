@@ -8,6 +8,7 @@ import rehypeSlug from 'rehype-slug';
 import rehypeShiki from '@shikijs/rehype';
 import rehypeStringify from 'rehype-stringify';
 import { visit } from 'unist-util-visit';
+import { DOCS_METADATA } from './data';
 import type { ProcessedMarkdown, TableOfContentsItem } from './types';
 
 // Slug generator matching standard GitHub/rehype-slug convention
@@ -19,6 +20,9 @@ export function slugify(text: string): string {
     .replace(/\s+/g, '-');
 }
 
+const INDEXED_DOC_SLUGS = new Set(DOCS_METADATA.map(d => d.slug));
+const GITHUB_BLOB_BASE = 'https://github.com/mbzuaiciao/rl-reasoning-lab/blob/main';
+
 // Rewrite relative repo markdown links to web routes
 function rewriteLinkHref(href: string): string {
   if (!href) return href;
@@ -28,21 +32,38 @@ function rewriteLinkHref(href: string): string {
   const [base, anchor] = href.split('#');
   const hash = anchor ? `#${anchor}` : '';
 
+  // Match companion learning guide files
+  const guideMatch = base.match(/(?:tutorials\/guides\/|\.\/)?(0[3-6]_[a-zA-Z0-9_]+_learning_guide)\.md$/);
+  if (guideMatch) {
+    return `/guides/${guideMatch[1]}${hash}`;
+  }
+
   // Match tutorial files
   const tutMatch = base.match(/(?:tutorials\/)?(0[1-9]_[a-zA-Z0-9_]+)\.md$/);
   if (tutMatch) {
     return `/tutorials/${tutMatch[1]}${hash}`;
   }
 
-  // Match docs files
+  // Match docs files that have web pages; link unindexed repo docs to GitHub
   const docMatch = base.match(/(?:docs\/)?([a-zA-Z0-9_]+)\.md$/);
   if (docMatch) {
-    return `/docs/${docMatch[1]}${hash}`;
+    if (INDEXED_DOC_SLUGS.has(docMatch[1])) {
+      return `/docs/${docMatch[1]}${hash}`;
+    }
+    const cleanDoc = base.replace(/^(\.\.\/)+/, '');
+    const docPath = cleanDoc.startsWith('docs/') ? cleanDoc : `docs/${cleanDoc}`;
+    return `${GITHUB_BLOB_BASE}/${docPath}${hash}`;
   }
 
-  // Match experiments / results json files
-  if (base.includes('.json')) {
+  // Match committed results json files
+  if (base.includes('results/') && base.endsWith('.json')) {
     return `/results${hash}`;
+  }
+
+  // Link source, test, and experiment files directly to GitHub blob view
+  const repoFileMatch = base.match(/^(?:\.\.\/)+((?:src|tests|experiments)\/.+)$/);
+  if (repoFileMatch) {
+    return `${GITHUB_BLOB_BASE}/${repoFileMatch[1]}${hash}`;
   }
 
   return href;

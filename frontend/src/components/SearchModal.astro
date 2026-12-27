@@ -120,6 +120,7 @@
       selectedIndex = 0;
       resultsContainer.innerHTML = matches.slice(0, 15).map((item, idx) => {
         let badgeColor = 'bg-apple-gray-200 text-apple-gray-700 dark:bg-apple-gray-800 dark:text-apple-gray-300';
+        if (item.type === 'guide') badgeColor = 'bg-apple-green/10 text-apple-green dark:bg-apple-green-dark/15 dark:text-apple-green-dark';
         if (item.type === 'tutorial') badgeColor = 'bg-apple-blue/10 text-apple-blue dark:bg-apple-blue-dark/15 dark:text-apple-blue-dark';
         if (item.type === 'claim') badgeColor = 'bg-apple-green/10 text-apple-green dark:bg-apple-green-dark/15 dark:text-apple-green-dark';
         if (item.type === 'finding') badgeColor = 'bg-apple-purple/10 text-apple-purple dark:bg-apple-purple-dark/15 dark:text-apple-purple-dark';

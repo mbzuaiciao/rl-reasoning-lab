@@ -76,6 +76,17 @@ The following figures are retained from the original Phase 10 narrative as **his
 
 ## 5. Curriculum and Repository Lineage
 
+### Learner-Friendly Companion Reading Path (Recommended Entry Point)
+
+New to RL for language-model reasoning? Start with the four step-by-step companion guides in [`tutorials/guides/`](tutorials/guides/README.md). Each guide starts from a concrete problem, gives a numbered algorithm map before equations, traces one worked example through the actual code and tensor shapes, unpacks compact Python into explicit loops, and includes active-recall checkpoints:
+
+1. *Prerequisites*: Skim [`tutorials/01_rl_first_principles.md`](tutorials/01_rl_first_principles.md) and [`tutorials/02_policy_gradients.md`](tutorials/02_policy_gradients.md).
+2. **[Guide 03 — PPO](tutorials/guides/03_ppo_learning_guide.md)**: Distribution mismatch, probability ratios, four-case clipping, `approx_kl`, and GAE/buffer boundaries.
+3. **[Guide 04 — Language Models as Policies](tutorials/guides/04_language_models_as_policies_learning_guide.md)**: Token MDPs, causal masking, action masks, SFT warm-start, and frozen $\pi_{\text{ref}}$ vs. $\pi_{\theta_{\text{old}}}$.
+4. **[Guide 05 — RL for Multi-Step Reasoning](tutorials/guides/05_rl_for_reasoning_learning_guide.md)**: Graph traversal traces, process vs. outcome credit, splits, and rejection sampling vs. PPO.
+5. **[Guide 06 — Rewards and Verifiers](tutorials/guides/06_rewards_and_verifiers_learning_guide.md)**: Goodhart failures, invariant gates, and the CPU-only [field-reward retrospective](docs/field_reward_retrospective.md) stop decision.
+6. *Continue*: [`tutorials/07_uncertainty_and_calibration.md`](tutorials/07_uncertainty_and_calibration.md), [`tutorials/08_experimental_science.md`](tutorials/08_experimental_science.md), and [`tutorials/09_research_engineering.md`](tutorials/09_research_engineering.md).
+
 The research capstone in Phase 10 rests on a cumulative 10-phase experimental curriculum built from first principles:
 
 | Phase | Scientific & Algorithmic Domain | Key Theoretical Insights | Tutorials & Code |

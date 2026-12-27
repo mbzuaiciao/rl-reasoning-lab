@@ -1,0 +1,151 @@
+---
+// guides/[slug].astro
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import TableOfContents from '../../components/TableOfContents.astro';
+import { LEARNING_GUIDES_METADATA, getLearningGuideMarkdown } from '../../lib/data';
+import { processMarkdown } from '../../lib/markdown';
+
+export async function getStaticPaths() {
+  const paths = [];
+
+  for (let i = 0; i < LEARNING_GUIDES_METADATA.length; i++) {
+    const guide = LEARNING_GUIDES_METADATA[i];
+    const raw = getLearningGuideMarkdown(guide.slug);
+    const processed = await processMarkdown(raw);
+
+    const prev = i > 0 ? LEARNING_GUIDES_METADATA[i - 1] : null;
+    const next = i < LEARNING_GUIDES_METADATA.length - 1 ? LEARNING_GUIDES_METADATA[i + 1] : null;
+
+    paths.push({
+      params: { slug: guide.slug },
+      props: {
+        guide,
+        processed,
+        prev,
+        next
+      }
+    });
+  }
+
+  return paths;
+}
+
+const { guide, processed, prev, next } = Astro.props;
+---
+
+<BaseLayout
+  title={`${guide.title} | RL Reasoning Lab`}
+  description={guide.description}
+>
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14">
+    <!-- Breadcrumb & Top Bar -->
+    <div class="flex items-center justify-between pb-6 mb-8 border-b border-black/[0.06] dark:border-white/[0.08] text-xs">
+      <div class="flex items-center gap-2 text-apple-gray-500 dark:text-apple-gray-400">
+        <a href="/guides" class="hover:text-apple-blue transition-colors">Companion Guides</a>
+        <span>/</span>
+        <span class="text-apple-gray-800 dark:text-apple-gray-200 font-medium">Phase {guide.phase}</span>
+      </div>
+      <div class="flex items-center gap-4 text-[11px] text-apple-gray-400">
+        <span>~{guide.readingTimeMinutes} min read</span>
+        <a
+          href={`/tutorials/${guide.companionToSlug}`}
+          class="hover:text-apple-blue transition-colors font-medium text-apple-blue dark:text-apple-blue-dark"
+        >
+          Technical Tutorial {guide.number} →
+        </a>
+        <a
+          href={`https://github.com/mbzuaiciao/rl-reasoning-lab/blob/main/${guide.filePath}`}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="hover:text-apple-blue transition-colors flex items-center gap-1 font-medium"
+        >
+          View Source ↗
+        </a>
+      </div>
+    </div>
+
+    <!-- Main Content Layout with Sticky Sidebar -->
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 xl:gap-14">
+      <article class="lg:col-span-8 xl:col-span-8 min-w-0">
+        <div class="prose-lab mx-auto lg:mx-0" set:html={processed.html} />
+
+        <!-- Bottom Navigation Controls -->
+        <div class="mt-16 pt-8 border-t border-black/[0.06] dark:border-white/[0.08] flex flex-col sm:flex-row items-center justify-between gap-4">
+          {prev ? (
+            <a
+              href={`/guides/${prev.slug}`}
+              class="w-full sm:w-auto p-4 rounded-2xl border border-black/[0.06] dark:border-white/[0.08] hover:border-black/[0.14] dark:hover:border-white/[0.16] bg-white dark:bg-apple-gray-900 shadow-subtle hover:shadow-card transition-all text-left flex-1"
+            >
+              <span class="text-[10px] uppercase font-semibold text-apple-gray-400 tracking-wider block mb-1">
+                ← Previous Guide (Phase {prev.phase})
+              </span>
+              <span class="text-xs font-bold text-apple-gray-900 dark:text-white line-clamp-1">
+                {prev.title}
+              </span>
+            </a>
+          ) : (
+            <a
+              href="/tutorials/02_policy_gradients"
+              class="w-full sm:w-auto p-4 rounded-2xl border border-black/[0.06] dark:border-white/[0.08] hover:border-black/[0.14] dark:hover:border-white/[0.16] bg-white dark:bg-apple-gray-900 shadow-subtle hover:shadow-card transition-all text-left flex-1"
+            >
+              <span class="text-[10px] uppercase font-semibold text-apple-gray-400 tracking-wider block mb-1">
+                ← Prerequisite (Phase 2)
+              </span>
+              <span class="text-xs font-bold text-apple-gray-900 dark:text-white line-clamp-1">
+                Tutorial 02: Policy Gradients & GAE
+              </span>
+            </a>
+          )}
+
+          {next ? (
+            <a
+              href={`/guides/${next.slug}`}
+              class="w-full sm:w-auto p-4 rounded-2xl border border-black/[0.06] dark:border-white/[0.08] hover:border-black/[0.14] dark:hover:border-white/[0.16] bg-white dark:bg-apple-gray-900 shadow-subtle hover:shadow-card transition-all text-right flex-1"
+            >
+              <span class="text-[10px] uppercase font-semibold text-apple-gray-400 tracking-wider block mb-1">
+                Next Guide (Phase {next.phase}) →
+              </span>
+              <span class="text-xs font-bold text-apple-gray-900 dark:text-white line-clamp-1">
+                {next.title}
+              </span>
+            </a>
+          ) : (
+            <a
+              href="/tutorials/07_uncertainty_and_calibration"
+              class="w-full sm:w-auto p-4 rounded-2xl border border-apple-blue/30 bg-apple-blue/5 dark:bg-apple-blue-dark/10 shadow-subtle hover:shadow-card transition-all text-right flex-1"
+            >
+              <span class="text-[10px] uppercase font-semibold text-apple-blue dark:text-apple-blue-dark tracking-wider block mb-1">
+                Continue Curriculum →
+              </span>
+              <span class="text-xs font-bold text-apple-gray-900 dark:text-white line-clamp-1">
+                Tutorial 07: Uncertainty & Calibration
+              </span>
+            </a>
+          )}
+        </div>
+      </article>
+
+      <!-- Sidebar Column -->
+      <aside class="hidden lg:block lg:col-span-4 xl:col-span-4">
+        <div class="sticky top-20 max-h-[calc(100vh-6rem)] overflow-y-auto space-y-6 pr-2">
+          <div class="p-4 rounded-2xl bg-apple-gray-100/70 dark:bg-apple-gray-900/60 border border-black/[0.04] dark:border-white/[0.06] text-xs space-y-2.5 shadow-subtle">
+            <div class="font-semibold text-apple-gray-900 dark:text-apple-gray-100">
+              Phase {guide.phase} Companion Guide
+            </div>
+            <p class="text-[11px] text-apple-gray-500 dark:text-apple-gray-400 leading-relaxed">
+              {guide.subtitle}
+            </p>
+            <a
+              href={`/tutorials/${guide.companionToSlug}`}
+              class="inline-flex items-center gap-1 text-[11px] font-semibold text-apple-blue dark:text-apple-blue-dark hover:underline"
+            >
+              Open Technical Tutorial {guide.number} →
+            </a>
+          </div>
+
+          <TableOfContents toc={processed.toc} />
+        </div>
+      </aside>
+    </div>
+  </div>
+</BaseLayout>

@@ -1,0 +1,118 @@
+---
+// guides/index.astro
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { LEARNING_GUIDES_METADATA } from '../../lib/data';
+---
+
+<BaseLayout
+  title="Companion Learning Path | RL Reasoning Lab"
+  description="Four learner-friendly companion guides covering PPO, language models as policies, multi-step reasoning, and rewards & verifiers from concrete code and worked examples."
+>
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+    <!-- Header -->
+    <div class="max-w-3xl mb-12">
+      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold tracking-wide uppercase bg-apple-green/10 text-apple-green dark:bg-apple-green-dark/15 dark:text-apple-green-dark mb-4">
+        Learner-Friendly Reading Path
+      </div>
+      <h1 class="text-3xl sm:text-5xl font-bold tracking-tight text-apple-gray-900 dark:text-white leading-tight mb-4">
+        Practical LLM RL Companion Guides
+      </h1>
+      <p class="text-base text-apple-gray-600 dark:text-apple-gray-300 leading-relaxed">
+        Four step-by-step walkthroughs built around concrete problems, numbered algorithm maps, worked examples traced through the real Python code, explicit tensor shapes, and active-recall checkpoints. The original nine tutorials and research reports remain the technical source of truth.
+      </p>
+    </div>
+
+    <!-- Step 1: Brief Prerequisites -->
+    <div class="mb-12 rounded-2xl p-6 bg-apple-gray-100/70 dark:bg-apple-gray-900/60 border border-black/[0.06] dark:border-white/[0.08] shadow-subtle">
+      <div class="text-xs font-mono font-semibold uppercase tracking-wider text-apple-gray-500 dark:text-apple-gray-400 mb-2">
+        1. Brief Prerequisites
+      </div>
+      <p class="text-sm text-apple-gray-700 dark:text-apple-gray-300 mb-4">
+        If you are new to MDPs or score-function policy gradients, skim these two foundational tutorials before starting Guide 03:
+      </p>
+      <div class="flex flex-wrap gap-3">
+        <a
+          href="/tutorials/01_rl_first_principles"
+          class="px-4 py-2 rounded-full text-xs font-semibold bg-white dark:bg-apple-gray-800 text-apple-gray-800 dark:text-apple-gray-200 border border-black/[0.06] dark:border-white/[0.08] hover:border-apple-blue transition-colors"
+        >
+          Tutorial 01: RL First Principles →
+        </a>
+        <a
+          href="/tutorials/02_policy_gradients"
+          class="px-4 py-2 rounded-full text-xs font-semibold bg-white dark:bg-apple-gray-800 text-apple-gray-800 dark:text-apple-gray-200 border border-black/[0.06] dark:border-white/[0.08] hover:border-apple-blue transition-colors"
+        >
+          Tutorial 02: Policy Gradients & GAE →
+        </a>
+      </div>
+    </div>
+
+    <!-- Step 2: Four Companion Guides in Study Order -->
+    <div class="mb-12">
+      <div class="border-b border-black/[0.06] dark:border-white/[0.08] pb-3 mb-6">
+        <h2 class="text-base sm:text-lg font-bold text-apple-gray-900 dark:text-white tracking-tight">
+          2. Core Four-Guide Study Order
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        {LEARNING_GUIDES_METADATA.map((guide, index) => (
+          <a
+            href={`/guides/${guide.slug}`}
+            class="group rounded-2xl p-6 bg-white dark:bg-apple-gray-900 border border-black/[0.06] dark:border-white/[0.08] hover:border-black/[0.14] dark:hover:border-white/[0.16] shadow-subtle hover:shadow-card hover:-translate-y-0.5 transition-all duration-200 flex flex-col justify-between"
+          >
+            <div>
+              <div class="flex items-center justify-between mb-3">
+                <span class="text-[10px] font-mono font-bold px-2.5 py-0.5 rounded-full bg-apple-green/10 text-apple-green dark:bg-apple-green-dark/15 dark:text-apple-green-dark">
+                  Step {index + 1} • Phase {guide.phase} Companion
+                </span>
+                <span class="text-[11px] text-apple-gray-400 font-sans">
+                  ~{guide.readingTimeMinutes} min
+                </span>
+              </div>
+              <h3 class="text-lg font-bold text-apple-gray-900 dark:text-white group-hover:text-apple-blue dark:group-hover:text-apple-blue-dark transition-colors mb-2 leading-snug">
+                {guide.title}
+              </h3>
+              <p class="text-xs text-apple-gray-500 dark:text-apple-gray-400 leading-relaxed mb-4">
+                {guide.description}
+              </p>
+            </div>
+            <div class="pt-3 border-t border-black/[0.04] dark:border-white/[0.06] flex items-center justify-between text-xs font-medium text-apple-blue dark:text-apple-blue-dark">
+              <span>Read Companion Guide</span>
+              <span class="transition-transform group-hover:translate-x-1">→</span>
+            </div>
+          </a>
+        ))}
+      </div>
+    </div>
+
+    <!-- Step 3: Continue Curriculum -->
+    <div class="rounded-2xl p-6 bg-apple-gray-100/70 dark:bg-apple-gray-900/60 border border-black/[0.06] dark:border-white/[0.08] shadow-subtle">
+      <div class="text-xs font-mono font-semibold uppercase tracking-wider text-apple-gray-500 dark:text-apple-gray-400 mb-2">
+        3. Continue to Empirical Rigor & Systems
+      </div>
+      <p class="text-sm text-apple-gray-700 dark:text-apple-gray-300 mb-4">
+        After completing Guides 03–06, continue with the technical tutorials on calibration, statistical methodology, and research engineering:
+      </p>
+      <div class="flex flex-wrap gap-3">
+        <a
+          href="/tutorials/07_uncertainty_and_calibration"
+          class="px-4 py-2 rounded-full text-xs font-semibold bg-white dark:bg-apple-gray-800 text-apple-gray-800 dark:text-apple-gray-200 border border-black/[0.06] dark:border-white/[0.08] hover:border-apple-blue transition-colors"
+        >
+          Tutorial 07: Uncertainty & Calibration →
+        </a>
+        <a
+          href="/tutorials/08_experimental_science"
+          class="px-4 py-2 rounded-full text-xs font-semibold bg-white dark:bg-apple-gray-800 text-apple-gray-800 dark:text-apple-gray-200 border border-black/[0.06] dark:border-white/[0.08] hover:border-apple-blue transition-colors"
+        >
+          Tutorial 08: Experimental Science →
+        </a>
+        <a
+          href="/tutorials/09_research_engineering"
+          class="px-4 py-2 rounded-full text-xs font-semibold bg-white dark:bg-apple-gray-800 text-apple-gray-800 dark:text-apple-gray-200 border border-black/[0.06] dark:border-white/[0.08] hover:border-apple-blue transition-colors"
+        >
+          Tutorial 09: Research Engineering →
+        </a>
+      </div>
+    </div>
+  </div>
+</BaseLayout>

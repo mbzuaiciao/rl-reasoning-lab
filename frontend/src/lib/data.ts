@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import type { CapstoneMetrics, DocMeta, ResearchClaim, TutorialMeta } from './types';
+import type { CapstoneMetrics, DocMeta, LearningGuideMeta, ResearchClaim, TutorialMeta } from './types';
 
 // Resolve project root paths
 const getRootDir = () => path.resolve(process.cwd(), '..');
@@ -95,6 +95,53 @@ export const TUTORIALS_METADATA: TutorialMeta[] = [
     description: 'Master the engineering backbone of dependable RL research: microbatch gradient equivalence, PRNG determinism, and health monitors.',
     readingTimeMinutes: 28,
     filePath: 'tutorials/09_research_engineering.md'
+  }
+];
+
+export const LEARNING_GUIDES_METADATA: LearningGuideMeta[] = [
+  {
+    slug: '03_ppo_learning_guide',
+    number: '03',
+    phase: 3,
+    title: 'Learning PPO: Reusing Rollouts Without Breaking the Policy',
+    subtitle: 'Distribution Mismatch, Ratio Clipping, Approximate KL, and GAE Buffers',
+    description: 'Step through a concrete CorridorEnv transition to see why stale rollouts diverge, how the four-case clipped objective behaves, and where gradients stop.',
+    readingTimeMinutes: 14,
+    filePath: 'tutorials/guides/03_ppo_learning_guide.md',
+    companionToSlug: '03_ppo'
+  },
+  {
+    slug: '04_language_models_as_policies_learning_guide',
+    number: '04',
+    phase: 4,
+    title: 'Learning Language Models as Policies',
+    subtitle: 'Tokens, Causal Masks, Action Masks, SFT Warm-Start, and Frozen Reference KL',
+    description: 'Trace "1 + 2 = " -> "3" through CharTokenizer, TinyTransformer, causal shifting, and the three policy roles inside train_lm_ppo.',
+    readingTimeMinutes: 15,
+    filePath: 'tutorials/guides/04_language_models_as_policies_learning_guide.md',
+    companionToSlug: '04_language_models_as_policies'
+  },
+  {
+    slug: '05_rl_for_reasoning_learning_guide',
+    number: '05',
+    phase: 5,
+    title: 'Learning RL for Multi-Step Reasoning',
+    subtitle: 'Graph Traces, Process vs Outcome Credit, Data Splits, and Rejection Sampling',
+    description: 'Follow a real GraphTraversalTask example through TraceEvaluator, GAE credit leakage, counterfactual interventions, and filtered SFT.',
+    readingTimeMinutes: 16,
+    filePath: 'tutorials/guides/05_rl_for_reasoning_learning_guide.md',
+    companionToSlug: '05_rl_for_reasoning'
+  },
+  {
+    slug: '06_rewards_and_verifiers_learning_guide',
+    number: '06',
+    phase: 6,
+    title: 'Learning Rewards and Verifiers',
+    subtitle: 'Goodhart Failures, Invariant Gates, and the Field-Reward Stop Decision',
+    description: 'Examine proxy exploits alongside the CPU-only field-reward retrospective: within-prompt normalization, tied rewards, and why RL stopped.',
+    readingTimeMinutes: 18,
+    filePath: 'tutorials/guides/06_rewards_and_verifiers_learning_guide.md',
+    companionToSlug: '06_rewards_and_verifiers'
   }
 ];
 
@@ -522,6 +569,17 @@ export function getTutorialMarkdown(slug: string): string {
   const meta = TUTORIALS_METADATA.find(t => t.slug === slug);
   if (!meta) {
     throw new Error(`Tutorial with slug "${slug}" not found.`);
+  }
+  const root = getRootDir();
+  const fullPath = path.join(root, meta.filePath);
+  return fs.readFileSync(fullPath, 'utf-8');
+}
+
+// Read raw companion learning guide markdown
+export function getLearningGuideMarkdown(slug: string): string {
+  const meta = LEARNING_GUIDES_METADATA.find(g => g.slug === slug);
+  if (!meta) {
+    throw new Error(`Learning guide with slug "${slug}" not found.`);
   }
   const root = getRootDir();
   const fullPath = path.join(root, meta.filePath);
